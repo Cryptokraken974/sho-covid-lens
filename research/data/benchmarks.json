@@ -1,0 +1,597 @@
+{
+  "studies": [
+    {
+      "id": "activ-6",
+      "name": "ACTIV-6",
+      "registry_id": "NCT04885530",
+      "design": "Randomized, double-blind platform trial",
+      "population": "US outpatients with mild to moderate COVID-19",
+      "intervention": "Higher-dose ivermectin for six days",
+      "comparator": "Placebo"
+    },
+    {
+      "id": "recovery",
+      "name": "RECOVERY",
+      "registry_id": "NCT04381936",
+      "design": "Randomized, open-label platform trial",
+      "population": "Patients hospitalized with COVID-19 in the UK",
+      "intervention": "Hydroxychloroquine",
+      "comparator": "Usual care"
+    },
+    {
+      "id": "orchid",
+      "name": "ORCHID",
+      "registry_id": "NCT04332991",
+      "design": "Randomized, blinded clinical trial",
+      "population": "US adults hospitalized with respiratory illness from COVID-19",
+      "intervention": "Hydroxychloroquine",
+      "comparator": "Placebo"
+    },
+    {
+      "id": "boulware",
+      "name": "Boulware et al.",
+      "registry_id": "NCT04308668",
+      "design": "Randomized, double-blind prevention trial",
+      "population": "Asymptomatic adults in the US and Canada after exposure to COVID-19",
+      "intervention": "Hydroxychloroquine after exposure",
+      "comparator": "Placebo"
+    },
+    {
+      "id": "gautret",
+      "name": "Gautret et al.",
+      "registry_id": null,
+      "design": "Open-label, nonrandomized study",
+      "population": "Patients with confirmed COVID-19 in France",
+      "intervention": "Hydroxychloroquine with or without azithromycin",
+      "comparator": "Untreated controls"
+    },
+    {
+      "id": "mehra",
+      "name": "Mehra et al.",
+      "registry_id": null,
+      "design": "Multinational observational registry analysis",
+      "population": "Hospitalized patients with COVID-19 in the reported registry",
+      "intervention": "Hydroxychloroquine or chloroquine with or without a macrolide",
+      "comparator": "Patients receiving none of those regimens"
+    }
+  ],
+  "claims": [
+    {
+      "id": "ivermectin-recovery",
+      "question": "Does six days of higher-dose ivermectin change time to sustained recovery compared with placebo?",
+      "population": "Outpatients with mild to moderate COVID-19",
+      "outcome": "Time to at least three consecutive symptom-free days",
+      "horizon": "28 days"
+    },
+    {
+      "id": "hcq-mortality",
+      "question": "Does hydroxychloroquine change 28-day mortality compared with placebo or usual care?",
+      "population": "Patients hospitalized with COVID-19",
+      "outcome": "All-cause mortality",
+      "horizon": "28 days after randomization"
+    },
+    {
+      "id": "hcq-prevention",
+      "question": "Does hydroxychloroquine after exposure change the risk of developing COVID-19 compared with placebo?",
+      "population": "Asymptomatic adults after exposure",
+      "outcome": "Confirmed COVID-19 or compatible illness",
+      "horizon": "14 days"
+    },
+    {
+      "id": "hcq-clearance",
+      "question": "Was hydroxychloroquine use associated with viral clearance compared with untreated controls?",
+      "population": "Patients with confirmed COVID-19",
+      "outcome": "Viral detection in nasopharyngeal swabs",
+      "horizon": "Day 6 after inclusion"
+    },
+    {
+      "id": "registry-mortality",
+      "question": "Was hydroxychloroquine or chloroquine use associated with death during hospitalization?",
+      "population": "Hospitalized patients in the reported registry",
+      "outcome": "In-hospital mortality",
+      "horizon": "Hospital stay"
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "activ-6",
+      "study_id": "activ-6",
+      "claim_id": "ivermectin-recovery",
+      "label": "Higher-dose ivermectin vs placebo",
+      "endpoint_role": "primary"
+    },
+    {
+      "id": "recovery",
+      "study_id": "recovery",
+      "claim_id": "hcq-mortality",
+      "label": "Hydroxychloroquine vs usual care",
+      "endpoint_role": "primary"
+    },
+    {
+      "id": "orchid",
+      "study_id": "orchid",
+      "claim_id": "hcq-mortality",
+      "label": "Hydroxychloroquine vs placebo",
+      "endpoint_role": "secondary"
+    },
+    {
+      "id": "boulware",
+      "study_id": "boulware",
+      "claim_id": "hcq-prevention",
+      "label": "Postexposure hydroxychloroquine vs placebo",
+      "endpoint_role": "primary"
+    },
+    {
+      "id": "gautret",
+      "study_id": "gautret",
+      "claim_id": "hcq-clearance",
+      "label": "Hydroxychloroquine regimens vs untreated controls",
+      "endpoint_role": "other"
+    },
+    {
+      "id": "mehra",
+      "study_id": "mehra",
+      "claim_id": "registry-mortality",
+      "label": "Antimalarial regimens vs registry controls",
+      "endpoint_role": "other"
+    }
+  ],
+  "documents": [
+    {
+      "id": "activ-original",
+      "title": "Higher-dose ivermectin and sustained recovery in outpatients",
+      "venue": "JAMA",
+      "doi": "10.1001/jama.2023.1650",
+      "kind": "article",
+      "status": "superseded",
+      "published_on": "2023-02-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36807465/",
+      "coverage": "abstract",
+      "supersedes_id": null,
+      "notice_for_id": null
+    },
+    {
+      "id": "activ-notice",
+      "title": "Correction for participants excluded from the ACTIV-6 analysis",
+      "venue": "JAMA",
+      "doi": "10.1001/jama.2024.8712",
+      "kind": "correction",
+      "status": "current",
+      "published_on": "2024-05-16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099833/",
+      "coverage": "notice",
+      "supersedes_id": null,
+      "notice_for_id": "activ-original"
+    },
+    {
+      "id": "activ-updated",
+      "title": "Higher-dose ivermectin and sustained recovery in outpatients, corrected edition",
+      "venue": "JAMA",
+      "doi": "10.1001/jama.2023.1650",
+      "kind": "article",
+      "status": "corrected",
+      "published_on": "2024-05-16",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9941969/",
+      "coverage": "selected_sections",
+      "supersedes_id": "activ-original",
+      "notice_for_id": null
+    },
+    {
+      "id": "recovery-preprint",
+      "title": "Hydroxychloroquine in hospitalized patients, preliminary report",
+      "venue": "medRxiv",
+      "doi": "10.1101/2020.07.15.20151852",
+      "kind": "preprint",
+      "status": "superseded",
+      "published_on": "2020-07-15",
+      "url": "https://www.medrxiv.org/content/10.1101/2020.07.15.20151852v1.full",
+      "coverage": "selected_sections",
+      "supersedes_id": null,
+      "notice_for_id": null
+    },
+    {
+      "id": "recovery-final",
+      "title": "Hydroxychloroquine in hospitalized patients, final report",
+      "venue": "NEJM",
+      "doi": "10.1056/NEJMoa2022926",
+      "kind": "article",
+      "status": "current",
+      "published_on": "2020-10-08",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7556338/",
+      "coverage": "selected_sections",
+      "supersedes_id": "recovery-preprint",
+      "notice_for_id": null
+    },
+    {
+      "id": "orchid-final",
+      "title": "Hydroxychloroquine and clinical status at day 14 in hospitalized patients",
+      "venue": "JAMA",
+      "doi": "10.1001/jama.2020.22240",
+      "kind": "article",
+      "status": "current",
+      "published_on": "2020-11-09",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7653542/",
+      "coverage": "selected_sections",
+      "supersedes_id": null,
+      "notice_for_id": null
+    },
+    {
+      "id": "boulware-final",
+      "title": "Hydroxychloroquine after exposure to COVID-19",
+      "venue": "NEJM",
+      "doi": "10.1056/NEJMoa2016638",
+      "kind": "article",
+      "status": "current",
+      "published_on": "2020-06-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32492293/",
+      "coverage": "abstract",
+      "supersedes_id": null,
+      "notice_for_id": null
+    },
+    {
+      "id": "gautret-article",
+      "title": "Hydroxychloroquine and azithromycin in a nonrandomized French study",
+      "venue": "Int J Antimicrob Agents",
+      "doi": "10.1016/j.ijantimicag.2020.105949",
+      "kind": "article",
+      "status": "retracted",
+      "published_on": "2020-03-20",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32205204/",
+      "coverage": "abstract",
+      "supersedes_id": null,
+      "notice_for_id": null
+    },
+    {
+      "id": "gautret-notice",
+      "title": "Retraction of the Gautret et al. treatment study",
+      "venue": "Int J Antimicrob Agents",
+      "doi": "10.1016/j.ijantimicag.2024.107416",
+      "kind": "retraction",
+      "status": "current",
+      "published_on": "2024-12-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39730229/",
+      "coverage": "notice",
+      "supersedes_id": null,
+      "notice_for_id": "gautret-article"
+    },
+    {
+      "id": "mehra-article",
+      "title": "Antimalarial treatment and in-hospital outcomes in a multinational registry",
+      "venue": "The Lancet",
+      "doi": "10.1016/S0140-6736(20)31180-6",
+      "kind": "article",
+      "status": "retracted",
+      "published_on": "2020-05-22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32450107/",
+      "coverage": "abstract",
+      "supersedes_id": null,
+      "notice_for_id": null
+    },
+    {
+      "id": "mehra-notice",
+      "title": "Retraction of the Mehra et al. registry analysis",
+      "venue": "The Lancet",
+      "doi": "10.1016/S0140-6736(20)31324-6",
+      "kind": "retraction",
+      "status": "current",
+      "published_on": "2020-06-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32511943/",
+      "coverage": "notice",
+      "supersedes_id": null,
+      "notice_for_id": "mehra-article"
+    }
+  ],
+  "links": [
+    {
+      "comparison_id": "activ-6",
+      "document_id": "activ-original",
+      "role": "report"
+    },
+    {
+      "comparison_id": "activ-6",
+      "document_id": "activ-notice",
+      "role": "notice"
+    },
+    {
+      "comparison_id": "activ-6",
+      "document_id": "activ-updated",
+      "role": "report"
+    },
+    {
+      "comparison_id": "recovery",
+      "document_id": "recovery-preprint",
+      "role": "report"
+    },
+    {
+      "comparison_id": "recovery",
+      "document_id": "recovery-final",
+      "role": "report"
+    },
+    {
+      "comparison_id": "orchid",
+      "document_id": "orchid-final",
+      "role": "report"
+    },
+    {
+      "comparison_id": "boulware",
+      "document_id": "boulware-final",
+      "role": "report"
+    },
+    {
+      "comparison_id": "gautret",
+      "document_id": "gautret-article",
+      "role": "report"
+    },
+    {
+      "comparison_id": "gautret",
+      "document_id": "gautret-notice",
+      "role": "notice"
+    },
+    {
+      "comparison_id": "mehra",
+      "document_id": "mehra-article",
+      "role": "report"
+    },
+    {
+      "comparison_id": "mehra",
+      "document_id": "mehra-notice",
+      "role": "notice"
+    }
+  ],
+  "results": [
+    {
+      "id": "activ-original",
+      "comparison_id": "activ-6",
+      "document_id": "activ-original",
+      "locator": "Abstract · Interventions and Results",
+      "cutoff": null,
+      "treatment_n": 602,
+      "control_n": 604,
+      "randomized_treatment_n": null,
+      "randomized_control_n": null,
+      "treatment_events": null,
+      "control_events": null,
+      "treatment_pct": null,
+      "control_pct": null,
+      "measure": "hazard_ratio",
+      "estimate": 1.02,
+      "low": 0.92,
+      "high": 1.13,
+      "interval": "credible",
+      "notes": "The original analysis counted participants who received medication or placebo. Both groups had a reported median recovery time of 11 days."
+    },
+    {
+      "id": "activ-updated",
+      "comparison_id": "activ-6",
+      "document_id": "activ-updated",
+      "locator": "Figure 1 · analysis population and Table 2 · time to sustained recovery",
+      "cutoff": null,
+      "treatment_n": 708,
+      "control_n": 724,
+      "randomized_treatment_n": null,
+      "randomized_control_n": null,
+      "treatment_events": null,
+      "control_events": null,
+      "treatment_pct": null,
+      "control_pct": null,
+      "measure": "hazard_ratio",
+      "estimate": 1.02,
+      "low": 0.92,
+      "high": 1.12,
+      "interval": "credible",
+      "notes": "The corrected analysis included participants who received the study product within seven days. The median was 11 days with ivermectin and 12 with placebo. A ratio above 1 favors faster recovery with ivermectin."
+    },
+    {
+      "id": "recovery-preprint",
+      "comparison_id": "recovery",
+      "document_id": "recovery-preprint",
+      "locator": "Statistical analysis · data cut and Figure 2 · 28-day mortality",
+      "cutoff": "2020-06-22",
+      "treatment_n": 1561,
+      "control_n": 3155,
+      "randomized_treatment_n": 1561,
+      "randomized_control_n": 3155,
+      "treatment_events": 418,
+      "control_events": 788,
+      "treatment_pct": 26.8,
+      "control_pct": 25,
+      "measure": "rate_ratio",
+      "estimate": 1.09,
+      "low": 0.96,
+      "high": 1.23,
+      "interval": "confidence",
+      "notes": "At the preliminary cutoff, 2.1% of participants had less than 28 days of follow-up. The authors used a log-rank analysis."
+    },
+    {
+      "id": "recovery-final",
+      "comparison_id": "recovery",
+      "document_id": "recovery-final",
+      "locator": "Methods · outcomes and statistical analysis, Results · primary outcome",
+      "cutoff": "2020-09-21",
+      "treatment_n": 1561,
+      "control_n": 3155,
+      "randomized_treatment_n": 1561,
+      "randomized_control_n": 3155,
+      "treatment_events": 421,
+      "control_events": 790,
+      "treatment_pct": 27,
+      "control_pct": 25,
+      "measure": "rate_ratio",
+      "estimate": 1.09,
+      "low": 0.97,
+      "high": 1.23,
+      "interval": "confidence",
+      "notes": "The journal article reports complete primary outcome data. The authors estimated the mortality rate ratio using log-rank statistics."
+    },
+    {
+      "id": "orchid-final",
+      "comparison_id": "orchid",
+      "document_id": "orchid-final",
+      "locator": "Figure 1 · randomization and Table 2 · mortality at 28 days",
+      "cutoff": null,
+      "treatment_n": 241,
+      "control_n": 236,
+      "randomized_treatment_n": 242,
+      "randomized_control_n": 237,
+      "treatment_events": 25,
+      "control_events": 25,
+      "treatment_pct": 10.4,
+      "control_pct": 10.6,
+      "measure": "odds_ratio",
+      "estimate": 1.07,
+      "low": 0.54,
+      "high": 2.09,
+      "interval": "confidence",
+      "notes": "Mortality was a secondary outcome. The authors reported an adjusted odds ratio and percentages based on confirmed vital status."
+    },
+    {
+      "id": "boulware-final",
+      "comparison_id": "boulware",
+      "document_id": "boulware-final",
+      "locator": "Abstract · Methods and Results",
+      "cutoff": null,
+      "treatment_n": 414,
+      "control_n": 407,
+      "randomized_treatment_n": null,
+      "randomized_control_n": null,
+      "treatment_events": 49,
+      "control_events": 58,
+      "treatment_pct": 11.8,
+      "control_pct": 14.3,
+      "measure": "risk_difference",
+      "estimate": -2.4,
+      "low": -7,
+      "high": 2.2,
+      "interval": "confidence",
+      "notes": "The difference and interval are in percentage points. The primary outcome combined confirmed COVID-19 and compatible illness."
+    }
+  ],
+  "cases": [
+    {
+      "id": "activ-6",
+      "comparison_id": "activ-6",
+      "title": "Missing trial participants",
+      "summary": "A journal correction restored 226 participants to the higher-dose ivermectin analysis.",
+      "explanation": "The reported hazard ratio stayed at 1.02, while the credible interval and placebo median changed. Reproducing the model requires more than the published group totals.",
+      "rule": "CORRECTION",
+      "expected": "corrected",
+      "evidence": [
+        {
+          "document_id": "activ-original",
+          "locator": "Abstract · Interventions and Results",
+          "detail": "The original analysis included 602 participants on ivermectin and 604 on placebo."
+        },
+        {
+          "document_id": "activ-notice",
+          "locator": "Correction · opening paragraph",
+          "detail": "JAMA identified 226 mistaken exclusions and corrected the article, tables, figures and supplement."
+        },
+        {
+          "document_id": "activ-updated",
+          "locator": "Figure 1 and Table 2 · sustained recovery",
+          "detail": "The revised analysis included 708 participants on ivermectin and 724 on placebo. The 95% credible interval changed from 0.92–1.13 to 0.92–1.12."
+        }
+      ]
+    },
+    {
+      "id": "recovery",
+      "comparison_id": "recovery",
+      "title": "Mortality counts changed",
+      "summary": "The journal article reported five more deaths than the preprint for the same randomized comparison.",
+      "explanation": "The later cutoff and more complete follow-up offer a plausible explanation. Aggregate counts cannot establish why each patient's record changed or reproduce the log-rank rate ratio.",
+      "rule": "FOLLOW_UP",
+      "expected": "review",
+      "evidence": [
+        {
+          "document_id": "recovery-preprint",
+          "locator": "Statistical analysis · cutoff and Figure 2",
+          "detail": "The June 22 cutoff left 2.1% short of 28 days of follow-up. The report counted 418 deaths with hydroxychloroquine and 788 with usual care."
+        },
+        {
+          "document_id": "recovery-final",
+          "locator": "Methods · outcomes and Results · primary outcome",
+          "detail": "By September 21 the authors reported complete outcome data, with 421 and 790 deaths respectively. The randomized group sizes were unchanged."
+        }
+      ]
+    },
+    {
+      "id": "orchid",
+      "comparison_id": "orchid",
+      "title": "Which denominator applies?",
+      "summary": "Each arm had one fewer patient in the day 28 mortality analysis than at randomization.",
+      "explanation": "The reported percentages use patients with confirmed vital status. Review the handling of missing observations separately from the arithmetic.",
+      "rule": "DENOMINATOR",
+      "expected": "review",
+      "evidence": [
+        {
+          "document_id": "orchid-final",
+          "locator": "Figure 1 · participant flow",
+          "detail": "The trial randomized 242 patients to hydroxychloroquine and 237 to placebo."
+        },
+        {
+          "document_id": "orchid-final",
+          "locator": "Table 2 and Results · secondary outcomes",
+          "detail": "Vital status was confirmed in 241 and 236 patients, with 25 deaths per arm. The primary outcome was clinical status at day 14."
+        }
+      ]
+    },
+    {
+      "id": "boulware",
+      "comparison_id": "boulware",
+      "title": "Prevention versus treatment",
+      "summary": "This trial studied illness after exposure in asymptomatic adults.",
+      "explanation": "Keep these results under prevention. They cannot answer the question of 28-day mortality in hospitalized patients.",
+      "rule": "ELIGIBILITY",
+      "expected": "outside_scope",
+      "evidence": [
+        {
+          "document_id": "boulware-final",
+          "locator": "Abstract · Methods and Results",
+          "detail": "The investigators enrolled 821 asymptomatic adults after exposure and assessed confirmed or compatible illness over 14 days."
+        }
+      ]
+    },
+    {
+      "id": "gautret",
+      "comparison_id": "gautret",
+      "title": "Viral clearance report retracted",
+      "summary": "A journal retracted a study that had reported a favorable viral clearance result.",
+      "explanation": "Preserve the publication history and exclude the retracted report from current synthesis. The notice alone cannot establish the treatment effect.",
+      "rule": "RETRACTION",
+      "expected": "excluded",
+      "evidence": [
+        {
+          "document_id": "gautret-article",
+          "locator": "Abstract · Patients and methods, Conclusion",
+          "detail": "The article reported an association between treatment and reduced viral detection. PubMed marks the publication as retracted."
+        },
+        {
+          "document_id": "gautret-notice",
+          "locator": "Retraction of · PMID 32205204",
+          "detail": "The journal notice identifies the 2020 nonrandomized study as the retracted article."
+        }
+      ]
+    },
+    {
+      "id": "mehra",
+      "comparison_id": "mehra",
+      "title": "Mortality report retracted",
+      "summary": "A journal retracted a registry analysis that had reported higher in-hospital mortality with treatment.",
+      "explanation": "Apply the same exclusion rule to reports suggesting harm or benefit. Keep the original and the notice available for historical review.",
+      "rule": "RETRACTION",
+      "expected": "excluded",
+      "evidence": [
+        {
+          "document_id": "mehra-article",
+          "locator": "Abstract · Findings and Interpretation",
+          "detail": "The registry analysis reported higher mortality in the treatment groups. PubMed marks the publication as retracted."
+        },
+        {
+          "document_id": "mehra-notice",
+          "locator": "Retraction of · PMID 32450107",
+          "detail": "The Lancet notice identifies the multinational registry analysis as the retracted article."
+        }
+      ]
+    }
+  ]
+}

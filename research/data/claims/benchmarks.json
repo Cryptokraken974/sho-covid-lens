@@ -1,0 +1,202 @@
+[
+  {
+    "id": "pcr",
+    "title": "Any positive PCR test · UK",
+    "topic": "Infection",
+    "metric": "82% and 67%",
+    "detail": "Among adults 18–64 in the Delta period, the UK survey estimated lower odds of infection for two Pfizer and AstraZeneca doses respectively. It included tests without symptoms.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8674129/",
+    "route": "?view=outcomes&section=findings&id=pcr-endpoints",
+    "calculation": "Pouwels et al. · Table 2, ≥14 days after dose two. Reported 95% CIs of 79–85% and 62–71%."
+  },
+  {
+    "id": "breakthrough",
+    "title": "Breakthrough illness · Marseille",
+    "topic": "Infection",
+    "metric": "1,156 of 14,960",
+    "detail": "People with at least one dose among recorded positive cases, including 995 partially vaccinated people. There is no denominator for all vaccine recipients.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8803903/",
+    "route": "?view=dayzero&section=authors&focus=Marseille+cases",
+    "calculation": "Our count from Fournier et al. · Supplementary Table 1, all cases. The interval ends on the positive test date."
+  },
+  {
+    "id": "spread",
+    "title": "Onward spread · UK households",
+    "topic": "Transmission",
+    "metric": "25% vs 23%",
+    "detail": "Among contacts of infected index cases, 25% were infected after exposure to a fully vaccinated case and 23% after an unvaccinated case. Neither rate describes all vaccine recipients.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/34756186/",
+    "route": "?view=comparison&section=immunity",
+    "calculation": "Singanayagam et al. · Delta secondary attack rates. Intervals overlap at 15–35% and 15–31%. These data show transmission was possible."
+  },
+  {
+    "id": "trials",
+    "title": "Pfizer’s original trial",
+    "topic": "Symptoms",
+    "metric": "95.04%",
+    "detail": "The trial counted symptomatic, confirmed COVID from seven days after the second dose among participants without previous evidence of infection. It did not directly measure transmission.",
+    "source": "https://www.fda.gov/media/144245/download",
+    "route": "?view=vaccines&entry=pfizer-primary",
+    "calculation": "COVID Lens recomputation from person-years. 100 × [1 − (8 / 2,214) / (162 / 2,222)]."
+  },
+  {
+    "id": "waning",
+    "title": "Symptomatic Omicron · England",
+    "topic": "Symptoms",
+    "metric": "65.5% → 8.8%",
+    "detail": "Estimated effectiveness of two Pfizer doses against symptomatic infection fell between weeks 2–4 and week 25 or later. These estimates do not measure severe disease.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908811/",
+    "route": "?view=outcomes&section=findings&id=effectiveness-waning",
+    "calculation": "Andrews et al. · Table 3. Reported 95% intervals of 63.9–67.0% and 7.0–10.5%, respectively."
+  },
+  {
+    "id": "admission",
+    "title": "Hospital admission · France",
+    "topic": "Severe disease",
+    "metric": "91% · 95% · 91%",
+    "detail": "Estimated effectiveness against COVID hospital admission for Pfizer, Moderna and AstraZeneca in adults aged 50 and older during 2020–21. This was an observational comparison.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978755/",
+    "route": "?view=outcomes&section=findings&id=severe-fr-benefit",
+    "calculation": "Bouillon et al. · matched two-dose cohorts. Hospital admission, ICU admission and occupancy have different denominators."
+  },
+  {
+    "id": "az",
+    "title": "AstraZeneca · two endpoints",
+    "topic": "Severe disease",
+    "metric": "0 vs 8 and 1 vs 8",
+    "detail": "In the US-led analysis there were zero versus eight severe or critical cases, but one versus eight admissions. The sponsor grouped the endpoints in its announcement.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8522798/",
+    "route": "?view=vaccines&entry=az-hospital",
+    "calculation": "Vaccine versus placebo. Reported adjusted efficacy for hospitalization was 94.2% (95% CI 53.3–99.3%)."
+  },
+  {
+    "id": "moderna",
+    "title": "Moderna · blinded follow-up",
+    "topic": "Severe disease",
+    "metric": "2 vs 106",
+    "detail": "In the later blinded analysis, two severe cases occurred in vaccine recipients and 106 in placebo recipients. The earlier analysis counted zero versus 30.",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2113017",
+    "route": "?view=vaccines&entry=moderna-severe",
+    "calculation": "COVE trial · later severe-disease efficacy 98.2% (95% CI 92.8–99.6%). The cutoffs differ."
+  },
+  {
+    "id": "death",
+    "title": "In-hospital COVID deaths · France",
+    "topic": "Death",
+    "metric": "91% · 96% · 88%",
+    "detail": "Estimated effectiveness against death in hospital from COVID-19 after two doses of Pfizer, Moderna and AstraZeneca in adults aged 50 or older. Residual selection bias is possible.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9978755/",
+    "route": "?view=outcomes&section=findings&id=severe-fr-benefit",
+    "calculation": "Bouillon et al. · matched cohorts. Reported 95% intervals of 90–93%, 92–98% and 68–95% respectively. These are relative reductions."
+  },
+  {
+    "id": "zero",
+    "title": "All-cause deaths · day zero included",
+    "topic": "Death",
+    "metric": "16 vs 15 in each trial",
+    "detail": "Pfizer and Moderna each recorded 16 all-cause deaths among vaccine recipients versus 15 in controls during blinded follow-up in our main analysis. Neither comparison is precise enough to resolve rare harms.",
+    "source": "https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/biologics-electronic-reading-room-efoia",
+    "route": "?view=dayzero",
+    "calculation": "Our recount by randomized arm from the first injection through blinded censoring. Pfizer had 46,317 recipients, Moderna 30,346. These counts do not establish cause."
+  },
+  {
+    "id": "heart",
+    "title": "Myocarditis · England",
+    "topic": "Safety",
+    "metric": "97 per million",
+    "detail": "Estimated excess myocarditis admissions or deaths after Moderna dose two in males aged 13–39, compared with their own baseline periods. This is a composite event rate, not a death rate.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9439633/",
+    "route": "?view=outcomes&section=findings&id=safety-age-sex",
+    "calculation": "Patone et al. · Table 4. Days 1–28 exclude injection day. 95% interval 91–99 per million. Group-specific estimate."
+  },
+  {
+    "id": "clot",
+    "title": "Venous clots · England",
+    "topic": "Safety",
+    "metric": "0.7 per million",
+    "detail": "Estimated excess cerebral venous sinus thrombosis events after a first AstraZeneca dose. This outcome is different from the specific syndrome of thrombosis with thrombocytopenia.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8388189/",
+    "route": "?view=outcomes&section=findings&id=safety-thrombosis",
+    "calculation": "Hippisley-Cox et al. · supplemental Table 8. Conversion of 7 excess events per 10 million exposures to a per-million scale."
+  },
+  {
+    "id": "tissue",
+    "title": "Lymph nodes · vaccine material",
+    "topic": "Persistence",
+    "metric": "Up to 60 days",
+    "detail": "Investigators detected vaccine RNA and spike antigen in draining lymph nodes after dose two. Antigen retained by the immune system can remain after production stops.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8786601/",
+    "route": "?view=dayzero&section=ade&topic=mRNA+%26+DNA",
+    "calculation": "Röltgen et al. · figure 7. A positive tissue signal is not a measurement of new protein synthesis, toxicity or its duration."
+  },
+  {
+    "id": "blood",
+    "title": "Blood · Moderna booster",
+    "topic": "Persistence",
+    "metric": "37% on days 14–15",
+    "detail": "Researchers still quantified vaccine mRNA in blood in a subset of 19 booster recipients. Concentrations peaked on days 1–2. The study does not measure continuous new spike production.",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/39298422/",
+    "route": "?view=dayzero&section=ade&topic=mRNA+%26+DNA",
+    "calculation": "Serial measurements of vaccine mRNA and the lipid SM-102. Detection depends on the sampled compartment and assay."
+  },
+  {
+    "id": "ifr",
+    "title": "Fatality before vaccination",
+    "topic": "Death",
+    "metric": "0.034% for ages 0–59",
+    "detail": "The median national estimate varied with age. It describes deaths per estimated infection before vaccination, with no restriction to people without comorbidities.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9613797/",
+    "route": "?view=dayzero&section=authors&focus=Fatality+rates",
+    "calculation": "Our reweighting of 31 surveys across 29 countries reproduces the published median to its displayed precision."
+  },
+  {
+    "id": "ons",
+    "title": "ONS · two versions of Table 1",
+    "topic": "Death",
+    "metric": "20 of 20 → 17 of 20",
+    "detail": "Months with lower COVID mortality in the third-dose group than the unvaccinated group. Both use the same reported death counts. The fourth-dose comparison remained lower in 14 of 14 months.",
+    "source": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19byvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023",
+    "route": "?view=outcomes&section=mortality",
+    "calculation": "COVID Lens · all ages, both sexes, age-standardised rates. Both dose groups start after 21 days. We kept each separate."
+  },
+  {
+    "id": "child",
+    "title": "Pfizer · children aged 5–11 in England",
+    "topic": "Safety",
+    "metric": "141,711 matched pairs",
+    "detail": "After first dose versus no vaccination, COVID admissions differed by −2 per million (95% CI −44 to 41), compatible with a benefit or an increase. A benefit estimate cannot settle all harms.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643559/",
+    "route": "?view=comparison&section=data&series=review-open",
+    "calculation": "OpenSAFELY · Table 3, 20 weeks. Clinically vulnerable children were excluded. Event counts were rounded for disclosure."
+  },
+  {
+    "id": "florida",
+    "title": "Florida · cardiac deaths in men aged 18–39",
+    "topic": "Safety",
+    "metric": "2.01 crude · 1.84 adjusted",
+    "detail": "Florida compared two periods among deceased recipients after their last mRNA vaccination. This design cannot measure a net benefit for all eligible people.",
+    "source": "https://physiciansforinformedconsent.org/fl-dept-health-cardiac-related-mortality-following-COVID-19-vaccination.pdf",
+    "route": "?view=dayzero&section=causes",
+    "calculation": "Our crude comparison is (20 / 28 days) ÷ (52 / 147 days). Published adjusted relative incidence 1.84 (95% CI 1.05–3.21)."
+  },
+  {
+    "id": "drees",
+    "title": "France · cases and severe outcomes",
+    "topic": "Symptoms",
+    "metric": "9,207 positive PCR tests",
+    "detail": "In the week of 19–25 July 2021 DREES counted 3,516 symptomatic positives, 22 critical-care admissions and 13 in-hospital deaths in fully vaccinated people. These are separate series.",
+    "source": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2021-10/210806%20Appariement%20sivic-sidep-vacsi%20-%20Drees_0.pdf#page=3",
+    "route": "?view=outcomes&section=findings&id=severe-fr-benefit",
+    "calculation": "DREES · Table 1. Counts establish that cases occurred. They cannot estimate comparative risk without group denominators."
+  },
+  {
+    "id": "cove",
+    "title": "Moderna · any infection versus illness",
+    "topic": "Infection",
+    "metric": "82.0% vs 93.2%",
+    "detail": "In the blinded trial, 280 versus 1,339 infections regardless of symptoms gave 82.0% efficacy. The higher estimate was for symptomatic disease. Asymptomatic infection had a separate 63.0% estimate.",
+    "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa2113017",
+    "route": "?view=vaccines&entry=moderna-severe",
+    "calculation": "COVE trial · 14 days after dose two. Any infection 95% CI 79.5–84.2%. A different cutoff applies to earlier press releases."
+  }
+]

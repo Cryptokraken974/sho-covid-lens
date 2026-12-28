@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Antibody-dependent enhancement",
+    "answer": "Some serum samples enhanced viral entry in a laboratory test, while clinical studies found no consistent increase in severe COVID after vaccination.",
+    "level": "Clinical evidence",
+    "evidence": "In one laboratory study, 7 of 75 AstraZeneca samples from four of 25 donors showed enhancement, compared with 0 of 75 Pfizer samples. An AstraZeneca trial recorded severe or critical COVID in 0 of 17,662 vaccine recipients and 8 of 8,550 placebo recipients. A US mRNA study covering 16,027 COVID hospitalizations found no consistent signal of vaccine-associated enhanced disease across pre-Delta, Delta and Omicron periods.",
+    "limits": "Clinical ADE requires evidence that antibodies worsened a subsequent infection. Vaccine-associated enhanced disease is broader. The serum study omitted Moderna. Vaccinated follow-up started on day 14 after each dose in the mRNA study and day 15 after dose two in the trial comparison. Neither resolves early deaths or their causes.",
+    "sources": [
+      {
+        "label": "Thomas et al. · serum samples, p. 4",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12118418/"
+      },
+      {
+        "label": "AstraZeneca · randomized trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34587382/"
+      },
+      {
+        "label": "Vaccine Safety Datalink · 2021–23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42252746/"
+      }
+    ]
+  },
+  {
+    "title": "T-cell memory and exhaustion",
+    "answer": "Earlier exposure shaped which viral features T cells recognized, while repeated vaccination showed no consistent loss of T-cell function in the cohorts studied.",
+    "level": "Biological signal",
+    "evidence": "After bivalent vaccination, fewer than 10% of spike-specific CD4 T-cell receptors in most participants recognized only the BA.5 version, consistent with recall of older immune memory. A three-year study of 78 people found shifts in some T-cell subsets among those with signs of silent infection. A Canadian study of 23 frail older adults, 10 people taking immunosuppressants and 43 healthy adults found no rise in exhaustion markers or decline in the ability to produce multiple immune signals.",
+    "limits": "Immune imprinting can favor familiar targets. Cross-recognition can also help responses to new variants. These small blood studies cannot establish permanent reprogramming, exclude rare tissue-specific effects or estimate mortality.",
+    "sources": [
+      {
+        "label": "Bivalent vaccine · CD4 recognition",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38423018/"
+      },
+      {
+        "label": "Cell Reports · three-year cohort",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40580476/"
+      },
+      {
+        "label": "Canadian cohorts · T-cell function",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40473598/"
+      }
+    ]
+  },
+  {
+    "title": "IgG4 and breakthrough infections",
+    "answer": "Repeated mRNA doses can raise spike-specific IgG4, an antibody subclass whose relationship to later infection varies across studies.",
+    "level": "Biological signal",
+    "evidence": "In 141 Spanish health workers, a tenfold higher post-booster IgG4 measurement was associated with more symptomatic infections (adjusted hazard ratio 1.80, 95% CI 1.20–2.70). A Swedish study also found an association with the proportion of IgG4 in a subgroup of 41 previously uninfected recipients. A Japanese study found little evidence of increased infection risk, and a Moderna study found that several overall antibody functions persisted as IgG4 rose.",
+    "limits": "The Spanish infections were mild. The hazard ratio compares antibody measurements among vaccinated people. It cannot establish that an extra dose caused infection, severe disease, ADE or death. Prior infection, exposure and differences in testing can influence the results.",
+    "sources": [
+      {
+        "label": "Spain · adjusted analysis, Fig. 4",
+        "url": "https://www.journalofinfection.com/article/S0163-4453%2825%2900067-2/fulltext"
+      },
+      {
+        "label": "Sweden · infection history, Fig. 3",
+        "url": "https://www.nature.com/articles/s41598-026-64190-8"
+      },
+      {
+        "label": "Japan · breakthrough infections",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38029832/"
+      },
+      {
+        "label": "Moderna · antibody function",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41622397/"
+      }
+    ]
+  },
+  {
+    "title": "Long COVID and later deaths",
+    "answer": "The available studies cannot establish whether a dose given to someone with long COVID changes their risk of dying.",
+    "level": "Clinical evidence",
+    "evidence": "US insurance data showed one-year mortality of 2.8% in 13,435 people meeting a claims definition of long COVID after infection in 2020, versus 1.2% in 26,870 controls without recorded COVID. In US veterans who survived 30 days, 33,940 breakthrough infections were associated with lower mortality through month six than 113,474 infections without prior vaccination (hazard ratio 0.66, 95% CI 0.58–0.74). In France, patients with ongoing symptoms reported remission by day 120 in 16.6% of 455 first-dose recipients versus 7.5% of 455 matched controls.",
+    "limits": "The claims comparison did not estimate vaccine effects. The veterans study counted breakthrough infections starting 14 days after completing vaccination, regardless of long COVID diagnosis. In France, 13 recipients reported symptom relapse. These observational studies cannot attribute deaths or relapses to vaccination.",
+    "sources": [
+      {
+        "label": "US claims · one-year mortality, Fig. 2",
+        "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2802095"
+      },
+      {
+        "label": "US Veterans Affairs · post-acute outcomes",
+        "url": "https://www.nature.com/articles/s41591-022-01840-0"
+      },
+      {
+        "label": "French ComPaRe cohort · symptoms",
+        "url": "https://bmjmedicine.bmj.com/content/2/1/e000229"
+      }
+    ]
+  },
+  {
+    "title": "T cells after Long COVID",
+    "level": "Biological signal",
+    "answer": "Prior infection itself can alter T-cell function for months.",
+    "evidence": "Eight months after infection and before any vaccination, researchers compared 27 people with Long COVID and 16 who had recovered. They found more virus-specific CD8 cells showing signs of exhaustion in the Long COVID group. In Australia, 31 people with Long COVID and 31 matched controls differed on several immune markers at months 3 and 8. The differences in PD-1 and TIM-3 expression were no longer apparent at month 24.",
+    "limits": "Most Australian participants received vaccines during follow-up. Both studies were small. The findings cannot establish why symptoms persist in some people, or whether vaccination accelerates or delays recovery.",
+    "sources": [
+      {
+        "label": "LIINC · before vaccination",
+        "url": "https://www.nature.com/articles/s41590-023-01724-6"
+      },
+      {
+        "label": "Australia · two years",
+        "url": "https://www.nature.com/articles/s41467-024-47720-8"
+      }
+    ]
+  }
+]

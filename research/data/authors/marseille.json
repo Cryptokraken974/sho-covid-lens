@@ -1,0 +1,119 @@
+[
+  {
+    "title": "Marseille · deaths among 14,960 positive cases",
+    "answer": "Four deaths among 161 people classified as fully vaccinated gave a higher crude percentage than among unvaccinated cases. The fully vaccinated group was older.",
+    "evidence": "Fournier, Raoult and colleagues studied people testing positive at IHU from 18 January through 13 August 2021. Mean ages were 56.7 years for complete vaccination, 49.1 for partial vaccination and 42.9 for no vaccination. The workbook confirms 15 deaths among 1,156 recipients of at least one dose.",
+    "limits": "The authors used a delay of more than 14 days after completing the schedule for full status. The any-dose analysis retains the partial group. Death dates are absent. These are outcomes among detected infections, with no fixed post-injection death window.",
+    "sources": [
+      {
+        "label": "Fournier et al. · methods and table 1",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8803903/"
+      },
+      {
+        "label": "Publisher · results and supplements",
+        "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.796807/full"
+      }
+    ],
+    "counts": [
+      {
+        "label": "Deaths · unvaccinated",
+        "events": 269,
+        "total": 13804
+      },
+      {
+        "label": "Deaths · partial schedule",
+        "events": 11,
+        "total": 995
+      },
+      {
+        "label": "Deaths · complete schedule",
+        "events": 4,
+        "total": 161
+      }
+    ]
+  },
+  {
+    "title": "Alpha and Delta · rechecking the death model",
+    "answer": "In this subset, the odds of recorded death were lower among cases with at least one vaccine dose after adjustment for age, sex and variant.",
+    "evidence": "The 11,624 cases are a subset of the January–August 2021 IHU series coauthored by Raoult. We recalculated a crude odds ratio of 0.68 and an adjusted odds ratio of 0.32 (95% interval 0.16–0.62), matching the published adjusted result to two decimals.",
+    "limits": "Comparing infected people can introduce selection bias. The model omits comorbidities and prior infection. It cannot measure death risk across all vaccine recipients. These deaths overlap the larger cohort.",
+    "sources": [
+      {
+        "label": "Fournier et al. · tables 2–3",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8803903/"
+      },
+      {
+        "label": "Supplementary table 1 · Complete data",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8803903.1/Table_1.xlsx"
+      }
+    ],
+    "counts": [
+      {
+        "label": "Deaths · unvaccinated",
+        "events": 147,
+        "total": 10566
+      },
+      {
+        "label": "Deaths · at least one dose",
+        "events": 10,
+        "total": 1058
+      }
+    ]
+  },
+  {
+    "title": "Positive tests within 21 days of vaccination",
+    "answer": "The Marseille team proposed that antibodies might facilitate infection. This study did not test that mechanism.",
+    "evidence": "Houhamdi, Raoult and colleagues compared IHU cases diagnosed from 28 November through 31 December 2021. Among vaccinated cases with a reported interval, 26.3% of Omicron cases and 11.4% of Delta cases tested positive within 21 days of their latest dose. Table 1 prints 8.6% for later Delta tests. Its counts give 498 of 562, or 88.6%.",
+    "limits": "Intervals were available for 209 of 383 vaccinated Omicron cases and 562 of 789 Delta cases. There is no denominator for all people at risk on each day. Vaccine rollout, variant circulation and testing varied. These proportions cannot establish antibody-dependent enhancement.",
+    "sources": [
+      {
+        "label": "Houhamdi et al. · table 1, figure 2 and discussion",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9015264/"
+      },
+      {
+        "label": "Published article · table 1",
+        "url": "https://doi.org/10.1002/jmv.27613"
+      }
+    ],
+    "counts": [
+      {
+        "label": "Omicron · test in days 1–21",
+        "events": 55,
+        "total": 209
+      },
+      {
+        "label": "Delta · test in days 1–21",
+        "events": 64,
+        "total": 562
+      }
+    ]
+  },
+  {
+    "title": "Omicron and Delta · deaths among all cases",
+    "answer": "The IHU team recorded one death among its first 1,119 Omicron cases and 39 among 3,075 contemporaneous Delta cases.",
+    "evidence": "The November–December 2021 study coauthored by Raoult reported that the person who died with Omicron had received three doses. Table 1 shows 383 vaccinated and 443 unvaccinated Omicron cases, summing to 826 with known status. The abstract gives 825.",
+    "limits": "These are the same patients as the timing comparison, here including cases regardless of vaccination. Median ages were 33 and 42 years, respectively. Follow-up was limited. The article does not establish that the booster caused the death or give a common 28-day death window.",
+    "sources": [
+      {
+        "label": "Houhamdi et al. · table 1 and results",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9015264/"
+      },
+      {
+        "label": "PubMed · abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35060146/"
+      }
+    ],
+    "counts": [
+      {
+        "label": "Deaths · Omicron cases",
+        "events": 1,
+        "total": 1119
+      },
+      {
+        "label": "Deaths · Delta cases",
+        "events": 39,
+        "total": 3075
+      }
+    ]
+  }
+]

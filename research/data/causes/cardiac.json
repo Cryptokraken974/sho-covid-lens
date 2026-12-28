@@ -1,0 +1,157 @@
+{
+  "reviews": [
+    {
+      "title": "South Korea · eight sudden cardiac deaths",
+      "answer": "Investigators attributed eight sudden deaths to vaccine-related myocarditis after autopsy. Five occurred on day three.",
+      "evidence": "A national panel reviewed reports in 44,276,704 recipients during 2021. It classified 480 cases as vaccine-related myocarditis, with 21 deaths. The study allowed 42 days for myocarditis onset. Table 3 gives injection-to-death intervals of 1–6 days for the eight sudden deaths.",
+      "limits": "The text says all eight were under 45. Two separate rows list men aged 45 with different tissue findings. The series cannot estimate excess mortality or compare brands.",
+      "sources": [
+        {
+          "url": "https://academic.oup.com/eurheartj/article/44/24/2234/7188747",
+          "label": "Cho et al. · methods and table 3"
+        }
+      ]
+    },
+    {
+      "title": "Heidelberg · a death within hours",
+      "answer": "Pathologists judged vaccine-related heart inflammation likely in three deaths and possible in two.",
+      "evidence": "Of 35 autopsies, 10 had other explanations. Among 25 unexpected deaths at home within 20 days, the team described five with cardiac inflammation. A 46-year-old man was found dead 12 hours after his first Pfizer dose. Table 2 records day zero.",
+      "limits": "These were selected referrals. In published correspondence, the authors defended their interpretation while acknowledging gaps in toxicology and genetic testing. The precise terminal heart rhythm was unknown.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s00392-022-02129-5.pdf#page=4",
+          "label": "Schwab et al. · table 2"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10126533/",
+          "label": "Pathologists’ critique"
+        },
+        {
+          "url": "https://link.springer.com/article/10.1007/s00392-023-02198-0",
+          "label": "Authors’ reply"
+        }
+      ]
+    },
+    {
+      "title": "German registry · 176 selected autopsies",
+      "answer": "Reviewers identified 15 deaths with a potential vaccine association. None received a definite attribution.",
+      "evidence": "Across 14 centres, 176 of 486 vaccinated autopsy cases met the 0–28 day window. Reviewers flagged five deaths involving heart inflammation, nine involving blood clots and one allergic reaction. Three additional deaths remained unexplained after autopsy. Reviewers found no evidence linking these three to vaccination.",
+      "limits": "The window includes day 28. Referral patterns affect which deaths underwent autopsy. The results cannot measure population risk. We did not add the two German series together.",
+      "sources": [
+        {
+          "url": "https://link.springer.com/content/pdf/10.1007/s00428-026-04754-1.pdf#page=4",
+          "label": "von Stillfried et al. · table 1"
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42995266/",
+          "label": "National registry · abstract"
+        }
+      ]
+    }
+  ],
+  "korea": [
+    {
+      "age": 22,
+      "sex": "Male",
+      "product": "Pfizer",
+      "dose": 1,
+      "day": 6
+    },
+    {
+      "age": 30,
+      "sex": "Female",
+      "product": "Pfizer",
+      "dose": 1,
+      "day": 3
+    },
+    {
+      "age": 45,
+      "sex": "Male",
+      "product": "Pfizer",
+      "dose": 2,
+      "day": 3
+    },
+    {
+      "age": 25,
+      "sex": "Male",
+      "product": "Pfizer",
+      "dose": 2,
+      "day": 3
+    },
+    {
+      "age": 45,
+      "sex": "Male",
+      "product": "Pfizer",
+      "dose": 2,
+      "day": 3
+    },
+    {
+      "age": 36,
+      "sex": "Female",
+      "product": "Moderna",
+      "dose": 1,
+      "day": 2
+    },
+    {
+      "age": 33,
+      "sex": "Male",
+      "product": "Moderna",
+      "dose": 2,
+      "day": 1
+    },
+    {
+      "age": 33,
+      "sex": "Male",
+      "product": "Moderna",
+      "dose": 2,
+      "day": 3
+    }
+  ],
+  "heidelberg": [
+    {
+      "age": 46,
+      "sex": "Male",
+      "product": "Pfizer",
+      "dose": 1,
+      "day": null,
+      "timing": "12 hours",
+      "attribution": "Likely"
+    },
+    {
+      "age": 50,
+      "sex": "Female",
+      "product": "Moderna",
+      "dose": 1,
+      "day": 1,
+      "timing": "1 day",
+      "attribution": "Likely"
+    },
+    {
+      "age": 62,
+      "sex": "Female",
+      "product": "Pfizer",
+      "dose": 1,
+      "day": 7,
+      "timing": "7 days",
+      "attribution": "Possible"
+    },
+    {
+      "age": 55,
+      "sex": "Male",
+      "product": "Pfizer",
+      "dose": 2,
+      "day": 4,
+      "timing": "4 days",
+      "attribution": "Likely"
+    },
+    {
+      "age": 75,
+      "sex": "Female",
+      "product": "Pfizer",
+      "dose": 1,
+      "day": 1,
+      "timing": "1 day",
+      "attribution": "Possible"
+    }
+  ]
+}

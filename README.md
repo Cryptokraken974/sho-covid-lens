@@ -1,0 +1,49 @@
+# COVID Lens
+
+[Explore the reports](https://djsho.eu/covid19/) · [Check public statements](https://djsho.eu/covid19/statements/) · [Challenge a finding](https://djsho.eu/covid19/challenge/) · [Read reviewer responses](https://djsho.eu/covid19/review/)
+
+COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and propose corrections. The first public edition includes 12 interactive reports and 82 statement checks.
+
+These investigations are selected examples. They cannot establish how common errors are, prove anyone’s intent or replace individual medical advice. They have not undergone full independent peer review. Read the [scientific charter](research/docs/SCIENTIFIC_CHARTER.md) and [assessment guide](research/docs/CLAIMS.md) before interpreting them.
+
+## Two ways to use the project
+
+- [Public website](website/) generates individual pages, searchable indexes, PDF links and portable dashboards. The public review service accepts evidence without an account. Submissions enter moderation. Keep a receipt to check the response.
+- [Research application](research/) contains the local review desk, analysis code, source references, tests, aggregate tables and report snapshots. The [research README](research/README.md) explains how to inspect papers, protocols and calculations. Run this application on loopback only.
+
+## Build the public site
+
+Use Node.js 22.12 or later, npm, Python 3.11 or later and PHP 8.2 or later with PDO SQLite. From the repository root run
+
+```sh
+npm ci --prefix research
+python3 website/build.py
+php -S 127.0.0.1:8080 -t dist
+```
+
+Open [the local website](http://127.0.0.1:8080/covid19/). Use a disposable store when testing. The PHP development server is intended for local use only. The build replaces `dist/covid19/`. It generates statement pages from the curated records, rebuilds the interactive dashboards from source and copies the reviewed PDF snapshots. Regenerate and review the PDFs separately when data change.
+
+For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. Only the challenge endpoint requires PHP. Read the [moderation and installation guide](website/api/README.md) before enabling submissions. Keep the database, command line tools and development files outside the document root.
+
+## Verify the release
+
+```sh
+python3 website/api/test_api.py -v
+npm --prefix research exec -- playwright install chromium
+node website/browser.test.cjs
+npm --prefix research test
+npm --prefix research run build
+npm --prefix research run test:e2e
+```
+
+The website browser test starts a temporary server and isolated review database. Set `LENS_CHROME` to an installed Chromium executable as an alternative to installing the Playwright browser. The research tests cover curated inputs and code behavior. One original-document test skips when the local source archive is absent.
+
+## Reproducibility and contributions
+
+The repository includes aggregate outputs and cited summaries of published material. Some full recalculations require independently obtained source data, permissions and additional Python dependencies described in the [analysis guides](research/docs/). Clinical records and working libraries are excluded. A successful build does not independently validate the medical conclusions.
+
+Read [how to contribute](CONTRIBUTING.md) to submit a correction, propose a methodological improvement or report a software issue. Cite the page, record ID, edition and source. Corrections can be traced through the public review entries and Git revision history.
+
+## License
+
+The [MIT license](LICENSE) covers the original software and its software documentation. Scientific reports, data, quotations and third-party material have separate attribution and reuse conditions. No rights to third-party material are granted by the software license. See [notices](NOTICE.md).

@@ -1,0 +1,263 @@
+{
+  "sources": [
+    {
+      "id": "pv-method",
+      "file": "pv-method.pdf",
+      "url": "https://www.nzip.cz/data/isin-covid/metodicke-popisy/Otevrena-data-NR-26-30-covid-19-prehled-populace-2024-01.pdf",
+      "title": "NZIP weekly methodology · mirrored PDF",
+      "date": "2024-09-04",
+      "issuer": "ÚZIS ČR"
+    },
+    {
+      "id": "pv-schema",
+      "file": "pv-schema.json",
+      "url": "https://data.mzcr.cz/data/schemata/402/Otevrena-data-NR-26-30-COVID-19-prehled-populace-2024-01.csv-metadata.json",
+      "title": "2024-01 CSV metadata",
+      "date": "2024-10-10",
+      "issuer": "ÚZIS ČR"
+    },
+    {
+      "id": "pv-former-schema",
+      "file": "pv-former-schema.json",
+      "url": "https://data.mzcr.cz/data/schemata/402/Otevrena-data-NR-26-30-COVID-19-prehled-populace-2024-09-11.csv-metadata.json",
+      "title": "2024-09-11 CSV metadata",
+      "date": "2024-10-10",
+      "issuer": "ÚZIS ČR"
+    },
+    {
+      "id": "pv-index",
+      "file": "pv-index.html",
+      "url": "https://data.mzcr.cz/data/distribuce/402/",
+      "title": "Distribution 402 · both CSV files",
+      "date": "2024-10-11",
+      "issuer": "ÚZIS ČR"
+    },
+    {
+      "id": "pv-verification",
+      "file": "pv-verification.json",
+      "url": "https://www.nzip.cz/data/2135-covid-19-prehled-populace",
+      "title": "NZIP catalogue · audit notes and HTTP range digests",
+      "date": "2024",
+      "issuer": "ÚZIS ČR / COVID Lens"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pv-counts",
+      "title": "Why are there more rows than documented?",
+      "location": "Czechia",
+      "period": "October 2024 release",
+      "summary": "The CSV has 12,597,668 data rows. The methodology lists 12,580,942. The 16,726 additional rows cannot tell us how many people or deaths changed.",
+      "method": "The file contains one row per recorded infection or one placeholder if none was recorded. Counting placeholders and first infections gives 12,125,969 possible people. The other 471,699 rows represent repeat infections. IDs identify rows. Only 54 IDs above the published count have a positive test from week 35 of 2024 onward.",
+      "limitations": "All 7,800,263 rows without a recorded infection have DCCI zero, including 1,619,804 with unknown sex and birth year. The methods describe scoring at positivity. Zero cannot establish good health, missing claims or residence status. The file lacks a stable person ID.",
+      "columns": [
+        "Infection order",
+        "Rows",
+        "DCCI zero",
+        "Sex and birth year unknown",
+        "Also no dose 1 or LPZ week",
+        "ID above PDF count"
+      ],
+      "rows": [
+        [
+          "No positive",
+          7800263,
+          7800263,
+          1619804,
+          1556198,
+          10390
+        ],
+        [
+          "1",
+          4325706,
+          2865288,
+          0,
+          0,
+          5763
+        ],
+        [
+          "2",
+          450511,
+          284733,
+          0,
+          0,
+          547
+        ],
+        [
+          "3",
+          21188,
+          11712,
+          0,
+          0,
+          26
+        ]
+      ],
+      "refs": [
+        {
+          "id": "pv-method",
+          "at": "pp. 2, 4–5 and 12–15 · row rule, total, random row ID, death week and DCCI"
+        },
+        {
+          "id": "pv-schema",
+          "at": "ID, Infekce, DatumPozitivity, DatumUmrtiLPZ and DCCI"
+        }
+      ]
+    },
+    {
+      "id": "pv-weeks",
+      "title": "Could extra weeks explain the gap?",
+      "location": "Czechia",
+      "period": "2024 · weeks 34–41",
+      "summary": "Under a fixed roster, repeat infections after 31 August could account for 14,560–15,463 rows (87.1%–92.4% of the gap). That still leaves 1,263–2,166 rows unexplained.",
+      "method": "Each row tests a different starting week through week 41. Assume the people and earlier records stay unchanged. A first infection replaces a placeholder. Each repeat adds one row. The catalogue ends on Saturday of week 35. Including none or all of that week’s repeats bounds the possible contribution of Sunday.",
+      "limitations": "This tests a possible later cutoff. We lack the exact file used for the PDF count. The catalogue starts on 1 September 2020, but the methods use ISO week 09 of 2020. Before week 36 of 2020 the CSV already contains 24,509 positive records and 54,908 rows with death weeks. These are row counts and can overlap.",
+      "columns": [
+        "Starting week",
+        "First",
+        "Second",
+        "Third",
+        "Weekly repeats",
+        "Repeats through W41",
+        "Gap left"
+      ],
+      "rows": [
+        [
+          "2024-W34",
+          709,
+          488,
+          99,
+          587,
+          16050,
+          676
+        ],
+        [
+          "2024-W35",
+          968,
+          739,
+          164,
+          903,
+          15463,
+          1263
+        ],
+        [
+          "2024-W36",
+          1223,
+          904,
+          197,
+          1101,
+          14560,
+          2166
+        ],
+        [
+          "2024-W37",
+          1528,
+          1183,
+          245,
+          1428,
+          13459,
+          3267
+        ],
+        [
+          "2024-W38",
+          2459,
+          1925,
+          478,
+          2403,
+          12031,
+          4695
+        ],
+        [
+          "2024-W39",
+          3704,
+          2806,
+          619,
+          3425,
+          9628,
+          7098
+        ],
+        [
+          "2024-W40",
+          3745,
+          2755,
+          608,
+          3363,
+          6203,
+          10523
+        ],
+        [
+          "2024-W41",
+          3075,
+          2318,
+          522,
+          2840,
+          2840,
+          13886
+        ]
+      ],
+      "refs": [
+        {
+          "id": "pv-verification",
+          "at": "NZIP · Časové pokrytí (coverage dates)"
+        },
+        {
+          "id": "pv-method",
+          "at": "pp. 1–2, 4–5 · document dates, row definition, total and ISO weeks"
+        },
+        {
+          "id": "pv-schema",
+          "at": "ID, Infekce, DatumPozitivity, DatumUmrtiLPZ and DCCI"
+        }
+      ]
+    },
+    {
+      "id": "pv-bytes",
+      "title": "Do the Ministry files match the working copy?",
+      "location": "Czechia",
+      "period": "11 October 2024",
+      "summary": "The local CSV matches the size and all 506,614,933 bytes checked against the Ministry’s 2024-01 file. The remaining bytes have not been independently verified.",
+      "method": "We compared SHA-256 digests of nonoverlapping byte ranges against the decompressed local file. The second version is one byte longer. Its sampled bytes match after changing Pohlavi to pohlavi and TypTestu to Typ_testu in the header and shifting later offsets by one byte. Both published schemas list the same fields.",
+      "limitations": "The samples cover only parts of the first 40% of each file. Transfers stopped early and further requests failed. No official whole-file digest was found. The two versions may differ elsewhere. The archived PDF came from a pinned mirror checked against the indexed NZIP text. The verification file records the mirror URL and sampled digests.",
+      "columns": [
+        "CSV suffix",
+        "Official bytes",
+        "Ranges",
+        "Bytes checked",
+        "Checked (%)"
+      ],
+      "rows": [
+        [
+          "2024-01.csv",
+          1417858285,
+          17,
+          506614933,
+          35.731
+        ],
+        [
+          "2024-09-11.csv",
+          1417858286,
+          7,
+          458753,
+          0.032
+        ]
+      ],
+      "refs": [
+        {
+          "id": "pv-index",
+          "at": "2024-01 and 2024-09-11 · both dated 11 October"
+        },
+        {
+          "id": "pv-schema",
+          "at": "tableSchema"
+        },
+        {
+          "id": "pv-former-schema",
+          "at": "tableSchema"
+        },
+        {
+          "id": "pv-verification",
+          "at": "Local verification record · releases, ranges, pdfMirror"
+        }
+      ]
+    }
+  ]
+}

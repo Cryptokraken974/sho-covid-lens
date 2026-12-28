@@ -1,0 +1,1319 @@
+{
+  "columns": [
+    "patients",
+    "through42",
+    "through27",
+    "icu"
+  ],
+  "groups": [
+    "Recorded vaccinated",
+    "Recorded unvaccinated",
+    "Status missing"
+  ],
+  "rows": [
+    {
+      "group": "Cohort",
+      "label": "All patients",
+      "values": [
+        [
+          2124,
+          6,
+          4,
+          13
+        ],
+        [
+          13939,
+          67,
+          51,
+          143
+        ],
+        [
+          14360,
+          462,
+          432,
+          388
+        ]
+      ],
+      "total": [
+        30423,
+        535,
+        487,
+        544
+      ]
+    },
+    {
+      "group": "Cohort",
+      "label": "Periods 5–7",
+      "values": [
+        [
+          2066,
+          6,
+          4,
+          13
+        ],
+        [
+          9795,
+          40,
+          31,
+          101
+        ],
+        [
+          933,
+          116,
+          109,
+          116
+        ]
+      ],
+      "total": [
+        12794,
+        162,
+        144,
+        230
+      ]
+    },
+    {
+      "group": "Age",
+      "label": "Under 50",
+      "values": [
+        [
+          953,
+          0,
+          0,
+          2
+        ],
+        [
+          7674,
+          1,
+          0,
+          27
+        ],
+        [
+          7298,
+          7,
+          6,
+          67
+        ]
+      ],
+      "total": [
+        15925,
+        8,
+        6,
+        96
+      ]
+    },
+    {
+      "group": "Age",
+      "label": "50–69",
+      "values": [
+        [
+          827,
+          0,
+          0,
+          8
+        ],
+        [
+          5071,
+          20,
+          10,
+          86
+        ],
+        [
+          4888,
+          62,
+          54,
+          208
+        ]
+      ],
+      "total": [
+        10786,
+        82,
+        64,
+        302
+      ]
+    },
+    {
+      "group": "Age",
+      "label": "70–89",
+      "values": [
+        [
+          332,
+          4,
+          2,
+          3
+        ],
+        [
+          1151,
+          38,
+          35,
+          30
+        ],
+        [
+          1930,
+          305,
+          287,
+          113
+        ]
+      ],
+      "total": [
+        3413,
+        347,
+        324,
+        146
+      ]
+    },
+    {
+      "group": "Age",
+      "label": "90+",
+      "values": [
+        [
+          12,
+          2,
+          2,
+          0
+        ],
+        [
+          43,
+          8,
+          6,
+          0
+        ],
+        [
+          244,
+          88,
+          85,
+          0
+        ]
+      ],
+      "total": [
+        299,
+        98,
+        93,
+        0
+      ]
+    },
+    {
+      "group": "Sex",
+      "label": "Women",
+      "values": [
+        [
+          1133,
+          3,
+          2,
+          4
+        ],
+        [
+          7398,
+          25,
+          21,
+          41
+        ],
+        [
+          7387,
+          185,
+          177,
+          104
+        ]
+      ],
+      "total": [
+        15918,
+        213,
+        200,
+        149
+      ]
+    },
+    {
+      "group": "Sex",
+      "label": "Men",
+      "values": [
+        [
+          991,
+          3,
+          2,
+          9
+        ],
+        [
+          6541,
+          42,
+          30,
+          102
+        ],
+        [
+          6973,
+          277,
+          255,
+          284
+        ]
+      ],
+      "total": [
+        14505,
+        322,
+        287,
+        395
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "3 Mar – 15 Jun 2020",
+      "values": [
+        null,
+        null,
+        [
+          4132,
+          56,
+          54,
+          63
+        ]
+      ],
+      "total": [
+        4132,
+        56,
+        54,
+        63
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "16 Jun – 20 Sep 2020",
+      "values": [
+        null,
+        null,
+        [
+          3269,
+          43,
+          38,
+          56
+        ]
+      ],
+      "total": [
+        3269,
+        43,
+        38,
+        56
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "21 Sep – 22 Nov 2020",
+      "values": [
+        null,
+        null,
+        [
+          4322,
+          100,
+          91,
+          88
+        ]
+      ],
+      "total": [
+        4322,
+        100,
+        91,
+        88
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "23 Nov 2020 – 21 Mar 2021",
+      "values": [
+        [
+          58,
+          0,
+          0,
+          0
+        ],
+        [
+          4144,
+          27,
+          20,
+          42
+        ],
+        [
+          1704,
+          147,
+          140,
+          65
+        ]
+      ],
+      "total": [
+        5906,
+        174,
+        160,
+        107
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "22 Mar – 27 Jun 2021",
+      "values": [
+        [
+          387,
+          2,
+          2,
+          7
+        ],
+        [
+          4879,
+          18,
+          15,
+          60
+        ],
+        [
+          355,
+          43,
+          39,
+          49
+        ]
+      ],
+      "total": [
+        5621,
+        63,
+        56,
+        116
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "28 Jun – 21 Sep 2021",
+      "values": [
+        [
+          956,
+          2,
+          1,
+          3
+        ],
+        [
+          3391,
+          13,
+          8,
+          23
+        ],
+        [
+          277,
+          28,
+          27,
+          28
+        ]
+      ],
+      "total": [
+        4624,
+        43,
+        36,
+        54
+      ]
+    },
+    {
+      "group": "Period",
+      "label": "22 Sep – 31 Dec 2021",
+      "values": [
+        [
+          723,
+          2,
+          1,
+          3
+        ],
+        [
+          1525,
+          9,
+          8,
+          18
+        ],
+        [
+          301,
+          45,
+          43,
+          39
+        ]
+      ],
+      "total": [
+        2549,
+        56,
+        52,
+        60
+      ]
+    },
+    {
+      "group": "Care at entry",
+      "label": "Outpatient first",
+      "values": [
+        [
+          2035,
+          3,
+          2,
+          8
+        ],
+        [
+          13300,
+          29,
+          18,
+          85
+        ],
+        [
+          11303,
+          20,
+          17,
+          33
+        ]
+      ],
+      "total": [
+        26638,
+        52,
+        37,
+        126
+      ]
+    },
+    {
+      "group": "Care at entry",
+      "label": "Direct admission",
+      "values": [
+        [
+          89,
+          3,
+          2,
+          5
+        ],
+        [
+          639,
+          38,
+          33,
+          58
+        ],
+        [
+          3057,
+          442,
+          415,
+          355
+        ]
+      ],
+      "total": [
+        3785,
+        483,
+        450,
+        418
+      ]
+    },
+    {
+      "group": "Recorded conditions",
+      "label": "None of nine",
+      "values": [
+        [
+          1098,
+          0,
+          0,
+          6
+        ],
+        [
+          8081,
+          12,
+          11,
+          34
+        ],
+        null
+      ],
+      "total": [
+        9179,
+        12,
+        11,
+        40
+      ]
+    },
+    {
+      "group": "Recorded conditions",
+      "label": "At least one",
+      "values": [
+        [
+          1026,
+          6,
+          4,
+          7
+        ],
+        [
+          5858,
+          55,
+          40,
+          109
+        ],
+        null
+      ],
+      "total": [
+        6884,
+        61,
+        44,
+        116
+      ]
+    },
+    {
+      "group": "No recorded condition · age",
+      "label": "Under 50",
+      "values": [
+        [
+          639,
+          0,
+          0,
+          2
+        ],
+        [
+          5185,
+          0,
+          0,
+          6
+        ],
+        null
+      ],
+      "total": [
+        5824,
+        0,
+        0,
+        8
+      ]
+    },
+    {
+      "group": "No recorded condition · age",
+      "label": "50–69",
+      "values": [
+        [
+          372,
+          0,
+          0,
+          3
+        ],
+        [
+          2546,
+          4,
+          3,
+          23
+        ],
+        null
+      ],
+      "total": [
+        2918,
+        4,
+        3,
+        26
+      ]
+    },
+    {
+      "group": "No recorded condition · age",
+      "label": "70–89",
+      "values": [
+        [
+          84,
+          0,
+          0,
+          1
+        ],
+        [
+          338,
+          5,
+          5,
+          5
+        ],
+        null
+      ],
+      "total": [
+        422,
+        5,
+        5,
+        6
+      ]
+    },
+    {
+      "group": "No recorded condition · age",
+      "label": "90+",
+      "values": [
+        null,
+        [
+          12,
+          3,
+          3,
+          0
+        ],
+        null
+      ],
+      "total": [
+        15,
+        3,
+        3,
+        0
+      ]
+    },
+    {
+      "group": "No recorded condition · sex",
+      "label": "Women",
+      "values": [
+        [
+          622,
+          0,
+          0,
+          2
+        ],
+        [
+          4331,
+          5,
+          5,
+          11
+        ],
+        null
+      ],
+      "total": [
+        4953,
+        5,
+        5,
+        13
+      ]
+    },
+    {
+      "group": "No recorded condition · sex",
+      "label": "Men",
+      "values": [
+        [
+          476,
+          0,
+          0,
+          4
+        ],
+        [
+          3750,
+          7,
+          6,
+          23
+        ],
+        null
+      ],
+      "total": [
+        4226,
+        7,
+        6,
+        27
+      ]
+    },
+    {
+      "group": "Care · 22 Mar – Dec 2021",
+      "label": "Outpatient first",
+      "values": [
+        [
+          1981,
+          3,
+          2,
+          8
+        ],
+        [
+          9336,
+          18,
+          11,
+          62
+        ],
+        [
+          85,
+          0,
+          0,
+          2
+        ]
+      ],
+      "total": [
+        11402,
+        21,
+        13,
+        72
+      ]
+    },
+    {
+      "group": "Care · 22 Mar – Dec 2021",
+      "label": "Direct admission",
+      "values": [
+        [
+          85,
+          3,
+          2,
+          5
+        ],
+        [
+          459,
+          22,
+          20,
+          39
+        ],
+        [
+          848,
+          116,
+          109,
+          114
+        ]
+      ],
+      "total": [
+        1392,
+        141,
+        131,
+        158
+      ]
+    },
+    {
+      "group": "Age · 22 Mar – Dec 2021",
+      "label": "Under 50",
+      "values": [
+        [
+          943,
+          0,
+          0,
+          2
+        ],
+        [
+          5710,
+          1,
+          0,
+          21
+        ],
+        [
+          247,
+          1,
+          1,
+          35
+        ]
+      ],
+      "total": [
+        6900,
+        2,
+        1,
+        58
+      ]
+    },
+    {
+      "group": "Age · 22 Mar – Dec 2021",
+      "label": "50–69",
+      "values": [
+        [
+          797,
+          0,
+          0,
+          8
+        ],
+        [
+          3381,
+          13,
+          6,
+          59
+        ],
+        [
+          339,
+          15,
+          12,
+          58
+        ]
+      ],
+      "total": [
+        4517,
+        28,
+        18,
+        125
+      ]
+    },
+    {
+      "group": "Age · 22 Mar – Dec 2021",
+      "label": "70–89",
+      "values": [
+        [
+          314,
+          4,
+          2,
+          3
+        ],
+        [
+          683,
+          24,
+          24,
+          21
+        ],
+        [
+          305,
+          74,
+          71,
+          23
+        ]
+      ],
+      "total": [
+        1302,
+        102,
+        97,
+        47
+      ]
+    },
+    {
+      "group": "Age · 22 Mar – Dec 2021",
+      "label": "90+",
+      "values": [
+        [
+          12,
+          2,
+          2,
+          0
+        ],
+        [
+          21,
+          2,
+          1,
+          0
+        ],
+        [
+          42,
+          26,
+          25,
+          0
+        ]
+      ],
+      "total": [
+        75,
+        30,
+        28,
+        0
+      ]
+    },
+    {
+      "group": "Sex · 22 Mar – Dec 2021",
+      "label": "Women",
+      "values": [
+        [
+          1098,
+          3,
+          2,
+          4
+        ],
+        [
+          5207,
+          18,
+          14,
+          29
+        ],
+        [
+          426,
+          56,
+          54,
+          29
+        ]
+      ],
+      "total": [
+        6731,
+        77,
+        70,
+        62
+      ]
+    },
+    {
+      "group": "Sex · 22 Mar – Dec 2021",
+      "label": "Men",
+      "values": [
+        [
+          968,
+          3,
+          2,
+          9
+        ],
+        [
+          4588,
+          22,
+          17,
+          72
+        ],
+        [
+          507,
+          60,
+          55,
+          87
+        ]
+      ],
+      "total": [
+        6063,
+        85,
+        74,
+        168
+      ]
+    }
+  ],
+  "models": [
+    {
+      "label": "Table 2 · combination",
+      "term": "combo",
+      "n": 30202,
+      "deaths": 535,
+      "estimate": [
+        0.5506608,
+        0.4476323,
+        0.6774025
+      ],
+      "published": [
+        0.55,
+        0.45,
+        0.68
+      ],
+      "firth": [
+        0.5520353,
+        0.4491628,
+        0.6784689
+      ]
+    },
+    {
+      "label": "Table 3 · complete records",
+      "term": "combo",
+      "n": 16063,
+      "deaths": 73,
+      "estimate": [
+        0.4672373,
+        0.2836877,
+        0.769546
+      ],
+      "published": [
+        0.47,
+        0.29,
+        0.76
+      ],
+      "firth": [
+        0.472632,
+        0.2938194,
+        0.7602663
+      ]
+    },
+    {
+      "label": "Table 3 · complete records",
+      "term": "VACCINATION",
+      "n": 16063,
+      "deaths": 73,
+      "estimate": [
+        0.2620626,
+        0.1037049,
+        0.6622332
+      ],
+      "published": [
+        0.29,
+        0.12,
+        0.67
+      ],
+      "firth": [
+        0.2848212,
+        0.1208186,
+        0.6714454
+      ]
+    },
+    {
+      "label": "Table 4 · separate drugs",
+      "term": "HCQ",
+      "n": 30202,
+      "deaths": 535,
+      "estimate": [
+        0.5463465,
+        0.4405395,
+        0.6775659
+      ],
+      "published": [
+        0.55,
+        0.44,
+        0.68
+      ],
+      "firth": [
+        0.5476729,
+        0.4420244,
+        0.6785725
+      ]
+    },
+    {
+      "label": "Table 4 · separate drugs",
+      "term": "AZ",
+      "n": 30202,
+      "deaths": 535,
+      "estimate": [
+        0.9757564,
+        0.6919775,
+        1.3759125
+      ],
+      "published": [
+        0.97,
+        0.69,
+        1.37
+      ],
+      "firth": [
+        0.9698638,
+        0.6891997,
+        1.3648231
+      ]
+    },
+    {
+      "label": "Table 4 · separate drugs",
+      "term": "IVM",
+      "n": 30202,
+      "deaths": 535,
+      "estimate": [
+        1.0802769,
+        0.7823541,
+        1.4916496
+      ],
+      "published": [
+        1.08,
+        0.78,
+        1.49
+      ],
+      "firth": [
+        1.0815108,
+        0.784363,
+        1.49123
+      ]
+    },
+    {
+      "label": "Without care or treatment",
+      "term": "VACCINATION",
+      "n": 16063,
+      "deaths": 73,
+      "estimate": [
+        0.2756952,
+        0.1132854,
+        0.6709409
+      ],
+      "published": null
+    },
+    {
+      "label": "Periods 5–7 only",
+      "term": "VACCINATION",
+      "n": 11861,
+      "deaths": 46,
+      "estimate": [
+        0.281728,
+        0.1133173,
+        0.7004284
+      ],
+      "published": null
+    },
+    {
+      "label": "Four age bands",
+      "term": "VACCINATION",
+      "n": 16063,
+      "deaths": 73,
+      "estimate": [
+        0.2508545,
+        0.1001861,
+        0.6281113
+      ],
+      "published": null
+    },
+    {
+      "label": "Days 0–27 from admission",
+      "term": "VACCINATION",
+      "n": 16063,
+      "deaths": 55,
+      "estimate": [
+        0.2674163,
+        0.0879146,
+        0.8134197
+      ],
+      "published": null
+    }
+  ],
+  "checks": [
+    [
+      "Table 1 · participants",
+      30423,
+      30423
+    ],
+    [
+      "Table 1 · deaths to day 42",
+      535,
+      535
+    ],
+    [
+      "Table 2 · known treatment",
+      30202,
+      30202
+    ],
+    [
+      "Table 3 · complete records",
+      16063,
+      16063
+    ],
+    [
+      "Table 3 · combination",
+      12945,
+      12948
+    ],
+    [
+      "Table 3 · other treatment",
+      3115,
+      3115
+    ],
+    [
+      "Table 3 · reference period",
+      1,
+      4
+    ],
+    [
+      "Variant recorded",
+      21664,
+      21664
+    ],
+    [
+      "Complete variant and treatment",
+      21664,
+      21550
+    ]
+  ],
+  "treatments": [
+    {
+      "name": "HCQ + azithromycin",
+      "all": [
+        23172,
+        191,
+        173,
+        321
+      ],
+      "out": [
+        21135,
+        21,
+        14,
+        88
+      ],
+      "direct": [
+        2037,
+        170,
+        159,
+        233
+      ],
+      "complete": [
+        12948,
+        33,
+        26,
+        100
+      ]
+    },
+    {
+      "name": "Other known regimens",
+      "all": [
+        7030,
+        344,
+        314,
+        223
+      ],
+      "out": [
+        5282,
+        31,
+        23,
+        38
+      ],
+      "direct": [
+        1748,
+        313,
+        291,
+        185
+      ],
+      "complete": [
+        3115,
+        40,
+        29,
+        56
+      ]
+    },
+    {
+      "name": "Treatment missing",
+      "all": [
+        221,
+        0,
+        0,
+        0
+      ],
+      "out": [
+        221,
+        0,
+        0,
+        0
+      ],
+      "direct": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "complete": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "deaths": [
+    [
+      0,
+      0,
+      2
+    ],
+    [
+      1,
+      6,
+      145
+    ],
+    [
+      7,
+      13,
+      183
+    ],
+    [
+      14,
+      27,
+      157
+    ],
+    [
+      28,
+      41,
+      46
+    ],
+    [
+      42,
+      42,
+      2
+    ],
+    [
+      43,
+      682,
+      199
+    ]
+  ],
+  "history": [
+    "OBESITY",
+    "HBP",
+    "DIABETE",
+    "ASTHMA",
+    "COPD",
+    "CANCER",
+    "IMMUNODEFICIENCY",
+    "ChronicCardiacDiseases",
+    "AutoImmuneDiseases"
+  ],
+  "sources": [
+    {
+      "label": "Brouqui, Raoult et al. · tables 1–4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10651676/"
+    },
+    {
+      "label": "Journal notice · March 2024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38799855/"
+    },
+    {
+      "label": "Dryad record · embargoed",
+      "url": "https://doi.org/10.5061/dryad.ksn02v78v"
+    },
+    {
+      "label": "Science Data Bank",
+      "url": "https://doi.org/10.57760/sciencedb.07803"
+    },
+    {
+      "label": "Public copy · file checksum",
+      "url": "https://drelef.org/ihu/index.html"
+    }
+  ],
+  "inputs": [
+    {
+      "file": "ihu-30423.txt",
+      "url": "https://drelef.org/ihu/Database_Cohort_30423_COVID-19_IHU_032923.txt",
+      "sha256": "8acf8da816db0efb0830cc3c56a3403fd4ee17523c81d347b2fbb65a4151ac72"
+    },
+    {
+      "file": "ihu-30423.xlsx",
+      "url": "https://drelef.org/ihu/Metadata_Cohort_30423_COVID-19_IHU_032423.xlsx",
+      "sha256": "016ed225da4c51c3c180d0b68d7b4e3139ef288e612bb9365549daaac312fd19"
+    }
+  ],
+  "note": "Time starts at IHU admission. Authors report six-week all-cause mortality. Include day 42 to reproduce their totals. Interval bins use completed days, including fractional durations. Vaccination is a binary field, no dose, date or manufacturer. Original Dryad download unavailable. Public mirror verified against its published checksum after restoring CRLF line endings."
+}

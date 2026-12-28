@@ -1,0 +1,73 @@
+[
+  {
+    "country": "Austria",
+    "url": "https://www.sciencedirect.com/science/article/pii/S016344532500091X",
+    "title": "Underlying health biases in previously-infected SARS-CoV-2 vaccination recipients",
+    "location": "Tables 1 and 2",
+    "measure": "Adjusted hazard ratio",
+    "note": "Adults with previous infection, at least 90 days since infection at entry. Exposure changes on the injection date. Models adjust for age, sex and nursing home residence. The two shorter periods also adjust for year of last infection. No separate estimate for older adults with a zero comorbidity score.",
+    "finding": "In July–August 2023, mortality was higher with one or two doses and lower with four or more. Across the full study each dose group had a lower adjusted hazard than the unvaccinated group. These are calendar windows, regardless of time since the most recent dose.",
+    "columns": [
+      "Period",
+      "Dose 1",
+      "Dose 2",
+      "Dose 3",
+      "Dose 4+"
+    ],
+    "rows": [
+      [
+        "2021–23",
+        "0.91 (0.86–0.96)",
+        "0.95 (0.92–0.98)",
+        "0.89 (0.87–0.92)",
+        "0.81 (0.79–0.84)"
+      ],
+      [
+        "Feb–Mar 2023",
+        "1.06 (0.84–1.34)",
+        "1.08 (0.96–1.23)",
+        "0.95 (0.86–1.04)",
+        "0.80 (0.72–0.88)"
+      ],
+      [
+        "Jul–Aug 2023",
+        "1.30 (1.05–1.61)",
+        "1.17 (1.04–1.32)",
+        "0.95 (0.87–1.04)",
+        "0.87 (0.80–0.96)"
+      ]
+    ]
+  },
+  {
+    "country": "Norway",
+    "url": "https://doi.org/10.1136/bmjph-2024-001859",
+    "title": "COVID-19 mRNA vaccination and all-cause mortality in the adult population in Norway during 2021–2023",
+    "location": "Dahl et al. · supplementary table 2",
+    "download": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12878302.1/bmjph-4-1-s002.docx",
+    "measure": "Adjusted incidence rate ratio",
+    "note": "National cohort aged 65 and older. Pfizer and Moderna combined, including the injection day. Models account for sex, county, calendar time and baseline medical risk. No joint restriction to prior infection and zero recorded conditions.",
+    "finding": "Both dose groups had lower recorded all-cause mortality than the unvaccinated group in each of the three years. Pooled ages and underlying health differences limit the comparison.",
+    "columns": [
+      "Year",
+      "1–2 doses",
+      "3+ doses"
+    ],
+    "rows": [
+      [
+        "2021",
+        "0.82 (0.80–0.85)",
+        "0.62 (0.59–0.65)"
+      ],
+      [
+        "2022",
+        "0.79 (0.76–0.83)",
+        "0.34 (0.33–0.35)"
+      ],
+      [
+        "2023",
+        "0.70 (0.66–0.74)",
+        "0.47 (0.45–0.49)"
+      ]
+    ]
+  }
+]

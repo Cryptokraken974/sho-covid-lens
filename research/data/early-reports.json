@@ -1,0 +1,34 @@
+[
+  {
+    "id": "activ-preprint",
+    "case_id": "activ-6",
+    "date": "2022-12-15",
+    "url": "https://www.medrxiv.org/content/10.1101/2022.12.15.22283488v1.full.pdf",
+    "venue": "medRxiv",
+    "title": "Higher-dose ivermectin and time to recovery in ACTIV-6",
+    "locator": "medRxiv version 1 · posting date in PDF header, abstract on p. 3 and Table 2 on p. 30",
+    "note": "The preprint reports time to sustained recovery in 1,206 outpatients who received study medication or placebo.",
+    "replaced_by": "activ-original",
+    "result": {
+      "id": "activ-preprint",
+      "comparison_id": "activ-6",
+      "document_id": "activ-preprint",
+      "locator": "Table 2 · primary analysis of time to recovery with a skeptical prior",
+      "cutoff": null,
+      "treatment_n": 602,
+      "control_n": 604,
+      "randomized_treatment_n": null,
+      "randomized_control_n": null,
+      "treatment_events": null,
+      "control_events": null,
+      "treatment_pct": null,
+      "control_pct": null,
+      "measure": "hazard_ratio",
+      "estimate": 1.02,
+      "low": 0.92,
+      "high": 1.13,
+      "interval": "credible",
+      "notes": "The preprint reports a median recovery time of 11 days in each group. A hazard ratio above 1 favors faster recovery with ivermectin."
+    }
+  }
+]

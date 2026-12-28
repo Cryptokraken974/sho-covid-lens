@@ -1,0 +1,61 @@
+{
+  "sources": [
+    {
+      "id": "def-weekly",
+      "title": "ÚZIS · Czech COVID-19 population extract, 2024-01",
+      "url": "https://www.nzip.cz/data/isin-covid/metodicke-popisy/Otevrena-data-NR-26-30-covid-19-prehled-populace-2024-01.pdf#page=12",
+      "location": "Pages 2 and 4, pages 12–13 field 53, pages 14–15 section 7.5"
+    },
+    {
+      "id": "def-schema",
+      "title": "Czech Ministry of Health · Weekly CSV data dictionary",
+      "url": "https://data.mzcr.cz/data/schemata/402/Otevrena-data-NR-26-30-COVID-19-prehled-populace-2024-01.csv-metadata.json",
+      "location": "Dataset description and all 53 fields, including Infekce, DatumPozitivity and DCCI"
+    },
+    {
+      "id": "def-claims",
+      "title": "ÚZIS · National Register of Reimbursed Health Services (NRHZS)",
+      "url": "https://www.uzis.cz/index.php?pg=registry-sber-dat--narodni-registr-hrazenych-zdravotnich-sluzeb",
+      "location": "Register contents and submissions by health insurers"
+    },
+    {
+      "id": "def-isin",
+      "title": "ÚZIS · Recording COVID-19 vaccinations in ISIN",
+      "url": "https://www.uzis.cz/res/file/covid/covid-19-ockovani-isin-manual.pdf#page=4",
+      "location": "Version 6.4, 18 July 2022, page 4, payer codes 300 and 333 and passport instructions"
+    },
+    {
+      "id": "def-annual",
+      "title": "NZIP · Annual multimorbidity and cause of death by district",
+      "url": "https://www.nzip.cz/data/2418-polymorbidita-obyvatel-okres-bydliste-pricina-umrti-otevrena-data",
+      "location": "Separate annual dataset, population eligibility and interpretation limits"
+    }
+  ],
+  "findings": [
+    {
+      "title": "What a score of zero can establish",
+      "detail": "When calculated, zero means no points for selected diagnoses in five years of Czech public insurance claims. The Deyo–Charlson index weights heart attack at one point and kidney disease at two. The weekly file groups scores of five or more together. A zero cannot rule out other illnesses or care outside these claims.",
+      "sourceIds": ["def-weekly", "def-claims"]
+    },
+    {
+      "title": "The score is tied to a positive test",
+      "detail": "Field 53 describes DCCI at positivity. The example for 2023 uses 2019–2023. The methods give no exact cutoff within the year. If the first positive test followed vaccination, the score could include later diagnoses.",
+      "sourceIds": ["def-weekly"]
+    },
+    {
+      "title": "No recorded infection leaves the score uncertain",
+      "detail": "The documentation lists DCCI even for people with neither a recorded infection nor a dose. It gives no scoring date for them. We found no published rule explaining whether a missing date or failed claims match produces a default zero. Treat those zeros as unverified.",
+      "sourceIds": ["def-weekly", "def-schema"]
+    },
+    {
+      "title": "Vaccination records do not guarantee claims coverage",
+      "detail": "ISIN accepts self-paying and commercially insured patients. A foreign national can use a passport without a Czech insurance number. The weekly file provides no residence, enrolment history or claims linkage flag. It cannot establish how many records lack coverage or belong to nonresidents.",
+      "sourceIds": ["def-isin", "def-schema", "def-claims"]
+    },
+    {
+      "title": "The annual series specifies who qualified",
+      "detail": "NZIP’s separate annual series explicitly requires public insurance and a match in the basic registers. It warns that individual scores may mislead. The weekly COVID-19 methods do not specify the same restrictions, so we cannot assume that every row passed those checks.",
+      "sourceIds": ["def-annual", "def-weekly"]
+    }
+  ]
+}

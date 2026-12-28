@@ -1,0 +1,1739 @@
+{
+  "sources": [
+    {
+      "id": "safety-patone",
+      "title": "Risk of Myocarditis After Sequential Doses of COVID-19 Vaccine and SARS-CoV-2 Infection by Age and Sex",
+      "issuer": "Patone et al. · Circulation",
+      "date": "2022-08-22",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9439633/",
+      "file": "safety-patone.html"
+    },
+    {
+      "id": "safety-patone-t4",
+      "title": "Table 4 · Excess myocarditis events per million exposed",
+      "issuer": "Patone et al. · Circulation",
+      "date": "2022-08-22",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/98dc/9473712/e5ec2d8ac5af/cir-146-743-g005.jpg",
+      "file": "safety-patone-t4.jpg"
+    },
+    {
+      "id": "safety-nordic",
+      "title": "SARS-CoV-2 Vaccination and Myocarditis in a Nordic Cohort Study of 23 Million Residents",
+      "issuer": "Karlstad et al. · JAMA Cardiology",
+      "date": "2022-04-20",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9021987/",
+      "file": "safety-nordic.txt"
+    },
+    {
+      "id": "safety-nordic-suppl",
+      "title": "Nordic myocarditis cohort · Supplement 1",
+      "issuer": "Karlstad et al. · JAMA Cardiology",
+      "date": "2022-04-20",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9021987.1/jamacardiol-e220583-s001.pdf",
+      "file": "safety-nordic-suppl.pdf"
+    },
+    {
+      "id": "safety-cox",
+      "title": "Risk of thrombocytopenia and thromboembolism after covid-19 vaccination and SARS-CoV-2 positive testing",
+      "issuer": "Hippisley-Cox et al. · The BMJ",
+      "date": "2021-08-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8388189.1/PMC8388189.1.pdf",
+      "file": "safety-cox.pdf"
+    },
+    {
+      "id": "safety-cox-suppl",
+      "title": "Thrombocytopenia and thromboembolism · Supplementary tables and figures",
+      "issuer": "Hippisley-Cox et al. · The BMJ",
+      "date": "2021-08-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8388189.1/hipj066873.ww.pdf",
+      "file": "safety-cox-suppl.pdf"
+    }
+  ],
+  "estimates": [
+    {
+      "id": "safety-en-all-a1",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 2,
+      "low": 1,
+      "high": 3,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · ChAdOx1 · Dose 1"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-p1",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 2,
+      "low": 1,
+      "high": 3,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · BNT162b2 · Dose 1"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-p2",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 2",
+      "measure": "Excess",
+      "value": 2,
+      "low": 2,
+      "high": 3,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · BNT162b2 · Dose 2"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-p3",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Booster",
+      "measure": "Excess",
+      "value": 2,
+      "low": 1,
+      "high": 3,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · BNT162b2 · Booster"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-m2",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Dose 2",
+      "measure": "Excess",
+      "value": 34,
+      "low": 32,
+      "high": 35,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · mRNA-1273 · Dose 2"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-m3",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Booster",
+      "measure": "Excess",
+      "value": 1,
+      "low": 0,
+      "high": 2,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · mRNA-1273 · Booster"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-before",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test before vaccination",
+      "measure": "Excess",
+      "value": 35,
+      "low": 34,
+      "high": 36,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · SARS-CoV-2 · Positive test before vaccination"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-all-after",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test after vaccination",
+      "measure": "Excess",
+      "value": 23,
+      "low": 21,
+      "high": 24,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis · SARS-CoV-2 · Positive test after vaccination"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Age 13+"
+    },
+    {
+      "id": "safety-en-m-p1",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 4,
+      "low": 2,
+      "high": 6,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, men · BNT162b2 · Dose 1"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Males 13–39"
+    },
+    {
+      "id": "safety-en-m-m1",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 14,
+      "low": 5,
+      "high": 17,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, men · mRNA-1273 · Dose 1"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Males 13–39"
+    },
+    {
+      "id": "safety-en-m-a2",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 2",
+      "measure": "Excess",
+      "value": 14,
+      "low": 8,
+      "high": 17,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, men · ChAdOx1 · Dose 2"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Males 13–39"
+    },
+    {
+      "id": "safety-en-m-p2",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 2",
+      "measure": "Excess",
+      "value": 11,
+      "low": 9,
+      "high": 13,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, men · BNT162b2 · Dose 2"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Males 13–39"
+    },
+    {
+      "id": "safety-en-m-m2",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Dose 2",
+      "measure": "Excess",
+      "value": 97,
+      "low": 91,
+      "high": 99,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, men · mRNA-1273 · Dose 2"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Males 13–39"
+    },
+    {
+      "id": "safety-en-m-before",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test before vaccination",
+      "measure": "Excess",
+      "value": 16,
+      "low": 12,
+      "high": 18,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, men · SARS-CoV-2 · Positive test before vaccination"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Males 13–39"
+    },
+    {
+      "id": "safety-en-f-m2",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Dose 2",
+      "measure": "Excess",
+      "value": 7,
+      "low": 1,
+      "high": 9,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, women · mRNA-1273 · Dose 2"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Females 13–39"
+    },
+    {
+      "id": "safety-en-f-before",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test before vaccination",
+      "measure": "Excess",
+      "value": 8,
+      "low": 6,
+      "high": 8,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, women · SARS-CoV-2 · Positive test before vaccination"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Females 13–39"
+    },
+    {
+      "id": "safety-en-f-after",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test after vaccination",
+      "measure": "Excess",
+      "value": 7,
+      "low": 3,
+      "high": 8,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-patone-t4",
+          "at": "<40, women · SARS-CoV-2 · Positive test after vaccination"
+        },
+        {
+          "id": "safety-patone",
+          "at": "Table 4 and Absolute and Excess Risks"
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Patone et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "1 Dec 2020 – 15 Dec 2021",
+      "prior": "First positive test in the study period modelled separately. Undetected infections possible.",
+      "window": "Days 1–28",
+      "limitations": "Admissions or deaths among eventual vaccinees. Age mix differs by product. Table 4 reports only significant increases. A blank cannot be read as zero.",
+      "population": "Females 13–39"
+    },
+    {
+      "id": "safety-nordic-young-p",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 2, same product",
+      "measure": "Excess",
+      "value": 55.5,
+      "low": 37.0,
+      "high": 73.9,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-nordic",
+          "at": "Table 2 · Males 16–24 · BNT162b2/BNT162b2 · excess events"
+        }
+      ],
+      "study": "Karlstad et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "27 Dec 2020 – 5 Oct 2021 at latest",
+      "variant": "No variant breakdown",
+      "design": "Linked national cohorts",
+      "adjustment": "Model 2 adjusts for age, sex, previous infection, healthcare worker status, nursing home residence and comorbidity. Source per 100,000 × 10.",
+      "window": "Days 0–28",
+      "location": "Denmark, Finland, Norway and Sweden",
+      "comparator": "Unvaccinated person-time",
+      "prior": "Adjusted for known prior infection. Follow-up censored at positive test.",
+      "limitations": "First inpatient diagnosis. Model 2 omits calendar period. Estimates for young Moderna recipients were unstable after calendar adjustment.",
+      "population": "Males 16–24"
+    },
+    {
+      "id": "safety-nordic-young-m",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Dose 2, same product",
+      "measure": "Excess",
+      "value": 183.9,
+      "low": 90.5,
+      "high": 277.2,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-nordic",
+          "at": "Table 2 · Males 16–24 · mRNA-1273/mRNA-1273 · excess events"
+        }
+      ],
+      "study": "Karlstad et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "27 Dec 2020 – 5 Oct 2021 at latest",
+      "variant": "No variant breakdown",
+      "design": "Linked national cohorts",
+      "adjustment": "Model 2 adjusts for age, sex, previous infection, healthcare worker status, nursing home residence and comorbidity. Source per 100,000 × 10.",
+      "window": "Days 0–28",
+      "location": "Denmark, Finland, Norway and Sweden",
+      "comparator": "Unvaccinated person-time",
+      "prior": "Adjusted for known prior infection. Follow-up censored at positive test.",
+      "limitations": "First inpatient diagnosis. Model 2 omits calendar period. Estimates for young Moderna recipients were unstable after calendar adjustment.",
+      "population": "Males 16–24"
+    },
+    {
+      "id": "safety-nordic-young-i",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "Excess",
+      "value": 13.7,
+      "low": -1.4,
+      "high": 28.7,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-nordic-suppl",
+          "at": "eTable 7 · Males 16–24 · SARS-CoV-2 infection. Footnote on p. 32.",
+          "page": 31
+        }
+      ],
+      "study": "Karlstad et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "27 Dec 2020 – 5 Oct 2021 at latest",
+      "variant": "No variant breakdown",
+      "design": "Linked national cohorts",
+      "adjustment": "Model 2 adjusts for age, sex, previous infection, healthcare worker status, nursing home residence and comorbidity. Source per 100,000 × 10.",
+      "window": "Within 28 days of positive test",
+      "location": "Denmark, Finland and Sweden",
+      "comparator": "Person-time without recorded infection",
+      "prior": "Model 2 adjusts for prior infection. Vaccination status not separated here.",
+      "limitations": "Inpatient myocarditis. Norway excluded. Separate comparison from vaccine analysis. At most five events after a positive test in this group.",
+      "population": "Males 16–24"
+    },
+    {
+      "id": "safety-nordic-older-p",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 2, same product",
+      "measure": "Excess",
+      "value": 0.5,
+      "low": -1.9,
+      "high": 2.8,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-nordic",
+          "at": "Table 2 · Males 40+ · BNT162b2/BNT162b2 · excess events"
+        }
+      ],
+      "study": "Karlstad et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "27 Dec 2020 – 5 Oct 2021 at latest",
+      "variant": "No variant breakdown",
+      "design": "Linked national cohorts",
+      "adjustment": "Model 2 adjusts for age, sex, previous infection, healthcare worker status, nursing home residence and comorbidity. Source per 100,000 × 10.",
+      "window": "Days 0–28",
+      "location": "Denmark, Finland, Norway and Sweden",
+      "comparator": "Unvaccinated person-time",
+      "prior": "Adjusted for known prior infection. Follow-up censored at positive test.",
+      "limitations": "First inpatient diagnosis. Model 2 omits calendar period. Estimates for young Moderna recipients were unstable after calendar adjustment.",
+      "population": "Males 40+"
+    },
+    {
+      "id": "safety-nordic-older-m",
+      "products": [
+        "moderna"
+      ],
+      "dose": "Dose 2, same product",
+      "measure": "Excess",
+      "value": 13.8,
+      "low": 5.0,
+      "high": 22.7,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-nordic",
+          "at": "Table 2 · Males 40+ · mRNA-1273/mRNA-1273 · excess events"
+        }
+      ],
+      "study": "Karlstad et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "27 Dec 2020 – 5 Oct 2021 at latest",
+      "variant": "No variant breakdown",
+      "design": "Linked national cohorts",
+      "adjustment": "Model 2 adjusts for age, sex, previous infection, healthcare worker status, nursing home residence and comorbidity. Source per 100,000 × 10.",
+      "window": "Days 0–28",
+      "location": "Denmark, Finland, Norway and Sweden",
+      "comparator": "Unvaccinated person-time",
+      "prior": "Adjusted for known prior infection. Follow-up censored at positive test.",
+      "limitations": "First inpatient diagnosis. Model 2 omits calendar period. Estimates for young Moderna recipients were unstable after calendar adjustment.",
+      "population": "Males 40+"
+    },
+    {
+      "id": "safety-nordic-older-i",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "Excess",
+      "value": 64.7,
+      "low": 41.1,
+      "high": 88.4,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-nordic-suppl",
+          "at": "eTable 7 · Males 40+ · SARS-CoV-2 infection. Footnote on p. 32.",
+          "page": 31
+        }
+      ],
+      "study": "Karlstad et al. 2022",
+      "outcome": "Myocarditis",
+      "period": "27 Dec 2020 – 5 Oct 2021 at latest",
+      "variant": "No variant breakdown",
+      "design": "Linked national cohorts",
+      "adjustment": "Model 2 adjusts for age, sex, previous infection, healthcare worker status, nursing home residence and comorbidity. Source per 100,000 × 10.",
+      "window": "Within 28 days of positive test",
+      "location": "Denmark, Finland and Sweden",
+      "comparator": "Person-time without recorded infection",
+      "prior": "Model 2 adjusts for prior infection. Vaccination status not separated here.",
+      "limitations": "Inpatient myocarditis. Norway excluded. Separate comparison from vaccine analysis.",
+      "population": "Males 40+"
+    },
+    {
+      "id": "safety-plt-a-irr",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 1.23,
+      "low": 1.14,
+      "high": 1.33,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Thrombocytopenia · ChAdOx1 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Thrombocytopenia"
+    },
+    {
+      "id": "safety-plt-a-ex",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 10.7,
+      "low": 7.1,
+      "high": 14.3,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Thrombocytopenia · ChAdOx1 · excess",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Thrombocytopenia"
+    },
+    {
+      "id": "safety-plt-p-irr",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 1.06,
+      "low": 0.97,
+      "high": 1.16,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Thrombocytopenia · BNT162b2 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Thrombocytopenia"
+    },
+    {
+      "id": "safety-plt-i-irr",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "IRR",
+      "value": 2.85,
+      "low": 2.42,
+      "high": 3.35,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Thrombocytopenia · SARS-CoV-2 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Thrombocytopenia"
+    },
+    {
+      "id": "safety-plt-i-ex",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "Excess",
+      "value": 93.4,
+      "low": 84.4,
+      "high": 100.9,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Thrombocytopenia · SARS-CoV-2 · excess",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Thrombocytopenia"
+    },
+    {
+      "id": "safety-vte-a-irr",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 1.06,
+      "low": 1.01,
+      "high": 1.12,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Venous thromboembolism · ChAdOx1 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Venous thromboembolism"
+    },
+    {
+      "id": "safety-vte-a-ex",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 6.6,
+      "low": 1.1,
+      "high": 12.4,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Venous thromboembolism · ChAdOx1 · excess",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Venous thromboembolism"
+    },
+    {
+      "id": "safety-vte-p-irr",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 0.91,
+      "low": 0.83,
+      "high": 1.01,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Venous thromboembolism · BNT162b2 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Venous thromboembolism"
+    },
+    {
+      "id": "safety-vte-i-irr",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "IRR",
+      "value": 8.06,
+      "low": 7.49,
+      "high": 8.66,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Venous thromboembolism · SARS-CoV-2 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Venous thromboembolism"
+    },
+    {
+      "id": "safety-vte-i-ex",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "Excess",
+      "value": 1261.4,
+      "low": 1247.9,
+      "high": 1273.8,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Venous thromboembolism · SARS-CoV-2 · excess",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm.",
+      "outcome": "Venous thromboembolism"
+    },
+    {
+      "id": "safety-cvst-a-irr",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 2.37,
+      "low": 1.34,
+      "high": 4.21,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · CVST · ChAdOx1 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Sparse events. This diagnosis alone does not establish thrombosis with thrombocytopenia.",
+      "outcome": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "safety-cvst-a-ex",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 0.7,
+      "low": 0.3,
+      "high": 1.0,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · CVST · ChAdOx1 · excess",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Sparse events. This diagnosis alone does not establish thrombosis with thrombocytopenia.",
+      "outcome": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "safety-cvst-p-irr",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 1.93,
+      "low": 0.87,
+      "high": 4.28,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · CVST · BNT162b2 · IRR",
+          "page": 37
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Sparse events. This diagnosis alone does not establish thrombosis with thrombocytopenia.",
+      "outcome": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "safety-cvst-i-irr",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "IRR",
+      "value": 7.81,
+      "low": 1.64,
+      "high": 37.1,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · CVST · SARS-CoV-2 · IRR",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Sparse events. This diagnosis alone does not establish thrombosis with thrombocytopenia.",
+      "outcome": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "safety-cvst-i-ex",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "Excess",
+      "value": 2.0,
+      "low": 0.9,
+      "high": 2.2,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · CVST · SARS-CoV-2 · excess",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Sparse events. This diagnosis alone does not establish thrombosis with thrombocytopenia.",
+      "outcome": "Cerebral venous sinus thrombosis"
+    },
+    {
+      "id": "safety-stroke-a-irr",
+      "products": [
+        "az"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 1.04,
+      "low": 0.99,
+      "high": 1.08,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Ischaemic stroke · ChAdOx1 · IRR",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Secondary endpoint. Pfizer signal sensitive to handling of deaths.",
+      "outcome": "Ischaemic stroke"
+    },
+    {
+      "id": "safety-stroke-p-irr",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "IRR",
+      "value": 1.06,
+      "low": 1.01,
+      "high": 1.12,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Ischaemic stroke · BNT162b2 · IRR",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Secondary endpoint. Pfizer signal sensitive to handling of deaths.",
+      "outcome": "Ischaemic stroke"
+    },
+    {
+      "id": "safety-stroke-p-ex",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1",
+      "measure": "Excess",
+      "value": 14.3,
+      "low": 2.5,
+      "high": 27.2,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Ischaemic stroke · BNT162b2 · excess",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Secondary endpoint. Pfizer signal sensitive to handling of deaths.",
+      "outcome": "Ischaemic stroke"
+    },
+    {
+      "id": "safety-stroke-i-irr",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "IRR",
+      "value": 2.14,
+      "low": 1.93,
+      "high": 2.38,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Ischaemic stroke · SARS-CoV-2 · IRR",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Secondary endpoint. Pfizer signal sensitive to handling of deaths.",
+      "outcome": "Ischaemic stroke"
+    },
+    {
+      "id": "safety-stroke-i-ex",
+      "products": [
+        "infection"
+      ],
+      "dose": "Positive test",
+      "measure": "Excess",
+      "value": 169.9,
+      "low": 153.6,
+      "high": 184.9,
+      "unit": "per million",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · Ischaemic stroke · SARS-CoV-2 · excess",
+          "page": 38
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Absolute measure of risk",
+          "page": 4
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits. Source per 10 million ÷ 10.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 8–28",
+      "limitations": "Admissions or deaths, first dose study. Illness can trigger testing. Days 0–7 excluded. No Moderna arm. Secondary endpoint. Pfizer signal sensitive to handling of deaths.",
+      "outcome": "Ischaemic stroke"
+    },
+    {
+      "id": "safety-stroke-main",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1, main analysis",
+      "measure": "IRR",
+      "value": 1.12,
+      "low": 1.04,
+      "high": 1.2,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox",
+          "at": "Table 3 · Ischaemic stroke, BNT162b2, days 15–21",
+          "page": 7
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Baseline time in the same people outside the exposure windows",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 15–21",
+      "limitations": "Secondary endpoint, first Pfizer dose. Estimate varies with choice of baseline and how deaths are handled.",
+      "outcome": "Ischaemic stroke"
+    },
+    {
+      "id": "safety-stroke-alt",
+      "products": [
+        "pfizer"
+      ],
+      "dose": "Dose 1, sensitivity 2",
+      "measure": "IRR",
+      "value": 1.03,
+      "low": 0.94,
+      "high": 1.14,
+      "unit": "ratio",
+      "refs": [
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 7b · Ischaemic stroke, BNT162b2, days 15–21, sensitivity 2",
+          "page": 31
+        },
+        {
+          "id": "safety-cox",
+          "at": "Methods · Sensitivity analyses",
+          "page": 3
+        }
+      ],
+      "location": "England",
+      "variant": "No variant breakdown",
+      "design": "Self-controlled case series",
+      "comparator": "Post-vaccination baseline only, without censoring at death",
+      "adjustment": "Conditional Poisson model with calendar week, vaccine and test exposures. Within-person comparisons control for fixed traits.",
+      "study": "Hippisley-Cox et al. 2021",
+      "period": "1 Dec 2020 – 24 Apr 2021",
+      "population": "Age 16+, eventual vaccinees",
+      "prior": "First positive test modelled. No separate prior-infection strata.",
+      "window": "Days 15–21",
+      "limitations": "Secondary endpoint, first Pfizer dose. Estimate varies with choice of baseline and how deaths are handled.",
+      "outcome": "Ischaemic stroke"
+    }
+  ],
+  "findings": [
+    {
+      "id": "safety-age-sex",
+      "title": "The myocarditis comparison changes with age and sex",
+      "summary": "Among males 13–39 in England, the largest estimated excess followed Moderna dose two. The overall average hides that pattern.",
+      "evidence": "Per million exposed over days 1–28, Patone estimated 97 excess myocarditis admissions or deaths after Moderna dose two, 11 after Pfizer dose two, 14 after AstraZeneca dose two and 16 after a positive test before vaccination. In females 13–39 the Moderna and pre-vaccination test estimates were 7 and 8. Across all ages and sexes studied they were 34 and 35.",
+      "interpretation": "Claims that infection always carries the larger myocarditis risk miss a specific subgroup. The model compares each exposure with baseline time in the same people. These contrasts omit the probability of becoming infected and other health outcomes.",
+      "limitations": "All participants eventually received a vaccine. Products went to different age groups and testing missed some infections. The paper reports excesses only for significant increases. A missing cell leaves uncertainty.",
+      "estimateIds": [
+        "safety-en-m-m2",
+        "safety-en-m-p2",
+        "safety-en-m-a2",
+        "safety-en-m-before",
+        "safety-en-f-m2",
+        "safety-en-f-before",
+        "safety-en-all-m2",
+        "safety-en-all-before"
+      ],
+      "refs": [
+        {
+          "id": "safety-patone",
+          "at": "Results · Absolute and Excess Risks, Table 4"
+        },
+        {
+          "id": "safety-patone-t4",
+          "at": "Main analysis and age <40 by sex, including footnote"
+        }
+      ]
+    },
+    {
+      "id": "safety-replication",
+      "title": "A second population shows a similar pattern in young men",
+      "summary": "The Nordic registry study also found a higher estimated excess of myocarditis after a second Moderna dose than after a second Pfizer dose among young males.",
+      "evidence": "For males 16–24, an estimated 183.9 excess inpatient cases per million followed Moderna dose two and 55.5 followed Pfizer dose two, using the same product for both doses. Among males 40+ the estimates were 13.8 and 0.5. The separate positive-test analysis estimated 13.7 in the younger group and 64.7 in the older group.",
+      "interpretation": "The product pattern in young males recurs outside England. Exact rates cannot be pooled directly. The Nordic vaccine window includes day zero and uses unvaccinated person-time as its reference. The infection analysis uses time without recorded infection.",
+      "limitations": "Norway was excluded from the infection comparison. At most five events followed positive tests in males 16–24 and the excess interval includes zero. Adding calendar adjustment made estimates for young Moderna recipients unstable.",
+      "estimateIds": [
+        "safety-nordic-young-m",
+        "safety-nordic-young-p",
+        "safety-nordic-young-i",
+        "safety-nordic-older-m",
+        "safety-nordic-older-p",
+        "safety-nordic-older-i"
+      ],
+      "refs": [
+        {
+          "id": "safety-nordic",
+          "at": "Table 2 · males 16–24 and ≥40, and Supplementary Analyses"
+        },
+        {
+          "id": "safety-nordic-suppl",
+          "at": "eTable 7 · male rows and footnote on p. 32",
+          "page": 31
+        }
+      ]
+    },
+    {
+      "id": "safety-thrombosis",
+      "title": "AstraZeneca and infection both show clotting signals",
+      "summary": "The English study estimated more events after a positive test than after AstraZeneca dose one in the same 8–28 day window. The absolute differences depend on the diagnosis.",
+      "evidence": "Per million exposed, AstraZeneca dose one and a positive test were associated with 10.7 and 93.4 excess thrombocytopenia events, 6.6 and 1,261.4 excess venous thromboembolisms, and 0.7 and 2.0 excess cerebral venous sinus thromboses (CVST), respectively. The Pfizer CVST rate ratio was 1.93 (95% CI 0.87–4.28).",
+      "interpretation": "The CVST count overlaps the broader venous category. Adding the counts would double count events. Separate clot and platelet outcomes cannot identify the combined syndrome in the same patients.",
+      "limitations": "Admissions or deaths among eventual vaccinees aged 16+. This analysis omits the first week for both exposures. CVST events were sparse and estimates sensitive to the comparison period. Testing can be triggered by illness.",
+      "estimateIds": [
+        "safety-plt-a-ex",
+        "safety-plt-i-ex",
+        "safety-vte-a-ex",
+        "safety-vte-i-ex",
+        "safety-cvst-a-ex",
+        "safety-cvst-i-ex",
+        "safety-cvst-p-irr"
+      ],
+      "refs": [
+        {
+          "id": "safety-cox",
+          "at": "Methods · Outcomes and sensitivity analyses",
+          "page": 3
+        },
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · thrombocytopenia, venous thromboembolism and CVST",
+          "page": 37
+        },
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 8 · CVST, SARS-CoV-2 row",
+          "page": 38
+        }
+      ]
+    },
+    {
+      "id": "safety-sensitivity",
+      "title": "A Pfizer stroke signal weakens when the analysis changes",
+      "summary": "For ischaemic stroke after Pfizer dose one, changing how follow-up and death are handled changes the strength of the evidence.",
+      "evidence": "On days 15–21, the main analysis reported an incidence rate ratio of 1.12 (95% CI 1.04–1.20). Restricting the analysis to time after vaccination without censoring at death gave 1.03 (0.94–1.14). Both analyses counted 862 events in this window. The baseline changed.",
+      "interpretation": "The alternative interval includes 1, compatible with no rate difference. A conclusion based only on the main estimate would omit an important sensitivity result disclosed in the paper.",
+      "limitations": "This was a secondary outcome across multiple windows. Both estimates use the same source records. The alternative model does not resolve causality or exclude an increase.",
+      "estimateIds": [
+        "safety-stroke-main",
+        "safety-stroke-alt"
+      ],
+      "refs": [
+        {
+          "id": "safety-cox",
+          "at": "Table 3 · ischaemic stroke, BNT162b2",
+          "page": 7
+        },
+        {
+          "id": "safety-cox-suppl",
+          "at": "Table 7b · ischaemic stroke, sensitivity 2, days 15–21",
+          "page": 31
+        },
+        {
+          "id": "safety-cox",
+          "at": "Sensitivity analyses · effects of censoring",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "safety-date",
+      "title": "The myocarditis paper gives two end dates",
+      "summary": "One date in the independent English study conflicts with the rest of the report. The dashboard uses 15 December 2021.",
+      "evidence": "Patone’s Outcome paragraph ends follow-up on 15 December 2022. The abstract, study population, exposure definition and results specify 15 December 2021. The article appeared online in August 2022, before the later date.",
+      "interpretation": "The chronology strongly suggests a typographical error. This discrepancy matters for anyone recreating the observation period. It gives no evidence that the investigators used an extra year of data.",
+      "limitations": "The publication cannot independently establish the extraction dates in the underlying records. Confirming them would require the original data extract or analysis log.",
+      "estimateIds": [
+        "safety-en-all-before",
+        "safety-en-all-after"
+      ],
+      "refs": [
+        {
+          "id": "safety-patone",
+          "at": "Methods · Study Period and Population, Outcome, Exposures. Compare the publication date and Results."
+        }
+      ]
+    }
+  ]
+}

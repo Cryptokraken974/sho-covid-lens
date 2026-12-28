@@ -1,0 +1,195 @@
+.ad .cp-controls,
+.ad .rw-card .cp-controls {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.ad .ad-chart {
+  min-width: 0;
+}
+.ad .ad-pair {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  gap: 12px;
+  line-height: 1.35;
+  color: #cff1e9;
+}
+.ad .ad-plot,
+.ad .ad-axis {
+  display: grid;
+  grid-template-columns: repeat(28, 1fr);
+  gap: clamp(1px, 0.28vw, 4px);
+}
+.ad .ad-plot {
+  height: 138px;
+  margin: 12px 0 4px;
+  background: linear-gradient(to bottom, #ffffff20 1px, transparent 1px);
+  background-size: 100% 50%;
+  border-bottom: 1px solid #fff4;
+}
+.ad .ad-plot button {
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  background: none;
+  border-radius: 0;
+}
+.ad .ad-chart .ad-plot i {
+  background: #ffcf89;
+  display: block;
+  width: 100%;
+  border-radius: 3px 3px 0 0;
+}
+.ad .ad-chart .ad-plot button:nth-child(n + 15) i {
+  background: #83dfbd;
+}
+.ad .ad-plot button[aria-pressed="true"],
+.ad .ad-plot button:hover {
+  background: #ffffff26;
+  outline: 1px solid #a9fbdf;
+}
+.ad .ad-axis {
+  font-size: 11px;
+  color: #dcf6ec;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.ad .ad-chart p {
+  font-size: 13px;
+  color: white;
+  margin: 14px 0 0;
+  font-variant-numeric: tabular-nums;
+}
+.ad .ad-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 12px;
+  line-height: 1.45;
+}
+.ad .vx-screen .ad-links a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--line);
+}
+.ad .vx-screen .ad-papers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-block: 16px;
+}
+.ad .vx-screen .ad-paper {
+  padding: clamp(18px, 2.4vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  min-width: 0;
+  background: var(--panel);
+}
+.ad .vx-screen .ad-paper h3 {
+  margin: 10px 0;
+  font: 540 27px/1.03 var(--title);
+  color: var(--ink);
+}
+.ad .vx-screen .ad-paper p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 14px 0;
+  color: var(--ink);
+}
+.ad .vx-screen .ad-paper .ad-limit {
+  color: var(--muted);
+  border-left: 3px solid var(--line);
+  padding-left: 12px;
+}
+.ad .vx-screen .rw-table {
+  margin-block: 12px;
+}
+.ad .vx-screen .rw-card + .rw-card {
+  margin-top: 16px;
+}
+@media (max-width: 850px) {
+  .ad .vx-screen .ad-papers {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 560px) {
+  .ad .cp-controls,
+  .ad .rw-card .cp-controls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media print {
+  .ad-print .fp-sheet h1 {
+    font-size: 29pt;
+    margin-top: 22px;
+  }
+  .ad-print .rw-table {
+    display: block;
+    overflow: visible;
+    margin: 0;
+    padding: 0;
+    border: none;
+    min-width: 0;
+  }
+  .ad-print .rw-table .fp-table {
+    min-width: 0;
+    white-space: normal;
+    margin-top: 9px;
+  }
+  .ad-print .rw-table .fp-table :is(td, th) {
+    font-size: 8pt;
+    line-height: 1.28;
+    padding: 3.3px 4px;
+  }
+  .ad-print .fp-sheet:nth-of-type(2) .rw-table .fp-table :is(td, th) {
+    padding-block: 1.65px;
+  }
+  .ad-print .ad-chart {
+    padding: 14px 20px;
+    background: #103638;
+    border-radius: 10px;
+    margin: 11px 0 1px;
+  }
+  .ad-print .ad-plot {
+    height: 102px;
+  }
+  .ad-print .ad-plot button {
+    display: flex !important;
+  }
+  .ad-print .ad-paper {
+    margin: 14px 0 0;
+    padding-top: 10px;
+    border-top: 1px solid #b6d2c9;
+  }
+  .ad-print .ad-paper h3 {
+    margin-top: 6px;
+  }
+  .ad-print .ad-paper p {
+    font-size: 9.2pt;
+    line-height: 1.36;
+    margin-top: 6px;
+  }
+  .ad-print .ad-paper .ad-limit {
+    color: #495e63;
+  }
+  .ad-print .ad-paper .vx-kicker {
+    font-size: 7.7pt;
+    color: #016456;
+  }
+  .ad-print .ad-links {
+    font-size: 8.1pt;
+    gap: 3px 12px;
+    margin: 7px 0 1px;
+  }
+  .ad-print .fp-sheet .ad-links a {
+    color: #005d50;
+  }
+  .ad-print .fp-sheet:nth-of-type(7) .ad-paper p {
+    font-size: 9pt;
+  }
+}

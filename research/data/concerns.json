@@ -1,0 +1,53 @@
+[
+  {
+    "id": "gautret-isac",
+    "applies_to": "gautret-article",
+    "date": "2020-04-03",
+    "url": "https://www.isac.world/news-and-publications/gautret-et-al-investigation",
+    "venue": "ISAC",
+    "title": "Society questions recruitment and triage reporting",
+    "locator": "Official statement, 3 April · opening paragraph",
+    "note": "The International Society of Antimicrobial Chemotherapy criticized the explanations of who entered the study and how clinicians triaged patients."
+  },
+  {
+    "id": "gautret-investigation",
+    "applies_to": "gautret-article",
+    "date": "2020-04-11",
+    "url": "https://www.isac.world/news-and-publications/gautret-et-al-investigation",
+    "venue": "ISAC and Elsevier",
+    "title": "Independent review of the Gautret paper underway",
+    "locator": "Joint statement, 11 April · paragraphs 3–5",
+    "note": "The society and publisher acknowledged questions about the research, ethics approval and editorial process. They described the peer review arrangements and requested a response from the authors."
+  },
+  {
+    "id": "mehra-erratum",
+    "applies_to": "mehra-article",
+    "date": "2020-05-29",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7260510/pdf/#page=2",
+    "venue": "The Lancet",
+    "title": "Journal corrects regional counts and appendix data",
+    "locator": "Department of Error · online date and final paragraph, DOI ending 31249-6",
+    "note": "The journal reassigned one hospital from Australasia to Asia and replaced a preliminary analysis in appendix Table S3 with unadjusted summaries. The journal reported unchanged findings.",
+    "kind": "erratum"
+  },
+  {
+    "id": "mehra-concern",
+    "applies_to": "mehra-article",
+    "date": "2020-06-02",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7269709/pdf/#page=2",
+    "venue": "The Lancet",
+    "title": "Editors issue an expression of concern",
+    "locator": "The Lancet, p. e102 · Published Online beside the expression of concern, DOI ending 31290-3",
+    "note": "The editors raised questions about the registry data and said an independent audit of their origin and validity was underway."
+  },
+  {
+    "id": "gautret-follow-up",
+    "applies_to": "gautret-article",
+    "date": "2020-07-15",
+    "url": "https://www.isac.world/news-and-publications/gautret-et-al-investigation",
+    "venue": "ISAC",
+    "title": "Society announces completion of its independent review",
+    "locator": "Follow-Up Investigation, 15 July · introduction and three linked publications",
+    "note": "The society linked an external assessment of the methods, a review of the study content and an editorial."
+  }
+]

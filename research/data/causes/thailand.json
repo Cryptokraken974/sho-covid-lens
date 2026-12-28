@@ -1,0 +1,268 @@
+{
+  "cases": [
+    {
+      "caseNo": 1,
+      "age": 46,
+      "sex": "Female",
+      "day": 0,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack, severe coronary narrowing"
+    },
+    {
+      "caseNo": 2,
+      "age": 71,
+      "sex": "Male",
+      "day": 2,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Sudden cardiac death, coronary disease"
+    },
+    {
+      "caseNo": 3,
+      "age": 81,
+      "sex": "Female",
+      "day": 3,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack and heart wall rupture"
+    },
+    {
+      "caseNo": 4,
+      "age": 60,
+      "sex": "Male",
+      "day": 0,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack, coronary narrowing"
+    },
+    {
+      "caseNo": 6,
+      "age": 66,
+      "sex": "Male",
+      "day": 15,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Appendix rupture with sepsis"
+    },
+    {
+      "caseNo": 7,
+      "age": 48,
+      "sex": "Female",
+      "day": 1,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Pulmonary embolism and leg clot"
+    },
+    {
+      "caseNo": 8,
+      "age": 65,
+      "sex": "Female",
+      "day": 17,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Brain bleeding and swelling"
+    },
+    {
+      "caseNo": 10,
+      "age": 67,
+      "sex": "Female",
+      "day": 10,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Intestinal rupture and inflammation"
+    },
+    {
+      "caseNo": 11,
+      "age": 50,
+      "sex": "Female",
+      "day": 10,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 12,
+      "age": 68,
+      "sex": "Female",
+      "day": 30,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack"
+    },
+    {
+      "caseNo": 13,
+      "age": 22,
+      "sex": "Male",
+      "day": 2,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Underdeveloped left coronary artery"
+    },
+    {
+      "caseNo": 14,
+      "age": 65,
+      "sex": "Male",
+      "day": 21,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack, lung cancer and pneumonia"
+    },
+    {
+      "caseNo": 15,
+      "age": 38,
+      "sex": "Male",
+      "day": 4,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack"
+    },
+    {
+      "caseNo": 16,
+      "age": 48,
+      "sex": "Male",
+      "day": 13,
+      "dose": 3,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack"
+    },
+    {
+      "caseNo": 17,
+      "age": 65,
+      "sex": "Female",
+      "day": 9,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 18,
+      "age": 68,
+      "sex": "Male",
+      "day": 16,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 19,
+      "age": 49,
+      "sex": "Female",
+      "day": 28,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Aneurysm rupture and brain bleeding"
+    },
+    {
+      "caseNo": 20,
+      "age": 48,
+      "sex": "Male",
+      "day": 8,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Enlarged heart, previous heart attack"
+    },
+    {
+      "caseNo": 21,
+      "age": 56,
+      "sex": "Male",
+      "day": 19,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 22,
+      "age": 83,
+      "sex": "Male",
+      "day": 1,
+      "dose": 3,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 24,
+      "age": 45,
+      "sex": "Male",
+      "day": 2,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Aneurysm rupture and brain bleeding"
+    },
+    {
+      "caseNo": 25,
+      "age": 84,
+      "sex": "Female",
+      "day": 10,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 27,
+      "age": 66,
+      "sex": "Male",
+      "day": 22,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Heart failure and valve disease"
+    },
+    {
+      "caseNo": 28,
+      "age": 55,
+      "sex": "Male",
+      "day": 5,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Acute heart attack"
+    },
+    {
+      "caseNo": 29,
+      "age": 25,
+      "sex": "Male",
+      "day": 2,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Encephalitis and brain swelling"
+    },
+    {
+      "caseNo": 30,
+      "age": 42,
+      "sex": "Male",
+      "day": 9,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Acute and previous heart attacks"
+    },
+    {
+      "caseNo": 33,
+      "age": 46,
+      "sex": "Male",
+      "day": 30,
+      "dose": 2,
+      "product": "AstraZeneca",
+      "finding": "Liver abscess rupture and peritonitis"
+    },
+    {
+      "caseNo": 34,
+      "age": 25,
+      "sex": "Male",
+      "day": 1,
+      "dose": 1,
+      "product": "AstraZeneca",
+      "finding": "Heart failure, small right coronary artery"
+    }
+  ],
+  "review": {
+    "title": "Bangkok · two deaths on the injection date",
+    "answer": "Pathologists found acute heart attacks and narrowed coronary arteries in a 46-year-old woman and a 60-year-old man who died on the date of their first AstraZeneca dose.",
+    "evidence": "Of 34 selected autopsies, 28 followed AstraZeneca. We counted 25 of those deaths on days 0–27. Case 7 had a pulmonary embolism on day one. The clot appeared older than the vaccination.",
+    "limits": "The review committee did not establish vaccine causation. The series had no comparison population. Laboratory results were unavailable for 24 of 34 autopsies. Case 22 received two earlier Sinovac doses.",
+    "sources": [
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11446518/",
+        "label": "Bangkok · table 3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1682 @@
+{
+  "sources": [
+    {
+      "id": "named-pezzullo",
+      "issuer": "Pezzullo et al. · Environmental Research",
+      "title": "Age-stratified infection fatality rate of COVID-19 in the non-elderly population",
+      "date": "2022-10-28",
+      "file": "named-pezzullo.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9613797.1/PMC9613797.1.pdf"
+    },
+    {
+      "id": "named-pezzullo-xml",
+      "issuer": "Pezzullo et al. · Environmental Research",
+      "title": "Age-stratified infection fatality rate of COVID-19 in the non-elderly population · full-text XML",
+      "date": "2022-10-28",
+      "file": "named-pezzullo.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9613797.1/PMC9613797.1.xml"
+    },
+    {
+      "id": "named-axfors",
+      "issuer": "Axfors and Ioannidis · European Journal of Epidemiology",
+      "title": "Infection fatality rate of COVID-19 in community-dwelling elderly populations",
+      "date": "2022-03-20",
+      "file": "named-axfors.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8934243.2/PMC8934243.2.pdf"
+    },
+    {
+      "id": "named-axfors-xml",
+      "issuer": "Axfors and Ioannidis · European Journal of Epidemiology",
+      "title": "Infection fatality rate of COVID-19 in community-dwelling elderly populations · full-text XML",
+      "date": "2022-03-20",
+      "file": "named-axfors.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8934243.2/PMC8934243.2.xml"
+    },
+    {
+      "id": "named-bivalent",
+      "issuer": "Shrestha et al. · Open Forum Infectious Diseases",
+      "title": "Effectiveness of the Coronavirus Disease 2019 Bivalent Vaccine",
+      "date": "2023-04-19",
+      "file": "named-bivalent.html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234376/"
+    },
+    {
+      "id": "named-updated",
+      "issuer": "Shrestha et al. · Clinical Infectious Diseases",
+      "title": "Effectiveness of the 2023–2024 formulation of the COVID-19 messenger RNA vaccine · archived abstract and metadata",
+      "date": "2024-03-11",
+      "file": "named-updated.json",
+      "url": "https://doi.org/10.1093/cid/ciae132"
+    },
+    {
+      "id": "named-wang",
+      "issuer": "Wang et al. · Journal of Infectious Diseases",
+      "title": "Impact of vaccination, prior infection and therapy on Omicron infection and mortality",
+      "date": "2022-11-23",
+      "file": "named-wang.html",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319976/"
+    }
+  ],
+  "series": [
+    {
+      "id": "named-ioannidis",
+      "title": "Pre-vaccine fatality · country medians",
+      "rows": [
+        {
+          "age": "0–19",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Country median",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.0003,
+          "low": 0.0,
+          "high": 0.002,
+          "at": "Results §3.4 · 0–19"
+        },
+        {
+          "age": "20–29",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Country median",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.002,
+          "low": 0.0,
+          "high": 0.007,
+          "at": "Results §3.4 · 20–29"
+        },
+        {
+          "age": "30–39",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Country median",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.011,
+          "low": 0.005,
+          "high": 0.032,
+          "at": "Results §3.4 · 30–39"
+        },
+        {
+          "age": "40–49",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Country median",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.035,
+          "low": 0.011,
+          "high": 0.077,
+          "at": "Results §3.4 · 40–49"
+        },
+        {
+          "age": "50–59",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Country median",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.123,
+          "low": 0.047,
+          "high": 0.22,
+          "at": "Results §3.4 · 50–59"
+        },
+        {
+          "age": "60–69",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Country median",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.506,
+          "low": 0.208,
+          "high": 0.86,
+          "at": "Results §3.4 · 60–69"
+        },
+        {
+          "age": "0–59",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Overlapping aggregate",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.034,
+          "low": 0.013,
+          "high": 0.056,
+          "at": "Results §3.3 · 0–59"
+        },
+        {
+          "age": "0–69",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Overlapping aggregate",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.095,
+          "low": 0.036,
+          "high": 0.119,
+          "at": "Results §3.3 · 0–69"
+        }
+      ],
+      "study": "Pezzullo, Axfors, Ioannidis et al. 2023",
+      "country": "29 countries",
+      "period": "Pre-vaccine surveys through Feb 2021",
+      "population": "31 national surveys in 29 countries for the main analysis. Age-band availability varies. Health history and prior infection were not individually matched.",
+      "outcome": "Cumulative COVID-19 deaths, confirmed and probable where possible, generally through one week after the survey midpoint.",
+      "denominator": "Estimated infections from age-specific antibody prevalence and population counts. These are medians across countries.",
+      "measure": "IFR",
+      "unit": "%",
+      "refs": [
+        {
+          "id": "named-pezzullo",
+          "at": "Results §§3.3–3.4",
+          "page": 6
+        },
+        {
+          "id": "named-pezzullo",
+          "at": "Methods §§2.3–2.7",
+          "page": 4
+        },
+        {
+          "id": "named-pezzullo-xml",
+          "at": "Results and Figure 2"
+        }
+      ],
+      "interval": "Country IQR",
+      "method": "The authors adjusted for test performance and generally assumed 5% monthly antibody loss where studies had not corrected for it. Countries with multiple estimates used weighted averages.",
+      "limitations": "The middle 50% of country estimates is an interquartile range, not a confidence interval. Some source age bands only approximate these bins. A median of country estimates gives each country equal weight. The 0–59 and 0–69 groups overlap the decade rows."
+    },
+    {
+      "id": "named-ioannidis-nonzero",
+      "title": "Sensitivity · omit zero-death age groups",
+      "rows": [
+        {
+          "age": "0–19",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Excluding zero-death cells",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.001,
+          "low": null,
+          "high": null,
+          "at": "Results §3.4 · sensitivity · 0–19"
+        },
+        {
+          "age": "20–29",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Excluding zero-death cells",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.006,
+          "low": null,
+          "high": null,
+          "at": "Results §3.4 · sensitivity · 20–29"
+        },
+        {
+          "age": "30–39",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Excluding zero-death cells",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.012,
+          "low": null,
+          "high": null,
+          "at": "Results §3.4 · sensitivity · 30–39"
+        },
+        {
+          "age": "40–49",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Excluding zero-death cells",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.048,
+          "low": null,
+          "high": null,
+          "at": "Results §3.4 · sensitivity · 40–49"
+        },
+        {
+          "age": "50–59",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Excluding zero-death cells",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.158,
+          "low": null,
+          "high": null,
+          "at": "Results §3.4 · sensitivity · 50–59"
+        },
+        {
+          "age": "60–69",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Excluding zero-death cells",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.516,
+          "low": null,
+          "high": null,
+          "at": "Results §3.4 · sensitivity · 60–69"
+        }
+      ],
+      "study": "Pezzullo, Axfors, Ioannidis et al. 2023",
+      "country": "29 countries",
+      "period": "Pre-vaccine surveys through Feb 2021",
+      "population": "31 national surveys in 29 countries for the main analysis. Age-band availability varies. Health history and prior infection were not individually matched.",
+      "outcome": "Cumulative COVID-19 deaths, confirmed and probable where possible, generally through one week after the survey midpoint.",
+      "denominator": "Estimated infections from age-specific antibody prevalence and population counts. These are medians across countries.",
+      "measure": "IFR",
+      "unit": "%",
+      "refs": [
+        {
+          "id": "named-pezzullo",
+          "at": "Results §§3.3–3.4",
+          "page": 6
+        },
+        {
+          "id": "named-pezzullo",
+          "at": "Methods §§2.3–2.7",
+          "page": 4
+        },
+        {
+          "id": "named-pezzullo-xml",
+          "at": "Results and Figure 2"
+        }
+      ],
+      "interval": "Not reported",
+      "method": "The same study recalculated the country median for each narrow band after removing country-age cells with no recorded deaths.",
+      "limitations": "Sparse cells change the median. Excluding zeros can select higher estimates. The primary analysis retains them."
+    },
+    {
+      "id": "named-elderly",
+      "title": "Older adults · residence",
+      "rows": [
+        {
+          "age": "60+, 65+ or 70+",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Community residents",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 2.9,
+          "low": 1.8,
+          "high": 9.7,
+          "at": "Abstract · Community residents"
+        },
+        {
+          "age": "60+, 65+ or 70+",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "All residences",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 4.5,
+          "low": 2.5,
+          "high": 16.7,
+          "at": "Abstract · All residences"
+        }
+      ],
+      "study": "Axfors & Ioannidis 2022",
+      "country": "11 high-income countries",
+      "period": "May–Nov 2020 survey midpoints",
+      "population": "Older adults in 13 surveys. Age thresholds vary by study. Community residents exclude institutions but can have pre-existing conditions.",
+      "outcome": "COVID-19 deaths registered by age and residence through about a week after each survey midpoint.",
+      "denominator": "Estimated infections among community residents or all older residents, using antibody surveys and population totals.",
+      "measure": "IFR",
+      "unit": "%",
+      "refs": [
+        {
+          "id": "named-axfors",
+          "at": "Abstract",
+          "page": 1
+        },
+        {
+          "id": "named-axfors",
+          "at": "Main results and sensitivity analysis",
+          "page": 4
+        },
+        {
+          "id": "named-axfors-xml",
+          "at": "Methods and Table 1"
+        }
+      ],
+      "limitations": "Frailty, age composition and care-home exposure differ. Some residence counts were imputed. Range describes variation between countries.",
+      "interval": "Country range",
+      "method": "Country medians with test corrections, pooling surveys within countries by sample size. No adjustment for antibody loss."
+    },
+    {
+      "id": "named-elderly-waning",
+      "title": "Older adults · antibody loss sensitivity",
+      "rows": [
+        {
+          "age": "60+, 65+ or 70+",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "Community residents",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 2.2,
+          "low": null,
+          "high": null,
+          "at": "Abstract · 5% monthly loss · Community residents"
+        },
+        {
+          "age": "60+, 65+ or 70+",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Unknown",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "Pre-vaccine",
+          "group": "All residences",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 4.0,
+          "low": null,
+          "high": null,
+          "at": "Abstract · 5% monthly loss · All residences"
+        }
+      ],
+      "study": "Axfors & Ioannidis 2022",
+      "country": "11 high-income countries",
+      "period": "May–Nov 2020 survey midpoints",
+      "population": "Older adults in 13 surveys. Age thresholds vary by study. Community residents exclude institutions but can have pre-existing conditions.",
+      "outcome": "COVID-19 deaths registered by age and residence through about a week after each survey midpoint.",
+      "denominator": "Estimated infections among community residents or all older residents, using antibody surveys and population totals.",
+      "measure": "IFR",
+      "unit": "%",
+      "refs": [
+        {
+          "id": "named-axfors",
+          "at": "Abstract",
+          "page": 1
+        },
+        {
+          "id": "named-axfors",
+          "at": "Main results and sensitivity analysis",
+          "page": 4
+        },
+        {
+          "id": "named-axfors-xml",
+          "at": "Methods and Table 1"
+        }
+      ],
+      "limitations": "Frailty, age composition and care-home exposure differ. Some residence counts were imputed. Range describes variation between countries.",
+      "interval": "Not reported",
+      "method": "The same review assumed 5% monthly antibody loss. This raises estimated infections for a given prevalence and can reduce estimated fatality."
+    },
+    {
+      "id": "named-cleveland-dose",
+      "title": "Ohio 2022–23 · prior doses and infection",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "1",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "Base is the number of employees in this prior-dose group, not person-time.",
+          "base": 2514,
+          "events": null,
+          "value": 2.07,
+          "low": 1.7,
+          "high": 2.52,
+          "at": "Table 2 · prior doses 1"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "Base is the number of employees in this prior-dose group, not person-time.",
+          "base": 14985,
+          "events": null,
+          "value": 2.5,
+          "low": 2.17,
+          "high": 2.89,
+          "at": "Table 2 · prior doses 2"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "3",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "Base is the number of employees in this prior-dose group, not person-time.",
+          "base": 23607,
+          "events": null,
+          "value": 3.1,
+          "low": 2.69,
+          "high": 3.56,
+          "at": "Table 2 · prior doses 3"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": ">3",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "Base is the number of employees in this prior-dose group, not person-time.",
+          "base": 3958,
+          "events": null,
+          "value": 3.53,
+          "low": 2.97,
+          "high": 4.2,
+          "at": "Table 2 · prior doses >3"
+        }
+      ],
+      "study": "Shrestha et al. 2023",
+      "country": "United States",
+      "period": "12 Sep 2022 – 14 Mar 2023",
+      "population": "51,017 Cleveland Clinic employees in Ohio, mean age 42.3, 4,424 positive tests in 26 weeks. Individual comorbidities unavailable.",
+      "outcome": "Time to positive SARS-CoV-2 nucleic acid test. Symptoms and disease severity were not separated.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "limitations": "No separate day 0–6 estimate. Testing, unrecognised prior infections and differences in health or exposure may bias the associations. No estimate of mortality, serious illness or antibody-mediated enhancement.",
+      "method": "Cox model adjusted for age, sex, hire cohort, job type, prior dose count and prior infection phase. Bivalent status began on day 7. Days 0–6 after injection remained in the comparison group.",
+      "refs": [
+        {
+          "id": "named-bivalent",
+          "at": "Methods · Outcome and Statistical Analysis"
+        },
+        {
+          "id": "named-bivalent",
+          "at": "Tables 1–2 and Results"
+        }
+      ],
+      "denominator": "Compared with 5,953 employees with zero doses at enrolment. This baseline comparison includes follow-up across the later bivalent rollout."
+    },
+    {
+      "id": "named-cleveland-history",
+      "title": "Ohio 2022–23 · prior infection",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Pre-Omicron",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs prior Omicron infection",
+          "note": "The 2023–24 paper uses a different reference group.",
+          "base": null,
+          "events": null,
+          "value": 2.2,
+          "low": 1.97,
+          "high": 2.46,
+          "at": "Table 2 · Pre-Omicron"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "No known infection",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs prior Omicron infection",
+          "note": "The 2023–24 paper uses a different reference group.",
+          "base": null,
+          "events": null,
+          "value": 2.55,
+          "low": 2.34,
+          "high": 2.79,
+          "at": "Table 2 · No known prior infection"
+        }
+      ],
+      "study": "Shrestha et al. 2023",
+      "country": "United States",
+      "period": "12 Sep 2022 – 14 Mar 2023",
+      "population": "51,017 Cleveland Clinic employees in Ohio, mean age 42.3, 4,424 positive tests in 26 weeks. Individual comorbidities unavailable.",
+      "outcome": "Time to positive SARS-CoV-2 nucleic acid test. Symptoms and disease severity were not separated.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "limitations": "No separate day 0–6 estimate. Testing, unrecognised prior infections and differences in health or exposure may bias the associations. No estimate of mortality, serious illness or antibody-mediated enhancement.",
+      "method": "Cox model adjusted for age, sex, hire cohort, job type, prior dose count and prior infection phase. Bivalent status began on day 7. Days 0–6 after injection remained in the comparison group.",
+      "refs": [
+        {
+          "id": "named-bivalent",
+          "at": "Methods · Outcome and Statistical Analysis"
+        },
+        {
+          "id": "named-bivalent",
+          "at": "Tables 1–2 and Results"
+        }
+      ],
+      "denominator": "Compared with employees whose last recorded infection was during Omicron. Episodes separated by more than 90 days counted as new."
+    },
+    {
+      "id": "named-cleveland-boost",
+      "title": "Ohio 2022–23 · bivalent vaccination",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Bivalent",
+          "window": "≥7",
+          "group": "BA.4/5",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.71,
+          "low": 0.63,
+          "high": 0.79,
+          "at": "Table 2 · BA.4/5"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Bivalent",
+          "window": "≥7",
+          "group": "BQ",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.8,
+          "low": 0.69,
+          "high": 0.94,
+          "at": "Table 2 · BQ"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Bivalent",
+          "window": "≥7",
+          "group": "XBB",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.96,
+          "low": 0.82,
+          "high": 1.12,
+          "at": "Table 2 · XBB"
+        }
+      ],
+      "study": "Shrestha et al. 2023",
+      "country": "United States",
+      "period": "12 Sep 2022 – 14 Mar 2023",
+      "population": "51,017 Cleveland Clinic employees in Ohio, mean age 42.3, 4,424 positive tests in 26 weeks. Individual comorbidities unavailable.",
+      "outcome": "Time to positive SARS-CoV-2 nucleic acid test. Symptoms and disease severity were not separated.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "limitations": "No separate day 0–6 estimate. Testing, unrecognised prior infections and differences in health or exposure may bias the associations. No estimate of mortality, serious illness or antibody-mediated enhancement.",
+      "method": "Cox model adjusted for age, sex, hire cohort, job type, prior dose count and prior infection phase. Bivalent status began on day 7. Days 0–6 after injection remained in the comparison group.",
+      "refs": [
+        {
+          "id": "named-bivalent",
+          "at": "Methods · Outcome and Statistical Analysis"
+        },
+        {
+          "id": "named-bivalent",
+          "at": "Tables 1–2 and Results"
+        }
+      ],
+      "denominator": "Compared with employees outside the bivalent-vaccinated state during the same phase, including previous vaccine recipients and the first seven days after this dose."
+    },
+    {
+      "id": "named-cleveland-sensitivity",
+      "title": "Ohio 2022–23 · prior exposure sensitivity",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Bivalent",
+          "window": "≥7",
+          "group": "BA.4/5",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.78,
+          "low": 0.69,
+          "high": 0.87,
+          "at": "Table 3 · BA.4/5"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Bivalent",
+          "window": "≥7",
+          "group": "BQ",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.9,
+          "low": 0.78,
+          "high": 1.05,
+          "at": "Table 3 · BQ"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Bivalent",
+          "window": "≥7",
+          "group": "XBB",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.06,
+          "low": 0.91,
+          "high": 1.24,
+          "at": "Table 3 · XBB"
+        }
+      ],
+      "study": "Shrestha et al. 2023",
+      "country": "United States",
+      "period": "12 Sep 2022 – 14 Mar 2023",
+      "population": "51,017 Cleveland Clinic employees in Ohio, mean age 42.3, 4,424 positive tests in 26 weeks. Individual comorbidities unavailable.",
+      "outcome": "Time to positive SARS-CoV-2 nucleic acid test. Symptoms and disease severity were not separated.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "limitations": "No separate day 0–6 estimate. Testing, unrecognised prior infections and differences in health or exposure may bias the associations. No estimate of mortality, serious illness or antibody-mediated enhancement.",
+      "denominator": "Only employees previously infected or vaccinated. Compared with those outside the bivalent-vaccinated state in the same phase.",
+      "method": "Secondary model includes time since last exposure via infection or vaccination. Days 0–6 after vaccination remain in the comparison group. Table 3 values are retained where narrative values differ.",
+      "refs": [
+        {
+          "id": "named-bivalent",
+          "at": "Results · paragraph immediately before Table 3"
+        },
+        {
+          "id": "named-bivalent",
+          "at": "Table 3"
+        }
+      ]
+    },
+    {
+      "id": "named-updated-dose",
+      "title": "Ohio 2023–24 · prior doses and infection",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "1",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.99,
+          "low": 1.53,
+          "high": 2.58,
+          "at": "Table 2 · prior doses 1"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.95,
+          "low": 1.63,
+          "high": 2.33,
+          "at": "Table 2 · prior doses 2"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "3",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 2.6,
+          "low": 2.18,
+          "high": 3.1,
+          "at": "Table 2 · prior doses 3"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": ">3",
+          "window": "Before enrolment",
+          "group": "Prior doses vs 0",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 3,
+          "low": 2.5,
+          "high": 3.6,
+          "at": "Table 2 · prior doses >3"
+        }
+      ],
+      "study": "Shrestha et al. 2024",
+      "country": "United States",
+      "period": "10 Oct 2023 – 5 Feb 2024",
+      "population": "48,210 Ohio employees, mean age 42. Only 7,978 received the new formula, 89% of them Pfizer. Individual conditions unavailable. The workforce can overlap the earlier study.",
+      "outcome": "Time to a positive nucleic acid test, 2,462 cases in 17 weeks.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Cox model including previous testing rate, age, sex, hire cohort, prior dose count and prior infection phase. Current vaccine status began on day 7. Days 0–6 remained in the comparison state.",
+      "limitations": "Prior testing cannot fully address differences in current testing, exposure or health. No death endpoint or early risk estimate. Published Table 2 checked manually. The local archive contains the abstract and metadata only.",
+      "refs": [
+        {
+          "id": "named-updated",
+          "at": "Published article · Methods p. 406 and Table 2 p. 409"
+        }
+      ],
+      "denominator": "Employees who had received zero prior doses at enrolment as the reference group."
+    },
+    {
+      "id": "named-updated-boost",
+      "title": "Ohio 2023–24 · current vaccination",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2023–24",
+          "window": "≥7",
+          "group": "Before JN.1 dominance",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.58,
+          "low": 0.49,
+          "high": 0.68,
+          "at": "Table 2 · Before JN.1 dominance"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2023–24",
+          "window": "≥7",
+          "group": "After JN.1 dominance",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.81,
+          "low": 0.65,
+          "high": 1.01,
+          "at": "Table 2 · After JN.1 dominance"
+        }
+      ],
+      "study": "Shrestha et al. 2024",
+      "country": "United States",
+      "period": "10 Oct 2023 – 5 Feb 2024",
+      "population": "48,210 Ohio employees, mean age 42. Only 7,978 received the new formula, 89% of them Pfizer. Individual conditions unavailable. The workforce can overlap the earlier study.",
+      "outcome": "Time to a positive nucleic acid test, 2,462 cases in 17 weeks.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Cox model including previous testing rate, age, sex, hire cohort, prior dose count and prior infection phase. Current vaccine status began on day 7. Days 0–6 remained in the comparison state.",
+      "limitations": "Prior testing cannot fully address differences in current testing, exposure or health. No death endpoint or early risk estimate. Published Table 2 checked manually. The local archive contains the abstract and metadata only.",
+      "refs": [
+        {
+          "id": "named-updated",
+          "at": "Published article · Methods p. 406 and Table 2 p. 409"
+        }
+      ],
+      "denominator": "Employees outside the 2023–24 vaccinated state in the same period, including days 0–6 after receipt. The two products were pooled."
+    },
+    {
+      "id": "named-updated-history",
+      "title": "Ohio 2023–24 · prior infection",
+      "rows": [
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Pre-Omicron",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no known infection",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.23,
+          "low": 1.08,
+          "high": 1.4,
+          "at": "Table 2 · Pre-Omicron"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "Omicron pre-XBB",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no known infection",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.21,
+          "low": 1.1,
+          "high": 1.32,
+          "at": "Table 2 · Omicron pre-XBB"
+        },
+        {
+          "age": "Employees",
+          "sex": "Both",
+          "health": "Unknown",
+          "prior": "XBB or later",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no known infection",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.44,
+          "low": 0.34,
+          "high": 0.57,
+          "at": "Table 2 · XBB or later"
+        }
+      ],
+      "study": "Shrestha et al. 2024",
+      "country": "United States",
+      "period": "10 Oct 2023 – 5 Feb 2024",
+      "population": "48,210 Ohio employees, mean age 42. Only 7,978 received the new formula, 89% of them Pfizer. Individual conditions unavailable. The workforce can overlap the earlier study.",
+      "outcome": "Time to a positive nucleic acid test, 2,462 cases in 17 weeks.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Cox model including previous testing rate, age, sex, hire cohort, prior dose count and prior infection phase. Current vaccine status began on day 7. Days 0–6 remained in the comparison state.",
+      "limitations": "Prior testing cannot fully address differences in current testing, exposure or health. No death endpoint or early risk estimate. Published Table 2 checked manually. The local archive contains the abstract and metadata only.",
+      "refs": [
+        {
+          "id": "named-updated",
+          "at": "Published article · Methods p. 406 and Table 2 p. 409"
+        }
+      ],
+      "denominator": "Compared with employees with no known prior infection. Episodes separated by more than 90 days counted as new."
+    },
+    {
+      "id": "named-cleveland-delta",
+      "title": "Death after positive test · Delta period",
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2",
+          "window": "≥180",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.45,
+          "low": 0.38,
+          "high": 0.54,
+          "at": "Table 2 · Delta · Dose 2 ≥180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2",
+          "window": "14–179",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.45,
+          "low": 0.3,
+          "high": 0.66,
+          "at": "Table 2 · Delta · Dose 2 <180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "3",
+          "window": "≥180",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.27,
+          "low": 0.15,
+          "high": 0.49,
+          "at": "Table 2 · Delta · Dose 3 ≥180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "3",
+          "window": "14–179",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.43,
+          "low": 0.29,
+          "high": 0.64,
+          "at": "Table 2 · Delta · Dose 3 <180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "Other vaccination vs unvaccinated",
+          "note": "Heterogeneous category including single doses and Ad26.COV2.S. Early intervals are not separately reported.",
+          "base": null,
+          "events": null,
+          "value": 0.92,
+          "low": 0.7,
+          "high": 1.21,
+          "at": "Table 2 · Delta · Other vaccination"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Previous infection",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": ">90 days earlier vs none recorded",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.22,
+          "low": 0.08,
+          "high": 0.59,
+          "at": "Table 2 · Delta · Prior infection"
+        },
+        {
+          "age": "65+",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs under 65",
+          "note": "Age counts in Table 1 require clarification. This separate coefficient is reproduced as reported.",
+          "base": null,
+          "events": null,
+          "value": 8.57,
+          "low": 7.17,
+          "high": 10.3,
+          "at": "Table 2 · Delta · Age ≥65 y (vs <65 y)"
+        },
+        {
+          "age": "All ages",
+          "sex": "Male",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs female",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.51,
+          "low": 1.3,
+          "high": 1.75,
+          "at": "Table 2 · Delta · Male (vs female)"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Respiratory conditions",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no condition in this category",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.97,
+          "low": 0.83,
+          "high": 1.14,
+          "at": "Table 2 · Delta · Respiratory conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Nonrespiratory conditions",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no condition in this category",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 3.36,
+          "low": 2.61,
+          "high": 4.32,
+          "at": "Table 2 · Delta · Nonrespiratory conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Immunocompromised conditions",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no condition in this category",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 4.18,
+          "low": 3.55,
+          "high": 4.93,
+          "at": "Table 2 · Delta · Immunocompromised conditions"
+        }
+      ],
+      "study": "Wang et al. 2023",
+      "country": "United States",
+      "outcome": "Death after a positive PCR test, from linked patient and death records. Cause-specific adjudication is not described in the main methods.",
+      "refs": [
+        {
+          "id": "named-wang",
+          "at": "Methods, Tables 1–2 and Figure 2"
+        }
+      ],
+      "period": "1 Oct – 11 Dec 2021 testing, follow-up through 10 Jun 2022",
+      "population": "28,998 PCR-positive Cleveland Clinic patients, 879 recorded deaths by the end of follow-up. Delta predominated. Individual variants were not sequenced.",
+      "denominator": "Adjusted hazards among people with detected infection. Each coefficient uses its own stated reference and does not provide a joint age-by-health-by-immunity subgroup.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Cox model adjusted for clinical and demographic factors, vaccine history, prior infection and antibody treatment. Dose 2 and 3 strata begin 14 days after each dose. The study does not report a separate day 0–13 estimate.",
+      "limitations": "Conditioning on a positive test can select different groups. Prior cases may be missed. These coefficients do not quantify vaccine-attributable death, a day-zero effect or mortality in people free of all conditions."
+    },
+    {
+      "id": "named-cleveland-omicron",
+      "title": "Death after positive test · Omicron period",
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2",
+          "window": "≥180",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.53,
+          "low": 0.44,
+          "high": 0.64,
+          "at": "Table 2 · Omicron · Dose 2 ≥180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "2",
+          "window": "14–179",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.26,
+          "low": 0.14,
+          "high": 0.46,
+          "at": "Table 2 · Omicron · Dose 2 <180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "3",
+          "window": "≥180",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.33,
+          "low": 0.2,
+          "high": 0.55,
+          "at": "Table 2 · Omicron · Dose 3 ≥180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "3",
+          "window": "14–179",
+          "group": "mRNA vs unvaccinated",
+          "note": "Days from dose to test. Pfizer and Moderna pooled. Death follow-up starts at a positive test.",
+          "base": null,
+          "events": null,
+          "value": 0.28,
+          "low": 0.22,
+          "high": 0.35,
+          "at": "Table 2 · Omicron · Dose 3 <180 d"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "Other vaccination vs unvaccinated",
+          "note": "Heterogeneous category including single doses and Ad26.COV2.S. Early intervals are not separately reported.",
+          "base": null,
+          "events": null,
+          "value": 0.77,
+          "low": 0.58,
+          "high": 1.0,
+          "at": "Table 2 · Omicron · Other vaccination"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Previous infection",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": ">90 days earlier vs none recorded",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.47,
+          "low": 0.3,
+          "high": 0.73,
+          "at": "Table 2 · Omicron · Prior infection"
+        },
+        {
+          "age": "65+",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs under 65",
+          "note": "Age counts in Table 1 require clarification. This separate coefficient is reproduced as reported.",
+          "base": null,
+          "events": null,
+          "value": 9.92,
+          "low": 8.13,
+          "high": 12.1,
+          "at": "Table 2 · Omicron · Age ≥65 y (vs <65 y)"
+        },
+        {
+          "age": "All ages",
+          "sex": "Male",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs female",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.41,
+          "low": 1.21,
+          "high": 1.64,
+          "at": "Table 2 · Omicron · Male (vs female)"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Respiratory conditions",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no condition in this category",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 1.18,
+          "low": 1.0,
+          "high": 1.39,
+          "at": "Table 2 · Omicron · Respiratory conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Nonrespiratory conditions",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no condition in this category",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 3.78,
+          "low": 2.77,
+          "high": 5.17,
+          "at": "Table 2 · Omicron · Nonrespiratory conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Immunocompromised conditions",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "vs no condition in this category",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 4.56,
+          "low": 3.87,
+          "high": 5.36,
+          "at": "Table 2 · Omicron · Immunocompromised conditions"
+        }
+      ],
+      "study": "Wang et al. 2023",
+      "country": "United States",
+      "outcome": "Death after a positive PCR test, from linked patient and death records. Cause-specific adjudication is not described in the main methods.",
+      "refs": [
+        {
+          "id": "named-wang",
+          "at": "Methods, Tables 1–2 and Figure 2"
+        }
+      ],
+      "period": "19 Dec 2021 – 31 Jan 2022 testing, follow-up through 10 Jun 2022",
+      "population": "47,352 PCR-positive Cleveland Clinic patients, 886 recorded deaths by the end of follow-up. Omicron predominated. Individual variants were not sequenced.",
+      "denominator": "Adjusted hazards among people with detected infection. Each coefficient uses its own stated reference and does not provide a joint age-by-health-by-immunity subgroup.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Cox model adjusted for clinical and demographic factors, vaccine history, prior infection and antibody treatment. Dose 2 and 3 strata begin 14 days after each dose. The study does not report a separate day 0–13 estimate.",
+      "limitations": "Conditioning on a positive test can select different groups. Prior cases may be missed. These coefficients do not quantify vaccine-attributable death, a day-zero effect or mortality in people free of all conditions."
+    },
+    {
+      "id": "named-cleveland-28",
+      "title": "Death by day 28 after a positive test",
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "Delta period",
+          "note": "28 days after PCR, not after vaccination. All vaccination histories combined.",
+          "base": 28998,
+          "events": null,
+          "value": 1.8,
+          "low": 1.6,
+          "high": 1.9,
+          "at": "Figure 2A · Results · Delta period"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "Omicron period",
+          "note": "28 days after PCR, not after vaccination. All vaccination histories combined.",
+          "base": 47352,
+          "events": null,
+          "value": 1.0,
+          "low": 0.99,
+          "high": 1.1,
+          "at": "Figure 2A · Results · Omicron period"
+        }
+      ],
+      "study": "Wang et al. 2023",
+      "country": "United States",
+      "outcome": "Death after a positive PCR test, from linked patient and death records. Cause-specific adjudication is not described in the main methods.",
+      "refs": [
+        {
+          "id": "named-wang",
+          "at": "Methods, Tables 1–2 and Figure 2"
+        }
+      ],
+      "period": "1 Oct 2021 – 31 Jan 2022, transition week omitted",
+      "population": "76,350 PCR-positive Cleveland Clinic patients. Delta predominated through 11 December and Omicron from 19 December. Calendar periods approximate variants.",
+      "denominator": "All positive patients in the specified period, regardless of vaccination or prior infection.",
+      "measure": "Case mortality",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Kaplan–Meier estimates at day 28. Table 1 counts cover a longer period and are not the numerator of these estimates.",
+      "limitations": "This is mortality after diagnosis, subject to detection bias, calendar changes, age and comorbidity differences."
+    },
+    {
+      "id": "named-cleveland-period",
+      "title": "Omicron vs Delta · death after a positive test",
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "Mixed",
+          "product": "Pooled",
+          "dose": "Any",
+          "window": "All follow-up",
+          "group": "Omicron vs Delta · all",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.6,
+          "low": 0.54,
+          "high": 0.66,
+          "at": "Results · Figure 2A"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "health": "Mixed",
+          "prior": "No known infection",
+          "product": "Unvaccinated",
+          "dose": "0",
+          "window": "No dose",
+          "group": "Omicron vs Delta · no documented immunity",
+          "note": "",
+          "base": null,
+          "events": null,
+          "value": 0.72,
+          "low": 0.63,
+          "high": 0.83,
+          "at": "Results · Figure 2B"
+        }
+      ],
+      "study": "Wang et al. 2023",
+      "country": "United States",
+      "outcome": "Death after a positive PCR test, from linked patient and death records. Cause-specific adjudication is not described in the main methods.",
+      "refs": [
+        {
+          "id": "named-wang",
+          "at": "Methods, Tables 1–2 and Figure 2"
+        }
+      ],
+      "period": "1 Oct 2021 – 31 Jan 2022, transition week omitted",
+      "population": "76,350 PCR-positive Cleveland Clinic patients. Delta predominated through 11 December and Omicron from 19 December. Calendar periods approximate variants.",
+      "denominator": "Patients testing positive during Omicron predominance compared with those testing positive during Delta predominance. The second row restricts both groups to unvaccinated people without recorded previous infection.",
+      "measure": "HR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Published comparison of survival curves through follow-up. Both groups include patients with pre-existing conditions.",
+      "limitations": "Undiagnosed previous infections, selection into testing, evolving treatment and differences in case mix could contribute. This comparison cannot isolate intrinsic variant severity."
+    }
+  ],
+  "findings": [
+    {
+      "id": "named-population",
+      "title": "Age and residence change the baseline",
+      "summary": "Ioannidis and colleagues reported country medians for broad age groups before vaccination.",
+      "evidence": "Median deaths per million infections were 3 at 0–19, 110 at 30–39 and 5,060 at 60–69. Removing zero-death cells raised the youngest median to 10. A separate older-adult review estimated 2.9% in the community and 4.5% across all residences.",
+      "interpretation": "The country medians and a fitted single-age international curve weight studies and ages differently. Both include people with medical conditions.",
+      "limitations": "Community residence cannot establish absence of comorbidity. Neither study identifies individual immunity histories.",
+      "seriesIds": [
+        "named-ioannidis",
+        "named-ioannidis-nonzero",
+        "named-elderly",
+        "named-elderly-waning"
+      ],
+      "refs": [
+        {
+          "id": "named-pezzullo",
+          "at": "Results §§3.3–3.4",
+          "page": 6
+        },
+        {
+          "id": "named-axfors",
+          "at": "Abstract",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "named-cleveland",
+      "title": "Two dose comparisons answer different questions",
+      "summary": "Prior doses were associated with higher recorded infection rates. The current dose was associated with lower rates in several periods.",
+      "evidence": "In 2022–23 the adjusted infection HR for >3 prior doses versus none was 3.53 (2.97–4.20). Bivalent HRs were 0.71 during BA.4/5, 0.80 during BQ and 0.96 during XBB. In 2023–24 the >3 prior-dose HR was 3.00 (2.50–3.60) even after adjustment for testing history.",
+      "interpretation": "The baseline dose count and the changing status of the latest dose are different exposures. Both studies kept the first seven days after the latest dose in its comparison state. Aggregate tables cannot reassign those days.",
+      "limitations": "Both studied positive tests. Neither measured fatality or an antibody mechanism. The workforce overlaps, and testing behaviour and prior infection can be incompletely measured.",
+      "seriesIds": [
+        "named-cleveland-dose",
+        "named-cleveland-boost",
+        "named-cleveland-history",
+        "named-updated-dose",
+        "named-updated-boost",
+        "named-updated-history"
+      ],
+      "refs": [
+        {
+          "id": "named-bivalent",
+          "at": "Methods and Table 2"
+        },
+        {
+          "id": "named-updated",
+          "at": "Published article · Methods and Table 2"
+        }
+      ]
+    },
+    {
+      "id": "named-bivalent-counts",
+      "title": "The reported brands leave 37 recipients unaccounted for",
+      "summary": "The bivalent paper’s brand subtotals do not reconcile with its reported total.",
+      "evidence": "The Results give 13,134 recipients. Pfizer (11,397) and Moderna (1,700) add to 13,097. In the secondary analysis the BQ and XBB HRs are 0.91 and 1.05 in the text versus 0.90 and 1.06 in Table 3.",
+      "interpretation": "The table estimates are retained with their intervals. Neither presentation of the secondary BQ or XBB model excludes a null association.",
+      "limitations": "The text alone cannot explain the discrepancies. No product-specific effects can be recovered, and a mismatch does not establish intent.",
+      "seriesIds": [
+        "named-cleveland-boost",
+        "named-cleveland-sensitivity"
+      ],
+      "refs": [
+        {
+          "id": "named-bivalent",
+          "at": "Results · opening paragraph and Table 3 with preceding narrative"
+        }
+      ]
+    },
+    {
+      "id": "named-patients",
+      "title": "The Cleveland patient study examined a different outcome",
+      "summary": "Among patients testing positive in the Omicron period, both prior infection and recent mRNA vaccination were associated with lower subsequent mortality.",
+      "evidence": "The adjusted death HR was 0.47 (0.30–0.73) for prior infection and 0.28 (0.22–0.35) at 14–179 days after dose 3 versus no vaccine. At 180 days or more after dose 3 it was 0.33 (0.20–0.55).",
+      "interpretation": "The employee studies measured new positive tests. The patient study measured progression after diagnosis in a different period and population.",
+      "limitations": "The product-specific early period, healthy-only subgroup and interactions between prior infection and vaccination cannot be reconstructed. Selection after a positive test may bias estimates.",
+      "seriesIds": [
+        "named-cleveland-delta",
+        "named-cleveland-omicron",
+        "named-cleveland-28",
+        "named-cleveland-period"
+      ],
+      "refs": [
+        {
+          "id": "named-wang",
+          "at": "Methods, Figure 2 and Table 2"
+        }
+      ]
+    },
+    {
+      "id": "named-age-check",
+      "title": "Two death counts repeat across age and location",
+      "summary": "The patient paper’s Table 1 warrants a check against the original extract.",
+      "evidence": "In the death column, Ohio and other locations have 1,613 and 152 deaths. The under-65 and 65+ rows repeat 1,613 and 152 despite different group sizes. Both pairs sum to 1,765.",
+      "interpretation": "The crude age rates implied by those counts run opposite to the reported adjusted age association. The age counts are withheld pending clarification. The reported model coefficients remain identifiable in Table 2.",
+      "limitations": "Adjustment can reverse a crude association. The matching numbers alone do not establish which row, if any, is wrong.",
+      "seriesIds": [
+        "named-cleveland-delta",
+        "named-cleveland-omicron"
+      ],
+      "refs": [
+        {
+          "id": "named-wang",
+          "at": "Table 1 · location and age, final column"
+        },
+        {
+          "id": "named-wang",
+          "at": "Table 2 · ≥65 vs <65"
+        }
+      ]
+    }
+  ]
+}

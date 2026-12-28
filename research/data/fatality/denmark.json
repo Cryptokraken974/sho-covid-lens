@@ -1,0 +1,2757 @@
+{
+  "sources": [
+    {
+      "id": "denmark-cases-sup",
+      "file": "denmark-cases-sup.docx",
+      "title": "Additional adjustment for number of conditions in early cases",
+      "issuer": "Reilev et al. · International Journal of Epidemiology",
+      "date": "2020-09-05",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7499657.2/dyaa140_supplementary_data.docx"
+    },
+    {
+      "id": "denmark-cases-xml",
+      "file": "denmark-cases.xml",
+      "title": "Danish case cohort · machine-readable tables",
+      "issuer": "Reilev et al. · International Journal of Epidemiology",
+      "date": "2020-09-05",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7499657.2/PMC7499657.2.xml"
+    },
+    {
+      "id": "denmark-early",
+      "file": "denmark-early.html",
+      "title": "Danish infection fatality by age and comorbidity",
+      "issuer": "Kaspersen et al. · Journal of Infectious Diseases",
+      "date": "2021-11-12",
+      "url": "https://academic.oup.com/jid/article/225/2/219/6426172"
+    },
+    {
+      "id": "denmark-early-sup",
+      "file": "denmark-early-sup.docx",
+      "title": "Danish seroprevalence, IFR tables and diagnosis codes",
+      "issuer": "Kaspersen et al. · Journal of Infectious Diseases",
+      "date": "2021-11-12",
+      "url": "https://academic.oup.com/jid/article/225/2/219/6426172#327012006"
+    },
+    {
+      "id": "denmark-omicron",
+      "file": "denmark-omicron.pdf",
+      "title": "Danish Omicron serosurvey and fatality rates",
+      "issuer": "Erikstrup et al. · Lancet Regional Health – Europe",
+      "date": "2022-08-05",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9355516.2/PMC9355516.2.pdf"
+    },
+    {
+      "id": "denmark-omicron-sup",
+      "file": "denmark-omicron-sup.docx",
+      "title": "Omicron exclusions and antibody survey methods",
+      "issuer": "Erikstrup et al. · Lancet Regional Health – Europe",
+      "date": "2022-08-05",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9355516.2/mmc1.docx"
+    },
+    {
+      "id": "denmark-retired",
+      "file": "denmark-retired.pdf",
+      "title": "Infection fatality among older Danes using retired donor data",
+      "issuer": "Pedersen et al. · Clinical Infectious Diseases",
+      "date": "2020-10-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7665387.2/PMC7665387.2.pdf"
+    }
+  ],
+  "series": [
+    {
+      "id": "denmark-wave1-30",
+      "title": "Denmark · wave 1 · 30 days",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Weeks 11–42, 2020",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 30-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 1 uses the October 2020 estimate before vaccination.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Rogan–Gladen correction for assay sensitivity and specificity. The same donor prevalence was applied to both health groups within age and region. Sex breakdown only for ages 51–69 without recorded conditions.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0132,
+          "deaths": null,
+          "base": 34104,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "deaths": null,
+          "base": 4492,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 17–35 · Yes",
+          "note": "Published as zero with zero-width bounds. Sparse deaths and denominator-based uncertainty cannot establish zero risk."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.03,
+          "deaths": null,
+          "base": 18107,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 36–50 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "deaths": null,
+          "base": 3827,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 36–50 · Yes",
+          "note": "Published as zero with zero-width bounds. Sparse deaths and denominator-based uncertainty cannot establish zero risk."
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0741,
+          "low": 0.0556,
+          "high": 0.137,
+          "deaths": null,
+          "base": 12139,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.384,
+          "low": 0.288,
+          "high": 0.701,
+          "deaths": null,
+          "base": 3646,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.281,
+          "low": 0.158,
+          "high": 1.686,
+          "deaths": null,
+          "base": 4275,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 2.329,
+          "low": 1.316,
+          "high": 14.816,
+          "deaths": null,
+          "base": 1932,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 1 · 61–69 · Yes"
+        },
+        {
+          "age": "51–60",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0737,
+          "low": 0.0502,
+          "high": 0.126,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 1 · 51–60 · Female"
+        },
+        {
+          "age": "51–60",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0722,
+          "low": 0.0486,
+          "high": 0.1438,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 1 · 51–60 · Male"
+        },
+        {
+          "age": "61–69",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.126,
+          "low": 0.0538,
+          "high": 0.395,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 1 · 61–69 · Female"
+        },
+        {
+          "age": "61–69",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.476,
+          "low": 0.22,
+          "high": 3.452,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 1 · 61–69 · Male"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave1-60",
+      "title": "Denmark · wave 1 · 60 days",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Weeks 11–42, 2020",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 60-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 1 uses the October 2020 estimate before vaccination.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Rogan–Gladen correction for assay sensitivity and specificity. The same donor prevalence was applied to both health groups within age and region. Sex breakdown only for ages 51–69 without recorded conditions.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0132,
+          "deaths": null,
+          "base": 34104,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "deaths": null,
+          "base": 4492,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 17–35 · Yes",
+          "note": "Published as zero with zero-width bounds. Sparse deaths and denominator-based uncertainty cannot establish zero risk."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.03,
+          "deaths": null,
+          "base": 18107,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 36–50 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.142,
+          "deaths": null,
+          "base": 3827,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 36–50 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.107,
+          "low": 0.0803,
+          "high": 0.197,
+          "deaths": null,
+          "base": 12139,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.548,
+          "low": 0.412,
+          "high": 1.002,
+          "deaths": null,
+          "base": 3646,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.374,
+          "low": 0.211,
+          "high": 2.248,
+          "deaths": null,
+          "base": 4275,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 2.691,
+          "low": 1.52,
+          "high": 17.121,
+          "deaths": null,
+          "base": 1932,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 1 · 61–69 · Yes"
+        },
+        {
+          "age": "51–60",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0737,
+          "low": 0.0502,
+          "high": 0.126,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 1 · 51–60 · Female"
+        },
+        {
+          "age": "51–60",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.144,
+          "low": 0.0973,
+          "high": 0.288,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 1 · 51–60 · Male"
+        },
+        {
+          "age": "61–69",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.209,
+          "low": 0.0896,
+          "high": 0.658,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 1 · 61–69 · Female"
+        },
+        {
+          "age": "61–69",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.582,
+          "low": 0.269,
+          "high": 4.219,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 1 · 61–69 · Male"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave2-30",
+      "title": "Denmark · wave 2 · 30 days",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Week 43, 2020 – week 6, 2021",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 30-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 2 subtracts October 2020 from February 2021. Vaccination began during this wave.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Rogan–Gladen correction for assay sensitivity and specificity. The same donor prevalence was applied to both health groups within age and region. Sex breakdown only for ages 51–69 without recorded conditions.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.004,
+          "deaths": null,
+          "base": 83720,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.03,
+          "deaths": null,
+          "base": 11296,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 17–35 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.00702,
+          "low": 0.00595,
+          "high": 0.00832,
+          "deaths": null,
+          "base": 42744,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 36–50 · No"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0804,
+          "deaths": null,
+          "base": 8861,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 36–50 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0503,
+          "low": 0.0404,
+          "high": 0.0645,
+          "deaths": null,
+          "base": 23849,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.412,
+          "low": 0.33,
+          "high": 0.529,
+          "deaths": null,
+          "base": 7049,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.156,
+          "low": 0.114,
+          "high": 0.228,
+          "deaths": null,
+          "base": 13438,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 1.527,
+          "low": 1.11,
+          "high": 2.224,
+          "deaths": null,
+          "base": 6092,
+          "at": "Tables 2–3 · Adjusted · 30 days · wave 2 · 61–69 · Yes"
+        },
+        {
+          "age": "51–60",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0252,
+          "low": 0.0182,
+          "high": 0.0386,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 2 · 51–60 · Female"
+        },
+        {
+          "age": "51–60",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0739,
+          "low": 0.0563,
+          "high": 0.1034,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 2 · 51–60 · Male"
+        },
+        {
+          "age": "61–69",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0868,
+          "low": 0.0588,
+          "high": 0.149,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 2 · 61–69 · Female"
+        },
+        {
+          "age": "61–69",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.251,
+          "low": 0.157,
+          "high": 0.489,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 30 days · wave 2 · 61–69 · Male"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave2-60",
+      "title": "Denmark · wave 2 · 60 days",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Week 43, 2020 – week 6, 2021",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 60-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 2 subtracts October 2020 from February 2021. Vaccination began during this wave.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Rogan–Gladen correction for assay sensitivity and specificity. The same donor prevalence was applied to both health groups within age and region. Sex breakdown only for ages 51–69 without recorded conditions.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.004,
+          "deaths": null,
+          "base": 83720,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.03,
+          "deaths": null,
+          "base": 11296,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 17–35 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0117,
+          "low": 0.00992,
+          "high": 0.0139,
+          "deaths": null,
+          "base": 42744,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 36–50 · No"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.079,
+          "low": 0.0669,
+          "high": 0.0938,
+          "deaths": null,
+          "base": 8861,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 36–50 · Yes"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0587,
+          "low": 0.0472,
+          "high": 0.0752,
+          "deaths": null,
+          "base": 23849,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.482,
+          "low": 0.387,
+          "high": 0.62,
+          "deaths": null,
+          "base": 7049,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.223,
+          "low": 0.163,
+          "high": 0.325,
+          "deaths": null,
+          "base": 13438,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 1.806,
+          "low": 1.313,
+          "high": 2.63,
+          "deaths": null,
+          "base": 6092,
+          "at": "Tables 2–3 · Adjusted · 60 days · wave 2 · 61–69 · Yes"
+        },
+        {
+          "age": "51–60",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0252,
+          "low": 0.0182,
+          "high": 0.0386,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 2 · 51–60 · Female"
+        },
+        {
+          "age": "51–60",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0903,
+          "low": 0.0688,
+          "high": 0.126,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 2 · 51–60 · Male"
+        },
+        {
+          "age": "61–69",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.108,
+          "low": 0.0735,
+          "high": 0.186,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 2 · 61–69 · Female"
+        },
+        {
+          "age": "61–69",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.387,
+          "low": 0.242,
+          "high": 0.753,
+          "deaths": null,
+          "base": null,
+          "at": "Table 4 · 60 days · wave 2 · 61–69 · Male"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave1-30-raw",
+      "title": "Denmark · wave 1 · 30 days · uncorrected",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Weeks 11–42, 2020",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 30-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 1 uses the October 2020 estimate before vaccination.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Sensitivity analysis without assay correction. The same donor prevalence was applied to both health groups within age and region. Compare with the corrected estimates for the same people.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0086,
+          "deaths": null,
+          "base": 38568,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "deaths": null,
+          "base": 5123,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 17–35 · Yes",
+          "note": "Published as zero with zero-width bounds. Sparse deaths and denominator-based uncertainty cannot establish zero risk."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0159,
+          "deaths": null,
+          "base": 21548,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 36–50 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "deaths": null,
+          "base": 4550,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 36–50 · Yes",
+          "note": "Published as zero with zero-width bounds. Sparse deaths and denominator-based uncertainty cannot establish zero risk."
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.062,
+          "low": 0.0501,
+          "high": 0.0718,
+          "deaths": null,
+          "base": 14521,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.322,
+          "low": null,
+          "high": null,
+          "deaths": null,
+          "base": 4352,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 51–60 · Yes",
+          "note": "The published 0.260–0.273% interval excludes the 0.322% estimate. Both bounds withheld pending clarification."
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.205,
+          "low": 0.133,
+          "high": 0.253,
+          "deaths": null,
+          "base": 5863,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 1.699,
+          "low": 1.106,
+          "high": 2.106,
+          "deaths": null,
+          "base": 2649,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 1 · 61–69 · Yes"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave1-60-raw",
+      "title": "Denmark · wave 1 · 60 days · uncorrected",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Weeks 11–42, 2020",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 60-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 1 uses the October 2020 estimate before vaccination.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Sensitivity analysis without assay correction. The same donor prevalence was applied to both health groups within age and region. Compare with the corrected estimates for the same people.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0086,
+          "deaths": null,
+          "base": 38568,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0,
+          "low": 0.0,
+          "high": 0.0,
+          "deaths": null,
+          "base": 5123,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 17–35 · Yes",
+          "note": "Published as zero with zero-width bounds. Sparse deaths and denominator-based uncertainty cannot establish zero risk."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0159,
+          "deaths": null,
+          "base": 21548,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 36–50 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0752,
+          "deaths": null,
+          "base": 4550,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 36–50 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0895,
+          "low": 0.0723,
+          "high": 0.104,
+          "deaths": null,
+          "base": 14521,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.46,
+          "low": 0.372,
+          "high": 0.533,
+          "deaths": null,
+          "base": 4352,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.273,
+          "low": 0.177,
+          "high": 0.337,
+          "deaths": null,
+          "base": 5863,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 1.964,
+          "low": 1.278,
+          "high": 2.433,
+          "deaths": null,
+          "base": 2649,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 1 · 61–69 · Yes"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave2-30-raw",
+      "title": "Denmark · wave 2 · 30 days · uncorrected",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Week 43, 2020 – week 6, 2021",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 30-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 2 subtracts October 2020 from February 2021. Vaccination began during this wave.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Sensitivity analysis without assay correction. The same donor prevalence was applied to both health groups within age and region. Compare with the corrected estimates for the same people.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0042,
+          "deaths": null,
+          "base": 80544,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0313,
+          "deaths": null,
+          "base": 10865,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 17–35 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0073,
+          "low": 0.0063,
+          "high": 0.0087,
+          "deaths": null,
+          "base": 41122,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 36–50 · No"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.084,
+          "deaths": null,
+          "base": 8524,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 36–50 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0523,
+          "low": 0.0425,
+          "high": 0.0574,
+          "deaths": null,
+          "base": 22942,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.428,
+          "low": 0.347,
+          "high": 0.553,
+          "deaths": null,
+          "base": 6781,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.161,
+          "low": 0.12,
+          "high": 0.238,
+          "deaths": null,
+          "base": 13070,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 1.569,
+          "low": 1.165,
+          "high": 2.324,
+          "deaths": null,
+          "base": 5927,
+          "at": "Tables 2–3 · Unadjusted · 30 days · wave 2 · 61–69 · Yes"
+        }
+      ]
+    },
+    {
+      "id": "denmark-wave2-60-raw",
+      "title": "Denmark · wave 2 · 60 days · uncorrected",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Week 43, 2020 – week 6, 2021",
+      "population": "Residents aged 17–69. A hospital contact for any of 25 diagnosis groups in five years qualified. Primary care alone could be missed.",
+      "numerator": "Registered deaths with COVID-19, 60-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Rounded estimates of infections from unvaccinated donor seroprevalence applied to residents by age and region. Wave 2 subtracts October 2020 from February 2021. Vaccination began during this wave.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "Sensitivity analysis without assay correction. The same donor prevalence was applied to both health groups within age and region. Compare with the corrected estimates for the same people.",
+      "limitations": "If people with conditions avoided exposure, their infections may be overestimated and their IFR understated. The five-year lookback ends at a PCR test for deaths and at vaccination or 27 Dec 2020 for residents. Bounds reflect antibody uncertainty and may miss variation in rare deaths.",
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 and diagnosis codes"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods, Figure 2 and Discussion"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0042,
+          "deaths": null,
+          "base": 80544,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 17–35 · No",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": null,
+          "low": null,
+          "high": 0.0313,
+          "deaths": null,
+          "base": 10865,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 17–35 · Yes",
+          "note": "Only an upper 95% limit was disclosed for this small cell."
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0122,
+          "low": 0.0104,
+          "high": 0.0145,
+          "deaths": null,
+          "base": 41122,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 36–50 · No"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.0821,
+          "low": 0.0704,
+          "high": 0.098,
+          "deaths": null,
+          "base": 8524,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 36–50 · Yes"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.061,
+          "low": 0.0496,
+          "high": 0.0786,
+          "deaths": null,
+          "base": 22942,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 51–60 · No"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 0.502,
+          "low": 0.407,
+          "high": 0.649,
+          "deaths": null,
+          "base": 6781,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 51–60 · Yes"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.23,
+          "low": 0.171,
+          "high": 0.34,
+          "deaths": null,
+          "base": 13070,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 61–69 · No"
+        },
+        {
+          "age": "61–69",
+          "sex": "Both",
+          "condition": "Recorded comorbidity",
+          "value": 1.856,
+          "low": 1.378,
+          "high": 2.749,
+          "deaths": null,
+          "base": 5927,
+          "at": "Tables 2–3 · Unadjusted · 60 days · wave 2 · 61–69 · Yes"
+        }
+      ]
+    },
+    {
+      "id": "denmark-waves-30",
+      "title": "Denmark · ages 17–50 · both waves",
+      "study": "Kaspersen et al. 2021",
+      "country": "Denmark",
+      "period": "Week 11, 2020 – week 6, 2021",
+      "population": "Residents aged 17–50 without a hospital contact for any of the 25 diagnosis groups in the five-year lookback.",
+      "numerator": "Registered deaths with COVID-19, 30-day definition. Cause was not individually adjudicated here.",
+      "denominator": "Estimated infections in ages 17–35 and 36–50 combined. The sum uses published rounded counts for unvaccinated donor seroprevalence applied to residents.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "Not reported",
+      "method": "The paper combines these younger groups across both waves and reports 3.36 deaths per 100,000 infections after correction for assay performance.",
+      "limitations": "The same rate cannot be assigned to each age group or period separately. The study could miss diagnoses handled in primary care and vaccination began during the second wave.",
+      "refs": [
+        {
+          "id": "denmark-early",
+          "at": "Results · combined IFR under 51"
+        },
+        {
+          "id": "denmark-early-sup",
+          "at": "Table 2 · cumulative adjusted estimates without comorbidity"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.00336,
+          "low": null,
+          "high": null,
+          "deaths": null,
+          "base": 178675,
+          "at": "Results · combined estimate"
+        }
+      ]
+    },
+    {
+      "id": "denmark-omicron-30",
+      "title": "Denmark · Omicron · 30-day IFR",
+      "study": "Erikstrup et al. 2022",
+      "country": "Denmark",
+      "period": "5 Jan – 15 Mar 2022",
+      "population": "Residents aged 17–72 with no recorded condition from 12 diagnosis groups. At least one PCR test was needed for diagnosis history. Vaccination was widespread.",
+      "numerator": "Deaths within 30 days of a positive PCR, including potentially unrelated causes.",
+      "denominator": "Estimated infections from the increase in anti-nucleocapsid antibodies in blood donors.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "The two measures use the same deaths. Donor estimates were weighted to the population by age, sex and region. Sex and age are separate breakdowns.",
+      "limitations": "160,603 residents lacked comorbidity information. Donors had higher vaccine coverage than residents. Testing, antibody response and immunity can affect the comparison. The earlier Danish study used a different condition list.",
+      "refs": [
+        {
+          "id": "denmark-omicron",
+          "at": "Table 3",
+          "page": 7
+        },
+        {
+          "id": "denmark-omicron",
+          "at": "Fatality calculations and exclusions",
+          "page": 4
+        },
+        {
+          "id": "denmark-omicron-sup",
+          "at": "Table 1 · diagnosis codes"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0062,
+          "low": 0.0051,
+          "high": 0.0075,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Total · 30-day IFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0048,
+          "low": 0.0036,
+          "high": 0.0066,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Women · 30-day IFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0075,
+          "low": 0.0059,
+          "high": 0.0097,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Men · 30-day IFR"
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0016,
+          "low": 0.0009,
+          "high": 0.0031,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 17−35 years · 30-day IFR"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0041,
+          "low": 0.0026,
+          "high": 0.0066,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 36−50 years · 30-day IFR"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0076,
+          "low": 0.0052,
+          "high": 0.0113,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 51−60 years · 30-day IFR"
+        },
+        {
+          "age": "61–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0151,
+          "low": 0.0115,
+          "high": 0.0199,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 61−72 years · 30-day IFR"
+        }
+      ]
+    },
+    {
+      "id": "denmark-omicron-60",
+      "title": "Denmark · Omicron · 60-day IFR",
+      "study": "Erikstrup et al. 2022",
+      "country": "Denmark",
+      "period": "5 Jan – 15 Mar 2022",
+      "population": "Residents aged 17–72 with no recorded condition from 12 diagnosis groups. At least one PCR test was needed for diagnosis history. Vaccination was widespread.",
+      "numerator": "Deaths within 60 days of a positive PCR, including potentially unrelated causes.",
+      "denominator": "Estimated infections from the increase in anti-nucleocapsid antibodies in blood donors.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "The two measures use the same deaths. Donor estimates were weighted to the population by age, sex and region. Sex and age are separate breakdowns.",
+      "limitations": "160,603 residents lacked comorbidity information. Donors had higher vaccine coverage than residents. Testing, antibody response and immunity can affect the comparison. The earlier Danish study used a different condition list.",
+      "refs": [
+        {
+          "id": "denmark-omicron",
+          "at": "Table 3",
+          "page": 7
+        },
+        {
+          "id": "denmark-omicron",
+          "at": "Fatality calculations and exclusions",
+          "page": 4
+        },
+        {
+          "id": "denmark-omicron-sup",
+          "at": "Table 1 · diagnosis codes"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0102,
+          "low": 0.0088,
+          "high": 0.0119,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Total · 60-day IFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0084,
+          "low": 0.0067,
+          "high": 0.0106,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Women · 60-day IFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0121,
+          "low": 0.01,
+          "high": 0.0148,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Men · 60-day IFR"
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0026,
+          "low": 0.0016,
+          "high": 0.0043,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 17−35 years · 60-day IFR"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0058,
+          "low": 0.0039,
+          "high": 0.0087,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 36−50 years · 60-day IFR"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0146,
+          "low": 0.011,
+          "high": 0.0194,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 51−60 years · 60-day IFR"
+        },
+        {
+          "age": "61–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0246,
+          "low": 0.0198,
+          "high": 0.0305,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 61−72 years · 60-day IFR"
+        }
+      ]
+    },
+    {
+      "id": "denmark-omicron-30-cfr",
+      "title": "Denmark · Omicron · 30-day CFR",
+      "study": "Erikstrup et al. 2022",
+      "country": "Denmark",
+      "period": "5 Jan – 15 Mar 2022",
+      "population": "Residents aged 17–72 with no recorded condition from 12 diagnosis groups. At least one PCR test was needed for diagnosis history. Vaccination was widespread.",
+      "numerator": "Deaths within 30 days of a positive PCR, including potentially unrelated causes.",
+      "denominator": "PCR-confirmed infections during the same reference period.",
+      "measure": "CFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "The two measures use the same deaths. Donor estimates were weighted to the population by age, sex and region. Sex and age are separate breakdowns.",
+      "limitations": "160,603 residents lacked comorbidity information. Donors had higher vaccine coverage than residents. Testing, antibody response and immunity can affect the comparison. The earlier Danish study used a different condition list.",
+      "refs": [
+        {
+          "id": "denmark-omicron",
+          "at": "Table 3",
+          "page": 7
+        },
+        {
+          "id": "denmark-omicron",
+          "at": "Fatality calculations and exclusions",
+          "page": 4
+        },
+        {
+          "id": "denmark-omicron-sup",
+          "at": "Table 1 · diagnosis codes"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0083,
+          "low": 0.0069,
+          "high": 0.0101,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Total · 30-day CFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.0064,
+          "low": 0.0047,
+          "high": 0.0087,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Women · 30-day CFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0105,
+          "low": 0.0082,
+          "high": 0.0134,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Men · 30-day CFR"
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0019,
+          "low": 0.001,
+          "high": 0.0035,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 17−35 years · 30-day CFR"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0045,
+          "low": 0.0028,
+          "high": 0.0072,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 36−50 years · 30-day CFR"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.013,
+          "low": 0.0088,
+          "high": 0.0193,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 51−60 years · 30-day CFR"
+        },
+        {
+          "age": "61–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0407,
+          "low": 0.0309,
+          "high": 0.0536,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 61−72 years · 30-day CFR"
+        }
+      ]
+    },
+    {
+      "id": "denmark-omicron-60-cfr",
+      "title": "Denmark · Omicron · 60-day CFR",
+      "study": "Erikstrup et al. 2022",
+      "country": "Denmark",
+      "period": "5 Jan – 15 Mar 2022",
+      "population": "Residents aged 17–72 with no recorded condition from 12 diagnosis groups. At least one PCR test was needed for diagnosis history. Vaccination was widespread.",
+      "numerator": "Deaths within 60 days of a positive PCR, including potentially unrelated causes.",
+      "denominator": "PCR-confirmed infections during the same reference period.",
+      "measure": "CFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "method": "The two measures use the same deaths. Donor estimates were weighted to the population by age, sex and region. Sex and age are separate breakdowns.",
+      "limitations": "160,603 residents lacked comorbidity information. Donors had higher vaccine coverage than residents. Testing, antibody response and immunity can affect the comparison. The earlier Danish study used a different condition list.",
+      "refs": [
+        {
+          "id": "denmark-omicron",
+          "at": "Table 3",
+          "page": 7
+        },
+        {
+          "id": "denmark-omicron",
+          "at": "Fatality calculations and exclusions",
+          "page": 4
+        },
+        {
+          "id": "denmark-omicron-sup",
+          "at": "Table 1 · diagnosis codes"
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0138,
+          "low": 0.0119,
+          "high": 0.0161,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Total · 60-day CFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Female",
+          "condition": "No recorded comorbidity",
+          "value": 0.011,
+          "low": 0.0088,
+          "high": 0.0139,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Women · 60-day CFR"
+        },
+        {
+          "age": "17–72",
+          "sex": "Male",
+          "condition": "No recorded comorbidity",
+          "value": 0.0169,
+          "low": 0.0139,
+          "high": 0.0205,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · Men · 60-day CFR"
+        },
+        {
+          "age": "17–35",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.003,
+          "low": 0.0018,
+          "high": 0.0049,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 17−35 years · 60-day CFR"
+        },
+        {
+          "age": "36–50",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0063,
+          "low": 0.0042,
+          "high": 0.0095,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 36−50 years · 60-day CFR"
+        },
+        {
+          "age": "51–60",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.025,
+          "low": 0.0188,
+          "high": 0.0332,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 51−60 years · 60-day CFR"
+        },
+        {
+          "age": "61–72",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0662,
+          "low": 0.0534,
+          "high": 0.0822,
+          "deaths": null,
+          "base": null,
+          "at": "Table 3 · 61−72 years · 60-day CFR"
+        }
+      ]
+    },
+    {
+      "study": "Pedersen et al. 2020",
+      "country": "Denmark",
+      "period": "Through 22 Jun 2020",
+      "numerator": "Registered COVID-19 deaths by the study cutoff.",
+      "denominator": "Estimated infections based on antibodies in retired and active blood donors. The study tested 1,201 retired and 1,110 active donors.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "limitations": "Only 22 retired donors tested positive. Those able to attend may differ from frail residents. No comorbidity split. National and regional populations overlap.",
+      "id": "denmark-retired",
+      "title": "Denmark · older adults",
+      "population": "Danish residents aged 17+ before vaccination.",
+      "method": "The authors applied Central Denmark seroprevalence to the two unsampled regions.",
+      "refs": [
+        {
+          "id": "denmark-retired",
+          "at": "Abstract",
+          "page": 1
+        },
+        {
+          "id": "denmark-retired",
+          "at": "National seroprevalence and deaths",
+          "page": 4
+        },
+        {
+          "id": "denmark-retired",
+          "at": "Results and Discussion",
+          "page": 5
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–69",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.083,
+          "low": 0.054,
+          "high": 0.18,
+          "deaths": null,
+          "base": null,
+          "at": "Results · 17–69",
+          "note": "The 71 national deaths are described as under 70, a broader age label than the denominator."
+        },
+        {
+          "age": "70+",
+          "sex": "Both",
+          "condition": "All",
+          "value": 5.4,
+          "low": null,
+          "high": null,
+          "deaths": 542,
+          "base": null,
+          "at": "Abstract and Results · 70+",
+          "note": "Conflicting 95% intervals of 2.7–6.4% in the abstract and 2.7–64.0% in the results. Bounds withheld."
+        },
+        {
+          "age": "17+",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.81,
+          "low": 0.52,
+          "high": 2.2,
+          "deaths": null,
+          "base": null,
+          "at": "Results · all adults"
+        }
+      ]
+    },
+    {
+      "study": "Pedersen et al. 2020",
+      "country": "Denmark",
+      "period": "Through 22 Jun 2020",
+      "numerator": "Registered COVID-19 deaths by the study cutoff.",
+      "denominator": "Estimated infections based on antibodies in retired and active blood donors. The study tested 1,201 retired and 1,110 active donors.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "limitations": "Only 22 retired donors tested positive. Those able to attend may differ from frail residents. No comorbidity split. National and regional populations overlap.",
+      "id": "denmark-retired-regional",
+      "title": "Denmark · three regions",
+      "population": "Residents aged 17+ in the Capital, Zealand and Central Denmark regions before vaccination.",
+      "method": "Published three-region totals. Dividing deaths by estimated infections reproduces both rounded rates.",
+      "refs": [
+        {
+          "id": "denmark-retired",
+          "at": "Table 4 · Total",
+          "page": 6
+        },
+        {
+          "id": "denmark-retired",
+          "at": "Capital Region prevalence",
+          "page": 4
+        }
+      ],
+      "rows": [
+        {
+          "age": "17–69",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.11,
+          "low": 0.07,
+          "high": 0.2,
+          "deaths": 71,
+          "base": 67525,
+          "at": "Table 4 · 17–69 · Total",
+          "note": "The Capital Region’s adjusted donor prevalence is 5.3% in the text and 3.9% in Table 4. The table’s Capital counts support 3.9% (49,472 of 1,268,536)."
+        },
+        {
+          "age": "70+",
+          "sex": "Both",
+          "condition": "All",
+          "value": 6.1,
+          "low": 3.4,
+          "high": 28.6,
+          "deaths": 478,
+          "base": 7782,
+          "at": "Table 4 · 70+ · Total"
+        }
+      ]
+    },
+    {
+      "study": "Reilev et al. 2020",
+      "country": "Denmark",
+      "period": "27 Feb – 19 May 2020",
+      "population": "11,122 PCR-positive people of all ages before vaccination. The study counted 17 conditions using prior hospital diagnoses and, for selected conditions, prescriptions.",
+      "numerator": "All deaths from two days before through 30 days after the first positive PCR, regardless of cause.",
+      "id": "denmark-cases",
+      "title": "Denmark · first detected cases",
+      "denominator": "PCR-positive people in the selected subgroup. Testing initially prioritized severe illness and expanded over time.",
+      "measure": "CFR",
+      "unit": "%",
+      "interval": "Not reported",
+      "method": "Deaths divided by cases within each group. Age, sex, number of conditions and individual diagnoses are separate breakdowns. Ages 30–59 were pooled for privacy.",
+      "limitations": "Crude rates reflect age, health, case selection and other factors. Diagnoses overlap. Some conditions may have been missed in the registers.",
+      "refs": [
+        {
+          "id": "denmark-cases-xml",
+          "at": "Methods · identification of deaths"
+        },
+        {
+          "id": "denmark-cases-xml",
+          "at": "Tables 1–2 and footnotes"
+        }
+      ],
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "All",
+          "value": 5.187915842474375,
+          "low": null,
+          "high": null,
+          "deaths": 577,
+          "base": 11122,
+          "at": "Table 1 · column totals"
+        },
+        {
+          "age": "0–9",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "deaths": 0,
+          "base": 251,
+          "at": "Table 1 · 0–9"
+        },
+        {
+          "age": "10–19",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "deaths": 0,
+          "base": 495,
+          "at": "Table 1 · 10–19"
+        },
+        {
+          "age": "20–29",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "deaths": 0,
+          "base": 1523,
+          "at": "Table 1 · 20–29"
+        },
+        {
+          "age": "30–59",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.28607187555873415,
+          "low": null,
+          "high": null,
+          "deaths": 16,
+          "base": 5593,
+          "at": "Table 1 · 30–59"
+        },
+        {
+          "age": "60–69",
+          "sex": "Both",
+          "condition": "All",
+          "value": 4.291187739463601,
+          "low": null,
+          "high": null,
+          "deaths": 56,
+          "base": 1305,
+          "at": "Table 1 · 60–69"
+        },
+        {
+          "age": "70–79",
+          "sex": "Both",
+          "condition": "All",
+          "value": 17.36842105263158,
+          "low": null,
+          "high": null,
+          "deaths": 165,
+          "base": 950,
+          "at": "Table 1 · 70–79"
+        },
+        {
+          "age": "80–89",
+          "sex": "Both",
+          "condition": "All",
+          "value": 28.871391076115486,
+          "low": null,
+          "high": null,
+          "deaths": 220,
+          "base": 762,
+          "at": "Table 1 · 80–89"
+        },
+        {
+          "age": "90+",
+          "sex": "Both",
+          "condition": "All",
+          "value": 49.382716049382715,
+          "low": null,
+          "high": null,
+          "deaths": 120,
+          "base": 243,
+          "at": "Table 1 · 90+"
+        },
+        {
+          "age": "All ages",
+          "sex": "Female",
+          "condition": "All",
+          "value": 3.8724727838258164,
+          "low": null,
+          "high": null,
+          "deaths": 249,
+          "base": 6430,
+          "at": "Table 1 · Female"
+        },
+        {
+          "age": "All ages",
+          "sex": "Male",
+          "condition": "All",
+          "value": 6.990622335890878,
+          "low": null,
+          "high": null,
+          "deaths": 328,
+          "base": 4692,
+          "at": "Table 1 · Male"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "None recorded",
+          "value": 0.49718263175339744,
+          "low": null,
+          "high": null,
+          "deaths": 30,
+          "base": 6034,
+          "at": "Table 1 · None recorded"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "1 condition",
+          "value": 3.736799350121852,
+          "low": null,
+          "high": null,
+          "deaths": 92,
+          "base": 2462,
+          "at": "Table 1 · 1 condition"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "2 conditions",
+          "value": 9.473684210526315,
+          "low": null,
+          "high": null,
+          "deaths": 108,
+          "base": 1140,
+          "at": "Table 1 · 2 conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "3 conditions",
+          "value": 17.655571635311144,
+          "low": null,
+          "high": null,
+          "deaths": 122,
+          "base": 691,
+          "at": "Table 1 · 3 conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "4+ conditions",
+          "value": 28.30188679245283,
+          "low": null,
+          "high": null,
+          "deaths": 225,
+          "base": 795,
+          "at": "Table 1 · 4+ conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic lung diseases",
+          "value": 11.11111111111111,
+          "low": null,
+          "high": null,
+          "deaths": 153,
+          "base": 1377,
+          "at": "Table 1 · Chronic lung diseases"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Hypertension",
+          "value": 15.416200074654721,
+          "low": null,
+          "high": null,
+          "deaths": 413,
+          "base": 2679,
+          "at": "Table 1 · Hypertension"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Ischaemic heart disease",
+          "value": 18.26697892271663,
+          "low": null,
+          "high": null,
+          "deaths": 156,
+          "base": 854,
+          "at": "Table 1 · Ischaemic heart disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Heart failure",
+          "value": 32.06349206349206,
+          "low": null,
+          "high": null,
+          "deaths": 101,
+          "base": 315,
+          "at": "Table 1 · Heart failure"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Atrial fibrillation",
+          "value": 28.192371475953564,
+          "low": null,
+          "high": null,
+          "deaths": 170,
+          "base": 603,
+          "at": "Table 1 · Atrial fibrillation"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Stroke",
+          "value": 25.276752767527675,
+          "low": null,
+          "high": null,
+          "deaths": 137,
+          "base": 542,
+          "at": "Table 1 · Stroke"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Diabetes",
+          "value": 16.40091116173121,
+          "low": null,
+          "high": null,
+          "deaths": 144,
+          "base": 878,
+          "at": "Table 1 · Diabetes"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Dementia",
+          "value": 37.62057877813505,
+          "low": null,
+          "high": null,
+          "deaths": 117,
+          "base": 311,
+          "at": "Table 1 · Dementia"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Any cancer",
+          "value": 17.452229299363058,
+          "low": null,
+          "high": null,
+          "deaths": 137,
+          "base": 785,
+          "at": "Table 1 · Any cancer"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic liver disease",
+          "value": 9.803921568627452,
+          "low": null,
+          "high": null,
+          "deaths": 15,
+          "base": 153,
+          "at": "Table 1 · Chronic liver disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Hospital-diagnosed kidney disease",
+          "value": 27.210884353741495,
+          "low": null,
+          "high": null,
+          "deaths": 80,
+          "base": 294,
+          "at": "Table 1 · Hospital-diagnosed kidney disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Alcohol abuse",
+          "value": 12.416107382550335,
+          "low": null,
+          "high": null,
+          "deaths": 37,
+          "base": 298,
+          "at": "Table 1 · Alcohol abuse"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Substance abuse",
+          "value": 11.35135135135135,
+          "low": null,
+          "high": null,
+          "deaths": 21,
+          "base": 185,
+          "at": "Table 1 · Substance abuse"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Major psychiatric disorder",
+          "value": 17.105263157894736,
+          "low": null,
+          "high": null,
+          "deaths": 13,
+          "base": 76,
+          "at": "Table 1 · Major psychiatric disorder"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Organ transplantation",
+          "value": 15.555555555555555,
+          "low": null,
+          "high": null,
+          "deaths": 7,
+          "base": 45,
+          "at": "Table 1 · Organ transplantation"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Medical overweight and obesity",
+          "value": 6.044538706256628,
+          "low": null,
+          "high": null,
+          "deaths": 57,
+          "base": 943,
+          "at": "Table 1 · Medical overweight and obesity"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Rheumatoid arthritis/connective-tissue disease",
+          "value": 14.367816091954023,
+          "low": null,
+          "high": null,
+          "deaths": 50,
+          "base": 348,
+          "at": "Table 1 · Rheumatoid arthritis/connective-tissue disease"
+        }
+      ]
+    },
+    {
+      "study": "Reilev et al. 2020",
+      "country": "Denmark",
+      "period": "27 Feb – 19 May 2020",
+      "population": "11,122 PCR-positive people of all ages before vaccination. The study counted 17 conditions using prior hospital diagnoses and, for selected conditions, prescriptions.",
+      "numerator": "All deaths from two days before through 30 days after the first positive PCR, regardless of cause.",
+      "id": "denmark-cases-odds",
+      "title": "Denmark · adjusted odds of death",
+      "denominator": "Reference groups are cases with no recorded conditions for the count analysis and cases without each specific diagnosis for individual comparisons.",
+      "measure": "OR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Age- and sex-adjusted odds ratios for death among PCR-positive cases.",
+      "limitations": "Odds ratios can differ substantially from risk ratios. Other conditions, testing patterns and unmeasured differences may confound these associations.",
+      "refs": [
+        {
+          "id": "denmark-cases-xml",
+          "at": "Methods · identification of deaths"
+        },
+        {
+          "id": "denmark-cases-xml",
+          "at": "Tables 1–2 and footnotes"
+        }
+      ],
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "1 condition",
+          "value": 2.6,
+          "low": 1.6,
+          "high": 4.0,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · 1 condition"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "2 conditions",
+          "value": 2.6,
+          "low": 1.7,
+          "high": 4.1,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · 2 conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "3 conditions",
+          "value": 3.5,
+          "low": 2.2,
+          "high": 5.4,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · 3 conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "4+ conditions",
+          "value": 5.2,
+          "low": 3.4,
+          "high": 8.0,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · 4+ conditions"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic lung diseases",
+          "value": 1.4,
+          "low": 1.1,
+          "high": 1.8,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Chronic lung diseases"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Hypertension",
+          "value": 1.3,
+          "low": 1.1,
+          "high": 1.6,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Hypertension"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Ischaemic heart disease",
+          "value": 1.1,
+          "low": 0.9,
+          "high": 1.4,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Ischaemic heart disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Heart failure",
+          "value": 1.8,
+          "low": 1.3,
+          "high": 2.4,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Heart failure"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Atrial fibrillation",
+          "value": 1.6,
+          "low": 1.2,
+          "high": 2.0,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Atrial fibrillation"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Stroke",
+          "value": 1.4,
+          "low": 1.1,
+          "high": 1.8,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Stroke"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Diabetes",
+          "value": 1.6,
+          "low": 1.3,
+          "high": 2.0,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Diabetes"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Dementia",
+          "value": 2.0,
+          "low": 1.5,
+          "high": 2.6,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Dementia"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Any cancer",
+          "value": 1.3,
+          "low": 1.0,
+          "high": 1.7,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Any cancer"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic liver disease",
+          "value": 1.8,
+          "low": 1.0,
+          "high": 3.3,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Chronic liver disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Hospital-diagnosed kidney disease",
+          "value": 1.9,
+          "low": 1.4,
+          "high": 2.6,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Hospital-diagnosed kidney disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Alcohol abuse",
+          "value": 1.8,
+          "low": 1.2,
+          "high": 2.7,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Alcohol abuse"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Substance abuse",
+          "value": 1.8,
+          "low": 1.1,
+          "high": 3.2,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Substance abuse"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Major psychiatric disorder",
+          "value": 2.5,
+          "low": 1.2,
+          "high": 5.1,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Major psychiatric disorder"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Organ transplantation",
+          "value": 3.2,
+          "low": 1.3,
+          "high": 8.4,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Organ transplantation"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Medical overweight and obesity",
+          "value": 1.5,
+          "low": 1.1,
+          "high": 2.0,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Medical overweight and obesity"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Rheumatoid arthritis/connective-tissue disease",
+          "value": 1.1,
+          "low": 0.8,
+          "high": 1.6,
+          "deaths": null,
+          "base": null,
+          "at": "Table 2 · death · age and sex adjusted · Rheumatoid arthritis/connective-tissue disease"
+        }
+      ]
+    },
+    {
+      "study": "Reilev et al. 2020",
+      "country": "Denmark",
+      "period": "27 Feb – 19 May 2020",
+      "population": "11,122 PCR-positive people of all ages before vaccination. The study counted 17 conditions using prior hospital diagnoses and, for selected conditions, prescriptions.",
+      "numerator": "All deaths from two days before through 30 days after the first positive PCR, regardless of cause.",
+      "id": "denmark-cases-adjustment",
+      "title": "Denmark · adjustment for condition count",
+      "denominator": "Reference group for each diagnosis includes PCR-positive people without that diagnosis.",
+      "measure": "OR",
+      "unit": "ratio",
+      "interval": "95% CI",
+      "method": "Exploratory odds ratios adjusted for age, sex and total number of conditions in the same early cases.",
+      "limitations": "The total count includes the diagnosis under study. At a fixed count, cases without it have different other conditions. A ratio below one does not establish protection.",
+      "refs": [
+        {
+          "id": "denmark-cases-sup",
+          "at": "Tables 1 and 4 · diagnosis definitions and additional adjustment"
+        },
+        {
+          "id": "denmark-cases-xml",
+          "at": "Table 2 · adjustment footnote"
+        },
+        {
+          "id": "denmark-cases-xml",
+          "at": "Methods · identification of deaths"
+        }
+      ],
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic lung diseases",
+          "value": 1.1,
+          "low": 0.8,
+          "high": 1.4,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Chronic lung diseases"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Hypertension",
+          "value": 0.6,
+          "low": 0.5,
+          "high": 0.8,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Hypertension"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Ischaemic heart disease",
+          "value": 0.7,
+          "low": 0.5,
+          "high": 0.9,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Ischaemic heart disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Heart failure",
+          "value": 1.1,
+          "low": 0.8,
+          "high": 1.5,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Heart failure"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Atrial fibrillation",
+          "value": 1.1,
+          "low": 0.8,
+          "high": 1.4,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Atrial fibrillation"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Stroke",
+          "value": 1.0,
+          "low": 0.8,
+          "high": 1.3,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Stroke"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Diabetes",
+          "value": 1.1,
+          "low": 0.8,
+          "high": 1.4,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Diabetes"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Dementia",
+          "value": 1.7,
+          "low": 1.3,
+          "high": 2.2,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Dementia"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Any cancer",
+          "value": 1.0,
+          "low": 0.8,
+          "high": 1.3,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Any cancer"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic liver disease",
+          "value": 1.2,
+          "low": 0.7,
+          "high": 2.3,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Chronic liver disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Hospital-diagnosed kidney disease",
+          "value": 1.3,
+          "low": 0.9,
+          "high": 1.8,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Hospital-diagnosed kidney disease"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Alcohol abuse",
+          "value": 1.3,
+          "low": 0.9,
+          "high": 2.0,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Alcohol abuse"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Substance abuse",
+          "value": 1.3,
+          "low": 0.7,
+          "high": 2.2,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Substance abuse"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Major psychiatric disorder",
+          "value": 1.9,
+          "low": 0.9,
+          "high": 3.9,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Major psychiatric disorder"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Organ transplantation",
+          "value": 2.0,
+          "low": 0.8,
+          "high": 5.1,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Organ transplantation"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Medical overweight and obesity",
+          "value": 1.0,
+          "low": 0.7,
+          "high": 1.4,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Medical overweight and obesity"
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Rheumatoid arthritis/connective-tissue disease",
+          "value": 0.9,
+          "low": 0.6,
+          "high": 1.3,
+          "deaths": null,
+          "base": null,
+          "at": "Supplementary Table 4 · death · Rheumatoid arthritis/connective-tissue disease"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "denmark-health",
+      "title": "Fatality differed within the same age group",
+      "summary": "In Denmark’s second wave, estimated 30-day fatality at ages 61–69 was nearly ten times as high with a recorded comorbidity.",
+      "evidence": "With a recorded condition the IFR was 1.527% (95% CI 1.110–2.224%). Without one it was 0.156% (0.114–0.228%). At 51–60 the corresponding estimates were 0.412% and 0.0503%.",
+      "interpretation": "Within ages 61–69 without recorded conditions, estimates also differed by sex at 0.251% for men and 0.0868% for women.",
+      "limitations": "The study assumed similar rates of infection within age and region. Less exposure among people with conditions could make their estimated fatality too low. Recorded hospital contacts miss some illnesses.",
+      "seriesIds": [
+        "denmark-wave2-30",
+        "denmark-wave1-30",
+        "denmark-wave2-60"
+      ],
+      "refs": [
+        {
+          "id": "denmark-early-sup",
+          "at": "Tables 2–4 · second wave, adjusted"
+        },
+        {
+          "id": "denmark-early",
+          "at": "Methods and Discussion"
+        }
+      ]
+    },
+    {
+      "id": "denmark-denominators",
+      "title": "Changing the denominator changes the answer",
+      "summary": "During Denmark’s early Omicron wave, fatality among PCR-confirmed cases exceeded fatality per estimated infection.",
+      "evidence": "At ages 61–72 without known comorbidity, the same 30-day deaths gave 0.0407% per detected case and 0.0151% per estimated infection. Across ages 17–72 the figures were 0.0083% and 0.0062%.",
+      "interpretation": "Serology can capture infections missed by PCR testing. Extending follow-up to 60 days raised the IFR estimate for ages 17–72 to 0.0102%.",
+      "limitations": "Deaths following a positive test may have unrelated causes. Testing, immunization, prior infection and the list of conditions differ from earlier waves.",
+      "seriesIds": [
+        "denmark-omicron-30",
+        "denmark-omicron-30-cfr",
+        "denmark-omicron-60"
+      ],
+      "refs": [
+        {
+          "id": "denmark-omicron",
+          "at": "Table 3",
+          "page": 7
+        },
+        {
+          "id": "denmark-omicron",
+          "at": "Methods",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "denmark-case-history",
+      "title": "Why the adjustment for other conditions matters",
+      "summary": "The association between hypertension and mortality reversed when the authors also adjusted for the total number of conditions.",
+      "evidence": "Among all 11,122 cases there were 577 deaths. The odds ratio for hypertension was 1.3 (95% CI 1.1–1.6) after age and sex adjustment and 0.6 (0.5–0.8) when the model also held the total condition count fixed.",
+      "interpretation": "At the same condition count, people without hypertension can have other diagnoses instead. The two models answer different questions. Neither establishes that hypertension protects against death.",
+      "limitations": "Early testing favored severe illness. This cohort counted all causes around a positive test.",
+      "seriesIds": [
+        "denmark-cases",
+        "denmark-cases-odds",
+        "denmark-cases-adjustment"
+      ],
+      "refs": [
+        {
+          "id": "denmark-cases-xml",
+          "at": "Tables 1–2"
+        },
+        {
+          "id": "denmark-cases-sup",
+          "at": "Table 4 · hypertension"
+        }
+      ]
+    },
+    {
+      "id": "denmark-intervals",
+      "title": "Two published intervals need clarification",
+      "summary": "An older-adult study gives conflicting upper limits. A separate study reports a point estimate outside its own interval.",
+      "evidence": "For Denmark’s 70+ group in June 2020, the 5.4% IFR has a 95% upper limit of 6.4% in the abstract and 64.0% in the results. At 51–60 with a condition, an uncorrected first-wave estimate of 0.322% exceeds its printed 0.260–0.273% interval.",
+      "interpretation": "Both point estimates are retained with the disputed intervals flagged. In the separate three-region analysis, 478 deaths divided by 7,782 estimated infections reproduces the reported 6.1% for ages 70+.",
+      "limitations": "Regional data cannot resolve the national interval. These discrepancies alone establish neither the intended bounds nor fabrication.",
+      "seriesIds": [
+        "denmark-retired",
+        "denmark-retired-regional",
+        "denmark-wave1-30-raw"
+      ],
+      "refs": [
+        {
+          "id": "denmark-retired",
+          "at": "Abstract",
+          "page": 1
+        },
+        {
+          "id": "denmark-retired",
+          "at": "Results and Discussion",
+          "page": 5
+        },
+        {
+          "id": "denmark-retired",
+          "at": "Table 4",
+          "page": 6
+        },
+        {
+          "id": "denmark-early-sup",
+          "at": "Table 3 · unadjusted, wave 1, 30 days, 51–60, Yes"
+        }
+      ]
+    }
+  ]
+}

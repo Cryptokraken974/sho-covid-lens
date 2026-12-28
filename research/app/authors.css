@@ -1,0 +1,205 @@
+.au .au-bar {
+  margin: 14px 0;
+}
+.au .au-bar > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+  font-size: 14px;
+}
+.au .au-bar > div b {
+  color: #b2f6d9;
+  font-size: 17px;
+}
+.au .au-bar:last-child > div b {
+  color: #ffdc9e;
+}
+.au .au-bar > span {
+  background: #ffffff24;
+  display: block;
+  margin: 7px 0 3px;
+  border-radius: 4px;
+}
+.au .au-bar > span > span {
+  display: block;
+  border-radius: 4px;
+  background: #90eccb;
+  height: 11px;
+}
+.au .au-bar:last-child > span > span {
+  background: #ffcd7d;
+}
+.au .au-bar small {
+  color: #c3dfdd;
+  font-size: 13px;
+}
+.au .vx-screen .au-story {
+  text-align: left;
+  white-space: normal;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  height: auto;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--ink);
+  font-weight: 400;
+}
+.au .vx-screen .au-story strong {
+  font: 530 clamp(23px, 2.4vw, 29px)/1.1 var(--title);
+}
+.au .vx-screen .au-story b {
+  color: var(--accent, #066651);
+  font-size: 13px;
+  margin-top: auto;
+  padding-top: 5px;
+}
+.au .vx-screen .au-story:hover {
+  border-color: #358778;
+  box-shadow: 0 6px 20px #143b340d;
+}
+.au .vx-screen .rw-card > p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 95ch;
+  margin: 12px 0;
+}
+.au .vx-screen .au-results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 16px;
+  background: #103638;
+  color: #edfffa;
+  padding: 20px;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.4;
+  margin: 14px 0;
+}
+.au .au-results b {
+  display: block;
+  color: #a6f2d5;
+  font: 520 31px/1.1 var(--title);
+  margin-top: 7px;
+  font-variant-numeric: tabular-nums;
+}
+.au .au-results p {
+  color: white;
+  margin: 0;
+}
+.au .vx-screen .au-reset {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 13px;
+  background: var(--panel);
+  color: var(--ink);
+  padding: 8px 14px;
+}
+.au .vx-screen .au-reset:hover {
+  border-color: #358778;
+}
+.au .vx-screen .cp-controls .rw-field {
+  min-width: 0;
+}
+.au .vx-screen .rw-field select {
+  max-width: 100%;
+}
+.au .vx-screen .ad-links a {
+  overflow-wrap: anywhere;
+}
+@media print {
+  .au .au-print .fp-sheet h3 {
+    margin-top: 11px;
+  }
+  .au .au-print .fp-sheet .fp-intro {
+    font-size: 10.8pt;
+    margin: 9px 0 4px;
+  }
+  .au .au-print .fp-sheet .ad-paper {
+    margin-top: 10px;
+    padding-top: 7px;
+  }
+  .au .au-print .fp-sheet .ad-paper h3 {
+    margin-top: 4px;
+  }
+  .au .au-print .fp-sheet .ad-paper p {
+    margin: 5px 0 0;
+    line-height: 1.3;
+  }
+  .au .au-print .fp-sheet:nth-of-type(4) .ad-paper .vx-kicker {
+    display: none;
+  }
+
+  .au .au-print .au-gap {
+    padding: 16px 21px;
+    gap: 22px;
+    border-radius: 9px;
+    grid-template-columns: 1fr 1.15fr;
+  }
+  .au .au-print .au-gap strong {
+    font-size: 31pt;
+    margin: 6px 0;
+  }
+  .au .au-print .au-gap p {
+    color: white;
+    font-size: 9pt;
+    margin: 6px 0;
+    line-height: 1.35;
+  }
+  .au .au-print .au-gap .vx-kicker {
+    color: #9ceacb;
+    font-size: 7.8pt;
+  }
+  .au .au-print .au-bar > div,
+  .au .au-print .au-bar small {
+    font-size: 8.5pt;
+  }
+  .au .au-print .au-bar > div b {
+    font-size: 10pt;
+  }
+  .au .au-print .fp-sheet > p:not(.fp-intro) {
+    font-size: 9.5pt;
+    line-height: 1.37;
+    margin: 7px 0 0;
+  }
+  .au .au-print .fp-sheet .rw-table .fp-table :is(td, th) {
+    font-size: 8.3pt;
+    padding: 2.6px 5px;
+  }
+  .au .au-print .fp-sheet .rw-table .fp-table :is(td, th):not(:first-child) {
+    white-space: nowrap;
+  }
+  .au .au-print .fp-sheet .fp-note {
+    font-size: 9.5pt;
+    margin: 11px 0;
+    padding: 12px;
+  }
+}
+.cp .cp-authors {
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 10px 0 18px;
+}
+.cp .cp-authors a {
+  color: var(--accent);
+  font-weight: 550;
+}
+
+@media screen and (min-width: 1200px) {
+  .dz .vx-tabs {
+    column-gap: clamp(10px, 0.93vw, 16px);
+    justify-content: space-between;
+  }
+  .dz .vx-tabs button {
+    font-size: 13px;
+  }
+}
+@media print {
+  .au .au-print .fp-sheet:nth-of-type(5) .rw-table .fp-table :is(td, th) {
+    padding-block: 1.75px;
+  }
+}

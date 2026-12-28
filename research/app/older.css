@@ -1,0 +1,269 @@
+.oa .oa-nav,
+.oa .oa-actions,
+.oa .oa-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.oa .oa-bar {
+  justify-content: space-between;
+  margin: 9px 0;
+}
+.oa .oa-nav {
+  margin: 10px 0 16px;
+  gap: 6px;
+}
+.oa .oa-nav button,
+.oa .oa-actions button,
+.oa .oa-reset,
+.oa .oa-callout button {
+  border-radius: 8px;
+  min-height: 36px;
+  padding: 8px 13px;
+  font-size: 13px;
+  font-weight: 580;
+  color: var(--muted);
+}
+.oa .oa-nav button {
+  background: var(--faint);
+  border: 1px solid var(--line);
+  font-size: 14px;
+}
+.oa .oa-nav button[aria-pressed="true"] {
+  background: var(--btn);
+  border-color: var(--btn);
+  color: white;
+}
+.oa .oa-actions {
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+}
+.oa .oa-actions button[aria-pressed="true"],
+.oa .oa-actions button:hover,
+.oa .oa-nav button:not([aria-pressed="true"]):hover {
+  background: var(--wash);
+  color: var(--accent);
+}
+.oa .oa-reset:hover,
+.oa .oa-callout button:hover {
+  text-decoration: underline;
+}
+.oa .cp-controls {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr 1fr 1fr 1fr 1fr;
+}
+.oa .rw-card .cp-controls {
+  grid-template-columns: 1fr 1fr 1.65fr 1fr 1.1fr;
+}
+.oa .rw-field select {
+  width: 100%;
+  min-width: 0;
+}
+.oa .oa-plot {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+.oa .oa-plot button,
+.oa .oa-ruler {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 85px 1fr 48px;
+  gap: 15px;
+  text-align: left;
+  width: 100%;
+  font-size: 14px;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 9px;
+  font-variant-numeric: tabular-nums;
+}
+.oa .oa-plot button {
+  min-height: 37px;
+}
+.oa .oa-plot button:hover,
+.oa .oa-plot button[aria-pressed="true"] {
+  background: #ffffff18;
+}
+.oa .oa-plot button strong,
+.oa .oa-ruler span:last-child {
+  text-align: right;
+}
+.oa .oa-ruler {
+  font-size: 12px;
+  color: #a6d4cc;
+}
+.oa .oa-ruler span:nth-child(2) {
+  display: flex;
+  justify-content: space-between;
+}
+.oa .oa-ruler b {
+  font-weight: 500;
+}
+.oa .oa-track {
+  display: block;
+  position: relative;
+  background: #ffffff1a;
+  height: 3px;
+  border-radius: 4px;
+}
+.oa .oa-track:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -19px;
+  height: 40px;
+  width: 1px;
+  background: #ffffff5c;
+}
+.oa .oa-track i,
+.oa .oa-track b {
+  position: absolute;
+  height: 3px;
+  background: #cae2dd;
+  border-radius: 5px;
+}
+.oa .oa-track b {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #7cf1c9;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px #103638;
+}
+.oa .oa-track b.above {
+  background: #ffcf89;
+}
+.oa .oa-plot small,
+.oa .dz-large small {
+  color: #c6e4db;
+  line-height: 1.55;
+  font-size: 12px;
+}
+.oa .oa-plot small {
+  margin: 6px 12px;
+}
+.oa .oa-callout {
+  padding: 19px 24px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--fill);
+  background: var(--wash);
+  border-radius: 12px;
+  margin: 17px 0;
+  color: var(--ink);
+}
+.oa .oa-callout p {
+  margin: 6px 0 1px;
+}
+.oa .oa-callout button {
+  padding-left: 0;
+  color: var(--accent);
+}
+.oa .oa-cell {
+  width: 100%;
+  min-width: 58px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-weight: 610;
+  justify-content: center;
+  color: var(--ink);
+}
+.oa .oa-cell.higher {
+  background: rgba(222, 148, 47, 0.19);
+}
+.oa .oa-cell.lower {
+  background: rgba(33, 171, 140, 0.18);
+}
+.oa .oa-cell.weak {
+  background: var(--faint);
+  color: var(--muted);
+}
+.oa .oa-cell:hover {
+  outline: 2px solid var(--fill);
+}
+.oa .rw-card,
+.oa .rw-card p,
+.oa .rw-card a {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.oa .rw-card a {
+  color: var(--accent);
+  font-weight: 540;
+}
+.oa .rw-card a svg {
+  display: inline;
+  vertical-align: middle;
+}
+.oa .rw-card a:hover {
+  text-decoration: underline;
+}
+.oa .rw-table td,
+.oa .rw-table th {
+  padding: 10px 13px;
+}
+.oa .rw-card h3 {
+  margin: 8px 0;
+}
+.oa .rw-card + .rw-card {
+  margin-top: 16px;
+}
+.dz .vx-tabs {
+  flex-wrap: wrap;
+  column-gap: clamp(12px, 1.45vw, 22px);
+}
+@media (max-width: 980px) {
+  .oa .cp-controls,
+  .oa .rw-card .cp-controls {
+    grid-template-columns: 1.45fr 1fr 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .oa .oa-nav button,
+  .oa .oa-actions button {
+    font-size: 12px;
+    padding: 7px;
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .oa .oa-actions {
+    gap: 1px;
+  }
+  .oa .oa-plot button,
+  .oa .oa-ruler {
+    padding: 6px 3px;
+    grid-template-columns: 74px 1fr 38px;
+    gap: 11px;
+    font-size: 12px;
+  }
+  .oa .cp-controls,
+  .oa .rw-card .cp-controls {
+    grid-template-columns: 1fr 1fr;
+  }
+  .oa .cp-controls label:first-child,
+  .oa .rw-card .cp-controls label:first-child {
+    grid-column: auto;
+  }
+  .oa .cp-controls label:first-child select {
+    padding-left: 6px;
+    font-size: 13px;
+  }
+  .oa .oa-reset {
+    margin-left: auto;
+    min-height: 26px;
+    padding: 2px 6px;
+  }
+  .oa .oa-callout {
+    padding: 14px 15px;
+  }
+  .oa .rw-table td,
+  .oa .rw-table th {
+    padding: 9px 10px;
+  }
+  .oa .rw-card .cp-controls label:nth-child(3) {
+    grid-column: 1/-1;
+  }
+}

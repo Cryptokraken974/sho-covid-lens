@@ -1,0 +1,338 @@
+[
+  {
+    "id": "early-can",
+    "file": "early-can.pdf",
+    "bytes": 749636,
+    "sha256": "e7b11c9f305d397094f98a7183a47dd92012dd4a7c74376a333e2b620a163872",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9130641.1/PMC9130641.1.pdf"
+  },
+  {
+    "id": "early-can-xml",
+    "file": "early-can.xml",
+    "bytes": 106310,
+    "sha256": "bdb1a3a22341b061a0c9427690c660eace5ac2e80b71d9bde8bd22f881f35522",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9130641.1/PMC9130641.1.xml"
+  },
+  {
+    "id": "early-stowe",
+    "file": "early-stowe.pdf",
+    "bytes": 786888,
+    "sha256": "fdc703d1fd52012d2c1e3112e21e71b6a854c6a4cb1cefff912a02155f92abe4",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10286992.1/PMC10286992.1.pdf"
+  },
+  {
+    "id": "early-stowe-s2",
+    "file": "early-stowe-s2.docx",
+    "bytes": 94378,
+    "sha256": "8cff7271c34d32eb81e9341582872b22441d309a35f5d4e24425add8479eb416",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10286992.1/pmed.1004245.s004.docx"
+  },
+  {
+    "id": "early-stowe-xml",
+    "file": "early-stowe.xml",
+    "bytes": 247810,
+    "sha256": "a8032d74aa0ef65e3c2fad5a00d654a44dae39263483724352d1ba2e0fdddb68",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10286992.1/PMC10286992.1.xml"
+  },
+  {
+    "id": "early-uk",
+    "file": "early-uk.pdf",
+    "bytes": 696377,
+    "sha256": "9c96df0176c929ad8434e4133cb2c19093781cf821ffba553213a90eb5008c98",
+    "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1093243/Coronavirus_vaccine_-_summary_of_Yellow_Card_reporting_DLP_13.07.2022.pdf"
+  },
+  {
+    "id": "early-vax-xml",
+    "file": "early-vax.xml",
+    "bytes": 35799,
+    "sha256": "5828b29d51b1b3a27fdd093720072f4ed5e52aa83a4b3df039a305d6d8dc98c4",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9578536.2/PMC9578536.2.xml"
+  },
+  {
+    "id": "early-wales",
+    "file": "early-wales.pdf",
+    "bytes": 1596735,
+    "sha256": "1bf2e35b7afd5e40e3e636ab11e38e3de239f8cc230f511df4355e0539390b54",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9524320.1/PMC9524320.1.pdf"
+  },
+  {
+    "id": "early-wales-xml",
+    "file": "early-wales.xml",
+    "bytes": 161771,
+    "sha256": "dc2acaa843f7b96ca078d7ed4d96710e1debcf8e334d8e08d80e84e4ce5431ee",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9524320.1/PMC9524320.1.xml"
+  },
+  {
+    "id": "early-xu",
+    "file": "early-xu.pdf",
+    "bytes": 306204,
+    "sha256": "0552d8d13b42fbc98362757e2ca3ca9f7e6645c58c4440a416377380c96b0ddb",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11238073.1/PMC11238073.1.pdf"
+  },
+  {
+    "id": "early-xu-xml",
+    "file": "early-xu.xml",
+    "bytes": 112303,
+    "sha256": "e11c2b5a89cc5b2c8988e18094e7a8edf8087c86fa1f05e4034ac9916e566b48",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11238073.1/PMC11238073.1.xml"
+  },
+  {
+    "id": "korea-all",
+    "file": "korea-all.pdf",
+    "bytes": 435828,
+    "sha256": "50812af00549d80b522e0340c43156ab4cf47c392859a606b991ba110c019e80",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10881009.1/PMC10881009.1.pdf"
+  },
+  {
+    "id": "korea-all-xml",
+    "file": "korea-all.xml",
+    "bytes": 122723,
+    "sha256": "021e74f0f2a70a99b29eb09475d5470bd7bdeb666f2256a4f80ae2034b84dd3f",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10881009.1/PMC10881009.1.xml"
+  },
+  {
+    "id": "korea-covid",
+    "file": "korea-covid.pdf",
+    "bytes": 5910216,
+    "sha256": "a409f6b3421c1ec87e4827a3a2d8294209f6cb8f068f9c8ab2cb3e073bb4985e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12479710.1/PMC12479710.1.pdf"
+  },
+  {
+    "id": "korea-covid-xml",
+    "file": "korea-covid.xml",
+    "bytes": 218811,
+    "sha256": "a44ae9407f1dce937bc29c3fd08f3d095a09a201c78196363f8e5215396ab216",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12479710.1/PMC12479710.1.xml"
+  },
+  {
+    "id": "korea-myocarditis",
+    "file": "korea-myocarditis.pdf",
+    "bytes": 903745,
+    "sha256": "3b809af4e458728adb9ae910c72f2e76ebd3035fda40e80f812168fa76d1aef0",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10290868.1/PMC10290868.1.pdf"
+  },
+  {
+    "id": "korea-myocarditis-sup",
+    "file": "korea-myocarditis-sup.docx",
+    "bytes": 771674,
+    "sha256": "6eb198a5804fd4f3cb80487cbb6406c9aca7fd96d0a70860e94f3dad810f8da4",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10290868.1/ehad339_supplementary_data.docx"
+  },
+  {
+    "id": "korea-myocarditis-xml",
+    "file": "korea-myocarditis.xml",
+    "bytes": 86469,
+    "sha256": "5474abbff0ff80f13419438075a7be349cc18084322a9c9e768d5637b73fa39a",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10290868.1/PMC10290868.1.xml"
+  },
+  {
+    "id": "korea-reports",
+    "file": "korea-reports.pdf",
+    "bytes": 300303,
+    "sha256": "2a284f3642e58bd2790814604f63ef1984b881378f312385e79758effbc43ca9",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8721273.1/PMC8721273.1.pdf"
+  },
+  {
+    "id": "korea-reports-sup",
+    "file": "korea-reports-sup.pdf",
+    "bytes": 53817,
+    "sha256": "888939265ec5b4e386beec5994dd9c347df792edcd21d85a520a1586e715c853",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8721273.1/j-phrp-2021-0310-suppl1.pdf"
+  },
+  {
+    "id": "korea-reports-xml",
+    "file": "korea-reports.xml",
+    "bytes": 63499,
+    "sha256": "5ca1af7c30e6eefa7e625dacb584095a1a945f5cc5f0f34487af2498b4d84f12",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8721273.1/PMC8721273.1.xml"
+  },
+  {
+    "id": "named-axfors",
+    "file": "named-axfors.pdf",
+    "bytes": 650019,
+    "sha256": "732e46938bf87d9c57371e8250f1637583c99bd53f17a312158a4345561deac3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8934243.2/PMC8934243.2.pdf"
+  },
+  {
+    "id": "named-axfors-xml",
+    "file": "named-axfors.xml",
+    "bytes": 140156,
+    "sha256": "83dedfa9085eea85a435adc046d344bc8982e092938298d066baa6b59e0e0334",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8934243.2/PMC8934243.2.xml"
+  },
+  {
+    "id": "named-bivalent",
+    "file": "named-bivalent.html",
+    "bytes": 162296,
+    "sha256": "66e6e9fa803892db794470775ec49f910d2b86be4b274741a0d72063ac17a835",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10234376/"
+  },
+  {
+    "id": "named-pezzullo",
+    "file": "named-pezzullo.pdf",
+    "bytes": 905429,
+    "sha256": "946e6d4b099821ff223bf214beae68c8cc8c8c7fd194da816a41fac09507c111",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9613797.1/PMC9613797.1.pdf"
+  },
+  {
+    "id": "named-pezzullo-xml",
+    "file": "named-pezzullo.xml",
+    "bytes": 216391,
+    "sha256": "2b37804540e142fb0521cd6398b80e9ea6f178840a79df9465f5cd92fddd2e0e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9613797.1/PMC9613797.1.xml"
+  },
+  {
+    "id": "named-updated",
+    "file": "named-updated.json",
+    "bytes": 6389,
+    "sha256": "8bd8aaf2aad444ba0cbf5570cada3fd7ba18cbef34cf83f7c14b94533f212e2b",
+    "url": "https://doi.org/10.1093/cid/ciae132"
+  },
+  {
+    "id": "named-wang",
+    "file": "named-wang.html",
+    "bytes": 151498,
+    "sha256": "580619e5e984e159973219633133bb4ff6a0f3774e399f664bce81853bf95c97",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10319976/"
+  },
+  {
+    "id": "review-bright",
+    "file": "review-bright.pdf",
+    "bytes": 599885,
+    "sha256": "f639d722b0b6048baf646f9d05563044183020ad43e6c84633e9509276dedf03",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7901381.1/PMC7901381.1.pdf"
+  },
+  {
+    "id": "review-death",
+    "file": "review-death.pdf",
+    "bytes": 1198024,
+    "sha256": "3039a8b1f8b9594ced73d6eab490eae5b814d0949627a3d98e3925be16290dc8",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10043280.1/PMC10043280.1.pdf"
+  },
+  {
+    "id": "review-death-sup",
+    "file": "review-death-sup.pdf",
+    "bytes": 2286406,
+    "sha256": "4c028257917c5c92b085d3358e6d1333340c6ed2f833c3a4022b89c2a9e8a6ae",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10043280.1/41467_2023_36494_MOESM1_ESM.pdf"
+  },
+  {
+    "id": "review-denmark-early",
+    "file": "review-denmark-early.html",
+    "bytes": 231906,
+    "sha256": "c4d5e41c17cf1d33415a2d277232242de3d74cc32ff32c870ce828362b711bf0",
+    "url": "https://academic.oup.com/jid/article/225/2/219/6426172"
+  },
+  {
+    "id": "review-denmark-early-sup",
+    "file": "review-denmark-early-sup.docx",
+    "bytes": 47735,
+    "sha256": "7ef6478b2529e7ab94d511c40a70fa9df7ca2b3215c2f66c5413ce4b6307b670",
+    "url": "https://academic.oup.com/jid/article/225/2/219/6426172#327012006"
+  },
+  {
+    "id": "review-denmark-input",
+    "file": "review-denmark.json",
+    "bytes": 94593,
+    "sha256": "06ffe1c2051ef13951e9775e55684d6c4975772f8e164263cbc1a2dedf594967",
+    "url": "data/fatality/denmark.json"
+  },
+  {
+    "id": "review-denmark-omicron",
+    "file": "review-denmark-omicron.pdf",
+    "bytes": 733224,
+    "sha256": "ad9ac26feab66f62e8de734dbb0d79c5a612150b6aac232675360997998aac28",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9355516.2/PMC9355516.2.pdf"
+  },
+  {
+    "id": "review-denmark-omicron-sup",
+    "file": "review-denmark-omicron-sup.docx",
+    "bytes": 65049,
+    "sha256": "51da5ecb79a9504c63e0a1af06918b87ee73dbe8912b8934341722e256da50b4",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9355516.2/mmc1.docx"
+  },
+  {
+    "id": "review-france",
+    "file": "review-france.pdf",
+    "bytes": 589922,
+    "sha256": "c7169607bc5078ea873ba6885be19a50c15d4cb3c7e362ba8ace82906e986965",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9978755.1/PMC9978755.1.pdf"
+  },
+  {
+    "id": "review-germany-children",
+    "file": "review-germany-children.pdf",
+    "bytes": 1047683,
+    "sha256": "66d4e8ed9035e6e991fe054fd51e5700d605d97c9353919ff713faadf1228095",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9374569.2/PMC9374569.2.pdf"
+  },
+  {
+    "id": "review-germany-children-xml",
+    "file": "review-germany-children.xml",
+    "bytes": 75720,
+    "sha256": "80f7b07f03510e8366794cfa7ffba6b8e5ed58fdfb7d90743b528115b03c6c72",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9374569.2/PMC9374569.2.xml"
+  },
+  {
+    "id": "review-germany-input",
+    "file": "review-germany.json",
+    "bytes": 8193,
+    "sha256": "9aff7fe729ca4467294f58e370cb4ffc01c35d6e0cce0f24aa1116379a7e185f",
+    "url": "data/fatality/germany.json"
+  },
+  {
+    "id": "review-long",
+    "file": "review-long.xml",
+    "bytes": 144195,
+    "sha256": "22d28c848187683b9b9307786b7ec60a3bcb4a6728928d5d36170988360d0e7d",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12679329.1/PMC12679329.1.xml"
+  },
+  {
+    "id": "review-long-figure",
+    "file": "review-long-figure.jpg",
+    "bytes": 1742037,
+    "sha256": "dda4930feba8288900552df14c6cb6e474d81090fe2c4cca86445f68611c6d9e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12679329.1/jamanetwopen-e2546822-g001.jpg"
+  },
+  {
+    "id": "review-long-sup",
+    "file": "review-long-sup.pdf",
+    "bytes": 1682153,
+    "sha256": "424a0847d1e004f58b6af4a68b6dd223f65da26c8b052e32fa7b13b145d898a7",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12679329.1/jamanetwopen-e2546822-s001.pdf"
+  },
+  {
+    "id": "review-open",
+    "file": "review-open.pdf",
+    "bytes": 1233805,
+    "sha256": "2d622f8896d15361c417b31cd345cc5ea29b02586ab428238c3db26fb8367192",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12643559.1/PMC12643559.1.pdf"
+  },
+  {
+    "id": "review-open-sup",
+    "file": "review-open-sup.pdf",
+    "bytes": 975123,
+    "sha256": "5a230bdabd57d1da57bbddd9a4fb3424b4ac9362a5190a9ad442cd5e0b56c1fe",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12643559.1/ede-37-141-s001.pdf"
+  },
+  {
+    "id": "review-qatar",
+    "file": "review-qatar.pdf",
+    "bytes": 784533,
+    "sha256": "fff8b2e3c91b23625d4fbf21e49d5ebe14c5156419df56f476bf52c21039233c",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9258753.1/PMC9258753.1.pdf"
+  },
+  {
+    "id": "review-qatar-sup",
+    "file": "review-qatar-sup.pdf",
+    "bytes": 1218429,
+    "sha256": "a91be64f731e3a665a0fe9263d9b11b0a0d37846ec61131cfc699998cd9d0e18",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9258753.1/NEJMoa2203965_appendix.pdf"
+  },
+  {
+    "id": "review-vsd",
+    "file": "review-vsd.xml",
+    "bytes": 90449,
+    "sha256": "7bd8736ea3192828a96e0d1cad6b54107be0c17fa8f0d435be5fa8a09b75a9fe",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11377022.1/PMC11377022.1.xml"
+  }
+]

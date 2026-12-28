@@ -1,0 +1,24 @@
+@media print {
+  .cp-print .cp-register {
+    display: grid;
+    margin-top: 10px;
+    font-size: 8.2pt;
+    line-height: 1.28;
+  }
+  .cp-print .cp-register > div {
+    padding: 3px 0;
+    display: grid;
+    grid-template-columns: 31% 1fr;
+    gap: 10px;
+    border-bottom: 1px solid #dce8e7;
+  }
+  .cp-print .fp-foot div {
+    line-height: 1.4;
+  }
+  .cp-print .fp-foot a {
+    font-size: 7.8pt;
+  }
+  .cp-print .fp-leads div {
+    grid-template-columns: 175px 1fr;
+  }
+}

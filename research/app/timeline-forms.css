@@ -1,0 +1,184 @@
+.tf-form {
+  container: review-form / inline-size;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.tf-form h2 {
+  font-size: 21px;
+  font-weight: 640;
+  letter-spacing: -0.035em;
+}
+.tf-form .tf-intro {
+  color: var(--body);
+  max-width: 84ch;
+  font-size: 13.5px;
+  margin-top: 5px;
+}
+.tf-intro strong {
+  display: block;
+  font-weight: 570;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+.tf-form fieldset {
+  min-width: 0;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+.tf-form .tf-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 18px;
+}
+.tf-form label,
+.tf-form legend {
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 570;
+  min-width: 0;
+}
+.tf-fields label:not(.tf-check) {
+  display: grid;
+  align-content: start;
+  gap: 5px;
+}
+.tf-fields .tf-wide {
+  grid-column: 1 / -1;
+}
+.tf-form :is(input:not([type="checkbox"]), textarea, select) {
+  background: var(--paper);
+  color: var(--ink);
+  width: 100%;
+  min-width: 0;
+  min-height: 41px;
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 430;
+  line-height: 1.5;
+  border-radius: 8px;
+  padding: 9px 10px;
+  border: 1px solid var(--outline);
+}
+.tf-form textarea {
+  resize: vertical;
+}
+.tf-form select {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.tf-form :is(textarea, input)::placeholder,
+.tf-form select:invalid {
+  color: var(--muted);
+  opacity: 1;
+}
+.tf-form option {
+  color: var(--ink);
+}
+.tf-form input[readonly],
+.tf-form select:disabled {
+  color: var(--body);
+  background: var(--faint);
+}
+.tf-form legend {
+  padding: 0;
+}
+.tf-form small {
+  color: var(--muted);
+  display: block;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+.tf-options small {
+  margin: 3px 0 8px;
+}
+.tf-form .tf-check {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  background: var(--faint);
+  font-weight: 495;
+  color: var(--body);
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 10px 12px;
+}
+.tf-options .tf-check + .tf-check {
+  margin-top: 4px;
+}
+.tf-check input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 2px 0;
+  accent-color: var(--btn);
+}
+.tf-check:has(input:checked) {
+  color: var(--accent);
+  background: var(--wash);
+}
+.tf-check:has(input:disabled) {
+  cursor: default;
+}
+.tf-form .tf-confirm {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 12px;
+}
+.tf-form [role="alert"],
+.tf-form .tf-empty {
+  font-size: 13px;
+  padding: 11px 12px;
+  border-radius: 8px;
+  color: var(--warn);
+  background: var(--warn-bg);
+}
+.tf-form [role="alert"] {
+  color: var(--excluded);
+  background: var(--excluded-bg);
+}
+.tf-actions,
+.tf-actions > div {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.tf-actions {
+  justify-content: space-between;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  gap: 14px;
+}
+.tf-actions small {
+  flex: 1 1 260px;
+  max-width: 70ch;
+}
+.tf-actions > div {
+  margin-left: auto;
+}
+.tf-actions button {
+  min-height: 39px;
+}
+@container review-form (max-width: 520px) {
+  .tf-form .tf-fields {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .tf-form :is(input:not([type="checkbox"]), select, textarea) {
+    font-size: 16px;
+  }
+  .tf-actions > div {
+    width: 100%;
+  }
+  .tf-actions button {
+    min-height: 43px;
+  }
+  .tf-actions .export {
+    flex: 1 1 auto;
+  }
+}

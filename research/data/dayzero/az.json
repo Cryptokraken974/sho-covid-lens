@@ -1,0 +1,172 @@
+{
+  "sources": [
+    {
+      "id": "az-registry",
+      "title": "NCT04516746 · D8110C00001 · Registry and results",
+      "issuer": "AstraZeneca / ClinicalTrials.gov",
+      "date": "2024-02-05",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04516746",
+      "file": "NCT04516746.json",
+      "bytes": 332075,
+      "sha256": "a283ef022ecbc0a0cf2a3ea3cfaa370c0437e089be60faabee24f96bf3b145b0"
+    },
+    {
+      "id": "az-followup",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf",
+      "file": "az-followup.pdf",
+      "title": "D8110C00001 two-year follow-up",
+      "issuer": "Shoemaker et al. · Vaccines",
+      "date": "2024-08-03",
+      "bytes": 1043781,
+      "sha256": "dbf4db803b087fa66b264d97f71ee3f851dc7cc647027fb4a62dc1c3e6e5625b"
+    },
+    {
+      "id": "az-extra",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip",
+      "file": "az-extra.zip",
+      "title": "Two-year supplement · original archive",
+      "issuer": "Shoemaker et al. · Vaccines",
+      "date": "2024-08-03",
+      "bytes": 330685,
+      "sha256": "d0a623df0e99d3a26f0f2850a020d07837fd6c31a99235e63b95cee91879034d"
+    },
+    {
+      "id": "az-six-months",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf",
+      "file": "az-six-months.pdf",
+      "title": "D8110C00001 six-month follow-up",
+      "issuer": "Sobieszczyk et al. · Journal of Clinical Investigation",
+      "date": "2022-09-15",
+      "bytes": 4592841,
+      "sha256": "0efe5e9fecca2f22cebc483ba88f7a37404bbdb51dc0e6be9f51b07220b7066b"
+    }
+  ],
+  "sections": [
+    {
+      "id": "az-time",
+      "location": "US, Chile and Peru",
+      "period": "Aug 2020 – Mar 2023 · D8110C00001",
+      "title": "AstraZeneca · follow-up changed after outside vaccination",
+      "summary": "All-cause deaths from the first injection numbered 62 of 21,587 AZD1222 recipients and 33 of 10,793 placebo recipients. The study calls injection day Day 1. Overall totals include time after vaccination outside the trial in both groups.",
+      "method": "We divided participants with fatal outcomes by published person-years (PY), with a conditional Poisson 95% interval for the rate ratio. Overall totals reconcile with the registry. Before and after refer to the timing of adverse events in the safety tables. Missing dates defaulted to before, and overlapping events could enter both periods.",
+      "limitations": "The trial was 90.8% unblinded. Outside vaccination occurred in 14,667 vaccine and 9,074 placebo recipients. Median follow-up to outside vaccination or exit was 328 versus 100 days. The groups therefore cover different calendar periods and selected survivors. These rates cannot identify a causal effect or isolate days 0–13.",
+      "columns": [
+        "Period",
+        "AZ deaths / PY",
+        "Placebo deaths / PY",
+        "AZ per 100k PY",
+        "Placebo per 100k PY",
+        "Rate ratio (95% CI)"
+      ],
+      "rows": [
+        [
+          "Overall",
+          "62 / 37,311",
+          "33 / 17,297",
+          166.2,
+          190.8,
+          "0.87 (0.56–1.37)"
+        ],
+        [
+          "Before outside dose",
+          "42 / 20,223",
+          "14 / 3,893",
+          207.7,
+          359.6,
+          "0.58 (0.31–1.14)"
+        ],
+        [
+          "After outside dose",
+          "20 / 17,088",
+          "19 / 13,404",
+          117.0,
+          141.7,
+          "0.83 (0.42–1.64)"
+        ]
+      ],
+      "refs": [
+        {
+          "id": "az-registry",
+          "at": "Adverse events · all-cause mortality and population"
+        },
+        {
+          "id": "az-followup",
+          "at": "Sections 2.5 and 3.1–3.2, Table 1 · pp. 4–8"
+        },
+        {
+          "id": "az-extra",
+          "at": "Table S3 and footnotes · p. 10"
+        }
+      ]
+    },
+    {
+      "id": "az-health",
+      "location": "US, Chile and Peru",
+      "period": "Aug 2020 – Mar 2023 · D8110C00001",
+      "title": "AstraZeneca · the missing link to baseline health",
+      "summary": "The supplement identifies 12,940 participants without listed COVID-19 comorbidities. Deaths are not linked to this classification in the public tables. Even the direction of the difference is unknown.",
+      "method": "The death ranges assign none or all of each arm’s deaths to those without listed conditions. These are mathematical limits, not estimated risks or confidence intervals. Four people assigned placebo received AZD1222 and move to that safety arm.",
+      "limitations": "The registry gives 32 placebo exits coded as death and one exit for an adverse event described as fatal, consistent with 33 deaths. Figure 2 separately restricts to baseline seronegatives, censors outside vaccination and omits one partial death date. Individual data require approved access.",
+      "columns": [
+        "Measure",
+        "AZD1222",
+        "Placebo"
+      ],
+      "rows": [
+        [
+          "First injection by assignment",
+          21583,
+          10797
+        ],
+        [
+          "Safety group by receipt",
+          21587,
+          10793
+        ],
+        [
+          "Listed condition",
+          12939,
+          6498
+        ],
+        [
+          "None listed",
+          8646,
+          4294
+        ],
+        [
+          "Status unclassified",
+          2,
+          1
+        ],
+        [
+          "Deaths among those with none listed",
+          "0–62",
+          "0–33"
+        ],
+        [
+          "Possible fraction who died",
+          "0–0.717%",
+          "0–0.769%"
+        ]
+      ],
+      "refs": [
+        {
+          "id": "az-registry",
+          "at": "Participant flow and individual data sharing criteria"
+        },
+        {
+          "id": "az-six-months",
+          "at": "Table 1, footnote A · p. 4"
+        },
+        {
+          "id": "az-extra",
+          "at": "Table S2 and footnote 3 · pp. 6–9"
+        },
+        {
+          "id": "az-followup",
+          "at": "Fatal withdrawal and Figure 2 · pp. 5, 10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "sho-covid-lens",
+  "version": "0.13.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "prepare:data": "python3 -m lens.build",
+    "dev": "npm run prepare:data && next dev --hostname 127.0.0.1",
+    "build": "npm run prepare:data && next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "npm run prepare:data && tsc --noEmit",
+    "test": "python3 -m unittest discover -s tests -v && npm run test:forensics && npm run typecheck",
+    "test:e2e": "playwright test",
+    "format:check": "prettier --check app/*.ts app/*.tsx app/*.css app/api/v1/*/route.ts e2e/*.ts *.ts",
+    "corpus": "python3 -m lens.corpus",
+    "protocol": "python3 -m lens.protocol",
+    "collect:plans": "python3 -m lens.plans",
+    "audit:protocols": "python3 -m lens.protocol batch",
+    "integrity": "python3 -m lens.integrity",
+    "audit:integrity": "python3 -m lens.integrity batch",
+    "timeline": "python3 -m lens.timeline",
+    "synthesis": "python3 -m lens.synthesis",
+    "synthesis:batch": "python3 -m lens.synthesis batch",
+    "audit:tables": "python3 -m lens.audit",
+    "collect:benchmarks": "python3 -m lens.corpus seed",
+    "forensics": "python3 -m lens.forensics",
+    "collect:figures": "python3 -m lens.figures",
+    "audit:forensics": "python3 -m lens.forensics run",
+    "test:forensics": "node --experimental-strip-types --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/newsreader": "5.3.1",
+    "lucide-react": "1.93.0",
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "esbuild": "0.27.4",
+    "prettier": "3.10.3",
+    "typescript": "~5.9.3"
+  }
+}

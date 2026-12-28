@@ -1,0 +1,111 @@
+[
+  {
+    "title": "Blood clots and low platelets",
+    "level": "Established risk",
+    "answer": "AstraZeneca can rarely trigger a clotting syndrome with low platelets, including clots in veins draining the brain.",
+    "evidence": "By 23 November 2022, the UK regulator had received 445 reports, including 161 cerebral venous sinus thromboses and 81 fatal outcomes. Reporting rates were 15.9 per million first or unknown doses and 2.1 per million second doses. A UK panel identified 220 definite or probable cases after dose one, presenting on days 5–48 (median 14), with 22% mortality.",
+    "limits": "These UK sources can overlap. The 22% applies to affected patients. Spontaneous reports have uneven follow-up and cannot establish the cause of each death.",
+    "sources": [
+      {
+        "label": "MHRA · UK reports",
+        "url": "https://www.gov.uk/government/publications/coronavirus-covid-19-vaccine-adverse-reactions/coronavirus-vaccine-summary-of-yellow-card-reporting--2"
+      },
+      {
+        "label": "Pavord et al. · case review",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2109908"
+      }
+    ]
+  },
+  {
+    "title": "Myocarditis and sudden death",
+    "level": "Established risk",
+    "answer": "Heart inflammation after mRNA vaccination is rare, with the largest excess after dose two in young males and documented fatal cases.",
+    "evidence": "In Nordic males aged 16–24, excess myocarditis admissions over 28 days per 100,000 second doses were 5.55 for Pfizer and 18.39 for Moderna. Among 44,276,704 South Korean recipients of several vaccines, investigators classified 480 cases as vaccine-related, with 21 deaths including eight sudden cardiac deaths attributed at autopsy on days 1–6 (five Pfizer, three Moderna). In France, 32 of 558 patients hospitalized with postvaccination myocarditis had a repeat admission for heart inflammation, another cardiovascular event or death within 18 months, compared with 497 of 3,779 with conventional myocarditis.",
+    "limits": "Korea’s text says all eight were under 45, yet Table 3 lists two aged 45. These counts cannot establish excess all-cause mortality. FDA reports that abnormal cardiac MRI findings often persisted at about five months. Their long-term significance is unclear.",
+    "sources": [
+      {
+        "label": "Nordic registries",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35442390/"
+      },
+      {
+        "label": "Korea · Table 3",
+        "url": "https://academic.oup.com/eurheartj/article/44/24/2234/7188747"
+      },
+      {
+        "label": "France · 18 months",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39186694/"
+      },
+      {
+        "label": "FDA · cardiac follow-up",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-approves-required-updated-warning-labeling-mrna-covid-19-vaccines-regarding-myocarditis-and"
+      }
+    ]
+  },
+  {
+    "title": "Nerves and brain hemorrhage",
+    "level": "Clinical evidence",
+    "answer": "Several national studies found a small excess of Guillain–Barré syndrome after AstraZeneca, while findings for brain hemorrhage after Pfizer differed.",
+    "evidence": "England estimated 38 excess cases of Guillain–Barré syndrome per 10 million first AstraZeneca doses and 145 per 10 million positive SARS-CoV-2 tests over 28 days. France estimated 6.5 excess cases per million first AstraZeneca doses over 42 days. England also found more hemorrhagic strokes on days 15–21 after the first Pfizer dose (incidence rate ratio 1.38, 95% CI 1.12–1.71), a signal that Scotland did not replicate.",
+    "limits": "Guillain–Barré affects peripheral nerves. The stroke analysis tested multiple time windows. A French study of adults aged 18–74 found no increase in stroke after Pfizer or Moderna over three weeks.",
+    "sources": [
+      {
+        "label": "England and Scotland · neurology",
+        "url": "https://www.nature.com/articles/s41591-021-01556-7"
+      },
+      {
+        "label": "France · Guillain–Barré",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37788935/"
+      },
+      {
+        "label": "France · stroke",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35994748/"
+      }
+    ]
+  },
+  {
+    "title": "Placenta and newborns",
+    "level": "Clinical evidence",
+    "answer": "Researchers detected vaccine mRNA in two placentas soon after vaccination, while larger studies found no increase in the placental lesions or newborn complications examined.",
+    "evidence": "Researchers found vaccine mRNA in placentas 2 days after Moderna and 10 days after Pfizer, and in the only cord blood sample, collected in the Moderna case. A 20-person cohort found no readily detectable vaccine products at delivery, and a pathology study found no increase in selected lesions in 84 vaccinated pregnancies versus 116 controls. Among 196,470 Nordic newborns, neonatal mortality was 0.9 per 1,000 after maternal mRNA vaccination versus 1.8 per 1,000 without it.",
+    "limits": "Detection alone cannot establish injury. Timing and test sensitivity matter. Newborn outcomes cannot establish safety across childhood, and maternal differences may affect the mortality comparison.",
+    "sources": [
+      {
+        "label": "Two deliveries · tissue findings",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13322034/"
+      },
+      {
+        "label": "Pregnancy cohort",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9338928/"
+      },
+      {
+        "label": "Placental pathology",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8288194/"
+      },
+      {
+        "label": "Nordic newborns",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38319332/"
+      }
+    ]
+  },
+  {
+    "title": "Kidney inflammation and relapse",
+    "level": "Unresolved",
+    "answer": "A Canadian study found more relapses in patients with existing kidney disease after later doses, while other cohorts did not find a general increase.",
+    "evidence": "Among 1,105 Canadian adults with stable, biopsy-confirmed glomerular disease, the relapse hazard rose after dose two or three (hazard ratio 2.23, 95% CI 1.06–4.71). The estimated absolute increase over 30 days ranged from 1 to 5 percentage points by diagnosis. Swiss biopsy records showed no rise in new cases of four glomerular diseases during the mRNA campaign versus historical expectations (incidence rate ratio 0.86, 95% credible interval 0.73–1.02).",
+    "limits": "New disease and relapse are different outcomes. A Hong Kong study found no increased risk of new or recurrent glomerular disease following Pfizer or CoronaVac. The Canadian estimate cannot be generalized to healthy kidneys or a specific brand.",
+    "sources": [
+      {
+        "label": "Canada · relapses",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36332971/"
+      },
+      {
+        "label": "Switzerland · new diagnoses",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36096267/"
+      },
+      {
+        "label": "Hong Kong · hospital records",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36367015/"
+      }
+    ]
+  }
+]

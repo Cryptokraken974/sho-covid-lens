@@ -1,0 +1,451 @@
+{
+  "sources": [
+    {
+      "id": "rev-ca-2022",
+      "file": "rev-ca-2022.html",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/220124/dq220124a-eng.htm",
+      "title": "Deaths, 2020",
+      "issuer": "Statistics Canada",
+      "date": "2022-01-24"
+    },
+    {
+      "id": "rev-ca-2023",
+      "file": "rev-ca-2023.html",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/231127/t001b-eng.htm",
+      "title": "Leading causes of death, 2019–22",
+      "issuer": "Statistics Canada",
+      "date": "2023-11-27"
+    },
+    {
+      "id": "rev-ca-method-2023",
+      "file": "rev-ca-method-2023.html",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/231127/dq231127b-eng.htm",
+      "title": "Deaths, 2022",
+      "issuer": "Statistics Canada",
+      "date": "2023-11-27"
+    },
+    {
+      "id": "rev-ca-2024",
+      "file": "rev-ca-2024.html",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/241204/dq241204a-eng.htm",
+      "title": "Deaths, 2023",
+      "issuer": "Statistics Canada",
+      "date": "2024-12-04"
+    },
+    {
+      "id": "rev-ca-2025",
+      "file": "rev-ca-2025.html",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250305/t001a-eng.htm",
+      "title": "Leading causes of death in 2023",
+      "issuer": "Statistics Canada",
+      "date": "2025-03-05"
+    },
+    {
+      "id": "rev-ca-method-2026",
+      "file": "rev-ca-method-2026.html",
+      "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260113/dq260113b-eng.htm",
+      "title": "Deaths, 2024 · revisions to 2016–23",
+      "issuer": "Statistics Canada",
+      "date": "2026-01-13"
+    },
+    {
+      "id": "rev-ca-2026",
+      "file": "rev-ca-2026.zip",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100933-eng.zip",
+      "title": "Table 13-10-0933-01 · leading causes by province",
+      "issuer": "Statistics Canada",
+      "date": "2026-01-13"
+    },
+    {
+      "id": "rev-mn",
+      "file": "rev-mn.pdf",
+      "url": "https://wwwnc.cdc.gov/eid/article/30/7/pdfs/23-1522-combined.pdf",
+      "title": "COVID-19 death determination methods, Minnesota, USA, 2020–2022 · article and appendix",
+      "issuer": "Fess et al. · Emerging Infectious Diseases",
+      "date": "2024"
+    },
+    {
+      "id": "rev-ma",
+      "file": "rev-ma.html",
+      "url": "https://www.mass.gov/info-details/archive-of-covid-19-cases-in-massachusetts-2022-2023",
+      "title": "Archive of COVID-19 cases · March 2022 change",
+      "issuer": "Massachusetts Department of Public Health",
+      "date": "2022"
+    },
+    {
+      "id": "rev-ma-11",
+      "file": "rev-ma-11.xlsx",
+      "url": "https://www.mass.gov/doc/covid-19-raw-data-march-11-2022/download",
+      "title": "COVID-19 raw data · 11 March 2022",
+      "issuer": "Massachusetts Department of Public Health",
+      "date": "2022-03-11"
+    },
+    {
+      "id": "rev-ma-14",
+      "file": "rev-ma-14.xlsx",
+      "url": "https://www.mass.gov/doc/covid-19-raw-data-march-14-2022/download",
+      "title": "COVID-19 raw data · 14 March 2022",
+      "issuer": "Massachusetts Department of Public Health",
+      "date": "2022-03-14"
+    },
+    {
+      "id": "rev-nz",
+      "file": "rev-nz.pdf",
+      "url": "https://www.health.govt.nz/system/files/2023-03/h2023019972_response.pdf",
+      "title": "Official information response H2023019972 · timing and attribution",
+      "issuer": "New Zealand Ministry of Health",
+      "date": "2023-03-09"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rev-canada",
+      "title": "Underlying cause across releases",
+      "location": "Canada",
+      "period": "2020–23 deaths · releases to January 2026",
+      "summary": "Canada’s 2020 COVID-19 death count fell by 352 (2.18%) from January 2022 to January 2026 as the all-cause total rose by 1,619. The 2021–23 COVID-19 totals rose from the earlier releases shown.",
+      "method": "Compare national counts by year of death. Each row uses the same January 2026 endpoint. The two 2020 rows overlap. The earlier 2021 count was already a revision. For 2023, the earlier all-cause total was published in December 2024 and the COVID-19 count in March 2025.",
+      "limitations": "Net revisions include coverage and reporting changes. They cannot identify individual recodings or vaccination status. Earlier 2020–22 releases lacked Yukon deaths. Removing Yukon residents from the later series for sensitivity leaves 2020–22 differences versus November 2023 of -92, +141 and +219. Residence and place of death may differ. Nova Scotia had missing records in 2023.",
+      "columns": [
+        "Death year",
+        "Earlier release",
+        "COVID earlier",
+        "COVID Jan 2026",
+        "COVID change",
+        "All earlier",
+        "All Jan 2026"
+      ],
+      "rows": [
+        [
+          "2020",
+          "Jan 2022",
+          16151,
+          15799,
+          -352,
+          307205,
+          308824
+        ],
+        [
+          "2020",
+          "Nov 2023",
+          15890,
+          15799,
+          -91,
+          308412,
+          308824
+        ],
+        [
+          "2021",
+          "Nov 2023",
+          14466,
+          14618,
+          152,
+          311640,
+          313268
+        ],
+        [
+          "2022",
+          "Nov 2023",
+          19716,
+          19948,
+          232,
+          334081,
+          338217
+        ],
+        [
+          "2023",
+          "2024–25",
+          7963,
+          7978,
+          15,
+          326571,
+          327546
+        ]
+      ],
+      "refs": [
+        {
+          "id": "rev-ca-2022",
+          "at": "Opening paragraph and note"
+        },
+        {
+          "id": "rev-ca-2023",
+          "at": "Table 1 · total and COVID-19"
+        },
+        {
+          "id": "rev-ca-method-2023",
+          "at": "Note to readers"
+        },
+        {
+          "id": "rev-ca-2024",
+          "at": "Opening paragraph and Nova Scotia note"
+        },
+        {
+          "id": "rev-ca-2025",
+          "at": "Table 1 · rank 6"
+        },
+        {
+          "id": "rev-ca-method-2026",
+          "at": "Note to readers · revisions and Yukon"
+        },
+        {
+          "id": "rev-ca-2026",
+          "at": "13100933.csv · both sexes, Canada and Yukon, counts only"
+        }
+      ]
+    },
+    {
+      "id": "rev-minnesota",
+      "title": "Certificate mentions versus state review",
+      "location": "Minnesota, US",
+      "period": "19 Mar 2020 – 31 Dec 2022",
+      "summary": "Of 192 candidates with no reported underlying conditions, 187 met both definitions, four had a certificate mention only and one met the state definition only. Across all ages and histories, 413 certificate mentions were ruled out and 483 deaths were identified without a mention.",
+      "method": "Candidates met either definition. The state used laboratory results and certificates, supplemented where needed by clinical or autopsy evidence. A mention includes primary or contributory COVID-19. Subtract cases meeting both criteria from the state count to recover state-only cases. Net change is state count minus certificate count.",
+      "limitations": "These are linked classification differences. They do not prove later amendments to the original certificates. The state used the certificate as one input. Age, sex and condition rows are separate breakdowns of the same deaths. Neither vaccine status nor the population at risk is supplied here.",
+      "columns": [
+        "Group",
+        "Reviewed",
+        "Mention",
+        "Mention only",
+        "State only",
+        "State count",
+        "Net change"
+      ],
+      "rows": [
+        [
+          "All",
+          14004,
+          13521,
+          413,
+          483,
+          13591,
+          70
+        ],
+        [
+          "0–17",
+          19,
+          19,
+          5,
+          0,
+          14,
+          -5
+        ],
+        [
+          "18–49",
+          561,
+          548,
+          32,
+          13,
+          529,
+          -19
+        ],
+        [
+          "50–59",
+          920,
+          902,
+          17,
+          18,
+          903,
+          1
+        ],
+        [
+          "60–69",
+          1921,
+          1879,
+          38,
+          42,
+          1883,
+          4
+        ],
+        [
+          "70–79",
+          3176,
+          3083,
+          78,
+          93,
+          3098,
+          15
+        ],
+        [
+          "80+",
+          7407,
+          7090,
+          243,
+          317,
+          7164,
+          74
+        ],
+        [
+          "Male",
+          7518,
+          7273,
+          182,
+          245,
+          7336,
+          63
+        ],
+        [
+          "Female",
+          6486,
+          6248,
+          231,
+          238,
+          6255,
+          7
+        ],
+        [
+          "No reported conditions",
+          192,
+          191,
+          4,
+          1,
+          188,
+          -3
+        ],
+        [
+          "Reported conditions",
+          13300,
+          12825,
+          379,
+          475,
+          12921,
+          96
+        ],
+        [
+          "Unknown history",
+          512,
+          505,
+          30,
+          7,
+          482,
+          -23
+        ]
+      ],
+      "refs": [
+        {
+          "id": "rev-mn",
+          "at": "Tables 1 and 3, pp. 1355 and 1357 · Appendix Tables 1–2 and case definitions"
+        }
+      ]
+    },
+    {
+      "id": "rev-massachusetts",
+      "title": "Counting rule changed retrospectively",
+      "location": "Massachusetts, US",
+      "period": "11 and 14 Mar 2022 releases",
+      "summary": "Reported COVID-associated deaths fell by 3,770. Recounting confirmed plus probable deaths over the same 731 dates of death yields a decrease of 3,764.",
+      "method": "Sum daily counts in both workbooks over 10 March 2020 to 10 March 2022 inclusive. Compare those sums with the separate cumulative totals by report date. Each percentage uses the earlier count.",
+      "limitations": "The health department changed its surveillance definition. These are net differences that may include ordinary reporting updates. No certificate transition or all-cause deletion can be inferred. The final two rows use different clocks and overlap.",
+      "columns": [
+        "Series",
+        "11 Mar",
+        "14 Mar",
+        "Change",
+        "Change (%)"
+      ],
+      "rows": [
+        [
+          "2020 from 10 Mar",
+          12608,
+          10735,
+          -1873,
+          -14.86
+        ],
+        [
+          "2021",
+          7818,
+          6142,
+          -1676,
+          -21.44
+        ],
+        [
+          "2022 to 10 Mar",
+          3318,
+          3103,
+          -215,
+          -6.48
+        ],
+        [
+          "Common dates",
+          23744,
+          19980,
+          -3764,
+          -15.85
+        ],
+        [
+          "Report totals",
+          23751,
+          19981,
+          -3770,
+          -15.87
+        ]
+      ],
+      "refs": [
+        {
+          "id": "rev-ma",
+          "at": "March 2022 · surveillance change notice"
+        },
+        {
+          "id": "rev-ma-11",
+          "at": "DateofDeath cols B and D · DeathsReported row 565"
+        },
+        {
+          "id": "rev-ma-14",
+          "at": "DateofDeath cols B and D · DeathsReported row 566"
+        }
+      ]
+    },
+    {
+      "id": "rev-new-zealand",
+      "title": "Positive test versus coded cause",
+      "location": "New Zealand",
+      "period": "March 2023 snapshot",
+      "summary": "Of 3,922 deaths within 28 days of a positive test, 969 (24.7%) were coded unrelated and 471 were awaiting coding. Another 66 deaths outside 28 days had COVID-19 as an underlying or contributory cause.",
+      "method": "The ministry distinguished announced deaths among people with COVID-19 from deaths attributed to COVID-19. Its 2021 reporting focused on positive tests. Attribution reporting began in 2022. Counts were transcribed from the embedded table and checked against both sets of totals.",
+      "limitations": "A snapshot cannot show how many certificates were amended. Beyond 28 days, the ministry removed unrelated deaths from the announced total. Zero in that cell reflects this reporting rule. No complete revision timeline is provided.",
+      "columns": [
+        "Coding",
+        "Within 28 days",
+        "After 28 days",
+        "Total"
+      ],
+      "rows": [
+        [
+          "Underlying",
+          1575,
+          36,
+          1611
+        ],
+        [
+          "Contributory",
+          907,
+          30,
+          937
+        ],
+        [
+          "Unrelated",
+          969,
+          0,
+          969
+        ],
+        [
+          "Not yet coded",
+          471,
+          22,
+          493
+        ],
+        [
+          "All announced",
+          3922,
+          88,
+          4010
+        ]
+      ],
+      "refs": [
+        {
+          "id": "rev-nz",
+          "at": "Pages 1–2 · Deaths with COVID-19 and removal rule"
+        }
+      ]
+    }
+  ]
+}

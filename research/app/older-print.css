@@ -1,0 +1,55 @@
+@media print {
+  .old-print .fp-sheet h1 {
+    font-size: 30pt;
+    max-width: 595px;
+    margin-top: 23px;
+  }
+  .old-print .old-forest {
+    display: block;
+    width: 100%;
+    margin-top: 11px;
+    fill: #17373a;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+  .old-print .fp-sheet p {
+    font-size: 9.5pt;
+    line-height: 1.41;
+  }
+  .old-print .fp-sheet .fp-intro {
+    font-size: 11pt;
+  }
+  .old-print .fp-sheet .fp-small {
+    font-size: 8.8pt;
+  }
+  .old-print .fp-note p {
+    font-size: 9.35pt;
+  }
+  .old-print .fp-table {
+    font-size: 8.55pt;
+  }
+  .old-print .fp-table th,
+  .old-print .fp-table td {
+    padding: 3.7px 5px;
+  }
+  .old-print .fp-key {
+    grid-template-columns: 125px 1fr;
+  }
+
+  .old-print .fp-sheet:is(:nth-of-type(3), :nth-of-type(4)) .fp-table :is(th, td) {
+    padding-block: 2.6px;
+  }
+  .old-print .fp-sheet:nth-of-type(3) :is(p, .fp-small) {
+    line-height: 1.32;
+  }
+  .old-print .fp-sheet:nth-of-type(3) h3 {
+    margin-top: 11px;
+  }
+  .old-print .fp-sheet:nth-of-type(8) .fp-key {
+    row-gap: 7px;
+    line-height: 1.33;
+  }
+  .old-print .fp-sheet:nth-of-type(8) .fp-small {
+    font-size: 8.6pt;
+  }
+}

@@ -1,0 +1,702 @@
+.protocols {
+  padding: 30px 0 50px;
+  overflow-wrap: anywhere;
+}
+.pr-mast {
+  margin-bottom: 22px;
+}
+.pr-mast h1 {
+  font:
+    520 36px/1.12 "Newsreader Variable",
+    Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin-bottom: 4px;
+}
+.pr-mast > a {
+  flex: none;
+}
+.pr-layout {
+  display: grid;
+  align-items: start;
+  gap: 22px;
+  grid-template-columns: clamp(265px, 24%, 305px) minmax(0, 1fr);
+}
+.pr-rail {
+  --rail: 18px;
+  padding: var(--rail) 0;
+}
+.pr-rail > .between,
+.pr-rail details,
+.pr-gap,
+.pr-rail .search {
+  margin-inline: var(--rail);
+}
+.pr-rail .between > b {
+  font-weight: 620;
+  font-size: 15px;
+  letter-spacing: -0.025em;
+}
+.pr-rail .search {
+  margin-block: 14px 16px;
+}
+.pr-links a {
+  border-top: 1px solid var(--line);
+  color: var(--body);
+  display: grid;
+  gap: 5px;
+  padding: 16px var(--rail);
+  text-decoration: none;
+}
+.pr-links a:hover {
+  background: var(--faint);
+}
+.pr-links a:focus-visible {
+  outline-offset: -3px;
+}
+.pr-links a[aria-current] {
+  background: var(--wash);
+  box-shadow: inset 3px 0 var(--fill);
+}
+.pr-links a b {
+  color: var(--ink);
+}
+.pr-links a[aria-current] b,
+.pr-links a[aria-current] svg {
+  color: var(--accent);
+}
+.pr-links a span {
+  font-size: 13px;
+  line-height: 1.55;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pr-links a small {
+  font-size: 11.5px;
+}
+.pr-links > p {
+  padding: 0 var(--rail) 16px;
+}
+.pr-rail details {
+  margin: 0;
+  border-top: 1px solid var(--line);
+  padding: 16px var(--rail) 0;
+}
+.protocols summary {
+  font-weight: 530;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--body);
+}
+.pr-rail details p,
+.protocols details p {
+  font-size: 13px;
+  margin: 9px 0;
+}
+.pr-gap {
+  margin-top: 12px;
+}
+.pr-body {
+  min-width: 0;
+  --pad: clamp(18px, 2.1vw, 30px);
+}
+.pr-body > .panel + .panel,
+.pr-body > .panel + button {
+  margin-top: 16px;
+}
+.pr-header {
+  padding: 17px var(--pad) 0;
+}
+.pr-header:not(:has(.pr-tabs)) {
+  padding-bottom: 20px;
+}
+.pr-header h2 {
+  font:
+    520 clamp(25px, 2.15vw, 31px)/1.17 "Newsreader Variable",
+    Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  margin: 10px 0;
+  text-wrap: pretty;
+}
+.pr-title .row-info small {
+  color: var(--accent);
+  font-weight: 590;
+  font-size: 13px;
+}
+.pr-meta,
+.pr-actions,
+.pr-actions a,
+.pr-meta a,
+.protocols h4,
+.pr-upload,
+.protocol-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.pr-meta,
+.pr-actions,
+.protocols .between {
+  flex-wrap: wrap;
+}
+.pr-meta,
+.pr-actions {
+  font-size: 13px;
+  gap: 9px 18px;
+  font-weight: 520;
+}
+.pr-actions {
+  gap: 9px 13px;
+}
+.pr-meta a {
+  gap: 2px;
+}
+.protocols .outline {
+  border: 1px solid var(--outline);
+  color: var(--body);
+  min-height: 33px;
+  padding: 0 10px;
+}
+.pr-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-radius: 10px;
+  background: var(--faint);
+  border: 1px solid var(--line);
+  margin-top: 17px;
+  padding: 11px 0;
+}
+.pr-timeline div {
+  padding: 0 16px;
+}
+.pr-timeline div + div {
+  border-left: 1px solid var(--outline);
+}
+.pr-timeline small {
+  font-size: 12px;
+}
+.pr-timeline b {
+  font-size: 13px;
+  font-weight: 560;
+}
+.pr-limit {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: 10px 0 4px;
+  line-height: 1.5;
+}
+.pr-limit svg {
+  display: inline;
+  vertical-align: -3px;
+  margin-right: 6px;
+}
+.pr-limit button {
+  display: inline-flex;
+  font-size: 12.5px;
+}
+.pr-tabs {
+  padding-inline: 0;
+  border-bottom: 0;
+  height: 48px;
+  gap: 27px;
+}
+.pr-checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  margin: 16px 0;
+}
+.pr-checks button {
+  padding: 13px 15px;
+  display: grid;
+  align-content: space-between;
+  align-items: start;
+  justify-content: start;
+  text-align: left;
+  background: var(--paper);
+  border: 1px solid var(--outline);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  gap: 6px;
+}
+.pr-checks button:hover {
+  border-color: var(--fill);
+}
+.pr-checks button[aria-pressed="true"] {
+  border-color: var(--fill);
+  box-shadow: inset 0 0 0 1px var(--fill);
+  background: var(--wash);
+}
+.pr-checks b {
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.protocol-badge {
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 540;
+  gap: 5px;
+  color: var(--muted);
+}
+.protocol-badge.review {
+  color: var(--warn);
+}
+.protocol-badge.aligned {
+  color: var(--accent);
+}
+.protocol-badge.documented {
+  color: var(--outside);
+}
+.pr-card {
+  padding: var(--pad);
+}
+.pr-card h3 {
+  margin: 7px 0;
+  font-weight: 610;
+  letter-spacing: -0.035em;
+  font-size: 21px;
+  line-height: 1.3;
+}
+.protocols h4 {
+  font-size: 14px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  margin: 0;
+}
+.pr-card > p {
+  font-size: 13.5px;
+  max-width: 90ch;
+}
+.pr-compare {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  margin: 19px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.pr-compare > div {
+  padding: 17px 20px;
+}
+.pr-compare > div:first-child {
+  background: var(--faint);
+}
+.pr-compare > div + div {
+  border-left: 1px solid var(--line);
+}
+.pr-compare > div h4 {
+  margin-bottom: 4px;
+}
+.pr-compare > div h4 svg {
+  color: var(--accent);
+}
+.passage {
+  padding: 15px 0 2px;
+}
+.passage + .passage,
+.pr-snips + .pr-snips,
+.pr-note {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+}
+.passage p {
+  font-size: 14px;
+  color: var(--ink);
+  line-height: 1.62;
+  margin: 0;
+  white-space: pre-line;
+}
+.passage small,
+.pr-compare small {
+  font-size: 12px;
+  margin: 4px 0;
+}
+.passage b {
+  font-weight: 560;
+}
+.pr-compare .passage small {
+  font:
+    11.5px/1.5 ui-monospace,
+    Menlo,
+    monospace;
+  color: var(--muted);
+  margin-top: 6px;
+}
+.pr-empty {
+  color: var(--muted);
+  margin: 16px 0;
+}
+.pr-snips + .pr-snips,
+.pr-note {
+  padding-top: 14px;
+}
+.pr-snips[open] summary {
+  margin-bottom: 8px;
+}
+.pr-note form,
+.pr-versions {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 16px 0 6px;
+  align-items: end;
+}
+.pr-note form label:last-of-type {
+  grid-column: 1/-1;
+}
+.pr-note form button {
+  justify-self: end;
+}
+.protocols label:not(.search),
+.protocols select {
+  font-size: 13px;
+  color: var(--body);
+  font-weight: 530;
+}
+.pr-note form label,
+.pr-versions label {
+  display: grid;
+  gap: 6px;
+}
+.protocols :is(select, textarea),
+.pr-note input {
+  box-sizing: border-box;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper);
+  font-size: 13px;
+  padding: 8px 10px;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+}
+.protocols textarea {
+  resize: vertical;
+  font-weight: 420;
+}
+.pr-setup {
+  border-top: 1px solid var(--line);
+  margin: 16px 0 4px;
+  padding-top: 16px;
+}
+.pr-versions {
+  grid-template-columns: 0.85fr 1fr 1fr;
+}
+.pr-upload {
+  position: relative;
+  cursor: pointer;
+}
+.pr-upload input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.pr-upload:focus-within {
+  outline: 2px solid var(--accent);
+}
+.pr-setup .pr-actions,
+.pr-card .pr-actions {
+  margin: 15px 0;
+}
+.pr-card .search {
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+}
+.pr-version-table {
+  width: 100%;
+  margin: 12px 0;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: var(--body);
+}
+.pr-version-table th,
+.pr-version-table td {
+  padding: 9px 6px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+.pr-version-table th {
+  font-weight: 580;
+  color: var(--ink);
+}
+.pr-version-table thead {
+  background: var(--faint);
+}
+.pr-version-table th:first-child {
+  width: 21%;
+  min-width: 62px;
+}
+.pr-version-table td:nth-child(2) {
+  width: 28%;
+}
+.pr-dates {
+  padding: 0;
+  margin: 20px 0;
+  list-style: none;
+}
+.pr-dates li {
+  display: flex;
+  position: relative;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 13px;
+}
+.pr-dates li small {
+  flex: none;
+  width: 110px;
+}
+.pr-dates li b {
+  font-weight: 540;
+  margin-left: 20px;
+}
+.pr-dates li:before,
+.pr-dates li:after {
+  content: "";
+  position: absolute;
+  left: 109px;
+}
+.pr-dates li:before {
+  width: 2px;
+  inset-block: 0;
+  background: var(--line);
+}
+.pr-dates li:after {
+  height: 8px;
+  width: 8px;
+  left: 106px;
+  box-shadow: 0 0 0 4px var(--paper);
+  background: var(--fill);
+  border-radius: 100%;
+}
+.pr-pages {
+  border-top: 1px solid var(--line);
+  margin-top: 22px;
+  padding-top: 16px;
+}
+.pr-pages pre {
+  background: var(--faint);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  white-space: pre;
+  overflow: auto;
+  max-height: 68vh;
+  font:
+    13px/1.55 ui-monospace,
+    Menlo,
+    monospace;
+  letter-spacing: normal;
+  padding: 18px;
+  tab-size: 3;
+}
+.pr-pages .search {
+  margin: 8px 0;
+}
+@media (min-width: 781px) and (max-width: 1100px) {
+  .bar {
+    gap: 24px;
+  }
+  .bar nav {
+    gap: 18px;
+  }
+  .bar nav button svg {
+    display: none;
+  }
+  .bar .export span {
+    display: none;
+  }
+  .pr-layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+    gap: 14px;
+  }
+  .pr-checks {
+    grid-template-columns: repeat(auto-fit, minmax(112px, 1fr));
+  }
+  .pr-checks button {
+    padding: 11px 9px;
+  }
+  .pr-checks b {
+    font-size: 13px;
+  }
+  .pr-timeline div {
+    padding-inline: 10px;
+  }
+  .pr-compare > div {
+    padding: 13px;
+  }
+}
+@media (max-width: 940px) {
+  .pr-compare {
+    grid-template-columns: 1fr;
+  }
+  .pr-compare > div + div {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .pr-versions {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 780px) {
+  .protocols {
+    padding-top: 20px;
+  }
+  .pr-mast h1 {
+    font-size: 30px;
+  }
+  .pr-mast > a,
+  .pr-rail > .between,
+  .pr-rail details,
+  .pr-links a span,
+  .pr-links a svg,
+  .pr-rail .search {
+    display: none;
+  }
+  .pr-layout {
+    display: block;
+  }
+  .pr-rail {
+    margin-bottom: 12px;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+    border: 0;
+    border-radius: 0;
+  }
+  .pr-links {
+    display: flex;
+    overflow: auto;
+    gap: 7px;
+    padding: 1px 1px 6px;
+  }
+  .pr-links a {
+    padding: 11px 14px;
+    white-space: nowrap;
+    flex: none;
+    border-radius: 10px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    gap: 1px;
+  }
+  .pr-links a[aria-current] {
+    border-color: var(--fill);
+    box-shadow: none;
+  }
+  .pr-links a small {
+    font-size: 11px;
+  }
+  .pr-checks {
+    display: flex;
+    overflow-x: auto;
+    margin: 12px 0;
+    gap: 7px;
+    padding-bottom: 5px;
+  }
+  .pr-checks button {
+    white-space: nowrap;
+    padding: 11px 13px;
+    flex: none;
+  }
+  .pr-note form {
+    grid-template-columns: 1fr;
+  }
+  .pr-note form button {
+    justify-self: start;
+  }
+  .pr-versions {
+    gap: 10px;
+  }
+  .pr-card h3 {
+    font-size: 19px;
+  }
+  .pr-mast {
+    margin-bottom: 14px;
+  }
+  .pr-mast p {
+    font-size: 13px;
+  }
+  .pr-pages .search {
+    flex: 1;
+  }
+}
+@media (max-width: 640px) {
+  .pr-title .pr-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .pr-title select {
+    max-width: 145px;
+  }
+  .pr-body {
+    --pad: 14px;
+  }
+  .pr-timeline {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 0;
+    margin-top: 12px;
+  }
+  .pr-timeline div:nth-child(3) {
+    border: 0;
+  }
+  .pr-timeline div {
+    padding: 0 10px;
+  }
+  .pr-header h2 {
+    font-size: 23px;
+  }
+  .pr-meta {
+    font-size: 12px;
+    gap: 8px 13px;
+  }
+  .pr-limit svg,
+  .pr-tabs span,
+  .bar nav button svg {
+    display: none;
+  }
+  .pr-tabs {
+    gap: 8px;
+    justify-content: space-between;
+  }
+  .pr-tabs button {
+    font-size: 12px;
+  }
+  .pr-links a:focus-visible,
+  .pr-checks button:focus-visible {
+    outline-offset: -3px;
+  }
+  .pr-pages .search {
+    flex: auto;
+  }
+}
+@media (max-width: 475px) {
+  .bar nav {
+    gap: 5px;
+  }
+  .bar nav button {
+    font-size: 11.5px;
+    letter-spacing: -0.03em;
+  }
+}
+@media (max-width: 372px) {
+  .bar nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    height: 54px;
+  }
+  .bar nav button {
+    white-space: normal;
+    line-height: 1.2;
+    font-size: 11px;
+  }
+  .pr-tabs button {
+    font-size: 11px;
+  }
+}

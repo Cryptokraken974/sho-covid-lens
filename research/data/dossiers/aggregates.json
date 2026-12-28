@@ -1,0 +1,247 @@
+{
+  "files_verified": 5,
+  "arm_order": [
+    "vaccine",
+    "placebo"
+  ],
+  "pfizer": {
+    "unique_records_per_release": 48091,
+    "columns_per_release_including_key": [
+      224,
+      224
+    ],
+    "shared_columns_including_key": 223,
+    "changed_shared_columns": 0,
+    "phase23_randomized": 46441,
+    "unique_randomization_numbers": 46441,
+    "multiple_enrollment": [
+      7,
+      5
+    ],
+    "multiple_enrollment_flags": {
+      "RAND1FL": [
+        0,
+        0
+      ],
+      "SAFFL": [
+        7,
+        5
+      ],
+      "SAF2FL": [
+        0,
+        0
+      ],
+      "EVALEFFL": [
+        0,
+        1
+      ],
+      "DTHFL": [
+        0,
+        0
+      ],
+      "CDECASE": [
+        0,
+        0
+      ]
+    },
+    "all_age_case_flags": [
+      77,
+      850
+    ],
+    "adolescent_case_flags": [
+      0,
+      16
+    ],
+    "age16plus": {
+      "randomized": [
+        22085,
+        22080
+      ],
+      "case_flags": [
+        77,
+        834
+      ],
+      "excluded": [
+        949,
+        780
+      ],
+      "any_reason": {
+        "eligibility": [
+          32,
+          30
+        ],
+        "site": [
+          21,
+          22
+        ],
+        "doses": [
+          718,
+          729
+        ],
+        "early_disclosure": [
+          44,
+          11
+        ],
+        "deviations": [
+          240,
+          58
+        ]
+      },
+      "sole_reason": {
+        "eligibility": [
+          0,
+          3
+        ],
+        "site": [
+          0,
+          0
+        ],
+        "doses": [
+          664,
+          685
+        ],
+        "early_disclosure": [
+          18,
+          11
+        ],
+        "deviations": [
+          183,
+          29
+        ]
+      },
+      "multiple_reasons": [
+        84,
+        52
+      ],
+      "classification_discrepancies": 0,
+      "disclosure_date_flag_discrepancies": 0,
+      "outside_interval": 633,
+      "outside_interval_retained": 0,
+      "chronology": {
+        "consent_after_dose": 1,
+        "consent_after_randomization": 1,
+        "randomization_after_dose": 1
+      },
+      "chronology_affected": 2,
+      "chronology_retained": 0
+    },
+    "nonidentifier_profile": {
+      "complete": 43361,
+      "shared_without_times": 4302,
+      "shared_with_times": 0
+    },
+    "death": {
+      "by_assignment": [
+        19,
+        19
+      ],
+      "after_crossover": [
+        0,
+        2
+      ],
+      "on_or_before_blinded_censor": [
+        16,
+        15
+      ],
+      "by_censor_sensitivity": {
+        "SAFFL": [
+          16,
+          15
+        ],
+        "SAF1FL": [
+          15,
+          14
+        ],
+        "SAF2FL": [
+          16,
+          15
+        ]
+      },
+      "separate_subgroup_by_censor": [
+        1,
+        1
+      ],
+      "without_unblinding_date": [
+        16,
+        15
+      ],
+      "by_safety_population": {
+        "SAFFL": [
+          19,
+          19
+        ],
+        "SAF1FL": [
+          18,
+          18
+        ],
+        "SAF2FL": [
+          19,
+          19
+        ]
+      },
+      "inconsistent_date_or_disposition": 0,
+      "dosed_after_death": 0,
+      "days_after_last_dose_vaccinated": {
+        "min": 3.0,
+        "max": 142.0
+      },
+      "vaccinated_under_62_days": 6
+    }
+  },
+  "moderna": {
+    "dm_records": 32102,
+    "assigned": 30423,
+    "dosed": 30351,
+    "last_dose_recorded": 30351,
+    "missing_consent_date": 5,
+    "missing_consent_date_dosed": 0,
+    "dose_before_consent": 0,
+    "last_before_first": 0,
+    "last_after_death": 0,
+    "death_date_mismatch": 0,
+    "death_by_exposure": {
+      "Placebo": 17,
+      "Placebo-mRNA-1273": 3,
+      "mRNA-1273": 24
+    },
+    "efficacy_rows": 18102,
+    "efficacy_ids": 2195,
+    "efficacy_parameters": 12,
+    "unmatched_ids": 0,
+    "discordant_linked_rows": 0,
+    "exact_duplicates": 0,
+    "repeat_person_parameter_day": 264,
+    "repeat_analysis_person_parameter_period": 0,
+    "per_protocol_ids_in_adeff": 1958,
+    "dose_intervals": {
+      "min": 24.0,
+      "max": 42.0,
+      "count": 1958.0
+    },
+    "part_a_covid_death": [
+      1,
+      3
+    ],
+    "covid_deaths_missing_in_dm": 0,
+    "COVIDA": {
+      "uncensored": [
+        56,
+        745
+      ],
+      "proxy_censored": [
+        55,
+        744
+      ]
+    },
+    "COVIDSVA": {
+      "uncensored": [
+        2,
+        107
+      ],
+      "proxy_censored": [
+        2,
+        106
+      ]
+    }
+  }
+}

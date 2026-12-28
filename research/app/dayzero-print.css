@@ -1,0 +1,54 @@
+@media print {
+  .dz-print .fp-foot div {
+    line-height: 1.35;
+  }
+  .dz-print .fp-foot a {
+    font-size: 7.7pt;
+    text-transform: none;
+  }
+  .dz-print .fp-leads div {
+    grid-template-columns: 154px 1fr;
+  }
+  .dz-print .fp-table {
+    font-size: 8.7pt;
+  }
+  .dz-print .fp-dense {
+    font-size: 8.4pt;
+  }
+  .dz-print .fp-sheet:nth-of-type(12) .fp-dense td,
+  .dz-print .fp-sheet:nth-of-type(12) .fp-dense th {
+    padding-block: 1.8px;
+  }
+  .dz-print .fp-sheet:nth-of-type(13) .fp-dense {
+    font-size: 8.2pt;
+  }
+  .dz-print .fp-sheet:nth-of-type(13) .fp-small {
+    font-size: 8.5pt;
+  }
+  .dz-print .fp-banner strong {
+    text-align: right;
+  }
+  .dz-print .fp-key {
+    grid-template-columns: 162px 1fr;
+  }
+  .dz-print .fp-table tr > th:first-child {
+    white-space: nowrap;
+  }
+  .dz-print .fp-table thead th {
+    line-height: 1.2;
+  }
+  .dz-print .fp-sheet:not(:first-child) a {
+    text-decoration-skip-ink: auto;
+  }
+  .dz-print .fp-table th,
+  .dz-print .fp-table td {
+    padding: 4px 5px;
+  }
+  .dz-print .fp-dense th,
+  .dz-print .fp-dense td {
+    padding: 2.6px 5px;
+  }
+  .dz-print .fp-note b {
+    font-weight: 655;
+  }
+}

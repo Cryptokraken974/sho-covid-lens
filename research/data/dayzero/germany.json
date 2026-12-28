@@ -1,0 +1,554 @@
+{
+  "sources": [
+    {
+      "id": "de-rki-2023",
+      "file": "de-rki-2023.csv",
+      "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/b9cc47229597a474d6e462ab59181032a19d8dd6/COVID-19-Todesfaelle_Altersgruppen.csv",
+      "title": "National COVID-19 deaths by week and age · 2023-12-30",
+      "issuer": "Robert Koch Institute",
+      "date": "2023-12-30"
+    },
+    {
+      "id": "de-rki-2024",
+      "file": "de-rki-2024.csv",
+      "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/983ddea42230746469474c2b3c93403cc21e7cda/COVID-19-Todesfaelle_Altersgruppen.csv",
+      "title": "National COVID-19 deaths by week and age · 2024-12-30",
+      "issuer": "Robert Koch Institute",
+      "date": "2024-12-30"
+    },
+    {
+      "id": "de-rki-2025",
+      "file": "de-rki-2025.csv",
+      "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/825c9937539fcb423c8214c7745a0f3c59a84d80/COVID-19-Todesfaelle_Altersgruppen.csv",
+      "title": "National COVID-19 deaths by week and age · 2025-12-30",
+      "issuer": "Robert Koch Institute",
+      "date": "2025-12-30"
+    },
+    {
+      "id": "de-rki-2026",
+      "file": "de-rki-2026.csv",
+      "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/c3c5b6d2049626b9d5364aa02f04eb5aeb286146/COVID-19-Todesfaelle_Altersgruppen.csv",
+      "title": "National COVID-19 deaths by week and age · 2026-12-18",
+      "issuer": "Robert Koch Institute",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "de-rki-method",
+      "file": "de-rki-method.md",
+      "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/c3c5b6d2049626b9d5364aa02f04eb5aeb286146/Readme.md",
+      "title": "COVID-19 notifications · date fields and corrections",
+      "issuer": "Robert Koch Institute",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "de-PD21_327_23211",
+      "file": "de-PD21_327_23211.html",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/07/PD21_327_23211.html",
+      "title": "Provisional causes of death in 2020",
+      "issuer": "Federal Statistical Office of Germany · Destatis",
+      "date": "2021-07-08"
+    },
+    {
+      "id": "de-PD21_505_23211",
+      "file": "de-PD21_505_23211.html",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/11/PD21_505_23211.html",
+      "title": "Underlying causes of death in 2020",
+      "issuer": "Federal Statistical Office of Germany · Destatis",
+      "date": "2021-11-04"
+    },
+    {
+      "id": "de-PD21_563_12",
+      "file": "de-PD21_563_12.html",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/12/PD21_563_12.html",
+      "title": "Final underlying and accompanying COVID-19 in 2020",
+      "issuer": "Federal Statistical Office of Germany · Destatis",
+      "date": "2021-12-09"
+    },
+    {
+      "id": "de-PD22_544_23211",
+      "file": "de-PD22_544_23211.html",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2022/12/PD22_544_23211.html",
+      "title": "Underlying causes of death in 2021",
+      "issuer": "Federal Statistical Office of Germany · Destatis",
+      "date": "2022-12-16"
+    },
+    {
+      "id": "de-PD23_441_23211",
+      "file": "de-PD23_441_23211.html",
+      "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/11/PD23_441_23211.html",
+      "title": "Underlying causes of death in 2022",
+      "issuer": "Federal Statistical Office of Germany · Destatis",
+      "date": "2023-11-15"
+    },
+    {
+      "id": "de-destatis-2026",
+      "file": "de-destatis-2026.xlsx",
+      "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Todesursachen/Publikationen/Downloads-Todesursachen/statistischer-bericht-monatliche-todesursachenstatistik-5232102.xlsx?__blob=publicationFile&v=46",
+      "title": "Monthly causes of death · final annual tables 2020–25",
+      "issuer": "Federal Statistical Office of Germany · Destatis",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "de-munich",
+      "file": "de-munich.json",
+      "url": "https://link.springer.com/article/10.1007/s00194-026-00828-1",
+      "title": "Death certificates and autopsies in Munich · Crossref abstract",
+      "issuer": "Gleich et al. · Rechtsmedizin",
+      "date": "2026-05-08"
+    }
+  ],
+  "sections": [
+    {
+      "id": "de-rki",
+      "title": "Did reported COVID-19 deaths change years later?",
+      "period": "2020-W11 to 2022-W52 · four December releases",
+      "location": "Germany",
+      "summary": "RKI reported 161,349 deaths for the same 147 weeks in December 2023 and 161,299 in December 2026. A net fall of 50 (0.031%) combines 37 weekly decreases totalling 51 and 1 weekly increase of 1.",
+      "method": "Sum each ISO transmission week once using the all-age row. The year rows and age rows each describe the same reporting period. The age residual is the all-age total minus the six age bands. It remains unexplained.",
+      "limitations": "Transmission can follow death by weeks. These surveillance revisions give no reasons or certificate histories. They cannot count deaths reassigned to another cause. The comparison starts in late 2023, so earlier revisions are outside this test.",
+      "columns": [
+        "Reporting year or age",
+        "Dec 2023",
+        "Dec 2024",
+        "Dec 2025",
+        "Dec 2026",
+        "Net change"
+      ],
+      "rows": [
+        [
+          "2020",
+          34061,
+          34059,
+          34052,
+          34051,
+          -10
+        ],
+        [
+          "2021",
+          77838,
+          77811,
+          77809,
+          77809,
+          -29
+        ],
+        [
+          "2022",
+          49450,
+          49443,
+          49441,
+          49439,
+          -11
+        ],
+        [
+          "All weeks",
+          161349,
+          161313,
+          161302,
+          161299,
+          -50
+        ],
+        [
+          "Age 00–04",
+          43,
+          43,
+          43,
+          43,
+          0
+        ],
+        [
+          "Age 05–14",
+          37,
+          37,
+          37,
+          37,
+          0
+        ],
+        [
+          "Age 15–34",
+          448,
+          448,
+          448,
+          448,
+          0
+        ],
+        [
+          "Age 35–59",
+          7950,
+          7948,
+          7948,
+          7948,
+          -2
+        ],
+        [
+          "Age 60–79",
+          48376,
+          48367,
+          48363,
+          48361,
+          -15
+        ],
+        [
+          "Age 80+",
+          104485,
+          104460,
+          104453,
+          104452,
+          -33
+        ],
+        [
+          "Age residual",
+          10,
+          10,
+          10,
+          10,
+          0
+        ]
+      ],
+      "refs": [
+        {
+          "id": "de-rki-2023",
+          "at": "Todesfaelle · 2020-W11 to 2022-W52"
+        },
+        {
+          "id": "de-rki-2024",
+          "at": "Todesfaelle · 2020-W11 to 2022-W52"
+        },
+        {
+          "id": "de-rki-2025",
+          "at": "Todesfaelle · 2020-W11 to 2022-W52"
+        },
+        {
+          "id": "de-rki-2026",
+          "at": "Todesfaelle · 2020-W11 to 2022-W52"
+        },
+        {
+          "id": "de-rki-method",
+          "at": "Weekly age series · Datum and Todesfaelle"
+        }
+      ]
+    },
+    {
+      "id": "de-final",
+      "title": "Did the final German certificate totals change?",
+      "period": "Deaths in 2020–22 · original final releases vs December 2026",
+      "location": "Germany",
+      "summary": "All three national underlying-cause totals match their later republication. Destatis separately cites 73,215 RKI surveillance deaths for 2021 alongside 71,331 death certificates with COVID-19 as the underlying cause. These are different definitions.",
+      "method": "Add lab-confirmed U07.1 and clinically identified U07.2 deaths in each original annual release. Repeat with the final annual columns in the December 2026 workbook. Destatis uses the death certificate to select one underlying cause under WHO rules.",
+      "limitations": "The later tables retain the original final reference dates. This checks republication, without independently recoding records. Equal totals can hide offsetting changes. No certificate version histories were supplied.",
+      "columns": [
+        "Death year",
+        "First final release",
+        "Lab confirmed",
+        "Clinical",
+        "Original sum",
+        "2026 sum",
+        "Change"
+      ],
+      "rows": [
+        [
+          "2020",
+          "2021-11-04",
+          38510,
+          1248,
+          39758,
+          39758,
+          0
+        ],
+        [
+          "2021",
+          "2022-12-16",
+          70759,
+          572,
+          71331,
+          71331,
+          0
+        ],
+        [
+          "2022",
+          "2023-11-15",
+          52029,
+          328,
+          52357,
+          52357,
+          0
+        ]
+      ],
+      "refs": [
+        {
+          "id": "de-PD21_505_23211",
+          "at": "Annual total and method note · U07.1 and U07.2"
+        },
+        {
+          "id": "de-PD22_544_23211",
+          "at": "Annual total and method note · U07.1 and U07.2"
+        },
+        {
+          "id": "de-PD23_441_23211",
+          "at": "Annual total and method note · U07.1 and U07.2"
+        },
+        {
+          "id": "de-destatis-2026",
+          "at": "23211-b07 · N38:N39, b06 and b05 · N39:N40"
+        }
+      ]
+    },
+    {
+      "id": "de-provisional",
+      "title": "What happened between provisional and final coding?",
+      "period": "Deaths in 2020 · 8 July vs 9 December 2021",
+      "location": "Germany",
+      "summary": "The provisional count rose by 9,622 when finalised. November and December alone gained 9,287 underlying COVID-19 deaths. May through August each fell. The provisional annual file covered 905,075 deaths across all causes, compared with 985,572 when complete.",
+      "method": "Compare U07.1 plus U07.2 in both releases by month of death. Coverage is the provisional share processed across all causes. The final count of 8,102 accompanying cases describes certificates on which a different cause was selected as underlying.",
+      "limitations": "Three states initially lacked secondary COVID-19 reporting. Late submissions and coding changes cannot be separated. January and February have non-numeric entries and are omitted from monthly comparisons. The annual line uses all published annual totals.",
+      "columns": [
+        "2020",
+        "Processed %",
+        "Initial underlying",
+        "Final underlying",
+        "Change",
+        "Initial secondary",
+        "Final secondary"
+      ],
+      "rows": [
+        [
+          "Mar",
+          99.46,
+          978,
+          1009,
+          31,
+          251,
+          257
+        ],
+        [
+          "Apr",
+          98.84,
+          5636,
+          5811,
+          175,
+          959,
+          992
+        ],
+        [
+          "May",
+          98.79,
+          1511,
+          1483,
+          -28,
+          432,
+          431
+        ],
+        [
+          "Jun",
+          98.67,
+          336,
+          316,
+          -20,
+          190,
+          190
+        ],
+        [
+          "Jul",
+          98.32,
+          171,
+          158,
+          -13,
+          107,
+          107
+        ],
+        [
+          "Aug",
+          97.69,
+          186,
+          175,
+          -11,
+          110,
+          116
+        ],
+        [
+          "Sep",
+          97.17,
+          213,
+          221,
+          8,
+          88,
+          98
+        ],
+        [
+          "Oct",
+          90.78,
+          1195,
+          1385,
+          190,
+          255,
+          293
+        ],
+        [
+          "Nov",
+          69.84,
+          5589,
+          8057,
+          2468,
+          1006,
+          1549
+        ],
+        [
+          "Dec",
+          65.58,
+          14319,
+          21138,
+          6819,
+          2757,
+          4067
+        ],
+        [
+          "Year",
+          91.83,
+          30136,
+          39758,
+          9622,
+          6155,
+          8102
+        ]
+      ],
+      "refs": [
+        {
+          "id": "de-PD21_327_23211",
+          "at": "Opening, coverage note and table · U07.1, U07.2 and processing percentages"
+        },
+        {
+          "id": "de-PD21_563_12",
+          "at": "Final COVID-19 figures for 2020"
+        },
+        {
+          "id": "de-destatis-2026",
+          "at": "23211-b07 · B5:N5, B38:N39, B42:N43"
+        }
+      ]
+    },
+    {
+      "id": "de-causes",
+      "title": "Which cause was recorded on death certificates?",
+      "period": "Deaths in 2020–25 · final annual totals",
+      "location": "Germany",
+      "summary": "In 2022, Germany listed COVID-19 as the underlying cause in 52,357 deaths. Another 21,375 secondary U07 code entries appear in the accompanying-condition rows. Those entries are not evidence of deaths later reclassified.",
+      "method": "Use the annual column. Combine U07.1 and U07.2 separately in the underlying and secondary rows. Exclude post-COVID U09.9 and inflammatory syndrome U10.9. U12.9 is the separate external-cause code for an adverse effect of a COVID-19 vaccine. Blanks mean no separate figure in this table.",
+      "limitations": "These counts have no vaccination denominators. U12.9 cannot measure overall mortality after vaccination. Cause recoding alone leaves all-cause deaths unchanged. Disclosure controls can alter small counts. For example, 2025 underlying U07.1 monthly counts sum to 4,532 versus 4,534 in the annual column.",
+      "columns": [
+        "Death year",
+        "All deaths",
+        "Underlying COVID",
+        "% of deaths",
+        "Secondary U07",
+        "U12.9"
+      ],
+      "rows": [
+        [
+          "2020",
+          985572,
+          39758,
+          4.03,
+          8102,
+          null
+        ],
+        [
+          "2021",
+          1023687,
+          71331,
+          6.97,
+          11278,
+          218
+        ],
+        [
+          "2022",
+          1066341,
+          52357,
+          4.91,
+          21375,
+          36
+        ],
+        [
+          "2023",
+          1028206,
+          25768,
+          2.51,
+          10013,
+          9
+        ],
+        [
+          "2024",
+          1007758,
+          11909,
+          1.18,
+          4023,
+          3
+        ],
+        [
+          "2025",
+          1006588,
+          4545,
+          0.45,
+          1569,
+          null
+        ]
+      ],
+      "refs": [
+        {
+          "id": "de-destatis-2026",
+          "at": "23211-b02 to b07 · N5 and U07 rows, b03 to b06 · N35, method note 6"
+        }
+      ]
+    },
+    {
+      "id": "de-munich",
+      "title": "Did autopsy change the clinical assessment?",
+      "period": "17 Mar 2020 – 31 May 2023 · published May 2026",
+      "location": "Munich, Germany",
+      "summary": "Of 48,125 deaths screened, 3,502 certificates mentioned COVID-19 and 182 of those cases underwent autopsy. The number assessed as caused by COVID-19 fell from 138 to 132 in this selected group. One case initially attributed to COVID-19 was linked to mitral valve endocarditis at autopsy.",
+      "method": "Compare the same 182 cases before and after autopsy. The last four rows partition the autopsy conclusions. The archived publisher abstract provides totals. The split between other and unresolved causes and the endocarditis example were read in the linked article.",
+      "limitations": "Only 5.2% of the COVID-associated deaths underwent autopsy. Six fewer causal assessments is a net difference. These data cannot identify how many national certificates changed years later. Publication in 2026 does not date a coding change.",
+      "columns": [
+        "Assessment",
+        "Cases",
+        "% of 182"
+      ],
+      "rows": [
+        [
+          "Initial · COVID causal",
+          138,
+          75.8
+        ],
+        [
+          "Autopsy · COVID causal",
+          132,
+          72.5
+        ],
+        [
+          "Autopsy · COVID alone",
+          101,
+          55.5
+        ],
+        [
+          "Autopsy · joint cause",
+          31,
+          17.0
+        ],
+        [
+          "Autopsy · other cause",
+          39,
+          21.4
+        ],
+        [
+          "Autopsy · unresolved",
+          11,
+          6.0
+        ]
+      ],
+      "refs": [
+        {
+          "id": "de-munich",
+          "at": "Results, Tables 2–3 and Discussion · autopsy findings"
+        }
+      ]
+    }
+  ]
+}

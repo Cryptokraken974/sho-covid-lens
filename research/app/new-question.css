@@ -1,0 +1,271 @@
+.nq {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 22px 0 56px;
+  overflow-wrap: anywhere;
+  container: question / inline-size;
+}
+.nq h1 {
+  font:
+    520 36px/1.1 "Newsreader Variable",
+    Georgia,
+    serif;
+  letter-spacing: -0.04em;
+  margin: 13px 0 5px;
+}
+.nq > p,
+.nq-heading p,
+.nq-empty p {
+  color: var(--muted);
+  font-size: 13.5px;
+}
+.nq h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 620;
+  line-height: 1.35;
+  letter-spacing: -0.03em;
+}
+.nq h2 span {
+  display: grid;
+  place-items: center;
+  background: var(--tag);
+  color: var(--accent);
+  font:
+    600 13px/1 "Inter Variable",
+    sans-serif;
+  width: 27px;
+  height: 27px;
+  flex: none;
+  border-radius: 50%;
+}
+.nq .panel {
+  margin: 0;
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: clamp(16px, 2.4cqw, 26px);
+}
+.nq form,
+.nq .nq-empty,
+.nq .nq-review {
+  margin-top: 21px;
+}
+.nq .nq-empty {
+  justify-items: start;
+  gap: 8px;
+}
+.nq-empty > svg {
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+.nq .action {
+  display: inline-flex;
+  min-height: 32px;
+}
+.nq-heading {
+  margin: 25px 0 14px;
+}
+.nq-heading p {
+  margin-top: 7px;
+}
+.nq-fields,
+.nq-studies {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 18px;
+}
+.nq-wide {
+  grid-column: 1/-1;
+}
+.nq label {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 5px;
+  color: var(--body);
+  font-size: 13px;
+  font-weight: 550;
+}
+.nq :is(input:not([type="checkbox"]), select, textarea) {
+  width: 100%;
+  color: var(--ink);
+  background: var(--paper);
+  min-width: 0;
+  min-height: 39px;
+  font: inherit;
+  font-weight: 440;
+  font-size: 13.5px;
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.nq textarea {
+  resize: vertical;
+}
+.nq select {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.nq select:invalid,
+.nq :is(textarea, input)::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.nq option {
+  color: var(--ink);
+}
+.nq option:disabled {
+  color: var(--muted);
+}
+.nq-studies {
+  align-items: start;
+}
+.nq-studies .panel {
+  gap: 13px;
+  container: study/inline-size;
+}
+.nq-studies h3 {
+  font-size: 16px;
+}
+.nq-studies .between {
+  min-height: 32px;
+}
+.nq form > .outline {
+  margin-top: 14px;
+}
+.nq-reference {
+  padding: 11px 13px;
+  background: var(--faint);
+  border-radius: 10px;
+}
+.nq-reference p {
+  font-size: 13px;
+  color: var(--ink);
+  font-weight: 530;
+}
+.nq-reference div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 7px 0;
+}
+.nq-reference a {
+  font-size: 12px;
+  font-weight: 530;
+}
+.nq-reference small {
+  font-size: 12px;
+}
+.nq-arms {
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.nq-counts {
+  display: grid;
+  align-items: baseline;
+  gap: 8px;
+  grid-template-columns: 73px repeat(2, minmax(0, 1fr)) 58px;
+  font-size: 13px;
+}
+.nq-counts + .nq-counts {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  margin-top: 10px;
+}
+.nq-counts strong,
+.nq-counts span {
+  align-self: end;
+  font-weight: 570;
+  line-height: 39px;
+}
+.nq-counts span {
+  justify-self: end;
+  color: var(--accent);
+}
+.nq-counts label {
+  font-size: 12px;
+}
+.nq-counts small {
+  grid-column: 1/-1;
+  color: var(--warn);
+}
+.nq-review .between {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.nq-review .between small {
+  flex: 1 1 320px;
+  max-width: 78ch;
+}
+.nq .nq-check {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  line-height: 1.62;
+  background: var(--faint);
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 14px;
+  cursor: pointer;
+}
+.nq-check input {
+  margin: 2px 0 0;
+  width: 17px;
+  height: 17px;
+  accent-color: var(--btn);
+}
+.nq [role="alert"] {
+  background: var(--excluded-bg);
+  color: var(--excluded);
+  font-size: 13px;
+  border-radius: 9px;
+  padding: 11px 14px;
+}
+.nq :disabled {
+  cursor: default;
+  opacity: 0.75;
+}
+@container question (max-width:875px) {
+  .nq-studies {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@container question (max-width:600px) {
+  .nq form > .panel > .nq-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .nq :is(input:not([type="checkbox"]), select, textarea) {
+    font-size: 16px;
+    min-height: 43px;
+  }
+  .nq button {
+    min-height: 43px;
+  }
+  .nq-review .between .export {
+    flex: 1;
+    white-space: nowrap;
+  }
+}
+@container study (max-width:410px) {
+  .nq-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .nq-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 10px;
+  }
+  .nq-counts span {
+    grid-area: 1/2;
+  }
+  .nq-counts strong,
+  .nq-counts span {
+    line-height: 1.45;
+  }
+}

@@ -1,0 +1,985 @@
+{
+  "sources": [
+    {
+      "id": "az-pause",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2020/statement-on-astrazeneca-oxford-sars-cov-2-vaccine-azd1222-covid-19-vaccine-trials-temporary-pause.html",
+      "file": "az-pause.html",
+      "title": "Temporary pause of AZD1222 vaccinations",
+      "issuer": "AstraZeneca",
+      "date": "2020-09-09"
+    },
+    {
+      "id": "az-uk-interim",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2020/azd1222hlr.html",
+      "file": "az-uk-interim.html",
+      "title": "Oxford programme interim efficacy announcement",
+      "issuer": "AstraZeneca",
+      "date": "2020-11-23"
+    },
+    {
+      "id": "az-uk-release",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2020/azd1222-oxford-phase-iii-trials-interim-analysis-results-published-in-the-lancet.html",
+      "file": "az-uk-release.html",
+      "title": "UK and Brazil interim results announcement",
+      "issuer": "AstraZeneca",
+      "date": "2020-12-08"
+    },
+    {
+      "id": "az-oxford-plan",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7723445.2/mmc2.pdf",
+      "file": "az-oxford-plan.pdf",
+      "title": "Global analysis plan and four Oxford protocols · Appendix 2",
+      "issuer": "University of Oxford and AstraZeneca",
+      "date": "2020-12-08"
+    },
+    {
+      "id": "az-oxford",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7723445.1/PMC7723445.1.pdf",
+      "file": "az-oxford.pdf",
+      "title": "Oxford pooled interim trial report · corrected edition",
+      "issuer": "Voysey et al. · Oxford COVID Vaccine Trial Group",
+      "date": "2020-12-08"
+    },
+    {
+      "id": "az-ema",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/vaxzevria-previously-covid-19-vaccine-astrazeneca-epar-public-assessment-report_en.pdf",
+      "file": "az-ema.pdf",
+      "title": "Initial EU assessment · EMA/94907/2021",
+      "issuer": "EMA · CHMP",
+      "date": "2021-01-29"
+    },
+    {
+      "id": "az-us-protocol",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/Prot_000.pdf",
+      "file": "az-us-protocol.pdf",
+      "title": "D8110C00001 clinical protocol · Amendment 6",
+      "issuer": "AstraZeneca",
+      "date": "2021-02-19"
+    },
+    {
+      "id": "az-us-sap",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf",
+      "file": "az-us-sap.pdf",
+      "title": "D8110C00001 statistical analysis plan · v3.0",
+      "issuer": "AstraZeneca and IQVIA",
+      "date": "2021-02-28"
+    },
+    {
+      "id": "az-safety",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/update-on-the-safety-of-covid-19-vaccine-astrazeneca.html",
+      "file": "az-safety.html",
+      "title": "Statement on clotting and platelet safety",
+      "issuer": "AstraZeneca",
+      "date": "2021-03-14"
+    },
+    {
+      "id": "az-us-interim",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/astrazeneca-us-vaccine-trial-met-primary-endpoint.html",
+      "file": "az-us-interim.html",
+      "title": "US-led phase 3 interim results announcement",
+      "issuer": "AstraZeneca",
+      "date": "2021-03-22"
+    },
+    {
+      "id": "az-niaid",
+      "url": "https://www.nih.gov/news-events/news-releases/niaid-statement-astrazeneca-vaccine",
+      "file": "az-niaid.html",
+      "title": "Monitoring board concerns about interim disclosure",
+      "issuer": "NIH · NIAID",
+      "date": "2021-03-23"
+    },
+    {
+      "id": "az-us-reply",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/update-following-statement-by-niaid-on-azd1222-us-phase-iii-trial-data.html",
+      "file": "az-us-reply.html",
+      "title": "Response to NIAID on the interim data cutoff",
+      "issuer": "AstraZeneca",
+      "date": "2021-03-23"
+    },
+    {
+      "id": "az-us-primary",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/azd1222-us-phase-iii-primary-analysis-confirms-safety-and-efficacy.html",
+      "file": "az-us-primary.html",
+      "title": "US-led phase 3 primary results announcement",
+      "issuer": "AstraZeneca",
+      "date": "2021-03-25"
+    },
+    {
+      "id": "az-ema-tts",
+      "url": "https://www.ema.europa.eu/en/documents/prac-recommendation/signal-assessment-report-embolic-thrombotic-events-smq-covid-19-vaccine-chadox1-s-recombinant-vaxzevria-previously-covid-19-vaccine-astrazeneca-other-viral-vaccines_en.pdf",
+      "file": "az-ema-tts.pdf",
+      "title": "Clotting and low platelets signal review · EMA/205598/2021",
+      "issuer": "EMA · PRAC",
+      "date": "2021-04-08"
+    },
+    {
+      "id": "az-q1",
+      "url": "https://www.astrazeneca.com/content/dam/az/PDF/2021/q1-2021/Q1_2021_results_clinical_trials_appendix.pdf",
+      "file": "az-q1.pdf",
+      "title": "Q1 2021 clinical trials appendix",
+      "issuer": "AstraZeneca",
+      "date": "2021-04-30"
+    },
+    {
+      "id": "az-primary-paper",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/PMC8522798.1.pdf",
+      "file": "az-primary-paper.pdf",
+      "title": "Phase 3 report for the US, Chile and Peru",
+      "issuer": "Falsey et al. · AstraZeneca AZD1222 Clinical Study Group",
+      "date": "2021-09-29"
+    },
+    {
+      "id": "az-supplement",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf",
+      "file": "az-supplement.pdf",
+      "title": "Phase 3 supplementary appendix · analysis timeline and sensitivity checks",
+      "issuer": "Falsey et al. · AstraZeneca AZD1222 Clinical Study Group",
+      "date": "2021-09-29"
+    },
+    {
+      "id": "az-plan-history",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_protocol.pdf",
+      "file": "az-plan-history.pdf",
+      "title": "Original and amended protocols and statistical analysis plans · D8110C00001",
+      "issuer": "AstraZeneca and IQVIA",
+      "date": "2021-09-29"
+    },
+    {
+      "id": "az-six-months",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf",
+      "file": "az-six-months.pdf",
+      "title": "D8110C00001 six-month follow-up",
+      "issuer": "Sobieszczyk et al. · Journal of Clinical Investigation",
+      "date": "2022-09-15"
+    },
+    {
+      "id": "az-followup",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf",
+      "file": "az-followup.pdf",
+      "title": "D8110C00001 two-year follow-up",
+      "issuer": "Shoemaker et al. · Vaccines",
+      "date": "2024-08-03"
+    },
+    {
+      "id": "az-extra",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip",
+      "file": "az-extra.zip",
+      "title": "Two-year supplement · original archive",
+      "issuer": "Shoemaker et al. · Vaccines",
+      "date": "2024-08-03"
+    },
+    {
+      "id": "az-placebo",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip",
+      "file": "az-placebo.pdf",
+      "title": "Two-year supplement · placebo safety (extracted PDF)",
+      "issuer": "Shoemaker et al. · Vaccines",
+      "date": "2024-08-03"
+    }
+  ],
+  "findings": [
+    {
+      "id": "az-interim",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "The monitoring board challenged the 79% announcement",
+      "summary": "An unblinded transfer for the primary analysis reached the trial team three days before the sponsor released older interim data.",
+      "evidence": "The independent board received the 17 February interim dataset on 11 March 2021. By 17 March, over 150 cases had been adjudicated. The trial team received an unblinded transfer on 19 March. On 22 March AstraZeneca announced 79% efficacy from 141 cases. On 23 March NIAID relayed the board’s concern that older information could leave an incomplete picture. AstraZeneca cited the planned interim cutoff and ongoing validation.",
+      "interpretation": "The release identified the analysis as interim. The sponsor disclosed 76% three days later, with adjudications still pending. The timing raises a disclosure question, but cannot establish which estimates were validated or known to the announcement’s authors on 22 March.",
+      "next": "Obtain the dated board correspondence, analysis outputs and sign-offs available to the communications team on 22 March.",
+      "refs": [
+        {
+          "id": "az-us-interim",
+          "at": "Headline and first two paragraphs"
+        },
+        {
+          "id": "az-niaid",
+          "at": "Opening paragraph"
+        },
+        {
+          "id": "az-us-reply",
+          "at": "First three paragraphs"
+        },
+        {
+          "id": "az-supplement",
+          "at": "Analysis chronology, PDF pp. 19–20",
+          "page": 19
+        },
+        {
+          "id": "az-us-sap",
+          "at": "§§4.2–4.3, pp. 29–30",
+          "page": 30
+        },
+        {
+          "id": "az-us-primary",
+          "at": "25 March update, pending adjudications"
+        }
+      ]
+    },
+    {
+      "id": "az-hospital",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "The 100% headline combined two different outcomes",
+      "summary": "The March announcement grouped severe illness with hospitalization even though the analysis plan gave them different status.",
+      "evidence": "On 25 March 2021 AstraZeneca described both as a key secondary endpoint. The plan classified severe or critical illness as key secondary and hospital admission as exploratory. After adjudication the severe counts were 0 versus 8, with a one-sided 97.5% lower efficacy limit of 71.6%. Admissions were 1 versus 8, with adjusted efficacy 94.2% (95% CI 53.3–99.3%).",
+      "interpretation": "The one vaccine-arm admission followed an allergic reaction to a COVID-19 treatment and did not qualify as severe COVID-19. Pending adjudications may explain the changing counts. Hospitalization was exploratory throughout the February plan, regardless of when the event was adjudicated.",
+      "next": "Compare the March event listing with the final adjudications to establish when the hospitalization entered the analysis.",
+      "refs": [
+        {
+          "id": "az-us-primary",
+          "at": "Headline and primary endpoint paragraph"
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Four key secondary endpoints, p. 39",
+          "page": 39
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Exploratory outcomes, pp. 56–58",
+          "page": 57
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Hospitalization narrative, p. 10",
+          "page": 10
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 3, p. 11",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "az-icu",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "The ICU significance claim lacks statistical support",
+      "summary": "The US-led trial discussion groups intensive care admissions with outcomes described as significantly lower.",
+      "evidence": "Figure 3 shows 0 of 17,662 versus 1 of 8,550 ICU admissions, with a one-sided 97.5% lower efficacy bound of −1,781.6%. The figure gives no ICU p-value. In a simple exact comparison conditional on that single event and equal risk, the probability of it occurring in the placebo group is 8,550 ÷ 26,212 = 32.6%.",
+      "interpretation": "The reported interval includes no effect. The simple calculation ignores time and stratification but gives the same qualitative conclusion. The paper acknowledges sparse ICU events elsewhere. The discussion could refer to the outcomes collectively, but Figure 3 presents separate estimates.",
+      "next": "Request a clarification of the discussion sentence and any separate inferential test for ICU admissions.",
+      "refs": [
+        {
+          "id": "az-primary-paper",
+          "at": "Discussion, second paragraph, p. 10",
+          "page": 10
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 3, exploratory endpoints and footnote, p. 11",
+          "page": 11
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Efficacy, uncertainty in small subgroups, p. 9",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "az-first-dose",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "First-dose denominators equal the numbers without cases",
+      "summary": "The US supplement’s prose conflicts with its own Figure S1, Table S6 and the trial registry.",
+      "evidence": "The text gives 287 of 20,302 and 303 of 9,997 after dose one. Its printed 2.9% for placebo conflicts with 303 ÷ 9,997 = 3.03%. Figure S1, Table S6 and the registry instead give 20,589 and 10,300 participants. Subtracting the cases gives exactly 20,302 and 9,997. The full denominators reproduce 1.4% and 2.9%.",
+      "interpretation": "A transcription error fits both arms. Table S6 rates give 1 − 64.98 ÷ 142.69 = 54.46%, close to 54.47% after adjustment. The crude risk calculation uses headcounts and ignores follow-up time. The discrepancy does not demonstrate incorrect model inputs.",
+      "next": "Check the table-generation program against the model dataset and issue corrected counts if confirmed.",
+      "refs": [
+        {
+          "id": "az-supplement",
+          "at": "First-dose analysis, PDF pp. 21–22, printed pp. 20–21",
+          "page": 22
+        },
+        {
+          "id": "az-supplement",
+          "at": "Figure S1, baseline numbers at risk, PDF p. 27",
+          "page": 27
+        },
+        {
+          "id": "az-supplement",
+          "at": "Table S6, adjudicated cases, PDF p. 38",
+          "page": 38
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Results · outcome 18, symptomatic illness after first dose"
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Full seronegative population, p. 10",
+          "page": 10
+        }
+      ],
+      "calc": {
+        "type": "risk",
+        "cases": [
+          287,
+          303
+        ],
+        "base": [
+          20589,
+          10300
+        ],
+        "reported": 54.47
+      }
+    },
+    {
+      "id": "az-dose",
+      "area": "Conduct",
+      "state": "issue",
+      "title": "The half-dose group arose from a measurement error",
+      "summary": "The headline 90% result came from an exploratory subgroup formed after an unintended low first dose in the UK.",
+      "evidence": "EMA records 1,716 participants receiving a lower first dose. The efficacy comparison included 1,367 vaccine and 1,374 control recipients, with 3 versus 30 cases. The November announcement contrasted 90% with 62% for two standard doses. Only ages 18–55 entered the lower-dose comparison. In the UK interim report, the median gap between injections was 84 days for this group versus 69 for two standard doses.",
+      "interpretation": "The randomized comparisons with control remain informative. Age, dosing interval and recruitment differed between regimens, so these estimates cannot isolate an advantage of giving less vaccine. EMA called the separate low-dose analysis exploratory.",
+      "next": "Obtain participant-level assignments and compare matched ages, sites, intervals and recruitment dates before interpreting a dose effect.",
+      "refs": [
+        {
+          "id": "az-uk-interim",
+          "at": "Headline and dosing regimen paragraph"
+        },
+        {
+          "id": "az-ema",
+          "at": "COV002 measurement error and protocol amendment, p. 76",
+          "page": 76
+        },
+        {
+          "id": "az-ema",
+          "at": "Post hoc subgroup, p. 117",
+          "page": 117
+        },
+        {
+          "id": "az-ema",
+          "at": "Population and dosing intervals, pp. 119–120",
+          "page": 120
+        },
+        {
+          "id": "az-oxford",
+          "at": "Table 2 and dose intervals, PDF p. 8",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "az-duplicate",
+      "area": "Participants",
+      "state": "issue",
+      "title": "One person enrolled twice and received four trial doses",
+      "summary": "One person enrolled at two sites. The US-led trial report also says three participants underwent randomization twice in error.",
+      "evidence": "The analysis plan records two participant IDs for one person who completed both schedules. Trial doses could be vaccine or placebo. The plan retained a disposition record, excluded this participant from other analyses and called for a separate listing. Figure 1 describes the handling and the three randomization errors.",
+      "interpretation": "This was a documented conduct failure with a declared analytical response. Exclusion avoids treating a repeated participant as independent. The public counts cannot verify the separate safety follow-up.",
+      "next": "Check the de-identified duplicate-resolution and safety logs, including dates, assigned products and how each repeat was counted.",
+      "refs": [
+        {
+          "id": "az-us-sap",
+          "at": "§5.1, p. 31",
+          "page": 31
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 1 caption and flow chart, pp. 4–5",
+          "page": 4
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Participant flow · pre-assignment details"
+        }
+      ]
+    },
+    {
+      "id": "az-numbers",
+      "area": "Versions",
+      "state": "issue",
+      "title": "Four enrollment totals appear for one trial",
+      "summary": "AstraZeneca’s investor appendix lists 32,429 people aged 18–65, conflicting with other records for D8110C00001.",
+      "evidence": "The March releases describe 32,449 participants. The Q1 appendix lists 32,429. The primary paper reports 21,635 + 10,816 = 32,451, with ages up to 100. The two-year paper and registry use 21,634 + 10,816 = 32,450. The protocol allowed adults aged 18 and above.",
+      "interpretation": "Repeat assignments and dataset revisions could explain small differences. The appendix gives no accounting for its lower total or age ceiling. Different enrollment figures alone do not establish that cases were removed from the efficacy analysis.",
+      "next": "Reconcile screening records, randomization transactions, unique people and treated participants by cutoff. Obtain the data source for the investor appendix.",
+      "refs": [
+        {
+          "id": "az-q1",
+          "at": "Clinical trials appendix, D8110C00001 row, p. 77",
+          "page": 77
+        },
+        {
+          "id": "az-us-interim",
+          "at": "Interim population paragraph"
+        },
+        {
+          "id": "az-us-protocol",
+          "at": "Inclusion criteria, p. 39",
+          "page": 39
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 1 and Table 1, pp. 4–6",
+          "page": 6
+        },
+        {
+          "id": "az-followup",
+          "at": "§3.1, p. 5",
+          "page": 5
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Participant flow · participants started"
+        }
+      ]
+    },
+    {
+      "id": "az-age",
+      "area": "Participants",
+      "state": "issue",
+      "title": "Enrollment fell short of the target for older adults",
+      "summary": "The original and amended US protocols targeted at least 25% aged 65 or older.",
+      "evidence": "The primary paper reports 7,238 of 32,379 treated participants aged 65 or older (22.4%). Even if every one of the 72 other randomized records in that report were for an older adult, the maximum would be 7,310 of 32,451 (22.53%). In the primary efficacy cohort the share was 5,508 of 26,212 (21.0%).",
+      "interpretation": "Even this upper bound misses a recruitment target, which need not be a condition of trial validity. The older subgroup had 5 versus 14 cases. Its estimated efficacy of 83.5% had a wide 95% interval of 54.2–94.1%.",
+      "next": "Review recruitment targets, exceptions and enrollments by site and date. Keep the older-adult estimate and interval separate.",
+      "refs": [
+        {
+          "id": "az-plan-history",
+          "at": "Original protocol design, PDF p. 11",
+          "page": 11
+        },
+        {
+          "id": "az-us-protocol",
+          "at": "Amendment 6, study design, p. 34",
+          "page": 34
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 1 and Table 1, pp. 5–6",
+          "page": 6
+        },
+        {
+          "id": "az-supplement",
+          "at": "Table S1, PDF p. 30",
+          "page": 30
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 3, age strata, p. 11",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "az-sap-dates",
+      "area": "Versions",
+      "state": "issue",
+      "title": "The plan’s revision dates run backwards",
+      "summary": "The change log places versions 2 and 3 before version 1 and conflicts with the final plan’s cover.",
+      "evidence": "The US statistical plan lists version 1 on 6 October 2020, version 2 on 3 February 2020 and version 3 on 28 February 2020. Its title and signature pages date version 3 to 28 February 2021. The log links version 3 to protocol amendment 6, dated 19 February 2021, and records the promotion of the first-dose symptomatic outcome from exploratory to secondary.",
+      "interpretation": "A repeated year typo is plausible. The cover date follows the 17 February interim cutoff but precedes the 5 March primary cutoff and March unblinding. The document alone cannot authenticate approval dates or show that results drove the change.",
+      "next": "Retrieve the version 2 signature record, the signed revision history, and dates of any access to comparative results.",
+      "refs": [
+        {
+          "id": "az-us-sap",
+          "at": "Cover and approval pages, pp. 1–2",
+          "page": 1
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Modification history, p. 3",
+          "page": 3
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Version 3 changes, p. 6",
+          "page": 6
+        },
+        {
+          "id": "az-us-protocol",
+          "at": "Document history, p. 3",
+          "page": 3
+        },
+        {
+          "id": "az-supplement",
+          "at": "Analysis chronology, PDF p. 19",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "az-missing",
+      "area": "Versions",
+      "state": "question",
+      "title": "Two missing-data stress tests were dropped",
+      "summary": "The final US plan removed two extreme scenarios and retained two statistical imputation approaches.",
+      "evidence": "Version 1 planned opposite extremes, assigning all missing vaccine outcomes as cases and placebo outcomes as noncases, then reversing them. The change log removes both. The final plan still describes imputing from placebo risk and from each arm’s own risk. The publication describes the latter and reports 73.3% efficacy with imputation and 74.3% without censoring at unblinding or other vaccination.",
+      "interpretation": "The primary analysis used observed events. A random seed in the plan is for generating sensitivity datasets. The public supplement reviewed here does not identify a separate result for the placebo-risk imputation. This limits verification of robustness under less favorable missingness assumptions.",
+      "next": "Obtain both final imputation outputs and the dated reason for dropping the extreme scenarios. Replay them with differential missing-case rates.",
+      "refs": [
+        {
+          "id": "az-plan-history",
+          "at": "Original plan §16.1.4, PDF pp. 286–287",
+          "page": 287
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Changes to §16.1.4, p. 4",
+          "page": 4
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Observed primary events, p. 47",
+          "page": 47
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Sensitivity analyses, pp. 50–51",
+          "page": 51
+        },
+        {
+          "id": "az-supplement",
+          "at": "Multiple imputation, PDF p. 18",
+          "page": 18
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Sensitivity estimates, p. 9",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "az-followup",
+      "area": "Conduct",
+      "state": "question",
+      "title": "Masking ended early for many participants",
+      "summary": "The protocol allowed disclosure when other vaccines became available, but this shortened blinded observation.",
+      "evidence": "The US protocol separated an unblinded pharmacist from blinded participants and clinical assessors. Starting 14 December 2020, eligible participants could learn their assignment. In the primary cohort, 6,100 of 17,662 vaccine recipients (34.5%) and 3,253 of 8,550 controls (38.0%) were censored at unmasking. In a separate six-month analysis censoring only at another vaccination, median post-dose-two observation was 201 versus 82 days.",
+      "interpretation": "The pharmacist’s access was planned. The main concern is loss of comparable follow-up. At two years only 17.2% versus 3.1% had observation through day 720 before another vaccine. An unadjusted long-term group comparison would be unreliable.",
+      "next": "Review assignment-access logs, notification times, crossover dates and event rates before and after each censoring rule.",
+      "refs": [
+        {
+          "id": "az-us-protocol",
+          "at": "§§6.3.2–6.3.3, pp. 46–47",
+          "page": 46
+        },
+        {
+          "id": "az-supplement",
+          "at": "Unmasking, PDF p. 21",
+          "page": 21
+        },
+        {
+          "id": "az-six-months",
+          "at": "Table 1, p. 4",
+          "page": 4
+        },
+        {
+          "id": "az-followup",
+          "at": "§3.2, p. 7",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "az-flow",
+      "area": "Participants",
+      "state": "explained",
+      "title": "Who entered the primary US efficacy analysis?",
+      "summary": "Of 32,451 randomized records in the first report, 26,212 met the fully vaccinated analysis definition.",
+      "evidence": "Among 21,635 vaccine and 10,816 placebo assignments, 17,662 (81.6%) and 8,550 (79.0%) qualified. Figure 1 identifies baseline serology issues in 1,046 versus 516, under 15 days of follow-up after the second dose in 2,206 versus 920, and early confirmed infection in 73 versus 69. Reasons overlap, including failure to complete dosing.",
+      "interpretation": "Requiring two doses and remaining infection-free through day 14 changes the question. From dose one the registry reports 54.47% efficacy in 30,889 initially seronegative recipients, versus 73.98% from day 15 after dose two. The populations and exposure windows differ. The gap cannot be attributed solely to exclusions.",
+      "next": "Rebuild mutually exclusive reasons from dated records and repeat the comparison from randomization, including those never dosed.",
+      "refs": [
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 1 and caption, pp. 4–5",
+          "page": 5
+        },
+        {
+          "id": "az-us-sap",
+          "at": "§§5.2–5.3, pp. 31–32",
+          "page": 31
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Results · outcomes 1 and 18, time frames and analysis sets"
+        }
+      ]
+    },
+    {
+      "id": "az-updated",
+      "area": "Efficacy",
+      "state": "explained",
+      "title": "The 76% and 74% reports differ by 13 cases",
+      "summary": "Final adjudication increased the primary analysis from 190 to 203 cases.",
+      "evidence": "The 25 March release disclosed 14 pending candidates. The refreshed 5 March cutoff included 73 of 17,662 vaccine recipients and 130 of 8,550 placebo recipients with symptomatic disease from 15 days after dose two. The counts also reconcile by age, with 68 + 5 and 116 + 14 cases. The registry reports 73.98% efficacy (95% CI 65.34–80.47%).",
+      "interpretation": "Crude risks were 0.41% and 1.52%, a difference of 1.11 percentage points over the observed window. The adjusted analysis used age and time at risk. The net increase of 13 fits within the 14 pending candidates, though individual dispositions are unavailable.",
+      "next": "Replay the adjusted estimate using arm-specific follow-up by age and reconcile adjudications to the March release.",
+      "refs": [
+        {
+          "id": "az-us-primary",
+          "at": "190 cases and pending adjudications"
+        },
+        {
+          "id": "az-supplement",
+          "at": "Analysis chronology and refreshed dataset, PDF pp. 19–21",
+          "page": 21
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Figure 3, p. 11",
+          "page": 11
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Results · primary binary response, counts and Poisson model"
+        }
+      ],
+      "calc": {
+        "type": "risk",
+        "cases": [
+          73,
+          130
+        ],
+        "base": [
+          17662,
+          8550
+        ],
+        "reported": 73.98
+      }
+    },
+    {
+      "id": "az-severe-window",
+      "area": "Versions",
+      "state": "issue",
+      "title": "The registry assigns two windows to severe illness",
+      "summary": "The severe illness outcome labeled after dose one displays a time frame beginning 15 days after dose two.",
+      "evidence": "Registry outcome 10 describes 5 versus 16 severe or critical cases in 20,589 versus 10,300 participants after the first dose. Its time-frame field repeats that of outcome 9, which records 0 versus 8 in the fully vaccinated population. The analysis plan calls for a separate first-dose analysis.",
+      "interpretation": "The title, description and population support a first-dose interpretation, but the stated start times conflict. Adding the two sets of cases would risk double counting.",
+      "next": "Request a corrected registry time frame and verify the analysis start against the first severe event in each arm.",
+      "refs": [
+        {
+          "id": "NCT04516746",
+          "at": "Results · outcomes 9 and 10, time frames and descriptions"
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Severe disease definitions, p. 22 and §16.2.1.5, pp. 54–55",
+          "page": 55
+        }
+      ]
+    },
+    {
+      "id": "az-wrong-arm",
+      "area": "Conduct",
+      "state": "explained",
+      "title": "Four controls received active vaccine",
+      "summary": "The later safety tables count four participants by actual exposure, as the US plan specified.",
+      "evidence": "First-dose counts by assignment in the updated registry are 21,583 and 10,797. Moving four placebo assignments to the vaccine safety group gives 21,587 and 10,793. Both pairs sum to 32,380. Table 1 of the six-month publication documents the four allocation discrepancies. The primary paper used an earlier total of 32,379.",
+      "interpretation": "The dosing mix-ups warrant process review. The later denominator shift follows the analysis plan. Participants were analyzed by assignment for efficacy, by exposure for safety and under stricter criteria for per-protocol analyses.",
+      "next": "Inspect the four dispensing records and deviation classifications, and reconcile the one additional treated record between cutoffs.",
+      "refs": [
+        {
+          "id": "az-six-months",
+          "at": "Table 1 and footnote A, p. 4",
+          "page": 4
+        },
+        {
+          "id": "az-us-sap",
+          "at": "§§5.3–5.5, p. 32",
+          "page": 32
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Participant flow · dose one and adverse event group sizes"
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Table 1, p. 6",
+          "page": 6
+        }
+      ]
+    },
+    {
+      "id": "az-mortality",
+      "area": "Safety",
+      "state": "explained",
+      "title": "The apparent one-death gap has a plausible explanation",
+      "summary": "The registry’s death totals count people who died, while its disposition table assigns one reason for leaving the study.",
+      "evidence": "The registry lists 62 versus 32 discontinuations due to death, plus one placebo discontinuation due to an adverse event. The two-year paper describes that event as fatal. Its tables show 42 + 20 = 62 vaccine recipients and 14 + 19 = 33 placebo recipients who died before and after a non-study vaccine, matching registry all-cause mortality.",
+      "interpretation": "The fatal withdrawal accounts numerically for the extra placebo death. Without linked records the identity match remains inferential. These are all-cause counts across blinded and unblinded periods. They cannot establish causation.",
+      "next": "Cross-check a de-identified reason-for-exit listing against death dates and independent cause adjudications.",
+      "refs": [
+        {
+          "id": "NCT04516746",
+          "at": "Participant flow · reasons for noncompletion and adverse events · all-cause mortality"
+        },
+        {
+          "id": "az-followup",
+          "at": "Fatal withdrawal, §3.1, p. 5",
+          "page": 5
+        },
+        {
+          "id": "az-followup",
+          "at": "Table 1, p. 8",
+          "page": 8
+        },
+        {
+          "id": "az-placebo",
+          "at": "Table S3, p. 10",
+          "page": 10
+        },
+        {
+          "id": "az-extra",
+          "at": "Original archive · vaccines-3086345-supplementary.pdf"
+        }
+      ]
+    },
+    {
+      "id": "az-sae-window",
+      "area": "Safety",
+      "state": "question",
+      "title": "The registry’s safety window needs reconciliation",
+      "summary": "The registry labels adverse events as double-blind only, yet both serious-event totals match the two-year overall columns.",
+      "evidence": "The registry lists 1,039 and 467 people with serious events. The follow-up tables show those same overall counts, including events after another vaccination. Restricting follow-up to before another vaccination gives 621 and 136 participants, also reported separately as registry outcome 3. In that window the observed time was 20,223 versus 3,893 person-years.",
+      "interpretation": "Identical totals warrant checking the registry label. Treatment disclosure and another vaccination are different stopping rules. Applying the authors’ participant-per-year definition to the restricted window yields 30.7 and 34.9 per 1,000 person-years. Unequal follow-up makes a simple percentage comparison misleading.",
+      "next": "Request separate listings and person-time for blinded, unblinded and post-vaccination events. Check whether the registry description needs correction.",
+      "refs": [
+        {
+          "id": "NCT04516746",
+          "at": "Adverse events · description and serious adverse events, plus outcome 3"
+        },
+        {
+          "id": "az-followup",
+          "at": "Table 1 and person-years footnote, p. 8",
+          "page": 8
+        },
+        {
+          "id": "az-placebo",
+          "at": "Table S3 and person-years footnote, p. 10",
+          "page": 10
+        },
+        {
+          "id": "az-six-months",
+          "at": "Table 1, distinct censoring rules, p. 4",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "id": "az-tts",
+      "area": "Safety",
+      "state": "question",
+      "title": "Regulators and sponsor disagreed on a rare clotting risk",
+      "summary": "The March reassurance and the April regulatory assessment addressed different event definitions and evidence windows.",
+      "evidence": "AstraZeneca cited 15 deep vein thromboses and 22 pulmonary embolisms reported by 8 March in its 14 March statement. EMA records that the sponsor opposed adding thrombosis with low platelets as an adverse reaction, citing trial balance and uncertainty. The committee found a causal link reasonably possible and recommended a very rare adverse reaction listing. The clinician communication template acknowledges the link as plausible.",
+      "interpretation": "A broad comparison of clot counts can miss a rare combined syndrome. The trial follow-up reports no such cases. Spontaneous reports alone cannot estimate incidence, and a later labeling decision cannot establish what was known at the earlier release.",
+      "next": "Reconstruct when each combined case reached the sponsor, when it was medically reviewed and when the public and regulators were informed.",
+      "refs": [
+        {
+          "id": "az-safety",
+          "at": "Opening safety assessment and 8 March reporting cutoff"
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "Sponsor position on product information §4.8, p. 102",
+          "page": 102
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "PRAC conclusion and label changes, pp. 104–105",
+          "page": 104
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "Clinician communication template, p. 115",
+          "page": 115
+        },
+        {
+          "id": "az-followup",
+          "at": "TTS assessment, p. 8",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "az-hold",
+      "area": "Conduct",
+      "state": "explained",
+      "title": "A safety pause delayed 775 second doses",
+      "summary": "A September 2020 hold affected dosing intervals in the US-led study following a neurological event in another trial.",
+      "evidence": "The sponsor announced the pause on 9 September. The US supplement describes a transverse myelitis report, clearance on 23 October and resumption on 28 October. It records 775 participants outside the intended 28-day schedule. Those meeting the eligibility criteria remained in the primary cohort.",
+      "interpretation": "The paper reports 78.1% efficacy in the delayed subgroup with a wide 95% interval of 49.2–90.6%. This does not resolve the cause of the original event or isolate the effect of delaying a dose.",
+      "next": "Compare the planned analysis excluding those affected by the hold with the reported delayed-dose subgroup, which answers a different question.",
+      "refs": [
+        {
+          "id": "az-pause",
+          "at": "Opening statement"
+        },
+        {
+          "id": "az-supplement",
+          "at": "Clinical hold, PDF p. 21",
+          "page": 21
+        },
+        {
+          "id": "az-us-sap",
+          "at": "Modification history §16.1.5, pp. 4–5",
+          "page": 5
+        },
+        {
+          "id": "az-primary-paper",
+          "at": "Extended dosing interval, p. 9",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "az-oxford-plan-timing",
+      "area": "Versions",
+      "state": "question",
+      "title": "Oxford finalized the pooled plan two days before lock",
+      "summary": "The November data cutoff preceded approval of the integrated plan, while the database lock came later.",
+      "evidence": "AstraZeneca’s analysis history begins 4 September 2020. A 2 November entry records removing the Brazilian primary endpoint for the interim analysis and changing analysis sets. Brazil still contributed to the pooled endpoint. The data cutoff was 4 November. Oxford’s global plan shows a first draft on 6 November and approval on 19 November. The authors report a 21 November lock and agreement before unblinding.",
+      "interpretation": "The cutoff determines eligible events. It does not show who could see comparative results. Changes after cutoff may be legitimate. EMA considered unplanned adaptations a limit on confirmatory interpretation.",
+      "next": "Check each amendment against the first arm-level data access and recover the pre-November plan, regulatory advice and dated lock record.",
+      "refs": [
+        {
+          "id": "az-oxford-plan",
+          "at": "Global plan approval and integrated amendment history, PDF pp. 3 and 12",
+          "page": 3
+        },
+        {
+          "id": "az-oxford-plan",
+          "at": "Sponsor changes to endpoints, PDF p. 12",
+          "page": 12
+        },
+        {
+          "id": "az-oxford",
+          "at": "Cutoff and lock, PDF p. 7",
+          "page": 7
+        },
+        {
+          "id": "az-oxford",
+          "at": "Pre-unblinding agreement, PDF p. 11",
+          "page": 11
+        },
+        {
+          "id": "az-ema",
+          "at": "Protocol changes and appraisal, pp. 90 and 118",
+          "page": 118
+        },
+        {
+          "id": "az-oxford",
+          "at": "Table 2, COV003 contribution, PDF p. 8",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "az-oxford-interim",
+      "area": "Efficacy",
+      "state": "verified",
+      "title": "The pooled 70.4% estimate reproduces",
+      "summary": "The UK and Brazil interim case totals and observation times support the headline to one decimal place.",
+      "evidence": "By 4 November the combined primary cohort had 30 cases over 248,299 vaccine person-days and 101 over 247,228 control person-days. The low-first-dose counts were 3 and 30. Two standard doses contributed 27 and 71, giving 131 cases overall. The interim trigger counted standard-dose cases, whereas the pooled estimate used both schedules.",
+      "interpretation": "The crude incidence-rate comparison yields 70.43%. This checks the published estimate at the displayed precision. It does not verify the underlying records. Broadening symptoms yielded 37 versus 112 cases and 67.1% efficacy in the same table.",
+      "next": "Retain the schedule and symptom definitions with each estimate. Count the UK and Brazilian cohorts only once when linking later updates.",
+      "refs": [
+        {
+          "id": "az-uk-release",
+          "at": "Pooled estimates and primary endpoint"
+        },
+        {
+          "id": "az-oxford",
+          "at": "Table 2, person-days and symptoms, PDF p. 8",
+          "page": 8
+        },
+        {
+          "id": "az-oxford-plan",
+          "at": "Case trigger and pooled population, PDF p. 25",
+          "page": 25
+        },
+        {
+          "id": "az-ema",
+          "at": "Statistical methods, p. 86",
+          "page": 86
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          30,
+          101
+        ],
+        "base": [
+          248299,
+          247228
+        ],
+        "reported": 70.4
+      }
+    },
+    {
+      "id": "az-standard",
+      "area": "Efficacy",
+      "state": "explained",
+      "title": "Why the EU assessment gives 59.5% for standard dosing",
+      "summary": "The December analysis narrowed the population to two standard doses given 4–12 weeks apart.",
+      "evidence": "On 7 December the pooled estimate was 66.5% across both regimens and 62.6% for two standard doses at any interval. With the 4–12 week restriction there were 64 of 5,258 versus 154 of 5,210 cases. EMA reports 59.5% (95% CI 45.8–69.7%). The updated case definition also included PCR-confirmed illness at WHO grade 4 or above without requiring the original symptom list.",
+      "interpretation": "Crude efficacy is 58.8%. The reported model includes study, age and follow-up. The change from 70.4% reflects a later cutoff, revised definition and different population. With just one severe case and no COVID-19 deaths in that restricted window, this comparison cannot quantify mortality protection.",
+      "next": "Obtain a common-cutoff analysis applying both definitions and report dosing intervals separately.",
+      "refs": [
+        {
+          "id": "az-ema",
+          "at": "Changes to case definitions, p. 90",
+          "page": 90
+        },
+        {
+          "id": "az-ema",
+          "at": "Table 25, analyses by schedule, p. 99",
+          "page": 99
+        },
+        {
+          "id": "az-ema",
+          "at": "Table 26 and model specification, p. 103",
+          "page": 103
+        }
+      ],
+      "calc": {
+        "type": "risk",
+        "cases": [
+          64,
+          154
+        ],
+        "base": [
+          5258,
+          5210
+        ],
+        "reported": 59.5
+      }
+    },
+    {
+      "id": "az-ema-race",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "An EMA demographic summary disagrees with its table",
+      "summary": "The regulator reports 46.6% White in prose, while its table for the same cohort gives 76.6%.",
+      "evidence": "Table 22 lists 4,005 of 5,258 vaccine recipients and 4,012 of 5,210 controls in the White category. Together that is 8,017 of 10,468 (76.59%). Page 119 describes the same two-standard-dose 4–12 week population at the 7 December cutoff, gives matching age and sex summaries, but states 46.6%.",
+      "interpretation": "This 30 percentage point discrepancy concerns representation in the regulator’s narrative. It is consistent with a transcription error. It does not by itself implicate the sponsor or change the case counts.",
+      "next": "Check the cited demographic source table IEMT 206.1.1.2 and any regulator correction before relying on the prose.",
+      "refs": [
+        {
+          "id": "az-ema",
+          "at": "Table 22, race by arm, p. 94",
+          "page": 94
+        },
+        {
+          "id": "az-ema",
+          "at": "Table 22 definitions and source, p. 96",
+          "page": 96
+        },
+        {
+          "id": "az-ema",
+          "at": "Participant disposition, p. 119",
+          "page": 119
+        }
+      ]
+    }
+  ]
+}

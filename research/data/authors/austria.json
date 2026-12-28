@@ -1,0 +1,161 @@
+{
+  "title": "Austria · the corrected first two weeks",
+  "cohort": 4324485,
+  "period": "2021–2023",
+  "timing": "Adults with a documented prior infection entered observation at least 90 days after infection. The study switched vaccination status on the injection date. Table 3 covers two weeks and does not give a separate day-zero death count.",
+  "matching": "Each dose was matched separately, one to one, on calendar day, age group, sex and nursing home residence. Controls had no vaccination through 14 days after matching.",
+  "limits": "The correction replaced an outdated table. Vaccinated death counts stayed the same. The table omits control counts, so the model estimates cannot be independently reconstructed here. Recent illness can deter vaccination. Records lacked detailed comorbidity histories. The 4+ COVID estimate was withheld because there were fewer than ten deaths across both groups.",
+  "units": "Rate is all-cause deaths per 100,000 vaccinated person-days. Each triple gives a matched crude hazard ratio versus unvaccinated controls, followed by its lower and upper 95% confidence limits. Original and corrected refer to all causes unless the key names a specific endpoint.",
+  "sources": [
+    {
+      "url": "https://www.journalofinfection.com/article/S0163-4453%2825%2900091-X/fulltext",
+      "label": "Riedmann et al. · matching methods and original table 3"
+    },
+    {
+      "url": "https://www.journalofinfection.com/article/S0163-4453%2825%2900116-1/fulltext?rss=yes",
+      "label": "July 2025 correction · replacement table 3"
+    }
+  ],
+  "rows": [
+    {
+      "dose": "1",
+      "deaths": 150,
+      "covidDeaths": 21,
+      "nonCovidDeaths": 129,
+      "rate": 2.32,
+      "original": [
+        0.45,
+        0.37,
+        0.55
+      ],
+      "corrected": [
+        0.33,
+        0.27,
+        0.4
+      ],
+      "originalNonCovid": [
+        0.41,
+        0.33,
+        0.5
+      ],
+      "correctedNonCovid": [
+        0.31,
+        0.26,
+        0.38
+      ],
+      "originalCovid": [
+        1.11,
+        0.59,
+        2.06
+      ],
+      "correctedCovid": [
+        0.46,
+        0.27,
+        0.76
+      ]
+    },
+    {
+      "dose": "2",
+      "deaths": 136,
+      "covidDeaths": 19,
+      "nonCovidDeaths": 117,
+      "rate": 2.33,
+      "original": [
+        0.41,
+        0.34,
+        0.5
+      ],
+      "corrected": [
+        0.24,
+        0.2,
+        0.29
+      ],
+      "originalNonCovid": [
+        0.39,
+        0.31,
+        0.48
+      ],
+      "correctedNonCovid": [
+        0.22,
+        0.18,
+        0.27
+      ],
+      "originalCovid": [
+        0.61,
+        0.35,
+        1.08
+      ],
+      "correctedCovid": [
+        0.42,
+        0.25,
+        0.72
+      ]
+    },
+    {
+      "dose": "3",
+      "deaths": 126,
+      "covidDeaths": 4,
+      "nonCovidDeaths": 122,
+      "rate": 2.32,
+      "original": [
+        0.35,
+        0.29,
+        0.43
+      ],
+      "corrected": [
+        0.3,
+        0.25,
+        0.37
+      ],
+      "originalNonCovid": [
+        0.34,
+        0.28,
+        0.42
+      ],
+      "correctedNonCovid": [
+        0.3,
+        0.25,
+        0.37
+      ],
+      "originalCovid": [
+        0.29,
+        0.09,
+        0.87
+      ],
+      "correctedCovid": [
+        0.29,
+        0.09,
+        0.87
+      ]
+    },
+    {
+      "dose": "4+",
+      "deaths": 223,
+      "covidDeaths": 4,
+      "nonCovidDeaths": 219,
+      "rate": 2.87,
+      "original": [
+        0.46,
+        0.39,
+        0.54
+      ],
+      "corrected": [
+        0.44,
+        0.38,
+        0.52
+      ],
+      "originalNonCovid": [
+        0.45,
+        0.39,
+        0.53
+      ],
+      "correctedNonCovid": [
+        0.44,
+        0.37,
+        0.51
+      ],
+      "originalCovid": null,
+      "correctedCovid": null
+    }
+  ]
+}

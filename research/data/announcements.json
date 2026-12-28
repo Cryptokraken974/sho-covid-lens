@@ -1,0 +1,22 @@
+[
+  {
+    "id": "recovery-announcement",
+    "case_id": "recovery",
+    "date": "2020-06-05",
+    "venue": "RECOVERY investigators",
+    "title": "RECOVERY releases preliminary mortality findings",
+    "url": "https://www.recoverytrial.net/files/hcq-recovery-statement-050620-final-002.pdf",
+    "locator": "5 June statement, p. 1, enrollment and primary endpoint paragraphs",
+    "note": "The investigators stopped recruitment to this arm. They reported 28-day mortality of 25.7% among 1,542 assigned hydroxychloroquine and 23.5% among 3,132 assigned usual care (hazard ratio 1.11, 95% CI 0.98–1.26)."
+  },
+  {
+    "id": "orchid-announcement",
+    "case_id": "orchid",
+    "date": "2020-06-20",
+    "venue": "NIH · NHLBI",
+    "title": "NIH announces that ORCHID has stopped",
+    "url": "https://www.nhlbi.nih.gov/news/2020/nih-halts-clinical-trial-hydroxychloroquine",
+    "locator": "20 June media advisory, opening paragraphs and trial description",
+    "note": "NIH announced a halt following a monitoring board review of the likelihood of benefit in hospitalized adults. This advisory does not provide the two 28-day mortality counts."
+  }
+]

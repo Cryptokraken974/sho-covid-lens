@@ -1,0 +1,219 @@
+[
+  {
+    "id": "age-cases",
+    "file": "age-cases.pdf",
+    "bytes": 538874,
+    "sha256": "18c6492274c1c7363dca19b2b4c8e2f20ec63fd395b37241a227acbf35c6b716",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7499657.2/PMC7499657.2.pdf"
+  },
+  {
+    "id": "age-children",
+    "file": "age-children.pdf",
+    "bytes": 1446016,
+    "sha256": "9de481c73f4aab4519cdacb6fe478960288f4018e3f3dee6880462d56840aea8",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9642873.1/PMC9642873.1.pdf"
+  },
+  {
+    "id": "age-england",
+    "file": "age-england.pdf",
+    "bytes": 5930191,
+    "sha256": "63abafeaa8ca628f2d7e709aa132e656fc69725431ead4b42778e1dc37187aed",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11143367.1/PMC11143367.1.pdf"
+  },
+  {
+    "id": "age-global",
+    "file": "age-global.pdf",
+    "bytes": 6365507,
+    "sha256": "f67fb68d5c8d32f0767c1372dbd648dfe324c2cf1b58da50f16f2c96fbc676c0",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8871594.1/PMC8871594.1.pdf"
+  },
+  {
+    "id": "age-spain",
+    "file": "age-spain.pdf",
+    "bytes": 424981,
+    "sha256": "40dd1cd59a62192664df14fdb80b42a1afe7e2b803250daf6fba01b5162fd653",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7690290.1/PMC7690290.1.pdf"
+  },
+  {
+    "id": "age-ward",
+    "file": "age-ward.xlsx",
+    "bytes": 57354,
+    "sha256": "53f65569919bd1ca94cac1af25da545d437dc2e2f638afecf2fdc238348fa312",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11143367.1/41467_2024_47199_MOESM4_ESM.xlsx"
+  },
+  {
+    "id": "age-winter",
+    "file": "age-winter.html",
+    "bytes": 125299,
+    "sha256": "287ecdcde7aced6d5cc3022979dae1654f39cae16d37c5589d3e6c2c26cbd087",
+    "url": "https://www.gov.uk/government/statistics/winter-coronavirus-covid-19-infection-study-estimates-of-epidemiological-characteristics-england-and-scotland-2023-to-2024/winter-coronavirus-covid-19-infection-study-estimates-of-infection-hospitalisation-and-fatality-risk-30-may-2024"
+  },
+  {
+    "id": "certificates-due-2021",
+    "file": "certificates-due-2021.xlsx",
+    "bytes": 631256,
+    "sha256": "5f3d978986be81249c155bda2cefe1252f03d077e3be293926d7297b4d58f4e8",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020/2021/covid2021reftables1.xlsx"
+  },
+  {
+    "id": "certificates-one-july2023",
+    "file": "certificates-one-july2023.xlsx",
+    "bytes": 105747,
+    "sha256": "71d6f5d4dcf9ff53246978cf17f8bf8c4d7c875f4766884d49e65351294e9947",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/singleyearofageandaverageageofdeathofpeoplewhosedeathwasduetoorinvolvedcovid19/july2023/coviddeathsbyagejuly2023.xlsx"
+  },
+  {
+    "id": "certificates-pre-2021final",
+    "file": "certificates-pre-2021final.xlsx",
+    "bytes": 116223,
+    "sha256": "d7d246d2e6ba6b2defceafd35b32336816030ee09c91a6884ad6264633d4899d",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/2021final/preexistingconditions2021final4.xlsx"
+  },
+  {
+    "id": "certificates-pre-quarter12022",
+    "file": "certificates-pre-quarter12022.xlsx",
+    "bytes": 50900,
+    "sha256": "142af21bef8f0fdd1becf0370a3fd01c227d667d1b873e36b74edaeafdb8c988",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter12022/deathsduetocovid19preexisitingconditions.xlsx"
+  },
+  {
+    "id": "certificates-pre-quarter12023",
+    "file": "certificates-pre-quarter12023.xlsx",
+    "bytes": 54601,
+    "sha256": "634f108ddd57c2e6e64273068157821c8248e663de3862aaffcb51c5f1472167",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter12023/deathsduetocovid19preexisitingconditionsq120231.xlsx"
+  },
+  {
+    "id": "certificates-pre-quarter22022",
+    "file": "certificates-pre-quarter22022.xlsx",
+    "bytes": 50963,
+    "sha256": "fa7c763d29d7e8776f4050a9377f3e9b0ebd43630336a4c8076cc20d195effa4",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter22022/deathsduetocovid19preexisitingconditionsq2202222072022161924.xlsx"
+  },
+  {
+    "id": "certificates-pre-quarter22023",
+    "file": "certificates-pre-quarter22023.xlsx",
+    "bytes": 53468,
+    "sha256": "276a2e823edbcab84838b96d984715b25e5f9ac16f8e8b090db528644130a1b5",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter22023/deathsduetocovid19preexisitingconditionsq22023.xlsx"
+  },
+  {
+    "id": "certificates-pre-quarter32022",
+    "file": "certificates-pre-quarter32022.xlsx",
+    "bytes": 50882,
+    "sha256": "8be0fa5b63c7328ef4bef436513821f0da8552743e19ba5d6f3422a887174916",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter32022/duetocovid19preexisitingconditionsq3.xlsx"
+  },
+  {
+    "id": "certificates-pre-quarter42022",
+    "file": "certificates-pre-quarter42022.xlsx",
+    "bytes": 50956,
+    "sha256": "2dd75fc6910ff12e1c0790c5f5886e5005257353ec51b140e0cbe28f03185ea3",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter42022/deathsduetocovid19preexisitingconditionsq42022.xlsx"
+  },
+  {
+    "id": "conditions-open",
+    "file": "conditions-open.pdf",
+    "bytes": 1238550,
+    "sha256": "3ce792755de72c3aeff9ee131082ae73b2792e3cb4f8e391a75b5316c810c644",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7611074.1/PMC7611074.1.pdf"
+  },
+  {
+    "id": "conditions-open-xml",
+    "file": "conditions-open.xml",
+    "bytes": 165960,
+    "sha256": "11f252a8736e27847ae7c956e224925ec49fe73a0b342be65cc5d62e249bbdbd",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7611074.1/PMC7611074.1.xml"
+  },
+  {
+    "id": "conditions-q",
+    "file": "conditions-q.pdf",
+    "bytes": 1398723,
+    "sha256": "13e32d7dffdde9deb43e184d95e67971389a04ce36036b6e7dcc5ea81bde4e75",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10282241.1/PMC10282241.1.pdf"
+  },
+  {
+    "id": "conditions-q-supp",
+    "file": "conditions-q-supp.pdf",
+    "bytes": 1343430,
+    "sha256": "b23131878c9af3e7af78c28423e054f731ad20604e92690e9e8c2ce74c1ac01b",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10282241.1/hipj072976.ww.pdf"
+  },
+  {
+    "id": "conditions-q-xml",
+    "file": "conditions-q.xml",
+    "bytes": 171637,
+    "sha256": "2650099219ff00e3df784052ce357e0919223fc0ee3e29c7b639c58d66c285f3",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10282241.1/PMC10282241.1.xml"
+  },
+  {
+    "id": "denmark-cases-sup",
+    "file": "denmark-cases-sup.docx",
+    "bytes": 272628,
+    "sha256": "d61a6bb9c522641aa76c3070985b0804e8150a6eefdc5cd17dd54d27e452189c",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7499657.2/dyaa140_supplementary_data.docx"
+  },
+  {
+    "id": "denmark-cases-xml",
+    "file": "denmark-cases.xml",
+    "bytes": 120249,
+    "sha256": "336b9936e85e1a74f7bd9aa84a3dded57302cc6d9f0c4ef2d147bdba38015d4e",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7499657.2/PMC7499657.2.xml"
+  },
+  {
+    "id": "denmark-early",
+    "file": "denmark-early.html",
+    "bytes": 231906,
+    "sha256": "c4d5e41c17cf1d33415a2d277232242de3d74cc32ff32c870ce828362b711bf0",
+    "url": "https://academic.oup.com/jid/article/225/2/219/6426172"
+  },
+  {
+    "id": "denmark-early-sup",
+    "file": "denmark-early-sup.docx",
+    "bytes": 47735,
+    "sha256": "7ef6478b2529e7ab94d511c40a70fa9df7ca2b3215c2f66c5413ce4b6307b670",
+    "url": "https://academic.oup.com/jid/article/225/2/219/6426172#327012006"
+  },
+  {
+    "id": "denmark-omicron",
+    "file": "denmark-omicron.pdf",
+    "bytes": 733224,
+    "sha256": "ad9ac26feab66f62e8de734dbb0d79c5a612150b6aac232675360997998aac28",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9355516.2/PMC9355516.2.pdf"
+  },
+  {
+    "id": "denmark-omicron-sup",
+    "file": "denmark-omicron-sup.docx",
+    "bytes": 65049,
+    "sha256": "51da5ecb79a9504c63e0a1af06918b87ee73dbe8912b8934341722e256da50b4",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9355516.2/mmc1.docx"
+  },
+  {
+    "id": "denmark-retired",
+    "file": "denmark-retired.pdf",
+    "bytes": 193554,
+    "sha256": "f99658c0c31a22e72fd45381202f0ee52039737a5ecf1f9ea41037cf76b9e0a0",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7665387.2/PMC7665387.2.pdf"
+  },
+  {
+    "id": "germany-children",
+    "file": "germany-children.pdf",
+    "bytes": 1047683,
+    "sha256": "66d4e8ed9035e6e991fe054fd51e5700d605d97c9353919ff713faadf1228095",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9374569.2/PMC9374569.2.pdf"
+  },
+  {
+    "id": "germany-children-xml",
+    "file": "germany-children.xml",
+    "bytes": 75720,
+    "sha256": "80f7b07f03510e8366794cfa7ffba6b8e5ed58fdfb7d90743b528115b03c6c72",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9374569.2/PMC9374569.2.xml"
+  },
+  {
+    "id": "hospital-nhs",
+    "file": "hospital-nhs.xlsx",
+    "bytes": 185914,
+    "sha256": "6a775100103b51e8fcd454bafc76db988989f267ceaf7b37f7fb8321350d203b",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/03/COVID-19-total-announced-deaths-30-March-2023-supplementary-file.xlsx"
+  }
+]

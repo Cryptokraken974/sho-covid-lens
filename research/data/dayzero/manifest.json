@@ -1,0 +1,306 @@
+[
+  {
+    "id": "cz-day",
+    "file": "cz-20240314.tar.xz",
+    "access": "separate",
+    "url": "https://github.com/PalackyUniversity/uzis-data-analysis/tree/main/data",
+    "sha256": "7c99723a376ba115cb4661b5464781c886c176a85056749efba49fbbf31b29e5",
+    "bytes": 60262936
+  },
+  {
+    "id": "cz-week",
+    "file": "cz-20241011.csv.gz",
+    "access": "separate",
+    "url": "https://www.nzip.cz/data/2135-covid-19-prehled-populace",
+    "sha256": "a4e94aa6e589e576e6d9e0b928a89bf0e6b2d32cd0f146332f9da782afd39ac0",
+    "bytes": 151861628
+  },
+  {
+    "id": "trial-pfizer-s6",
+    "file": "pfizer-s6.xpt",
+    "access": "separate",
+    "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083975502",
+    "sha256": "8af0e015af9c70353853576a589211c6215566b263639ba7ca6a4fefe9f355cb",
+    "bytes": 125838160
+  },
+  {
+    "id": "trial-pfizer-s1",
+    "file": "pfizer-s1.xpt",
+    "access": "separate",
+    "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102",
+    "sha256": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "bytes": 125838160
+  },
+  {
+    "id": "trial-pfizer-youth",
+    "file": "data/raw/dossiers/pfizer-youth.pdf",
+    "access": "included",
+    "url": "https://www.fda.gov/media/149528/download",
+    "sha256": "6ee2fec34fc765fc7a4b4ffa179d60594e3c2fc559a6df78ab8bbf96e97d7865",
+    "bytes": 631531
+  },
+  {
+    "id": "trial-moderna-adsl",
+    "file": "moderna-adsl.jmp",
+    "access": "separate",
+    "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732",
+    "sha256": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "bytes": 2963903
+  },
+  {
+    "id": "trial-moderna-dm",
+    "file": "moderna-dm.xpt",
+    "access": "separate",
+    "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932",
+    "sha256": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "bytes": 8960560
+  },
+  {
+    "id": "trial-moderna-sap",
+    "file": "data/raw/dossiers/moderna-SAP_001.pdf",
+    "access": "included",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf",
+    "sha256": "228f3a37dd50aca84eafc36e49ced1ae8c22129a521ff42f26b70df0753e57ad",
+    "bytes": 3404183
+  },
+  {
+    "id": "trial-moderna-final",
+    "file": "data/raw/dossiers/moderna-final-appendix.pdf",
+    "access": "included",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8482810.1/NEJMoa2113017_appendix.pdf",
+    "sha256": "29036748758f5a7b068b93683ab62e2fa4accc1b0333e80dcde4f365b7fb4f98",
+    "bytes": 1675015
+  },
+  {
+    "id": "az-registry",
+    "file": "data/raw/dossiers/NCT04516746.json",
+    "access": "included",
+    "url": "https://clinicaltrials.gov/api/v2/studies/NCT04516746",
+    "sha256": "a283ef022ecbc0a0cf2a3ea3cfaa370c0437e089be60faabee24f96bf3b145b0",
+    "bytes": 332075
+  },
+  {
+    "id": "az-followup",
+    "file": "data/raw/dossiers/az-followup.pdf",
+    "access": "included",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf",
+    "sha256": "dbf4db803b087fa66b264d97f71ee3f851dc7cc647027fb4a62dc1c3e6e5625b",
+    "bytes": 1043781
+  },
+  {
+    "id": "az-extra",
+    "file": "data/raw/dossiers/az-extra.zip",
+    "access": "included",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip",
+    "sha256": "d0a623df0e99d3a26f0f2850a020d07837fd6c31a99235e63b95cee91879034d",
+    "bytes": 330685
+  },
+  {
+    "id": "az-six-months",
+    "file": "data/raw/dossiers/az-six-months.pdf",
+    "access": "included",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf",
+    "sha256": "0efe5e9fecca2f22cebc483ba88f7a37404bbdb51dc0e6be9f51b07220b7066b",
+    "bytes": 4592841
+  },
+  {
+    "id": "rev-ca-2022",
+    "file": "data/raw/dayzero/rev-ca-2022.html",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/220124/dq220124a-eng.htm",
+    "sha256": "7fe2a33b431cf07af010ebb7c94548d86fb7d44f1e48d2448056051683aa5834",
+    "bytes": 38267
+  },
+  {
+    "id": "rev-ca-2023",
+    "file": "data/raw/dayzero/rev-ca-2023.html",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/231127/t001b-eng.htm",
+    "sha256": "e75e604f678d336dbb6c4247ef43771593673371f9f5619c0caf0993d73b233c",
+    "bytes": 26703
+  },
+  {
+    "id": "rev-ca-method-2023",
+    "file": "data/raw/dayzero/rev-ca-method-2023.html",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/231127/dq231127b-eng.htm",
+    "sha256": "d4a7eec470fb4e3da1fc9e597c4b6780e58907f0ab85a78882c47f6de8dcc114",
+    "bytes": 29047
+  },
+  {
+    "id": "rev-ca-2024",
+    "file": "data/raw/dayzero/rev-ca-2024.html",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/241204/dq241204a-eng.htm",
+    "sha256": "2564f94713d078b9158c7a4deeaa61de46b6986abad1a115d1fd3f9ed3fe20fe",
+    "bytes": 36439
+  },
+  {
+    "id": "rev-ca-2025",
+    "file": "data/raw/dayzero/rev-ca-2025.html",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/250305/t001a-eng.htm",
+    "sha256": "672827cc147b6ad93a4fcd1d2c8d8a1d67472af28b43fa345a87566cef38d7e5",
+    "bytes": 18909
+  },
+  {
+    "id": "rev-ca-method-2026",
+    "file": "data/raw/dayzero/rev-ca-method-2026.html",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260113/dq260113b-eng.htm",
+    "sha256": "9d85e5881f764e121116264c47d8bd6336f7a8338563eca8b10f8daf94c4a70a",
+    "bytes": 35783
+  },
+  {
+    "id": "rev-ca-2026",
+    "file": "data/raw/dayzero/rev-ca-2026.zip",
+    "access": "included",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100933-eng.zip",
+    "sha256": "209b27d24731e4e55e8d99763319b1777e7659082c270ba54222bc9ca80c1e42",
+    "bytes": 3785886
+  },
+  {
+    "id": "rev-mn",
+    "file": "data/raw/dayzero/rev-mn.pdf",
+    "access": "included",
+    "url": "https://wwwnc.cdc.gov/eid/article/30/7/pdfs/23-1522-combined.pdf",
+    "sha256": "a31fede852ab829291d766bbbbb0942e64918047fe6970c5eb23481b72d0867a",
+    "bytes": 586489
+  },
+  {
+    "id": "rev-ma",
+    "file": "data/raw/dayzero/rev-ma.html",
+    "access": "included",
+    "url": "https://www.mass.gov/info-details/archive-of-covid-19-cases-in-massachusetts-2022-2023",
+    "sha256": "980669a201b757ee48ed2597b359ef2c2538d955f3e62c07119052d8cbab2913",
+    "bytes": 214298
+  },
+  {
+    "id": "rev-ma-11",
+    "file": "data/raw/dayzero/rev-ma-11.xlsx",
+    "access": "included",
+    "url": "https://www.mass.gov/doc/covid-19-raw-data-march-11-2022/download",
+    "sha256": "7ebbd887732a8594c8b1d4e7a86982d164a5c1433b9f835d770daa88ef9bb68a",
+    "bytes": 5321509
+  },
+  {
+    "id": "rev-ma-14",
+    "file": "data/raw/dayzero/rev-ma-14.xlsx",
+    "access": "included",
+    "url": "https://www.mass.gov/doc/covid-19-raw-data-march-14-2022/download",
+    "sha256": "9b4c7a6ab7e9353ad9323a766432db64b3e697845939826a1675cb7062d9878a",
+    "bytes": 5312524
+  },
+  {
+    "id": "rev-nz",
+    "file": "data/raw/dayzero/rev-nz.pdf",
+    "access": "included",
+    "url": "https://www.health.govt.nz/system/files/2023-03/h2023019972_response.pdf",
+    "sha256": "d16282e62f70f534a0d0f54168ddcbb3f2f79451afeae895b34daa0866c90d3a",
+    "bytes": 888147
+  },
+  {
+    "id": "de-rki-2023",
+    "file": "data/raw/dayzero/de-rki-2023.csv",
+    "access": "included",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/b9cc47229597a474d6e462ab59181032a19d8dd6/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "8fa11d63d479f583028c3eb23bccb9e5c409e23e509efd9b2be313697caa11fe",
+    "bytes": 29979
+  },
+  {
+    "id": "de-rki-2024",
+    "file": "data/raw/dayzero/de-rki-2024.csv",
+    "access": "included",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/983ddea42230746469474c2b3c93403cc21e7cda/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "97a673ebc89a2e2e25eab341a0a0b3a05d1efed004f2ce71a01fc0cda29bc4e7",
+    "bytes": 38444
+  },
+  {
+    "id": "de-rki-2025",
+    "file": "data/raw/dayzero/de-rki-2025.csv",
+    "access": "included",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/825c9937539fcb423c8214c7745a0f3c59a84d80/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "52428e6cc837701256cf1f711b3bb03ce47243e84c2d2a84a6ef19a582fecc90",
+    "bytes": 46516
+  },
+  {
+    "id": "de-rki-2026",
+    "file": "data/raw/dayzero/de-rki-2026.csv",
+    "access": "included",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/c3c5b6d2049626b9d5364aa02f04eb5aeb286146/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "e532bfc9e1188fb6aafbb1ad5e8f96a20e0bdabac43c42266cc45aec696ebd82",
+    "bytes": 54074
+  },
+  {
+    "id": "de-rki-method",
+    "file": "data/raw/dayzero/de-rki-method.md",
+    "access": "included",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/c3c5b6d2049626b9d5364aa02f04eb5aeb286146/Readme.md",
+    "sha256": "ab4dd2a2097dbb6b1c94e21bc4dd7d330c806a14d2af39d679ff3ddaaa7a6022",
+    "bytes": 24676
+  },
+  {
+    "id": "de-PD21_327_23211",
+    "file": "data/raw/dayzero/de-PD21_327_23211.html",
+    "access": "included",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/07/PD21_327_23211.html",
+    "sha256": "b40568796bfa669b74e1bbcbef0f7fc35c3b4431a5111cdb310a648152eeaca1",
+    "bytes": 120581
+  },
+  {
+    "id": "de-PD21_505_23211",
+    "file": "data/raw/dayzero/de-PD21_505_23211.html",
+    "access": "included",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/11/PD21_505_23211.html",
+    "sha256": "ebbe85613a129f2ea0f4cb30f9cf2654d7d3e0c01fb44f5b2c542fd535f136f6",
+    "bytes": 78866
+  },
+  {
+    "id": "de-PD21_563_12",
+    "file": "data/raw/dayzero/de-PD21_563_12.html",
+    "access": "included",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2021/12/PD21_563_12.html",
+    "sha256": "2aae40ff4ed1e6be8862dbaaa95b8e7c2e2e9c9d592170fcb5a8fe9322aaff1b",
+    "bytes": 84492
+  },
+  {
+    "id": "de-PD22_544_23211",
+    "file": "data/raw/dayzero/de-PD22_544_23211.html",
+    "access": "included",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2022/12/PD22_544_23211.html",
+    "sha256": "9f3ded5d41c9dbd0ad74c052ae1aaa590feaebeeed95c0f7058a6f932c24b3b2",
+    "bytes": 80281
+  },
+  {
+    "id": "de-PD23_441_23211",
+    "file": "data/raw/dayzero/de-PD23_441_23211.html",
+    "access": "included",
+    "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2023/11/PD23_441_23211.html",
+    "sha256": "f01941fb251aaaabf9487e2cf48664737c195d104977da5cc6a79498cc2e78ef",
+    "bytes": 80245
+  },
+  {
+    "id": "de-destatis-2026",
+    "file": "data/raw/dayzero/de-destatis-2026.xlsx",
+    "access": "included",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Todesursachen/Publikationen/Downloads-Todesursachen/statistischer-bericht-monatliche-todesursachenstatistik-5232102.xlsx?__blob=publicationFile&v=46",
+    "sha256": "bf751605016733e74082bb7495540bf6f9696188184d44497212ced38644c216",
+    "bytes": 567970
+  },
+  {
+    "id": "de-munich",
+    "file": "data/raw/dayzero/de-munich.json",
+    "access": "included",
+    "url": "https://link.springer.com/article/10.1007/s00194-026-00828-1",
+    "sha256": "0b01c9f91539269498f207b736da504a8086ff9515e40fc3f4d4f85ac7f48966",
+    "bytes": 16611
+  },
+  {
+    "id": "cz-meta",
+    "file": "data/raw/dayzero/cz-meta.json",
+    "access": "included",
+    "url": "https://data.mzcr.cz/data/schemata/402/Otevrena-data-NR-26-30-COVID-19-prehled-populace-2024-01.csv-metadata.json",
+    "sha256": "5360454d6f211e5afe3ad08ddff2e4d6bff7fd3dda162c8b6505d86df23a5b6d",
+    "bytes": 15036
+  }
+]

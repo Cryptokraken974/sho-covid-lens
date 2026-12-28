@@ -1,0 +1,414 @@
+{
+  "sources": [
+    {
+      "id": "moderna-adeff",
+      "title": "P301 · S3 efficacy events (ADEFF)",
+      "issuer": "FDA release via PHMPT",
+      "date": "2025-02-03",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342603932",
+      "file": "moderna-adeff.xpt",
+      "sha256": "116f2a83db5f73c2eb6f2c81f982fb0b27bf4bce09d8604924e17457b2125d61",
+      "bytes": 20959840,
+      "archiveUrl": "https://mdata0612.s3.us-east-2.amazonaws.com/mdocs/multiple/md-production-020325.zip",
+      "member": "FDA-CBER-2022-1614-2983163-2983614_125752_S3_M5_mrna-1273-p301_A_D_adeff.xpt"
+    },
+    {
+      "id": "moderna-dm",
+      "title": "P301 · S3 demographics and disposition (DM)",
+      "issuer": "FDA release via PHMPT",
+      "date": "2025-05-01",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932",
+      "file": "moderna-dm.xpt",
+      "sha256": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+      "bytes": 8960560,
+      "archiveUrl": "https://mdata0612.s3.us-east-2.amazonaws.com/mdocs/multiple/md-production-050125.zip",
+      "member": "FDA-CBER-2022-1614-3825109-3825910_125752_S3_M5_mrna-1273-p301_S_dm.xpt"
+    },
+    {
+      "id": "pfizer-s1",
+      "title": "C4591001 · S1 subject-level analysis (ADSL)",
+      "issuer": "FDA release via PHMPT",
+      "date": "2023-03-01",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102",
+      "file": "pfizer-s1.xpt",
+      "sha256": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+      "bytes": 125838160,
+      "archiveUrl": "https://pdata0916.s3.us-east-2.amazonaws.com/pdocs/multiple/pd-production-030123.zip",
+      "member": "FDA-CBER-2021-5683-0772469-0773670_125742_S1_M5_C4591001-A-D_adsl.xpt"
+    },
+    {
+      "id": "pfizer-s6",
+      "title": "C4591001 · S6 subject-level analysis (ADSL)",
+      "issuer": "FDA release via PHMPT",
+      "date": "2023-09-01",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083975502",
+      "file": "pfizer-s6.xpt",
+      "sha256": "8af0e015af9c70353853576a589211c6215566b263639ba7ca6a4fefe9f355cb",
+      "bytes": 125838160,
+      "archiveUrl": "https://pdata0916.s3.us-east-2.amazonaws.com/pdocs/multiple/pd-production-090123.zip",
+      "member": "FDA-CBER-2021-5683-1066333-1067534_125742_S6_M5_c4591001-A-D-adsl.xpt"
+    },
+    {
+      "id": "moderna-adsl",
+      "title": "P301 · S3 subject data (ADSL, archived JMP only)",
+      "issuer": "FDA release via PHMPT",
+      "date": "2025-05-01",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732",
+      "file": "moderna-adsl.jmp",
+      "sha256": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+      "bytes": 2963903,
+      "archiveUrl": "https://mdata0612.s3.us-east-2.amazonaws.com/mdocs/multiple/md-production-050125.zip",
+      "member": "FDA-CBER-2022-1614-3824347-3825106_125752_S3_M5_mrna-1273-p301_A_D_adsl.jmp"
+    }
+  ],
+  "findings": [
+    {
+      "id": "pfizer-record-censor",
+      "area": "Records",
+      "state": "explained",
+      "title": "Two blinded deaths appear in a separate analysis",
+      "summary": "The records show 31 deaths by the blinded cutoff, including two reported separately from the 29 in FDA’s narrative.",
+      "evidence": "For ages 16+ through March 13, 2021, death on or before the blinded censor date gives 16 vaccine and 15 placebo deaths under the broad safety flag. The narrower SAF1FL gives 15 and 14. FDA describes a separately analyzed subgroup on page 56. Table 41 reports one additional blinded death per arm in that subgroup.",
+      "interpretation": "The subgroup accounts for the two-death difference. FDA’s 38 deaths across all periods include that subgroup. Comparing 29 directly with 38 would mix populations as well as time periods.",
+      "next": "Label each safety total with its population and period. Compare the same groups when calculating rates.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "DTHDT, BDCSRDT, UNBLNDDT, SAFFL, SAF1FL, SAF2FL"
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Separate safety subgroup",
+          "page": 56
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Deaths, §6.1.12.3",
+          "page": 70
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 41 and follow-up, pp. 91–92",
+          "page": 91
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-order",
+      "area": "Records",
+      "state": "question",
+      "title": "Two records have dates out of sequence",
+      "summary": "Two of 44,165 records aged 16+ fail a calendar check. Neither entered the day-seven evaluable efficacy set.",
+      "evidence": "One consent date falls after dose one, one consent date after randomization and one randomization date after dose one. These three flags overlap in two records.",
+      "interpretation": "Delayed entry, a repeat consent, altered dates in the release or a procedural failure could produce this pattern. The screen cannot tie these dates to the separate reported consent violation.",
+      "next": "Reconcile initial and renewed consent, randomization timestamps and dispensing logs against the original records.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "RFICDT, RANDDT, VAX101DT, EVALEFFL"
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "Visit 1, §8.11.2.1",
+          "page": 144
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Table 5 notes",
+          "page": 34
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-removals",
+      "area": "Records",
+      "state": "verified",
+      "title": "Five rules reproduce all 1,729 exclusions",
+      "summary": "Protocol deviations alone account for 154 of the 169 excess exclusions in the vaccine arm.",
+      "evidence": "Of 22,085 vaccine and 22,080 placebo assignments aged 16+, 949 and 780 fell outside the day-seven efficacy set. Eligibility, site oversight, dosing, early unblinding and other deviations reproduce every flag. Multiple reasons applied to 84 and 52. Other deviations affected 240 and 58, and were the sole reason for 183 and 29.",
+      "interpretation": "The records support Table 12’s 58 placebo deviations over the 60 in FDA prose. FDA describes dilution and storage problems in the vaccine arm. Matching the recorded reasons cannot establish whether staff applied them consistently.",
+      "next": "Compare the timing of deviation decisions with knowledge of outcomes and repeat the endpoint analysis including these participants.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "RAND1FL, EXCRIT1, RSEXSAF, INCL7FL, UNBLNDDT, EXCRIT6, EVALEFFL"
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Deviation descriptions",
+          "page": 40
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 12",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-unblinding",
+      "area": "Records",
+      "state": "question",
+      "title": "Early disclosure was four times as frequent",
+      "summary": "Before day seven after dose two, 44 vaccine and 11 placebo assignments had been disclosed.",
+      "evidence": "The unblinding dates reproduce all 55 early disclosure flags in the age 16+ analysis. All 55 were excluded. Disclosure alone explains 18 vaccine and 11 placebo exclusions, with other reasons overlapping in 26 vaccine records. All 633 recorded dose intervals outside 19–42 days also fell outside the evaluable set.",
+      "interpretation": "The fourfold difference concerns recorded early disclosure. It does not measure whether symptoms allowed participants to guess allocation or establish preferential removal of cases.",
+      "next": "Check reasons for opening treatment codes, who learned the allocation and whether the same staff assessed later outcomes.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "UNBLNDDT against VAX102DT + 7, EXCRIT10, VAX101DT"
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 12",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-timing",
+      "area": "Records",
+      "state": "issue",
+      "title": "The records confirm six earlier deaths",
+      "summary": "Recorded dosing dates reproduce a 3–142 day range after the last vaccine dose, contradicting the 62–142 days in FDA prose.",
+      "evidence": "The March safety review has 38 deaths in ages 16+. The data show 19 in each assigned arm. Two placebo recipients later received vaccine, giving 21 exposed and 17 placebo-only deaths. Six of the 21 were within 62 days of the last dose. All death flags agree with the date and disposition fields.",
+      "interpretation": "The individual dates corroborate FDA Table 32. The discrepancy concerns timing in the review narrative. Time after vaccination by itself cannot establish cause.",
+      "next": "Request a corrected summary and compare causes with blinded exposure time and competing risks.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "DTHFL, DTHDT, EOSDCRS, VAX101DT, VAX102DT, TR02SDT, TRT02A"
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Death interval summary",
+          "page": 70
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 32, pp. 71–72",
+          "page": 71
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-cases",
+      "area": "Records",
+      "state": "explained",
+      "title": "The released case flags preserve the earlier count",
+      "summary": "Both files reproduce the 77 versus 850 cases in the April announcement and the 77 versus 834 age 16+ split before FDA’s correction.",
+      "evidence": "Phase 2/3 case flags give 77 vaccine and 850 placebo cases, of which 16 placebo cases are ages 12–15. FDA then disputed one merged episode in the older group. Revised tables in August 2021 give 77 and 833.",
+      "interpretation": "A later public release date does not guarantee that its data reflect every revised analysis. These flags agree with the earlier totals. They cannot establish which episode was corrected.",
+      "next": "Locate the revised event-level analysis file and compare case dates and classification rules before and after the amendment.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "CDECASE, AGEGR1, PHASE, RANDFL"
+        },
+        {
+          "id": "pfizer-s6",
+          "at": "CDECASE, AGEGR1"
+        },
+        {
+          "id": "pfizer-apr",
+          "at": "April 2021 six-month update"
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Table 4 and comments, pp. 17–18",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-multiple",
+      "area": "Records",
+      "state": "explained",
+      "title": "Twelve records carry a repeat-enrollment flag",
+      "summary": "The main randomized set excludes all 12 flagged records, although one retains an evaluable efficacy flag.",
+      "evidence": "The 46,441 randomized Phase 2/3 rows have distinct randomization numbers. Seven vaccine and five placebo records carry the multiple-enrollment flag. All 12 have SAFFL, none have RAND1FL or SAF2FL, and none have a clinical case or death flag.",
+      "interpretation": "Distinct randomization numbers cannot guarantee distinct people. Relying on one eligibility flag would miss a documented exclusion. These data do not establish how many separate people were involved.",
+      "next": "Verify the linkage policy for repeated enrollment and check that all endpoint programs combine the intended population flags.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "RANDNO, MULENRFL, RAND1FL, SAFFL, SAF2FL, EVALEFFL, CDECASE, DTHFL"
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-profile",
+      "area": "Records",
+      "state": "verified",
+      "title": "No exact match across ten profile fields",
+      "summary": "Among 43,361 age 16+ records with complete profiles, none shared the full combination of demographics, site and visit timestamps.",
+      "evidence": "Without injection times, 4,302 records shared a profile with another record on age, sex, race, ethnicity, site, randomization date and both dosing dates. Adding both time fields reduced the count to zero.",
+      "interpretation": "Several participants can attend the same site on the same days. This limited screen cannot detect fabricated values that differ in even one field, or authenticate the source records.",
+      "next": "Compare repeated measurements and visit histories against independently collected site and laboratory records.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "AGE, SEX, RACE, ETHNIC, SITEID, RANDDT, VAX101DT/TM, VAX102DT/TM"
+        }
+      ]
+    },
+    {
+      "id": "pfizer-record-versions",
+      "area": "Records",
+      "state": "verified",
+      "title": "Two FDA releases contain the same underlying records",
+      "summary": "All 48,091 unique subject identifiers and all other common fields match between the March and September 2023 releases.",
+      "evidence": "The PHMPT production files have different SHA-256 hashes. After matching by subject ID, all 223 shared columns including the key agree across 48,091 rows. Each dataset has 224 columns. The differently named birth date variable was left outside the comparison.",
+      "interpretation": "These disclosures repeat a dataset. Counting both as independent evidence would double-count participants. Different file hashes alone would have missed the overlap.",
+      "next": "Use one copy for counts. Retain the second for version tracking and seek a dataset linked to the revised analysis.",
+      "refs": [
+        {
+          "id": "pfizer-s1",
+          "at": "S1, all common columns by USUBJID"
+        },
+        {
+          "id": "pfizer-s6",
+          "at": "S6, all common columns by USUBJID"
+        }
+      ]
+    },
+    {
+      "id": "moderna-record-flow",
+      "area": "Records",
+      "state": "question",
+      "title": "Five dosing records need a population crosswalk",
+      "summary": "The demographic file has 30,351 first-exposure dates, five more than the 30,346 participants in FDA’s full analysis set.",
+      "evidence": "Of 32,102 distinct IDs, 30,423 have an assigned arm. The published flow removes two repeat randomizations and six major deviations to reach 30,415. Five missing consent dates all fall outside the dosed group. No first dose precedes recorded consent, last dose precedes first dose or last dose follows death.",
+      "interpretation": "The difference may reflect the documented exclusions. A first exposure does not guarantee inclusion in a particular analysis. The separate JMP subject file was hash-verified and archived, but its flags were not decoded.",
+      "next": "Read the JMP analysis flags and reconcile the eight exclusions against both assignment and dosing records.",
+      "refs": [
+        {
+          "id": "moderna-dm",
+          "at": "ARM, RFXSTDTC, RFXENDTC, RFICDTC, DTHDTC"
+        },
+        {
+          "id": "moderna-adsl",
+          "at": "ADSL, archived only"
+        },
+        {
+          "id": "moderna-final",
+          "at": "Figure S2 and footnote",
+          "page": 23
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 10",
+          "page": 39
+        }
+      ]
+    },
+    {
+      "id": "moderna-record-events",
+      "area": "Records",
+      "state": "explained",
+      "title": "An earlier infection changes the endpoint counts",
+      "summary": "Accounting for earlier asymptomatic infection reproduces all four published March 2021 case totals.",
+      "evidence": "In blinded Part A, per-protocol analysis rows at least 14 days after dose two give 56 vaccine and 745 placebo symptomatic cases, including 2 and 107 severe cases. Removing events after an earlier adjudicated asymptomatic infection gives 55 and 744 symptomatic cases, and 2 and 106 severe cases.",
+      "interpretation": "The earlier event approximates the rule stopping follow-up at a scheduled positive test. Matching these totals does not validate the underlying test results, person-time or adjusted hazard ratios.",
+      "next": "Reconstruct the exact censor dates from scheduled PCR and antibody tests and rerun the prespecified model on the full cohort.",
+      "refs": [
+        {
+          "id": "moderna-adeff",
+          "at": "ANL01FL, PPROTFL, APERIOD, ADT, DOSE2DT, COVIDA, COVIDSVA, ASYMPINA"
+        },
+        {
+          "id": "moderna-sap",
+          "at": "Censoring, pp. 40–41",
+          "page": 40
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 15",
+          "page": 43
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 20 and censoring footnote",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "id": "moderna-record-repeats",
+      "area": "Records",
+      "state": "verified",
+      "title": "Repeated event dates disappear under the analysis rule",
+      "summary": "All 18,102 efficacy rows link to the demographic file, with zero exact duplicate rows.",
+      "evidence": "The 2,195 people in the event file contribute 12 endpoint types. Grouping by person, endpoint and day leaves 264 additional rows. Restricting to the designated analysis rows leaves zero repeated person–endpoint combinations within a period. Joined demographics, site and initial arm agree throughout.",
+      "interpretation": "Counting raw rows as cases would be misleading. These checks support consistent linkage and unique selected events, but do not validate the reason one record was selected over another.",
+      "next": "Trace the repeated observations to laboratory and adjudication records and inspect the analysis-selection logic.",
+      "refs": [
+        {
+          "id": "moderna-adeff",
+          "at": "USUBJID, PARAMCD, ADT, ANL01FL, APERIOD, TRT01P, TRT01A"
+        },
+        {
+          "id": "moderna-dm",
+          "at": "USUBJID, demographics, ARM, ACTARM"
+        }
+      ]
+    },
+    {
+      "id": "moderna-record-interval",
+      "area": "Records",
+      "state": "verified",
+      "title": "Dose intervals fit the widened window in the event file",
+      "summary": "All 1,958 per-protocol participants represented in the efficacy event file had an observed interval of 24–42 days.",
+      "evidence": "The later statistical plan permits 21–42 days between doses. The event file includes intervals outside the original target of 25–35 days, while none of these per-protocol intervals falls outside the later rule.",
+      "interpretation": "This subset covers people represented in the event file. It cannot establish compliance across the full per-protocol denominator of 28,451.",
+      "next": "Compare full-cohort efficacy under both interval definitions and review the dated decision to widen the window.",
+      "refs": [
+        {
+          "id": "moderna-adeff",
+          "at": "PPROTFL, DOSE2DT, TR01SDT"
+        },
+        {
+          "id": "moderna-sap",
+          "at": "Part A v2, §5.4",
+          "page": 23
+        },
+        {
+          "id": "moderna-original",
+          "at": "Protocol schedule, Table 14",
+          "page": 186
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 15",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "id": "moderna-record-deaths",
+      "area": "Records",
+      "state": "verified",
+      "title": "Forty-four deaths reconcile by treatment history",
+      "summary": "All 44 death flags have dates and the treatment histories reproduce FDA’s counts through May 4, 2021.",
+      "evidence": "The file contains 24 deaths in vaccine recipients, 17 in placebo recipients and 3 after crossover, across Parts A and B. All four Part A COVID-19 death events, one vaccine and three placebo, link to death flags in the demographic file.",
+      "interpretation": "The combined totals span blinded and open follow-up. FDA gives 16 deaths per arm during Part A. Treatment history alone cannot reconstruct blinded follow-up or attribute individual causes.",
+      "next": "Join death adjudications and unblinding dates before comparing mortality rates within identical follow-up windows.",
+      "refs": [
+        {
+          "id": "moderna-dm",
+          "at": "DTHFL, DTHDTC, ACTARM"
+        },
+        {
+          "id": "moderna-adeff",
+          "at": "DEATHCVD, APERIOD, ANL01FL"
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Deaths and Table 37, pp. 79–80",
+          "page": 79
+        }
+      ]
+    }
+  ]
+}

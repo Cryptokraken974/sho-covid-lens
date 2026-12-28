@@ -1,0 +1,53 @@
+{
+  "hcq-mortality": {
+    "label": "28-day mortality",
+    "topic": "Hydroxychloroquine",
+    "binary": true,
+    "direction": "lower",
+    "scope": "Both trials measured deaths by day 28. They used different controls and gave mortality different roles. Pooling assumes the observed risks address a common question.",
+    "comparisons": {
+      "recovery": {"result": "recovery-final", "family": "recovery-hcq"},
+      "orchid": {"result": "orchid-final", "family": "orchid-hcq"}
+    }
+  },
+  "ivermectin-recovery": {
+    "label": "Sustained recovery",
+    "topic": "Ivermectin",
+    "binary": false,
+    "direction": "higher",
+    "scope": "This time-to-event outcome uses the corrected analysis. Its hazard ratio describes the rate of recovery. The available result cannot supply binary event counts.",
+    "comparisons": {
+      "activ-6": {"result": "activ-updated", "family": "activ-6-high-dose"}
+    }
+  },
+  "hcq-prevention": {
+    "label": "Illness after exposure",
+    "topic": "Hydroxychloroquine",
+    "binary": true,
+    "direction": "lower",
+    "scope": "The endpoint includes compatible symptoms as well as confirmed disease. This prevention study addresses a separate question from treatment after hospitalization.",
+    "comparisons": {
+      "boulware": {"result": "boulware-final", "family": "boulware-prophylaxis"}
+    }
+  },
+  "hcq-clearance": {
+    "label": "Viral clearance",
+    "topic": "Hydroxychloroquine",
+    "binary": false,
+    "direction": "neutral",
+    "scope": "The study and its retraction notice remain available for historical review. Viral clearance and mortality are distinct outcomes.",
+    "comparisons": {
+      "gautret": {"result": null, "family": null}
+    }
+  },
+  "registry-mortality": {
+    "label": "In-hospital mortality",
+    "topic": "Chloroquine regimens",
+    "binary": false,
+    "direction": "neutral",
+    "scope": "This observational analysis used a different exposure definition and follow-up window. Its retraction rules it out of current estimates.",
+    "comparisons": {
+      "mehra": {"result": null, "family": null}
+    }
+  }
+}

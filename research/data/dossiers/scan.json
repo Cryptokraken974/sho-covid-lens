@@ -1,0 +1,4624 @@
+{
+  "files": {
+    "NCT04324606.json": {
+      "sha256": "668c1b3738bd2feeb1c67b01c143f56577402e58624bb597cfadaea21baf07ec",
+      "bytes": 28722
+    },
+    "NCT04368728.json": {
+      "sha256": "1538f4a0f54a11ce7abda70930fa32c8ab5a6560c1337b4ddf22c1ad59a2a487",
+      "bytes": 2167535,
+      "registry": {
+        "flow": [
+          {
+            "period": "Phase 1",
+            "group": "FG000",
+            "label": "Phase 1:BNT162b1 10 mcg Dose: 18-85 Years of Age",
+            "counts": [
+              24,
+              14,
+              10
+            ],
+            "reasons": {
+              "Protocol Violation": 5,
+              "No longer meets eligibility criteria": 5
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG001",
+            "label": "Phase 1:BNT162b1 20 mcg Dose:18-85 Years of Age",
+            "counts": [
+              24,
+              18,
+              6
+            ],
+            "reasons": {
+              "Protocol Violation": 5,
+              "Withdrawal by Subject": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG002",
+            "label": "Phase 1:BNT162b1 30 mcg Dose:18-85 Years of Age",
+            "counts": [
+              24,
+              13,
+              11
+            ],
+            "reasons": {
+              "Protocol Violation": 4,
+              "Withdrawal by Subject": 2,
+              "No longer meets eligibility criteria": 5
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG003",
+            "label": "Phase1:BNT162b1 100 mcg Dose:18-55 Years of Age",
+            "counts": [
+              12,
+              8,
+              4
+            ],
+            "reasons": {
+              "Protocol Violation": 2,
+              "Lost to Follow-up": 1,
+              "No longer meets eligibility criteria": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG004",
+            "label": "Phase 1: Placebo: 18-85 Years of Age",
+            "counts": [
+              39,
+              23,
+              16
+            ],
+            "reasons": {
+              "Protocol Violation": 6,
+              "Withdrawal by Subject": 1,
+              "No longer meets eligibility criteria": 7,
+              "Other": 2
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG005",
+            "label": "Phase 1: BNT162b2: 10 mcg Dose: 18-85 Years of Age",
+            "counts": [
+              24,
+              20,
+              4
+            ],
+            "reasons": {
+              "No longer meets eligibility criteria": 3,
+              "Other": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG006",
+            "label": "Phase 1: BNT162b2: 20 mcg Dose: 18-85 Years of Age",
+            "counts": [
+              24,
+              19,
+              5
+            ],
+            "reasons": {
+              "Protocol Violation": 3,
+              "No longer meets eligibility criteria": 1,
+              "Other": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG007",
+            "label": "Phase 1: BNT162b2: 30 mcg Dose: 18-85 Years of Age",
+            "counts": [
+              24,
+              16,
+              8
+            ],
+            "reasons": {
+              "Protocol Violation": 2,
+              "Lost to Follow-up": 1,
+              "No longer meets eligibility criteria": 4,
+              "Other": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Blinded Period",
+            "group": "FG008",
+            "label": "Phase 2/3: BNT162b2 30 mcg: 12-15 Years of Age",
+            "counts": [
+              1134,
+              3,
+              1131
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 1,
+              "Lost to Follow-up": 4,
+              "Withdrawal by parent/guardian": 1,
+              "Other": 3,
+              "Participants entered open label period": 1119,
+              "Randomized but not vaccinated": 3
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Blinded Period",
+            "group": "FG009",
+            "label": "Phase 2/3: Placebo 12-15 Years of Age",
+            "counts": [
+              1130,
+              2,
+              1128
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 7,
+              "Lost to Follow-up": 2,
+              "No longer meets eligibility criteria": 2,
+              "Withdrawal by parent/guardian": 5,
+              "Other": 1,
+              "Participants entered open label period": 1110,
+              "Randomized but not vaccinated": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Blinded Period",
+            "group": "FG010",
+            "label": "Phase 2/3: BNT162b2 30 mcg: >=16 Years of Age",
+            "counts": [
+              22071,
+              21,
+              22050
+            ],
+            "reasons": {
+              "Protocol Violation": 15,
+              "Withdrawal by Subject": 139,
+              "Lost to Follow-up": 256,
+              "Physician Decision": 5,
+              "Death": 18,
+              "Adverse Event": 9,
+              "Refused further study procedures": 2,
+              "Medication error without associated adverse event": 1,
+              "No longer meets eligibility criteria": 16,
+              "Withdrawal by parent/guardian": 1,
+              "Other": 33,
+              "Participants entered open label period": 21500,
+              "Randomized but not vaccinated": 55
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Blinded Period",
+            "group": "FG011",
+            "label": "Phase 2/3: Placebo for >=16 Years of Age",
+            "counts": [
+              22071,
+              37,
+              22034
+            ],
+            "reasons": {
+              "Protocol Violation": 39,
+              "Withdrawal by Subject": 250,
+              "Lost to Follow-up": 281,
+              "Physician Decision": 7,
+              "Pregnancy": 1,
+              "Death": 16,
+              "Adverse Event": 9,
+              "No longer meets eligibility criteria": 21,
+              "Other": 11,
+              "Participants entered open label period": 21351,
+              "Randomized but not vaccinated": 48
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Open Label",
+            "group": "FG012",
+            "label": "Phase 2/3: BNT162b2 30mcg: 12-15 Years of Age",
+            "counts": [
+              1119,
+              560,
+              559
+            ],
+            "reasons": {
+              "Protocol Violation": 37,
+              "Withdrawal by Subject": 49,
+              "Lost to Follow-up": 59,
+              "Withdrawal by parent/guardian": 14,
+              "No longer meets eligibility criteria": 107,
+              "Other": 293
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Open Label",
+            "group": "FG013",
+            "label": "Phase 2/3: Placebo: 12-15 Years of Age",
+            "counts": [
+              1110,
+              661,
+              449
+            ],
+            "reasons": {
+              "Protocol Violation": 35,
+              "Withdrawal by Subject": 52,
+              "Lost to Follow-up": 55,
+              "Death": 1,
+              "Withdrawal by parent/guardian": 19,
+              "No longer meets eligibility criteria": 114,
+              "Other": 173
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Open Label",
+            "group": "FG014",
+            "label": "Phase 2/3: BNT162b2 30 mcg >=16 Years of Age",
+            "counts": [
+              21500,
+              6954,
+              14546
+            ],
+            "reasons": {
+              "Protocol Violation": 1254,
+              "Withdrawal by Subject": 1500,
+              "Lost to Follow-up": 1089,
+              "Physician Decision": 35,
+              "Death": 67,
+              "Adverse Event": 4,
+              "Pregnancy": 1,
+              "Withdrawal by parent/guardian": 2,
+              "Refused further study procedure": 7,
+              "No longer meets eligibility criteria": 940,
+              "Other": 9647
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3: Open Label",
+            "group": "FG015",
+            "label": "Phase 2/3: Placebo: >=16 Years of Age",
+            "counts": [
+              21351,
+              10428,
+              10923
+            ],
+            "reasons": {
+              "Protocol Violation": 2422,
+              "Withdrawal by Subject": 1792,
+              "Lost to Follow-up": 1402,
+              "Physician Decision": 31,
+              "Death": 68,
+              "Adverse Event": 6,
+              "Pregnancy": 2,
+              "Refused further study procedure": 12,
+              "No longer meets eligibility criteria": 1580,
+              "Other": 3608
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 3: BNT162b2 Naive Participants",
+            "group": "FG016",
+            "label": "Phase 3: BNT162b2 SA 30 mcg: 18-55 Years of Age",
+            "counts": [
+              333,
+              228,
+              105
+            ],
+            "reasons": {
+              "Protocol Violation": 3,
+              "Withdrawal by Subject": 19,
+              "Lost to Follow-up": 50,
+              "Adverse Event": 1,
+              "No longer meets eligibility criteria": 8,
+              "Other": 24
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 84,
+          "rows": 20216,
+          "positive": 1368
+        },
+        "flags": [],
+        "intervals": 3778
+      }
+    },
+    "NCT04400838.json": {
+      "sha256": "2eb6c215279d70a34975dfd617f63d6bbfd082bd76722c3917e45ee9cd596bf9",
+      "bytes": 43710
+    },
+    "NCT04444674.json": {
+      "sha256": "61a469b73dc7ea243b6f6efb588feb526cc1667d9f5540fbba49b84f337c9395",
+      "bytes": 24970
+    },
+    "NCT04470427.json": {
+      "sha256": "ae7deaa142506ca104cef6211991f88e4074390c8573b4bffa31b62a64b5fd4a",
+      "bytes": 556931,
+      "registry": {
+        "flow": [
+          {
+            "period": "Part A: Blinded",
+            "group": "FG000",
+            "label": "Part A (Blinded): Placebo",
+            "counts": [
+              15206,
+              14375,
+              831
+            ],
+            "reasons": {
+              "Discontinued from Study in Part A": 831
+            },
+            "balanced": true
+          },
+          {
+            "period": "Part A: Blinded",
+            "group": "FG001",
+            "label": "Part A (Blinded): mRNA-1273",
+            "counts": [
+              15209,
+              14661,
+              548
+            ],
+            "reasons": {
+              "Discontinued from Study in Part A": 548
+            },
+            "balanced": true
+          },
+          {
+            "period": "Part B :Open-label",
+            "group": "FG002",
+            "label": "Part B (Open-label): Placebo",
+            "counts": [
+              2513,
+              149,
+              2364
+            ],
+            "reasons": {
+              "Other than specified": 788,
+              "Discontinued from Study in Part B": 1576
+            },
+            "balanced": true
+          },
+          {
+            "period": "Part B :Open-label",
+            "group": "FG003",
+            "label": "Part B (Open-label): Placebo/mRNA-1273",
+            "counts": [
+              12649,
+              10464,
+              2185
+            ],
+            "reasons": {
+              "Discontinued from Study in Part B": 2185
+            },
+            "balanced": true
+          },
+          {
+            "period": "Part B :Open-label",
+            "group": "FG004",
+            "label": "Part B (Open-label): mRNA-1273",
+            "counts": [
+              15184,
+              10171,
+              5013
+            ],
+            "reasons": {
+              "Other than specified": 523,
+              "Discontinued from Study in Part B": 4490
+            },
+            "balanced": true
+          },
+          {
+            "period": "Part C: Booster",
+            "group": "FG005",
+            "label": "Part C: mRNA-1273 Booster",
+            "counts": [
+              19609,
+              16691,
+              2918
+            ],
+            "reasons": {
+              "Discontinued from Study in Part C": 2918
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 18,
+          "rows": 5694,
+          "positive": 1780
+        },
+        "flags": [],
+        "intervals": 63
+      }
+    },
+    "NCT04516746.json": {
+      "sha256": "a283ef022ecbc0a0cf2a3ea3cfaa370c0437e089be60faabee24f96bf3b145b0",
+      "bytes": 332075,
+      "registry": {
+        "flow": [
+          {
+            "period": "Overall Study",
+            "group": "FG000",
+            "label": "AZD1222",
+            "counts": [
+              21634,
+              16099,
+              5535
+            ],
+            "reasons": {
+              "Randomized but not Treated": 51,
+              "Death": 62,
+              "Lost to Follow-up": 3431,
+              "Withdrawal by Subject": 1946,
+              "Physician Decision": 10,
+              "Other": 35
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG001",
+            "label": "Placebo",
+            "counts": [
+              10816,
+              7213,
+              3603
+            ],
+            "reasons": {
+              "Randomized but not Treated": 19,
+              "Adverse Event": 1,
+              "Death": 32,
+              "Lost to Follow-up": 1831,
+              "Withdrawal by Subject": 1696,
+              "Physician Decision": 8,
+              "Other": 16
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 6,
+          "rows": 1480,
+          "positive": 922,
+          "events": 1480
+        },
+        "flags": [],
+        "intervals": 98
+      }
+    },
+    "NCT04649151.json": {
+      "sha256": "d4fe6392adb14d7a0e07fe6a59a1f665d5eaec8894312312b232a9f038514152",
+      "bytes": 186646,
+      "registry": {
+        "flow": [
+          {
+            "period": "Overall Study",
+            "group": "FG000",
+            "label": "Part 1A: mRNA-1273 100 μg",
+            "counts": [
+              2490,
+              1274,
+              1216
+            ],
+            "reasons": {
+              "Physician Decision": 10,
+              "Protocol Deviation": 25,
+              "Received another COVID-19 vaccine under EUA": 495,
+              "Withdrawal by Subject": 370,
+              "Adverse Event": 1,
+              "Lost to Follow-up": 256,
+              "Other than specified": 59
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG001",
+            "label": "Part 1A: Placebo",
+            "counts": [
+              1243,
+              74,
+              1169
+            ],
+            "reasons": {
+              "Protocol Deviation": 3,
+              "Received another COVID-19 vaccine under EUA": 730,
+              "Withdrawal by Subject": 113,
+              "Lost to Follow-up": 29,
+              "Other than specified": 294
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG002",
+            "label": "Part 1C-2: mRNA-1273 50 μg Booster Dose (BD)",
+            "counts": [
+              155,
+              143,
+              12
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 2,
+              "Lost to Follow-up": 10
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG003",
+            "label": "Part 2: mRNA-1273 50 μg",
+            "counts": [
+              52,
+              41,
+              11
+            ],
+            "reasons": {
+              "Physician Decision": 1,
+              "Withdrawal by Subject": 7,
+              "Lost to Follow-up": 3
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG004",
+            "label": "Part 3: mRNA-1273.222 50 µg",
+            "counts": [
+              388,
+              358,
+              30
+            ],
+            "reasons": {
+              "Pregnancy": 3,
+              "Physician Decision": 1,
+              "Withdrawal by Subject": 15,
+              "Lost to Follow-up": 6,
+              "Other than specified": 4,
+              "Death": 1
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 27,
+          "rows": 612,
+          "positive": 145,
+          "events": 612
+        },
+        "flags": [],
+        "intervals": 42
+      }
+    },
+    "NCT04754594.json": {
+      "sha256": "099330bf8f462407d874cf204f8376e2f9e94ce34731097b7d4ce88499403e15",
+      "bytes": 247464,
+      "registry": {
+        "flow": [
+          {
+            "period": "Blinded Period",
+            "group": "FG000",
+            "label": "Maternal Participants: BNT162b2 30 mcg",
+            "counts": [
+              174,
+              161,
+              13
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 4,
+              "Protocol Violation": 2,
+              "Lost to Follow-up": 1,
+              "Unblinded before 1-month postdelivery visit": 6
+            },
+            "balanced": true
+          },
+          {
+            "period": "Blinded Period",
+            "group": "FG001",
+            "label": "Maternal Participants: Placebo Then BNT162b2 30 mcg",
+            "counts": [
+              174,
+              159,
+              15
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 9,
+              "Protocol Violation": 2,
+              "Lost to Follow-up": 1,
+              "Unblinded before 1-month postdelivery visit": 3
+            },
+            "balanced": true
+          },
+          {
+            "period": "Unblinded Period",
+            "group": "FG000",
+            "label": "Maternal Participants: BNT162b2 30 mcg",
+            "counts": [
+              167,
+              151,
+              16
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 6,
+              "Lost to Follow-up": 5,
+              "Protocol Violation": 2,
+              "Other": 3
+            },
+            "balanced": true
+          },
+          {
+            "period": "Unblinded Period",
+            "group": "FG001",
+            "label": "Maternal Participants: Placebo Then BNT162b2 30 mcg",
+            "counts": [
+              162,
+              147,
+              15
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 8,
+              "Lost to Follow-up": 3,
+              "Protocol Violation": 4
+            },
+            "balanced": true
+          },
+          {
+            "period": "Infant Participants",
+            "group": "FG002",
+            "label": "Infant Participants: BNT162b2 30 mcg",
+            "counts": [
+              167,
+              152,
+              15
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 9,
+              "Lost to Follow-up": 4,
+              "Death": 1,
+              "Other": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Infant Participants",
+            "group": "FG003",
+            "label": "Infant Participants: Placebo",
+            "counts": [
+              168,
+              139,
+              29
+            ],
+            "reasons": {
+              "Withdrawal by Subject": 17,
+              "Lost to Follow-up": 10,
+              "Death": 1,
+              "Other": 1
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 30,
+          "rows": 1640,
+          "positive": 242
+        },
+        "flags": [],
+        "intervals": 234
+      }
+    },
+    "NCT04796896.json": {
+      "sha256": "5775658b336e90ff022d592530bf7873c4adb0117f58433f47d84af7f8b6b908",
+      "bytes": 429933,
+      "registry": {
+        "flow": [
+          {
+            "period": "Overall Study",
+            "group": "FG000",
+            "label": "Part 1 (6-11 Years): mRNA-1273 50 µg",
+            "counts": [
+              380,
+              307,
+              73
+            ],
+            "reasons": {
+              "Adverse Event": 1,
+              "Lost to Follow-up": 24,
+              "Received Emergency Use Authorization (EUA) Vaccine": 5,
+              "Physician Decision": 1,
+              "Withdrawal by Subject": 36,
+              "Other Than Specified": 6
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG001",
+            "label": "Part 1 (6-11 Years): mRNA-1273 100 µg",
+            "counts": [
+              371,
+              316,
+              55
+            ],
+            "reasons": {
+              "Lost to Follow-up": 15,
+              "Received Emergency Use Authorization (EUA) Vaccine": 4,
+              "Withdrawal by Subject": 31,
+              "Other Than Specified": 5
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG002",
+            "label": "Part 1 (2-5 Years): mRNA-1273 25 µg",
+            "counts": [
+              75,
+              55,
+              20
+            ],
+            "reasons": {
+              "Lost to Follow-up": 6,
+              "Withdrawal by Subject": 11,
+              "Other Than Specified": 3
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG003",
+            "label": "Part 1 (2-5 Years): mRNA-1273 50 µg",
+            "counts": [
+              149,
+              131,
+              18
+            ],
+            "reasons": {
+              "Lost to Follow-up": 4,
+              "Received Emergency Use Authorization (EUA) Vaccine": 3,
+              "Withdrawal by Subject": 8,
+              "Other Than Specified": 2,
+              "Protocol Deviation": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG004",
+            "label": "Part 1 (6-23 Months): mRNA-1273 25 µg",
+            "counts": [
+              150,
+              105,
+              45
+            ],
+            "reasons": {
+              "Lost to Follow-up": 21,
+              "Received Emergency Use Authorization (EUA) Vaccine": 1,
+              "Withdrawal by Subject": 16,
+              "Other Than Specified": 6,
+              "Protocol Deviation": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG005",
+            "label": "Part 2 (6-11 Years): Placebo",
+            "counts": [
+              1004,
+              556,
+              448
+            ],
+            "reasons": {
+              "Adverse Event": 1,
+              "Lost to Follow-up": 55,
+              "Received Emergency Use Authorization (EUA) Vaccine": 194,
+              "Physician Decision": 3,
+              "Withdrawal by Subject": 162,
+              "Other Than Specified": 31,
+              "Protocol Deviation": 2
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG006",
+            "label": "Part 2 (6-11 Years): mRNA-1273 50 µg",
+            "counts": [
+              3011,
+              2329,
+              682
+            ],
+            "reasons": {
+              "Adverse Event": 1,
+              "Lost to Follow-up": 237,
+              "Received Emergency Use Authorization (EUA) Vaccine": 37,
+              "Physician Decision": 18,
+              "Withdrawal by Subject": 299,
+              "Other Than Specified": 86,
+              "Protocol Deviation": 2,
+              "Missing": 2
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG007",
+            "label": "Part 2 (2-5 Years): Placebo",
+            "counts": [
+              1008,
+              515,
+              493
+            ],
+            "reasons": {
+              "Lost to Follow-up": 52,
+              "Received Emergency Use Authorization (EUA) Vaccine": 222,
+              "Physician Decision": 1,
+              "Withdrawal by Subject": 149,
+              "Other Than Specified": 66,
+              "Protocol Deviation": 2,
+              "Missing": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG008",
+            "label": "Part 2 (2-5 Years): mRNA-1273 25 µg",
+            "counts": [
+              3040,
+              2086,
+              954
+            ],
+            "reasons": {
+              "Adverse Event": 1,
+              "Lost to Follow-up": 221,
+              "Received Emergency Use Authorization (EUA) Vaccine": 29,
+              "Physician Decision": 7,
+              "Withdrawal by Subject": 303,
+              "Other Than Specified": 388,
+              "Protocol Deviation": 2,
+              "Missing": 2,
+              "Death": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG009",
+            "label": "Part 2 (6-23 Months): Placebo",
+            "counts": [
+              669,
+              366,
+              303
+            ],
+            "reasons": {
+              "Adverse Event": 1,
+              "Lost to Follow-up": 43,
+              "Received Emergency Use Authorization (EUA) Vaccine": 115,
+              "Withdrawal by Subject": 94,
+              "Other Than Specified": 48,
+              "Protocol Deviation": 1,
+              "Missing": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG010",
+            "label": "Part 2 (6-23 Months): mRNA-1273 25 µg",
+            "counts": [
+              1995,
+              1387,
+              608
+            ],
+            "reasons": {
+              "Adverse Event": 1,
+              "Lost to Follow-up": 142,
+              "Received Emergency Use Authorization (EUA) Vaccine": 9,
+              "Physician Decision": 5,
+              "Withdrawal by Subject": 192,
+              "Other Than Specified": 258,
+              "Missing": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Overall Study",
+            "group": "FG011",
+            "label": "Part 3 (6-11 Years): Primary Series mRNA-1273 25 µg",
+            "counts": [
+              90,
+              51,
+              39
+            ],
+            "reasons": {
+              "Lost to Follow-up": 18,
+              "Received Emergency Use Authorization (EUA) Vaccine": 1,
+              "Withdrawal by Subject": 16,
+              "Other Than Specified": 4
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 66,
+          "rows": 2970,
+          "positive": 357,
+          "events": 2970
+        },
+        "flags": [],
+        "intervals": 118
+      }
+    },
+    "NCT04816643.json": {
+      "sha256": "65e3570278d3b8d3d3779fde3efb5fb98364f377eeca348751e51d0e53f9866c",
+      "bytes": 1170549,
+      "registry": {
+        "flow": [
+          {
+            "period": "Phase 1",
+            "group": "FG000",
+            "label": "Phase 1:BNT162b2 (3 mcg):6 Months to < 2 Years of Age",
+            "counts": [
+              16,
+              8,
+              8
+            ],
+            "reasons": {
+              "Protocol Violation": 1,
+              "Other": 6,
+              "Withdrawal by parent/guardian/participants": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG001",
+            "label": "Phase 1: BNT162b2 (3 mcg): 2 to <5 Years of Age",
+            "counts": [
+              16,
+              7,
+              9
+            ],
+            "reasons": {
+              "Protocol Violation": 2,
+              "Other": 3,
+              "Withdrawal by parent/guardian/participants": 3,
+              "Lost to Follow-up": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG002",
+            "label": "Phase 1: BNT162b2 (10 mcg): 2 to <5 Years of Age",
+            "counts": [
+              32,
+              14,
+              18
+            ],
+            "reasons": {
+              "Protocol Violation": 8,
+              "Other": 4,
+              "Withdrawal by parent/guardian/participants": 4,
+              "Lost to Follow-up": 2
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG003",
+            "label": "Phase 1: BNT162b2 (10 mcg): 5 to <12 Years of Age",
+            "counts": [
+              16,
+              2,
+              14
+            ],
+            "reasons": {
+              "Protocol Violation": 5,
+              "Other": 8,
+              "Withdrawal by parent/guardian/participants": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG004",
+            "label": "Phase 1: BNT162b2 (20 mcg): 5 to <12 Years of Age",
+            "counts": [
+              16,
+              3,
+              13
+            ],
+            "reasons": {
+              "Protocol Violation": 9,
+              "Other": 2,
+              "Withdrawal by parent/guardian/participants": 2
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG005",
+            "label": "Phase 1:BNT162b2 (30/30 mcg): 5 to <12 Years of Age",
+            "counts": [
+              4,
+              2,
+              2
+            ],
+            "reasons": {
+              "Protocol Violation": 1,
+              "Other": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 1",
+            "group": "FG006",
+            "label": "Phase 1:BNT162b2 (30/10 mcg): 5 to <12 Years of Age",
+            "counts": [
+              12,
+              1,
+              11
+            ],
+            "reasons": {
+              "Protocol Violation": 6,
+              "Other": 4,
+              "Withdrawal by parent/guardian/participants": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG007",
+            "label": "Phase 2/3: BNT162b2 (3 mcg): 6 Months to <2 Years of Age",
+            "counts": [
+              1458,
+              712,
+              746
+            ],
+            "reasons": {
+              "Protocol Violation": 25,
+              "Other": 465,
+              "Withdrawal by parent/guardian/participants": 199,
+              "Lost to Follow-up": 53,
+              "Physician Decision": 3,
+              "Adverse Event": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG008",
+            "label": "Phase 2/3: Placebo: 6 Months to <2 Years of Age",
+            "counts": [
+              718,
+              261,
+              457
+            ],
+            "reasons": {
+              "Protocol Violation": 16,
+              "Other": 221,
+              "Withdrawal by parent/guardian/participants": 196,
+              "Lost to Follow-up": 23,
+              "Physician Decision": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG009",
+            "label": "Phase 2/3: BNT162b2 (3 mcg): 2 to <5 Years of Age",
+            "counts": [
+              2368,
+              1214,
+              1154
+            ],
+            "reasons": {
+              "Protocol Violation": 148,
+              "Other": 464,
+              "Withdrawal by parent/guardian/participants": 428,
+              "Lost to Follow-up": 109,
+              "Physician Decision": 2,
+              "Adverse Event": 3
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG010",
+            "label": "Phase 2/3: Placebo: 2 to <5 Years of Age",
+            "counts": [
+              1173,
+              406,
+              767
+            ],
+            "reasons": {
+              "Protocol Violation": 82,
+              "Other": 171,
+              "Withdrawal by parent/guardian/participants": 458,
+              "Lost to Follow-up": 55,
+              "Physician Decision": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG011",
+            "label": "Phase 2/3: BNT162b2 (10 mcg): 5 to <12 Years of Age",
+            "counts": [
+              3109,
+              1605,
+              1504
+            ],
+            "reasons": {
+              "Protocol Violation": 474,
+              "Other": 86,
+              "Withdrawal by parent/guardian/participants": 816,
+              "Lost to Follow-up": 126,
+              "Refused further study procedures": 2
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG012",
+            "label": "Phase 2/3: Placebo: 5 to <12 Years of Age",
+            "counts": [
+              1538,
+              635,
+              903
+            ],
+            "reasons": {
+              "Protocol Violation": 272,
+              "Other": 47,
+              "Withdrawal by parent/guardian/participants": 543,
+              "Lost to Follow-up": 41
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG013",
+            "label": "Phase 2/3: Troponin Group:BNT162b2 (10 mcg):5 to <12 Years of Age",
+            "counts": [
+              518,
+              395,
+              123
+            ],
+            "reasons": {
+              "Protocol Violation": 31,
+              "Other": 11,
+              "Withdrawal by parent/guardian/participants": 66,
+              "Lost to Follow-up": 14,
+              "Physician Decision": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG014",
+            "label": "Phase 2/3:Troponin Group:Placebo:5 to <12 Years of Age",
+            "counts": [
+              260,
+              188,
+              72
+            ],
+            "reasons": {
+              "Protocol Violation": 20,
+              "Other": 4,
+              "Withdrawal by parent/guardian/participants": 37,
+              "Lost to Follow-up": 10,
+              "Physician Decision": 1
+            },
+            "balanced": true
+          },
+          {
+            "period": "Phase 2/3",
+            "group": "FG015",
+            "label": "Phase 2/3: Troponin Group:BNT162b2 (30 mcg): 12 to <16 Years of Age",
+            "counts": [
+              506,
+              443,
+              63
+            ],
+            "reasons": {
+              "Protocol Violation": 6,
+              "Withdrawal by parent/guardian/participants": 40,
+              "Lost to Follow-up": 15,
+              "Pregnancy": 2
+            },
+            "balanced": true
+          }
+        ],
+        "stats": {
+          "group": 129,
+          "rows": 7652,
+          "positive": 567,
+          "events": 2,
+          "missing": 2
+        },
+        "flags": [],
+        "intervals": 2294
+      }
+    },
+    "az-ema-tts.pdf": {
+      "sha256": "84d63cb84ac63b9b224bfa2a560148f1b055a4b2dceaadf6a697df2f23eb03f4",
+      "bytes": 3670610,
+      "pages": 117,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 12,
+      "screened": 11,
+      "errors": 0
+    },
+    "az-ema.pdf": {
+      "sha256": "809c0e06205fd8cb6bc64be8bd51f05e5f81e42293cffde48db09e3b5860a298",
+      "bytes": 10441666,
+      "pages": 181,
+      "fractions": {
+        "total": 90,
+        "positive": 90,
+        "flags": []
+      },
+      "embedded": 28,
+      "screened": 25,
+      "errors": 0
+    },
+    "az-extra.zip": {
+      "sha256": "d0a623df0e99d3a26f0f2850a020d07837fd6c31a99235e63b95cee91879034d",
+      "bytes": 330685
+    },
+    "az-followup.pdf": {
+      "sha256": "dbf4db803b087fa66b264d97f71ee3f851dc7cc647027fb4a62dc1c3e6e5625b",
+      "bytes": 1043781,
+      "pages": 18,
+      "fractions": {
+        "total": 4,
+        "positive": 4,
+        "flags": []
+      },
+      "embedded": 5,
+      "screened": 5,
+      "errors": 0
+    },
+    "az-niaid.html": {
+      "sha256": "0e4feba69e86927fe3e3550ad205943256531a38c8d10968152d4c3a7d3beba9",
+      "bytes": 44260
+    },
+    "az-oxford-plan.pdf": {
+      "sha256": "cb3ac9a0756d2645516d313916bbadf343bf8af26e4c87e7c17c6f1a2000698b",
+      "bytes": 7197014,
+      "pages": 562,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 62,
+      "screened": 23,
+      "errors": 0
+    },
+    "az-oxford.pdf": {
+      "sha256": "2bfb94b10445fb4219ebf622d918871e50de796b2d4f2cf2078df3552c340b28",
+      "bytes": 598318,
+      "pages": 14,
+      "fractions": {
+        "total": 50,
+        "positive": 50,
+        "flags": []
+      },
+      "embedded": 1,
+      "screened": 1,
+      "errors": 0
+    },
+    "az-pause.html": {
+      "sha256": "cb60d00b3704b5606e8e3cc5395107ed14f9ee95c08ef5605d650663ea7b0df0",
+      "bytes": 135825
+    },
+    "az-placebo.pdf": {
+      "sha256": "9faaf3c6fb8808791ecebece821e51aac40daed7760d6706075254a2047fc54b",
+      "bytes": 352667,
+      "pages": 18,
+      "fractions": {
+        "total": 4,
+        "positive": 4,
+        "flags": []
+      },
+      "embedded": 4,
+      "screened": 4,
+      "errors": 0
+    },
+    "az-plan-history.pdf": {
+      "sha256": "369199b65d23fc1f91e1bd814f6944093e9011fb8dcab7f1ae5924318d77be1c",
+      "bytes": 3536916,
+      "pages": 411,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 165,
+      "screened": 13,
+      "errors": 0
+    },
+    "az-primary-paper.pdf": {
+      "sha256": "e61d731f4dce11d2eb80b884dbd22977e7b01fdd9e4c9f0175c3e7945d83c32e",
+      "bytes": 767588,
+      "pages": 14,
+      "fractions": {
+        "total": 101,
+        "positive": 101,
+        "flags": []
+      },
+      "embedded": 0,
+      "screened": 0,
+      "errors": 0
+    },
+    "az-q1.pdf": {
+      "sha256": "1695066ed177606c0c23e904c9fe152f8a87d8b93584c0f56bbf8cdf01dbdbb3",
+      "bytes": 2189867,
+      "pages": 110,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 118,
+      "screened": 8,
+      "errors": 0
+    },
+    "az-safety.html": {
+      "sha256": "d56c9b74f64a66b0c4ce28d1b7abba5dc3d35ee71b65a33f42098cb46e2081c6",
+      "bytes": 137330
+    },
+    "az-six-months.pdf": {
+      "sha256": "0efe5e9fecca2f22cebc483ba88f7a37404bbdb51dc0e6be9f51b07220b7066b",
+      "bytes": 4592841,
+      "pages": 14,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 6,
+      "screened": 6,
+      "errors": 0
+    },
+    "az-supplement.pdf": {
+      "sha256": "87f2b6ddff5612150e49b384dda42642da1daae0b01dac5d7f51ad55f2ccb65b",
+      "bytes": 628136,
+      "pages": 41,
+      "fractions": {
+        "total": 51,
+        "positive": 51,
+        "flags": []
+      },
+      "embedded": 3,
+      "screened": 3,
+      "errors": 0
+    },
+    "az-uk-interim.html": {
+      "sha256": "4c91b694807444755d55fb7d8fae6f01b304cd36b08d56669512300d4d949b6b",
+      "bytes": 141382
+    },
+    "az-uk-release.html": {
+      "sha256": "66b7cf9e804e273e6c01cf0c2df543131770d000c00646d9dfe80e11818d2b98",
+      "bytes": 142720
+    },
+    "az-us-interim.html": {
+      "sha256": "fd76b215dd99a6e91f9494d16687981c88c8db3afe902f0401403ffde14a9692",
+      "bytes": 144087
+    },
+    "az-us-primary.html": {
+      "sha256": "5e86a5aefa1d077361fea9331c1252ece9d0610984c7118bf617d199e003cd09",
+      "bytes": 142455
+    },
+    "az-us-protocol.pdf": {
+      "sha256": "92dab4ba5b313d682216fd9efd4a86e63bc227f8a2f8d07cfc92c89e561b3a51",
+      "bytes": 1207166,
+      "pages": 131,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 3,
+      "screened": 3,
+      "errors": 0
+    },
+    "az-us-reply.html": {
+      "sha256": "b211712e0d85e47b54bc273089c1a5904cdce431337fb53c50969e19a2c03032",
+      "bytes": 134327
+    },
+    "az-us-sap.pdf": {
+      "sha256": "af2374b6153a2027965cb11a2f0a48c6b24bdc66034db2230df4d56641fd0544",
+      "bytes": 901657,
+      "pages": 88,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 88,
+      "screened": 1,
+      "errors": 0
+    },
+    "eu-az.html": {
+      "sha256": "66526416374dd97b91af9803e3ec90bf0d5e725710cb8d148a678f4dfb535b11",
+      "bytes": 1433901,
+      "fractions": {
+        "total": 1484,
+        "positive": 926,
+        "flags": []
+      },
+      "deaths": [
+        33,
+        62
+      ]
+    },
+    "eu-pfizer-1.html": {
+      "sha256": "89c3474c7c084b593884a3db8a7b7f5b8fd5242f45f6d3b48c8bac212aa9d513",
+      "bytes": 9508382,
+      "fractions": {
+        "total": 20188,
+        "positive": 1409,
+        "flags": []
+      },
+      "deaths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "eu-pfizer.html": {
+      "sha256": "680395f7142b637c40afbc7ffb5e21be00f55cad261cd644f8dbef1c79cfea27",
+      "bytes": 10227298,
+      "fractions": {
+        "total": 20188,
+        "positive": 1409,
+        "flags": []
+      },
+      "deaths": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        60,
+        0,
+        0,
+        0,
+        21,
+        0,
+        0,
+        38,
+        0,
+        0,
+        0,
+        0,
+        1,
+        46,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ]
+    },
+    "fda-approval.html": {
+      "sha256": "eecb01e5ae8ede36ecef7fd0e1ac182b9230d4f8deb9159c10d346f344437ea9",
+      "bytes": 40088
+    },
+    "maternal.pdf": {
+      "sha256": "b54c9af966acd66c96d22d06ae12716a2023746659911bfe4d63d84330c3e1a3",
+      "bytes": 14281650,
+      "pages": 142,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 1,
+      "screened": 1,
+      "errors": 0
+    },
+    "moderna-144434.pdf": {
+      "sha256": "15334798cc2c05d85c7b949c6dc8007768040d7ae924269c6aa587cd3dba6ee6",
+      "bytes": 724025,
+      "pages": 54,
+      "fractions": {
+        "total": 160,
+        "positive": 160,
+        "flags": [
+          {
+            "page": 28,
+            "n": 7,
+            "d": 996,
+            "reported": "87.5",
+            "computed": 0.70281
+          },
+          {
+            "page": 28,
+            "n": 39,
+            "d": 1079,
+            "reported": "96.7",
+            "computed": 3.61446
+          },
+          {
+            "page": 28,
+            "n": 5,
+            "d": 996,
+            "reported": "38.0",
+            "computed": 0.50201
+          },
+          {
+            "page": 28,
+            "n": 11,
+            "d": 1079,
+            "reported": "41.1",
+            "computed": 1.01946
+          },
+          {
+            "page": 28,
+            "n": 2,
+            "d": 983,
+            "reported": "87.2",
+            "computed": 0.20346
+          },
+          {
+            "page": 28,
+            "n": 28,
+            "d": 1059,
+            "reported": "96.2",
+            "computed": 2.644
+          }
+        ]
+      },
+      "embedded": 2,
+      "screened": 2,
+      "errors": 0
+    },
+    "moderna-144452.pdf": {
+      "sha256": "1ff9871ded03d8f0d11c7316a42694c5ca243a3a4b33529001f4e70e71f65e87",
+      "bytes": 1960652,
+      "pages": 84,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 8,
+      "screened": 8,
+      "errors": 0
+    },
+    "moderna-144453.pdf": {
+      "sha256": "1a509108c6801ebf323a732fd7e269cb3940dcc96d24544bd700559cc6531a90",
+      "bytes": 338434,
+      "pages": 7,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 1,
+      "screened": 1,
+      "errors": 0
+    },
+    "moderna-144583.pdf": {
+      "sha256": "574048bf122a4a6fdb86f82c57c577994bdbf935b0f08790f31add3dc7f55789",
+      "bytes": 2641952,
+      "pages": 78,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 136,
+      "screened": 83,
+      "errors": 0
+    },
+    "moderna-144585.pdf": {
+      "sha256": "8714669b8fcb92402bf429050fd8004f04bcd1d6135396e1eb662a9abff1ebf7",
+      "bytes": 1049655,
+      "pages": 61,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 27,
+      "screened": 22,
+      "errors": 0
+    },
+    "moderna-144673.pdf": {
+      "sha256": "70adf019c1ea1262ce881a93d022d567870b1ec0725c76a809a35d47337cc454",
+      "bytes": 787429,
+      "pages": 61,
+      "fractions": {
+        "total": 164,
+        "positive": 164,
+        "flags": []
+      },
+      "embedded": 2,
+      "screened": 2,
+      "errors": 0
+    },
+    "moderna-155931.pdf": {
+      "sha256": "5eb2efdd64e21130fc19859ea21199c4ec6dc15ab8304a4162846c6b4e635e9b",
+      "bytes": 340905,
+      "pages": 30,
+      "fractions": {
+        "total": 12,
+        "positive": 12,
+        "flags": []
+      },
+      "embedded": 0,
+      "screened": 0,
+      "errors": 0
+    },
+    "moderna-156342.pdf": {
+      "sha256": "01a8c920d541bb11f7ac7f7ce432d0522e4639266b3bcbe2b8f3f17b82404202",
+      "bytes": 1314264,
+      "pages": 109,
+      "fractions": {
+        "total": 228,
+        "positive": 228,
+        "flags": [
+          {
+            "page": 45,
+            "n": 2,
+            "d": 337,
+            "reported": "<0.1",
+            "computed": 0.59347
+          },
+          {
+            "page": 45,
+            "n": 3,
+            "d": 81,
+            "reported": "3.6",
+            "computed": 3.7037
+          },
+          {
+            "page": 63,
+            "n": 11459,
+            "d": 14377,
+            "reported": "79.9",
+            "computed": 79.70369
+          },
+          {
+            "page": 63,
+            "n": 178,
+            "d": 14750,
+            "reported": "12.1",
+            "computed": 1.20678
+          },
+          {
+            "page": 63,
+            "n": 197,
+            "d": 14750,
+            "reported": "3.1",
+            "computed": 1.33559
+          }
+        ]
+      },
+      "embedded": 3,
+      "screened": 3,
+      "errors": 0
+    },
+    "moderna-ICF_002.pdf": {
+      "sha256": "2a150a0c762383f2bc6639b246ead9b00a442212298c315e67dad8bfaf5e1c1c",
+      "bytes": 1378470,
+      "pages": 38,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 0,
+      "screened": 0,
+      "errors": 0
+    },
+    "moderna-Prot_000.pdf": {
+      "sha256": "da946b1ae23d40c41b332f1d0cb3311f0634e57009b4a37b9c6d6c60ee8bf186",
+      "bytes": 2728675,
+      "pages": 193,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 5,
+      "screened": 5,
+      "errors": 0
+    },
+    "moderna-SAP_001.pdf": {
+      "sha256": "228f3a37dd50aca84eafc36e49ced1ae8c22129a521ff42f26b70df0753e57ad",
+      "bytes": 3404183,
+      "pages": 173,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 311,
+      "screened": 21,
+      "errors": 0
+    },
+    "moderna-announcement.pdf": {
+      "sha256": "7c2ba520f5769153cf1e4cbefc94bf2e042bd6e72ef8ec2382def0b0b5f68e80",
+      "bytes": 41386,
+      "pages": 3,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 1,
+      "screened": 0,
+      "errors": 0
+    },
+    "moderna-epar.pdf": {
+      "sha256": "1609511f98d2c9f6f29ae72f144d45a7284187df146a3f50c9fb20614bbd9488",
+      "bytes": 3401492,
+      "pages": 169,
+      "fractions": {
+        "total": 43,
+        "positive": 42,
+        "flags": [
+          {
+            "page": 101,
+            "n": 2,
+            "d": 8403,
+            "reported": "1.4",
+            "computed": 0.0238
+          }
+        ]
+      },
+      "embedded": 32,
+      "screened": 31,
+      "errors": 0
+    },
+    "moderna-eua-appendix.pdf": {
+      "sha256": "1cf986eeb4809833079f26783c318ca534ef6e6c6e90509775270956fa461105",
+      "bytes": 1123249,
+      "pages": 38,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 1,
+      "screened": 1,
+      "errors": 0
+    },
+    "moderna-eua-protocol.pdf": {
+      "sha256": "e7ad74bacd784365d01909127e33fa7e7a5a8e23a474188d6924ce0476b7494b",
+      "bytes": 2624340,
+      "pages": 307,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 792,
+      "screened": 28,
+      "errors": 0
+    },
+    "moderna-final-appendix.pdf": {
+      "sha256": "29036748758f5a7b068b93683ab62e2fa4accc1b0333e80dcde4f365b7fb4f98",
+      "bytes": 1675015,
+      "pages": 77,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 2,
+      "screened": 2,
+      "errors": 0
+    },
+    "ped-m.pdf": {
+      "sha256": "a9d60dee14dea77fad28a22b8260964e552278a365ada02bbd6010a902e4c7b1",
+      "bytes": 5231288,
+      "pages": 119,
+      "fractions": {
+        "total": 30,
+        "positive": 30,
+        "flags": []
+      },
+      "embedded": 15,
+      "screened": 15,
+      "errors": 0
+    },
+    "ped-p.pdf": {
+      "sha256": "c8167730415860760b95e1af18eee72d99bee0e45349e1de0cd463517fc82422",
+      "bytes": 239135,
+      "pages": 8,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 0,
+      "screened": 0,
+      "errors": 0
+    },
+    "pfizer-apr.html": {
+      "sha256": "05dce1caaffadf8ce3d3312317a1aa5233bd777f431c27a5e71e753bcd01b52f",
+      "bytes": 151282
+    },
+    "pfizer-basis.pdf": {
+      "sha256": "5b6bbab386ac513c9ffd1e96cdf48c473f81e8c22037e1bed15ed2b8244f9769",
+      "bytes": 1635199,
+      "pages": 30,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 0,
+      "screened": 0,
+      "errors": 0
+    },
+    "pfizer-brief.pdf": {
+      "sha256": "d5da2e874d5a8ca314afa2c02bbc09a2f2ec6e2368529a9d5e4af0f565beeb85",
+      "bytes": 1185884,
+      "pages": 53,
+      "fractions": {
+        "total": 24,
+        "positive": 24,
+        "flags": [
+          {
+            "page": 33,
+            "n": 37,
+            "d": 21621,
+            "reported": "0.6",
+            "computed": 0.17113
+          },
+          {
+            "page": 33,
+            "n": 30,
+            "d": 21631,
+            "reported": "0.5",
+            "computed": 0.13869
+          }
+        ]
+      },
+      "embedded": 2,
+      "screened": 2,
+      "errors": 0
+    },
+    "pfizer-clinical.pdf": {
+      "sha256": "b35f1d0cb7ae32bdda4999ea6e94064288913d41f14751bfcefe27e00ca93c72",
+      "bytes": 1257162,
+      "pages": 107,
+      "fractions": {
+        "total": 26,
+        "positive": 26,
+        "flags": [
+          {
+            "page": 57,
+            "n": 81,
+            "d": 2191,
+            "reported": "0.4",
+            "computed": 3.69694
+          },
+          {
+            "page": 67,
+            "n": 4885,
+            "d": 19525,
+            "reported": "2.5",
+            "computed": 25.01921
+          },
+          {
+            "page": 67,
+            "n": 4508,
+            "d": 19525,
+            "reported": "2.3",
+            "computed": 23.08835
+          },
+          {
+            "page": 67,
+            "n": 142,
+            "d": 19525,
+            "reported": "0.1",
+            "computed": 0.72727
+          },
+          {
+            "page": 67,
+            "n": 4885,
+            "d": 19525,
+            "reported": "2.5",
+            "computed": 25.01921
+          },
+          {
+            "page": 67,
+            "n": 4508,
+            "d": 19525,
+            "reported": "2.3",
+            "computed": 23.08835
+          },
+          {
+            "page": 67,
+            "n": 142,
+            "d": 19525,
+            "reported": "0.1",
+            "computed": 0.72727
+          },
+          {
+            "page": 67,
+            "n": 6947,
+            "d": 21926,
+            "reported": "3.2",
+            "computed": 31.68385
+          },
+          {
+            "page": 67,
+            "n": 5246,
+            "d": 21926,
+            "reported": "2.4",
+            "computed": 23.92593
+          },
+          {
+            "page": 67,
+            "n": 356,
+            "d": 21926,
+            "reported": "0.2",
+            "computed": 1.62364
+          },
+          {
+            "page": 75,
+            "n": 65,
+            "d": 19525,
+            "reported": "0.03",
+            "computed": 0.33291
+          },
+          {
+            "page": 75,
+            "n": 19,
+            "d": 19525,
+            "reported": "0.01",
+            "computed": 0.09731
+          },
+          {
+            "page": 75,
+            "n": 12,
+            "d": 19525,
+            "reported": "<0.01",
+            "computed": 0.06146
+          }
+        ]
+      },
+      "embedded": 3,
+      "screened": 3,
+      "errors": 0
+    },
+    "pfizer-ema.pdf": {
+      "sha256": "45d4d2f57640925786cd9b809aaf5b4371f9f010d4862df7004f80630cc5d476",
+      "bytes": 3955796,
+      "pages": 140,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 27,
+      "screened": 24,
+      "errors": 0
+    },
+    "pfizer-eua.pdf": {
+      "sha256": "130e56a0b35fd2c012ae626c61b48a38c25ea47321156ec74d2ded3915b632f1",
+      "bytes": 726380,
+      "pages": 57,
+      "fractions": {
+        "total": 24,
+        "positive": 24,
+        "flags": [
+          {
+            "page": 32,
+            "n": 37,
+            "d": 21621,
+            "reported": "0.6",
+            "computed": 0.17113
+          },
+          {
+            "page": 32,
+            "n": 30,
+            "d": 21631,
+            "reported": "0.5",
+            "computed": 0.13869
+          }
+        ]
+      },
+      "embedded": 2,
+      "screened": 2,
+      "errors": 0
+    },
+    "pfizer-interim.html": {
+      "sha256": "59390d29ad986d6bbe157a1718d192fdfb3813a643d8d74b65e8cbeeee921bbe",
+      "bytes": 153293
+    },
+    "pfizer-nov.html": {
+      "sha256": "ac60a5de42bafc3984655bce639950a9cc7c4d256832b1f79d9f940f6891e517",
+      "bytes": 150055
+    },
+    "pfizer-protocol.pdf": {
+      "sha256": "fd33faa7815b30d05010090ecb1d1846036a1c91c9ee4b6ff39af4d944b343e2",
+      "bytes": 4368112,
+      "pages": 252,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 18,
+      "screened": 12,
+      "errors": 0
+    },
+    "pfizer-results.pdf": {
+      "sha256": "c50c55a63ca2d423e3ca68841d974aff02a9d9333a4c47ded93e5f4bfadac503",
+      "bytes": 6015142,
+      "pages": 55,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 439,
+      "screened": 171,
+      "errors": 0
+    },
+    "pfizer-sap.pdf": {
+      "sha256": "c514b13f4ffff835f65ae22faae500d39211759ede30a9465a1ba642445d1ffc",
+      "bytes": 3902442,
+      "pages": 101,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 15,
+      "screened": 10,
+      "errors": 0
+    },
+    "pfizer-sponsor.pdf": {
+      "sha256": "0dff407e0b5ddb5f9cb9f8e1ae3ff0e1b722f252a6b5b1e79dc708fa1c93de80",
+      "bytes": 1732367,
+      "pages": 92,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 1120,
+      "screened": 19,
+      "errors": 0
+    },
+    "pfizer-stats.pdf": {
+      "sha256": "c32d59371596a9f137d921573c520184789bcb39da56ceee6a7a705148fc5a78",
+      "bytes": 428787,
+      "pages": 26,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 0,
+      "screened": 0,
+      "errors": 0
+    },
+    "pfizer-youth.pdf": {
+      "sha256": "6ee2fec34fc765fc7a4b4ffa179d60594e3c2fc559a6df78ab8bbf96e97d7865",
+      "bytes": 631531,
+      "pages": 43,
+      "fractions": {
+        "total": 29,
+        "positive": 28,
+        "flags": []
+      },
+      "embedded": 2,
+      "screened": 2,
+      "errors": 0
+    },
+    "warning-az.pdf": {
+      "sha256": "27367ce49b81838703be169c8a00a3bc1ef1017a8d98366afb4a319a22561310",
+      "bytes": 757040,
+      "pages": 29,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 7,
+      "screened": 6,
+      "errors": 0
+    },
+    "warning-moderna.pdf": {
+      "sha256": "18b245cfc398f9f640ed60fd8d069510cce927403af75e50510aa286a4c47671",
+      "bytes": 91815,
+      "pages": 3,
+      "fractions": {
+        "total": 0,
+        "positive": 0,
+        "flags": []
+      },
+      "embedded": 1,
+      "screened": 0,
+      "errors": 0
+    },
+    "warning-mrna.html": {
+      "sha256": "38e5c2ca5b05625cbbc0e7c53858ff0036b579934fbaa163354b7c7d95ae1778",
+      "bytes": 65014
+    }
+  },
+  "rasters": {
+    "unique": 388,
+    "textured": 339,
+    "exact": [
+      {
+        "hash": "e88f98c43cdb5851c82a8a7f6d20c05c90ecfb8936f20e19b77707c0cd14e83f",
+        "uses": [
+          [
+            "az-ema.pdf",
+            1,
+            1
+          ],
+          [
+            "moderna-epar.pdf",
+            1,
+            1
+          ],
+          [
+            "pfizer-ema.pdf",
+            1,
+            1
+          ],
+          [
+            "warning-az.pdf",
+            1,
+            1
+          ]
+        ],
+        "dimensions": [
+          973,
+          492
+        ]
+      },
+      {
+        "hash": "88fd3c33c4d1e42f8e11d17aa5f0267909ee84ceae04bea144ad58857c06df25",
+        "uses": [
+          [
+            "az-followup.pdf",
+            9,
+            1
+          ],
+          [
+            "az-followup.pdf",
+            10,
+            1
+          ]
+        ],
+        "dimensions": [
+          1036,
+          1009
+        ]
+      },
+      {
+        "hash": "3ac9d3028607344cb2af2a959152136e00bbbacb1899fa26d8625a48ebcf5b91",
+        "uses": [
+          [
+            "az-oxford-plan.pdf",
+            3,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            4,
+            1
+          ]
+        ],
+        "dimensions": [
+          461,
+          142
+        ]
+      },
+      {
+        "hash": "b3015d0a1cfb567a24202555ecf4846df397a5865c5fbc150b3090366fb8639f",
+        "uses": [
+          [
+            "az-oxford-plan.pdf",
+            77,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            187,
+            1
+          ]
+        ],
+        "dimensions": [
+          283,
+          283
+        ]
+      },
+      {
+        "hash": "4f3c77ba6f1e93c733449292ab1d1f2c8b3bb632eab0cd9f233bcd119ec7002a",
+        "uses": [
+          [
+            "az-oxford-plan.pdf",
+            77,
+            2
+          ],
+          [
+            "az-oxford-plan.pdf",
+            187,
+            3
+          ]
+        ],
+        "dimensions": [
+          243,
+          298
+        ]
+      },
+      {
+        "hash": "680b24cd6263821c553da14fc5bd2c754386b67b727dfdc7ab0c266cf27a74eb",
+        "uses": [
+          [
+            "az-oxford-plan.pdf",
+            98,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            215,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            366,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            476,
+            1
+          ]
+        ],
+        "dimensions": [
+          1164,
+          640
+        ]
+      },
+      {
+        "hash": "cb3891bfd804ae8fad9c4225052c78efca7f20fff15d659ebf33e436989ed2c3",
+        "uses": [
+          [
+            "az-oxford-plan.pdf",
+            99,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            216,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            367,
+            1
+          ],
+          [
+            "az-oxford-plan.pdf",
+            477,
+            1
+          ]
+        ],
+        "dimensions": [
+          994,
+          991
+        ]
+      },
+      {
+        "hash": "bfbd844393c6ecdde58ca3079feaf0c8ae2cea56d973f62898ff459921812c9a",
+        "uses": [
+          [
+            "az-plan-history.pdf",
+            14,
+            1
+          ],
+          [
+            "az-plan-history.pdf",
+            113,
+            1
+          ],
+          [
+            "az-plan-history.pdf",
+            268,
+            2
+          ],
+          [
+            "az-plan-history.pdf",
+            347,
+            2
+          ],
+          [
+            "az-us-protocol.pdf",
+            18,
+            1
+          ]
+        ],
+        "dimensions": [
+          784,
+          314
+        ]
+      },
+      {
+        "hash": "2e4988b717bb7a8d1fa43ce51c3c26d4c8badde3afc39e7ddb4001adf9a65c7d",
+        "uses": [
+          [
+            "az-plan-history.pdf",
+            157,
+            1
+          ],
+          [
+            "az-us-protocol.pdf",
+            62,
+            1
+          ]
+        ],
+        "dimensions": [
+          1562,
+          445
+        ]
+      },
+      {
+        "hash": "8cc447ec9b5fd58e382d8e166f279e99ca2a9418d80324f8e8fd050a4f24c2c4",
+        "uses": [
+          [
+            "az-plan-history.pdf",
+            157,
+            2
+          ],
+          [
+            "az-us-protocol.pdf",
+            62,
+            2
+          ]
+        ],
+        "dimensions": [
+          1562,
+          445
+        ]
+      },
+      {
+        "hash": "fae2cbb861d190eab366335edaeadc0a55cc9ca38edfccd7d09817565556e201",
+        "uses": [
+          [
+            "az-q1.pdf",
+            1,
+            2
+          ],
+          [
+            "az-q1.pdf",
+            110,
+            2
+          ]
+        ],
+        "dimensions": [
+          4902,
+          1330
+        ]
+      },
+      {
+        "hash": "60362a4e4f162646417ee82388b795893ac6763b35ea6d56a4806e079f8d4525",
+        "uses": [
+          [
+            "az-q1.pdf",
+            1,
+            3
+          ],
+          [
+            "az-q1.pdf",
+            110,
+            3
+          ]
+        ],
+        "dimensions": [
+          618,
+          706
+        ]
+      },
+      {
+        "hash": "4e3c102ffc22279f7b5afd2187c895209ac3481bfe00042047ae89447deaf25c",
+        "uses": [
+          [
+            "moderna-144434.pdf",
+            15,
+            1
+          ],
+          [
+            "moderna-144673.pdf",
+            17,
+            1
+          ],
+          [
+            "moderna-156342.pdf",
+            28,
+            1
+          ]
+        ],
+        "dimensions": [
+          1302,
+          556
+        ]
+      },
+      {
+        "hash": "dd99047e30fcdd3d238a41cec3eb2111f02cba10f0fff963e639f2da83b0856f",
+        "uses": [
+          [
+            "moderna-144434.pdf",
+            28,
+            1
+          ],
+          [
+            "moderna-144673.pdf",
+            30,
+            1
+          ]
+        ],
+        "dimensions": [
+          988,
+          446
+        ]
+      },
+      {
+        "hash": "067809a3abc45d1a135dc54125e811d3dfb534757b6ee7ee86b350236a65ff4d",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            3,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            76,
+            1
+          ]
+        ],
+        "dimensions": [
+          210,
+          210
+        ]
+      },
+      {
+        "hash": "3af47ba6b649dc64a2278924ba80b30ffb57eba11c7c36f0f32cd0aa366a646d",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            7,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            7,
+            2
+          ],
+          [
+            "moderna-144583.pdf",
+            7,
+            5
+          ],
+          [
+            "moderna-144583.pdf",
+            7,
+            6
+          ],
+          [
+            "moderna-144583.pdf",
+            7,
+            7
+          ],
+          [
+            "moderna-144583.pdf",
+            7,
+            8
+          ]
+        ],
+        "dimensions": [
+          203,
+          203
+        ]
+      },
+      {
+        "hash": "dc03e3172ef6ab79d1adaebb58bd4b4a5413b6279a6b417f7a6bb9305e208f36",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            14,
+            7
+          ],
+          [
+            "moderna-144583.pdf",
+            15,
+            3
+          ]
+        ],
+        "dimensions": [
+          380,
+          378
+        ]
+      },
+      {
+        "hash": "25774e3e31e5805311eacb5a54318f7385acef04bfec18ddd037e0b4e7136389",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            16,
+            3
+          ],
+          [
+            "moderna-144583.pdf",
+            18,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            20,
+            1
+          ]
+        ],
+        "dimensions": [
+          493,
+          813
+        ]
+      },
+      {
+        "hash": "6e2d50594f18981cab45c9d3ac8ad727b185d3dfe536d6be60f3db27f06306d5",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            18,
+            4
+          ],
+          [
+            "moderna-144583.pdf",
+            20,
+            4
+          ]
+        ],
+        "dimensions": [
+          232,
+          215
+        ]
+      },
+      {
+        "hash": "3d5f8f957e496fd3e6879012b02af951f8a24a9688de4bb662ed11db48edfd1b",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            35,
+            5
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            7
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            9
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            11
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            15
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            17
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            21
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            23
+          ]
+        ],
+        "dimensions": [
+          490,
+          144
+        ]
+      },
+      {
+        "hash": "b45dd1e211320df44caeb3e574449deae29723c6f35e32196f05b3a26c3d9481",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            35,
+            6
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            8
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            16
+          ]
+        ],
+        "dimensions": [
+          413,
+          105
+        ]
+      },
+      {
+        "hash": "d284b51491744fb819a888fd9b5e241bd27a706eb94e54f8a22f4f2da9833922",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            35,
+            10
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            12
+          ],
+          [
+            "moderna-144583.pdf",
+            35,
+            18
+          ]
+        ],
+        "dimensions": [
+          402,
+          105
+        ]
+      },
+      {
+        "hash": "52b49643d443e7f4798e9f0e2c7623864ea78f6e79eb668280e7bb016ab3a88b",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            42,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            44,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            45,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            46,
+            1
+          ]
+        ],
+        "dimensions": [
+          1892,
+          129
+        ]
+      },
+      {
+        "hash": "c3f7137a93f54f56a0bac2d5a598c79777441edf967937db32344bf5d4d4b8bf",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            70,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            71,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            72,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            73,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            74,
+            1
+          ],
+          [
+            "moderna-144583.pdf",
+            75,
+            1
+          ]
+        ],
+        "dimensions": [
+          220,
+          244
+        ]
+      },
+      {
+        "hash": "fca1bfc7d7db1dd1ac1c80d44f50235cdc4b86bc4ace47e94b1c46253fbe2d4e",
+        "uses": [
+          [
+            "moderna-144583.pdf",
+            70,
+            2
+          ],
+          [
+            "moderna-144583.pdf",
+            71,
+            2
+          ],
+          [
+            "moderna-144583.pdf",
+            72,
+            2
+          ],
+          [
+            "moderna-144583.pdf",
+            73,
+            2
+          ],
+          [
+            "moderna-144583.pdf",
+            74,
+            2
+          ],
+          [
+            "moderna-144583.pdf",
+            75,
+            2
+          ]
+        ],
+        "dimensions": [
+          521,
+          178
+        ]
+      },
+      {
+        "hash": "458320c9055d0ae7a6cd4a4267f507c7b335fe696cfa892f6a0d4369e8f801d2",
+        "uses": [
+          [
+            "moderna-Prot_000.pdf",
+            1,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            82,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            220,
+            1
+          ]
+        ],
+        "dimensions": [
+          549,
+          153
+        ]
+      },
+      {
+        "hash": "d97f41847b862ceb1b975f4305ec08de269c8102be50d51ab4846c5b5541fe78",
+        "uses": [
+          [
+            "moderna-Prot_000.pdf",
+            90,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            145,
+            1
+          ]
+        ],
+        "dimensions": [
+          736,
+          667
+        ]
+      },
+      {
+        "hash": "23964c80eaaf72f4bd8410fcd4088e21d887aff3a237316634f92990115035f4",
+        "uses": [
+          [
+            "moderna-Prot_000.pdf",
+            117,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            167,
+            1
+          ]
+        ],
+        "dimensions": [
+          762,
+          417
+        ]
+      },
+      {
+        "hash": "64a035d3a7100a0bb2de2a2ab289ab01ea01672defea1ba463553537d3723b4e",
+        "uses": [
+          [
+            "moderna-SAP_001.pdf",
+            57,
+            40
+          ],
+          [
+            "moderna-SAP_001.pdf",
+            57,
+            158
+          ]
+        ],
+        "dimensions": [
+          392,
+          134
+        ]
+      },
+      {
+        "hash": "335c6584543058c915eff7955c46cdb416679e2ec8314230d4fc9240a6fd61c0",
+        "uses": [
+          [
+            "moderna-SAP_001.pdf",
+            57,
+            90
+          ],
+          [
+            "moderna-SAP_001.pdf",
+            57,
+            177
+          ]
+        ],
+        "dimensions": [
+          392,
+          104
+        ]
+      },
+      {
+        "hash": "38f0972a5fed450fb2dd2bf24aa5bff6dd373a78a46bdab3117c8f3610050f16",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            19,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            102,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            245,
+            1
+          ]
+        ],
+        "dimensions": [
+          353,
+          614
+        ]
+      },
+      {
+        "hash": "61a294520a8969ef72487e6ae01d8b0b720823ae183ab4f12e38579dd4e03a7d",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            20,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            121,
+            1
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            246,
+            1
+          ]
+        ],
+        "dimensions": [
+          943,
+          495
+        ]
+      },
+      {
+        "hash": "f447f1da7d99686369b9f7c1f95c753eef87d72126066d65e4f8f95bf7aef2d0",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            44,
+            8
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            270,
+            8
+          ]
+        ],
+        "dimensions": [
+          530,
+          115
+        ]
+      },
+      {
+        "hash": "8babdd525a94459df06bf95a0a53af0c7401ff4355a23af8d68fd1857b28bcf6",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            13
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            13
+          ]
+        ],
+        "dimensions": [
+          462,
+          119
+        ]
+      },
+      {
+        "hash": "d4130a2b72fbe243bd3b7b7b31dd565faf73bc5225b69a77aa24886c080115c2",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            40
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            158
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            233
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            40
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            158
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            233
+          ]
+        ],
+        "dimensions": [
+          392,
+          129
+        ]
+      },
+      {
+        "hash": "fca2e0453736bac8cd7db2d9277af829521f5b074d72d2e115309ac87e62b4c8",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            57
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            57
+          ]
+        ],
+        "dimensions": [
+          381,
+          120
+        ]
+      },
+      {
+        "hash": "fcaed7af294676c090a8a04263b8f405116ce17aec5986f78ac29d7dce02f07a",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            117
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            117
+          ]
+        ],
+        "dimensions": [
+          247,
+          178
+        ]
+      },
+      {
+        "hash": "a13eba2da8997783e44a018122d47838d6cdfbc10f650d1d3144a8345c0bdfc6",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            131
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            131
+          ]
+        ],
+        "dimensions": [
+          353,
+          137
+        ]
+      },
+      {
+        "hash": "1f56020c3836eadd7d3b1a0118b5e0287b27dab4a12c86f6ead915fe3f83a03b",
+        "uses": [
+          [
+            "moderna-eua-protocol.pdf",
+            53,
+            204
+          ],
+          [
+            "moderna-eua-protocol.pdf",
+            279,
+            204
+          ]
+        ],
+        "dimensions": [
+          352,
+          137
+        ]
+      },
+      {
+        "hash": "f3348845b4147e71593735772f995077ffc3d99910abfb5b266e7efef6d87cd7",
+        "uses": [
+          [
+            "ped-m.pdf",
+            21,
+            1
+          ],
+          [
+            "ped-m.pdf",
+            21,
+            5
+          ]
+        ],
+        "dimensions": [
+          173,
+          413
+        ]
+      },
+      {
+        "hash": "52dd1dfeb681faccd545116d6a982e1201189a11308b07287fb350826626e994",
+        "uses": [
+          [
+            "pfizer-brief.pdf",
+            15,
+            1
+          ],
+          [
+            "pfizer-clinical.pdf",
+            28,
+            1
+          ],
+          [
+            "pfizer-eua.pdf",
+            15,
+            1
+          ]
+        ],
+        "dimensions": [
+          750,
+          311
+        ]
+      },
+      {
+        "hash": "d72e479fe4f7a658bbde33a11de3ba288362c857a8ef90d5442549c38c1f1a52",
+        "uses": [
+          [
+            "pfizer-brief.pdf",
+            30,
+            1
+          ],
+          [
+            "pfizer-eua.pdf",
+            29,
+            1
+          ]
+        ],
+        "dimensions": [
+          960,
+          732
+        ]
+      },
+      {
+        "hash": "de86a17db7987a9c892fb2c23a7a4f7846fc6ddbca8189c17552116aeea8e594",
+        "uses": [
+          [
+            "pfizer-results.pdf",
+            1,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            2,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            3,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            4,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            5,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            6,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            7,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            8,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            9,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            10,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            11,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            12,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            13,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            14,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            15,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            16,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            17,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            18,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            19,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            20,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            21,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            22,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            23,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            24,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            25,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            26,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            27,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            28,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            29,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            30,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            31,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            32,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            33,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            34,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            35,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            36,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            37,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            38,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            39,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            40,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            41,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            42,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            43,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            44,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            45,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            46,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            47,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            48,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            49,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            50,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            51,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            52,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            53,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            54,
+            1
+          ],
+          [
+            "pfizer-results.pdf",
+            55,
+            1
+          ]
+        ],
+        "dimensions": [
+          1244,
+          130
+        ]
+      },
+      {
+        "hash": "bc41515143e4b1778824ca209d19f38d5c62d630373c478463be4cc85fb4db82",
+        "uses": [
+          [
+            "pfizer-results.pdf",
+            1,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            2,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            3,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            4,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            5,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            6,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            7,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            8,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            9,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            10,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            11,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            12,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            13,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            14,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            15,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            16,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            17,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            18,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            19,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            20,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            21,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            22,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            23,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            24,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            25,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            26,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            27,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            28,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            29,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            30,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            31,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            32,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            33,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            34,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            35,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            36,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            37,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            38,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            39,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            40,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            41,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            42,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            43,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            44,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            45,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            46,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            47,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            48,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            49,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            50,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            51,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            52,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            53,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            54,
+            2
+          ],
+          [
+            "pfizer-results.pdf",
+            55,
+            2
+          ]
+        ],
+        "dimensions": [
+          557,
+          231
+        ]
+      }
+    ],
+    "near": [
+      {
+        "a": [
+          "az-ema.pdf",
+          1,
+          1
+        ],
+        "b": [
+          "az-ema-tts.pdf",
+          1,
+          1
+        ],
+        "score": 0.99997,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "az-plan-history.pdf",
+          395,
+          1
+        ],
+        "b": [
+          "az-plan-history.pdf",
+          308,
+          1
+        ],
+        "score": 0.99967,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "az-plan-history.pdf",
+          396,
+          1
+        ],
+        "b": [
+          "az-plan-history.pdf",
+          309,
+          1
+        ],
+        "score": 0.99963,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "az-us-sap.pdf",
+          28,
+          2
+        ],
+        "b": [
+          "az-plan-history.pdf",
+          14,
+          1
+        ],
+        "score": 0.99942,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "moderna-144452.pdf",
+          39,
+          1
+        ],
+        "b": [
+          "moderna-144434.pdf",
+          15,
+          1
+        ],
+        "score": 0.99957,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "moderna-144583.pdf",
+          16,
+          2
+        ],
+        "b": [
+          "moderna-144583.pdf",
+          14,
+          7
+        ],
+        "score": 0.99919,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "moderna-144583.pdf",
+          18,
+          8
+        ],
+        "b": [
+          "moderna-144583.pdf",
+          14,
+          7
+        ],
+        "score": 0.99914,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "moderna-144583.pdf",
+          18,
+          8
+        ],
+        "b": [
+          "moderna-144583.pdf",
+          16,
+          2
+        ],
+        "score": 0.99954,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "moderna-144583.pdf",
+          29,
+          2
+        ],
+        "b": [
+          "moderna-144583.pdf",
+          29,
+          1
+        ],
+        "score": 1.0,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99132,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99161,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99694,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99511,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99264,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 0.99013,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99156,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99732,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 0.99879,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "score": 0.99009,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.98861,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99101,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 0.99075,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "score": 0.99085,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99123,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99717,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 0.997,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "score": 0.99252,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "score": 0.9974,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "score": 0.99094,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99709,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99179,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 0.9944,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "score": 0.99562,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "score": 0.99446,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "score": 0.98517,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "score": 0.9917,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.9914,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99993,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 0.99703,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "score": 0.99266,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "score": 0.99742,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "score": 0.99109,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "score": 0.99727,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "score": 0.99189,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          8
+        ],
+        "score": 0.99148,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          9
+        ],
+        "score": 0.99694,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          10
+        ],
+        "score": 1.0,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          11
+        ],
+        "score": 0.99001,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          12
+        ],
+        "score": 0.99879,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          13
+        ],
+        "score": 0.99075,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          14
+        ],
+        "score": 0.997,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          15
+        ],
+        "score": 0.99427,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-protocol.pdf",
+          189,
+          17
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          189,
+          16
+        ],
+        "score": 0.99703,
+        "turn": 0,
+        "flip": true
+      },
+      {
+        "a": [
+          "pfizer-results.pdf",
+          1,
+          2
+        ],
+        "b": [
+          "pfizer-protocol.pdf",
+          1,
+          1
+        ],
+        "score": 0.99904,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-results.pdf",
+          47,
+          3
+        ],
+        "b": [
+          "pfizer-results.pdf",
+          34,
+          3
+        ],
+        "score": 0.99968,
+        "turn": 0,
+        "flip": false
+      },
+      {
+        "a": [
+          "pfizer-sponsor.pdf",
+          27,
+          1
+        ],
+        "b": [
+          "pfizer-ema.pdf",
+          66,
+          1
+        ],
+        "score": 0.99967,
+        "turn": 0,
+        "flip": false
+      }
+    ]
+  }
+}

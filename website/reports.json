@@ -1,0 +1,110 @@
+[
+  {
+    "id": "vaccine-audit",
+    "title": "Vaccine trial audit",
+    "file": "vaccine-audit-2026-12-27.pdf",
+    "pages": 113,
+    "category": "Trials",
+    "summary": "Check the Pfizer–BioNTech, Moderna and AstraZeneca trials against their protocols, registries and regulatory reviews. Trace changes in how investigators counted cases and reported adverse events.",
+    "question": "Can the original trial results be reproduced from the published numbers?"
+  },
+  {
+    "id": "real-world-outcomes",
+    "title": "Real-world vaccine outcomes",
+    "file": "real-world-outcomes.pdf",
+    "pages": 75,
+    "category": "Trials",
+    "summary": "Compare the trial endpoints with studies of infection, symptoms, hospital admissions and deaths after rollout. Follow the corrections to England’s mortality tables.",
+    "question": "Which outcomes did the trials and later studies measure in the same way?"
+  },
+  {
+    "id": "covid-mortality",
+    "title": "COVID-19 mortality by age",
+    "file": "covid-mortality.pdf",
+    "pages": 15,
+    "category": "Mortality",
+    "summary": "Explore estimates of deaths per infection across age groups, health histories and pandemic periods. See how each study estimated the number of infections.",
+    "question": "How did age and pre-existing conditions shape estimates of infection fatality?"
+  },
+  {
+    "id": "covid-vaccine-comparison",
+    "title": "Comparing infection and vaccine risks",
+    "file": "covid-vaccine-comparison.pdf",
+    "pages": 16,
+    "category": "Safety",
+    "summary": "Examine evidence about people with no recorded medical conditions. Compare how studies define an event, who enters each group and when follow-up begins.",
+    "question": "Which risks can we compare for people with no recorded conditions?"
+  },
+  {
+    "id": "day-zero-mortality",
+    "title": "Mortality from vaccination day",
+    "file": "day-zero-mortality.pdf",
+    "pages": 14,
+    "category": "Mortality",
+    "summary": "Recount deaths from all causes in two placebo-controlled trials and two Czech datasets. Review how each source accounts for time after vaccination, including the first two weeks.",
+    "question": "What changes when the count starts on the day of vaccination?"
+  },
+  {
+    "id": "mortality-77-101",
+    "title": "Mortality at ages 77–101",
+    "file": "mortality-77-101.pdf",
+    "pages": 8,
+    "category": "Mortality",
+    "summary": "Follow a Czech cohort after a first recorded infection. Compare crude and weighted mortality rates and examine the effects of age grouping and record checks.",
+    "question": "Why do the crude and weighted comparisons give different results?"
+  },
+  {
+    "id": "dcci-mortality",
+    "title": "Comorbidity at ages 87–101",
+    "file": "dcci-mortality.pdf",
+    "pages": 10,
+    "category": "Mortality",
+    "summary": "Compare Czech mortality records across scores on the Deyo–Charlson comorbidity index. Examine how incomplete medical histories could affect the group with a score of zero.",
+    "question": "Can a zero score distinguish good health from an incomplete record?"
+  },
+  {
+    "id": "dcci-follow-up",
+    "title": "Who remained under observation?",
+    "file": "dcci-follow-up.pdf",
+    "pages": 2,
+    "category": "Mortality",
+    "summary": "Trace dated events among older Czech adults in 2022 and 2023. Identify the missing evidence that prevents a mortality comparison restricted to people with confirmed follow-up.",
+    "question": "What can a gap in a medical record tell us about survival?"
+  },
+  {
+    "id": "ioannidis-and-raoult",
+    "title": "Ioannidis and Raoult studies",
+    "file": "ioannidis-and-raoult.pdf",
+    "pages": 10,
+    "category": "Mortality",
+    "summary": "Review Austrian mortality data, hospital records from Marseille and estimates from antibody surveys. Examine missing vaccination histories and the starting point for each comparison.",
+    "question": "Which studies can measure deaths in the first two weeks after vaccination?"
+  },
+  {
+    "id": "causes-of-death",
+    "title": "Causes of death after vaccination",
+    "file": "causes-of-death.pdf",
+    "pages": 10,
+    "category": "Safety",
+    "summary": "Compare autopsy findings with population studies of cardiac deaths and other causes. Check how investigators classified individual events and measured rates across groups.",
+    "question": "How do investigations of individual deaths fit with population estimates?"
+  },
+  {
+    "id": "timing-and-ade",
+    "title": "Timing and antibody-dependent enhancement",
+    "file": "timing-and-ade.pdf",
+    "pages": 12,
+    "category": "Safety",
+    "summary": "Explore daily mortality counts alongside research on infection severity, immune responses and the persistence of vaccine material. Check which measurements can test specific biological explanations.",
+    "question": "What evidence would distinguish antibody-dependent enhancement from other explanations?"
+  },
+  {
+    "id": "public-statements",
+    "title": "Public statements",
+    "file": "public-statements.pdf",
+    "pages": 51,
+    "category": "Public statements",
+    "summary": "Check 82 statements from 11 countries and European Union institutions against evidence available at the time. Trace later studies, clarifications and official rulings.",
+    "question": "Did public assurances match the evidence available when they were made?"
+  }
+]

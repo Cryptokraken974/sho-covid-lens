@@ -1,0 +1,231 @@
+.certainty {
+  container: certainty / inline-size;
+  overflow-wrap: anywhere;
+}
+.certainty .between,
+.ce-entry header {
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.certainty h3 {
+  font-size: 19px;
+  letter-spacing: -0.035em;
+}
+.certainty > p {
+  max-width: 88ch;
+  font-size: 13.5px;
+  margin-top: 7px;
+}
+.certainty > small,
+.certainty form .between {
+  margin-top: 14px;
+}
+.certainty .ce-blocked,
+.certainty [role="alert"],
+.certainty [role="status"] {
+  background: var(--warn-bg);
+  color: var(--warn);
+  border-radius: 9px;
+  padding: 10px 12px;
+  font-size: 13px;
+  max-width: none;
+  margin-top: 14px;
+}
+.certainty [role="status"] {
+  color: var(--accent);
+  background: var(--wash);
+}
+.certainty [role="alert"] {
+  background: var(--excluded-bg);
+  color: var(--excluded);
+}
+.certainty fieldset {
+  margin: 18px 0 0;
+  padding: 0;
+  border: none;
+  min-width: 0;
+}
+.certainty legend {
+  margin-bottom: 10px;
+  padding: 0;
+  color: var(--body);
+  font-size: 13px;
+  font-weight: 520;
+}
+.ce-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 178px minmax(0, 1.25fr);
+  gap: 16px;
+  align-items: start;
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+.certainty label {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.ce-field small {
+  margin-top: 3px;
+  line-height: 1.42;
+}
+.certainty :is(select, input, textarea) {
+  font: inherit;
+  font-weight: 450;
+  font-size: 13px;
+  color: var(--ink);
+  background: var(--paper);
+  min-height: 39px;
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border: 1px solid var(--outline);
+  border-radius: 8px;
+}
+.certainty textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+.certainty :is(input, textarea)::placeholder,
+.certainty select:invalid {
+  color: var(--muted);
+  opacity: 1;
+}
+.certainty option {
+  color: var(--ink);
+}
+.ce-final {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 16px;
+  padding: 15px 16px;
+  border-radius: 12px;
+  background: var(--faint);
+  border: 1px solid var(--line);
+}
+.ce-final > div {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+}
+.ce-final > div:last-child {
+  grid-column: 1/-1;
+}
+.certainty form .between small {
+  flex: 1 1 290px;
+  max-width: 74ch;
+}
+.ce-history {
+  margin-top: 22px;
+}
+.ce-history h4 {
+  font-weight: 600;
+  font-size: 14px;
+  margin: 0 0 9px;
+}
+.ce-entry {
+  border-top: 1px solid var(--line);
+  padding: 16px 0 4px;
+}
+.ce-entry + .ce-entry {
+  margin-top: 16px;
+}
+.ce-entry header {
+  display: flex;
+  align-items: center;
+}
+.ce-entry header small {
+  margin-left: auto;
+}
+.ce-entry strong {
+  font-weight: 575;
+}
+.ce-level,
+.ce-concern {
+  font-size: 12px;
+  line-height: 1.55;
+  font-weight: 570;
+  color: var(--accent);
+  background: var(--wash);
+  border-radius: 6px;
+  padding: 3px 8px;
+  width: fit-content;
+}
+.ce-entry p {
+  margin: 10px 0 14px;
+  color: var(--ink);
+}
+.ce-entry p,
+.ce-entry dd:last-child {
+  white-space: pre-wrap;
+}
+.ce-entry dl {
+  background: var(--faint);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 0 14px;
+  color: var(--body);
+  font-size: 13px;
+}
+.ce-entry dl div {
+  padding: 10px 0;
+  display: grid;
+  grid-template-columns: 134px 145px minmax(0, 1fr);
+  align-items: baseline;
+  gap: 6px 12px;
+}
+.ce-entry dl div + div {
+  border-top: 1px solid var(--line);
+}
+.ce-entry dt {
+  color: var(--ink);
+  font-weight: 550;
+}
+.ce-concern[data-concern="serious"],
+.ce-concern[data-concern="very_serious"] {
+  color: var(--warn);
+  background: var(--warn-bg);
+}
+.ce-concern[data-concern="unclear"] {
+  color: var(--outside);
+  background: var(--outside-bg);
+}
+@container certainty (max-width: 690px) {
+  .ce-field {
+    grid-template-columns: minmax(0, 1fr) 180px;
+    gap: 10px;
+  }
+  .ce-field textarea,
+  .ce-entry dd:last-child {
+    grid-column: 1/-1;
+  }
+  .ce-entry dl div {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+@container certainty (max-width: 460px) {
+  .ce-field,
+  .ce-final {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ce-final {
+    padding: 12px;
+  }
+  .certainty :is(input, textarea, select) {
+    font-size: 16px;
+  }
+  .certainty button {
+    min-height: 42px;
+  }
+  .ce-entry header small {
+    width: 100%;
+  }
+  .ce-entry dl div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .ce-entry dd:last-child {
+    width: 100%;
+  }
+}

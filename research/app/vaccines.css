@@ -1,0 +1,1143 @@
+/* Nine workspaces share one navigation rail. */
+@media (min-width: 781px) and (max-width: 1410px) {
+  .bar nav button svg {
+    display: none;
+  }
+  .bar nav {
+    gap: clamp(9px, 1.3vw, 20px);
+  }
+  .bar {
+    gap: clamp(10px, 1.6vw, 22px);
+  }
+  .bar nav button {
+    font-size: clamp(11.5px, 1.13vw, 14px);
+  }
+  .bar .tools {
+    gap: 5px;
+  }
+}
+@media (min-width: 781px) and (max-width: 1010px) {
+  .bar {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-top: 10px;
+  }
+  .bar nav {
+    order: 3;
+    justify-content: space-between;
+    width: 100%;
+    height: 43px;
+  }
+  .bar nav button {
+    font-size: 13px;
+  }
+}
+@media (max-width: 780px) {
+  .bar nav button svg {
+    display: none;
+  }
+}
+@media (max-width: 740px) {
+  .bar nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    height: 96px;
+    gap: 0;
+  }
+  .bar nav button,
+  .bar nav button:nth-child(5) {
+    grid-column: auto;
+    font-size: 12px;
+    line-height: 1.15;
+    white-space: normal;
+  }
+}
+.vx {
+  --title: "Newsreader Variable", Georgia, serif;
+  --pad: clamp(20px, 2.4vw, 36px);
+  padding: 36px 0 42px;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.vx h1,
+.vx h2,
+.vx h3 {
+  margin: 0;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  text-wrap: pretty;
+}
+.vx h1 {
+  font: 530 clamp(32px, 3.55vw, 52px)/1.07 var(--title);
+  letter-spacing: -0.045em;
+  margin-top: 11px;
+}
+.vx h2 {
+  font-size: 22px;
+  font-weight: 650;
+}
+.vx h3 {
+  font-size: 15px;
+  margin-top: 22px;
+  font-weight: 650;
+  line-height: 1.42;
+  letter-spacing: -0.017em;
+}
+.vx p {
+  font-size: 14px;
+  color: var(--body);
+  margin-top: 7px;
+  line-height: 1.65;
+}
+.vx b,
+.vx strong {
+  font-weight: 620;
+}
+.vx button {
+  font-size: 13px;
+  font-weight: 560;
+}
+.vx button:disabled {
+  opacity: 0.33;
+  cursor: default;
+}
+.vx small {
+  font-size: 12px;
+  letter-spacing: 0;
+  font-weight: 490;
+  color: var(--muted);
+}
+.vx-heading,
+.vx-actions,
+.vx-kicker,
+.vx-summary-links,
+.vx-controls,
+.vx-tabs,
+.vx-org,
+.vx-search,
+.vx-tags,
+.vx-indexhead,
+.vx-bottom,
+.vx-pager {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.vx-heading,
+.vx-indexhead,
+.vx-bottom {
+  justify-content: space-between;
+}
+.vx-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.115em;
+  font-weight: 650;
+  color: var(--accent);
+  font-size: 11px;
+}
+.vx-kicker span {
+  width: 24px;
+  height: 1px;
+  background: var(--outline);
+}
+.vx-actions button,
+.vx-actions .vx-pdf,
+.vx-controls select,
+.vx-org,
+.vx-search {
+  border-radius: 9px;
+  min-height: 39px;
+  background: var(--paper);
+  border: 1px solid var(--outline);
+  color: var(--body);
+  padding: 0 13px;
+}
+.vx-actions button:last-child,
+.vx-actions .vx-pdf {
+  background: var(--btn);
+  border-color: var(--btn);
+  color: white;
+}
+.vx button:focus-visible,
+.vx summary:focus-visible {
+  outline-offset: -3px;
+}
+.vx-summary {
+  margin-top: 19px;
+  border-radius: 20px;
+  display: grid;
+  grid-template-columns: 1.65fr 1fr;
+  gap: clamp(28px, 4vw, 64px);
+  background: #102f35;
+  color: #fff;
+  padding: var(--pad);
+  align-items: center;
+}
+.vx-summary h2 {
+  font-size: 21px;
+  letter-spacing: -0.03em;
+}
+.vx-summary p {
+  color: #d8e6e5;
+  font-size: 15px;
+  line-height: 1.58;
+  margin: 10px 0 17px;
+}
+.vx-summary-links {
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.vx-summary-links button {
+  color: #99ead5;
+  font-size: 12.5px;
+}
+.vx-summary button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.vx-counts {
+  padding-left: clamp(20px, 3vw, 46px);
+  border-left: 1px solid #ffffff2b;
+  color: #c5d8d8;
+  font-size: 13px;
+}
+.vx-counts > div:first-child b {
+  font-size: 34px;
+  letter-spacing: -0.04em;
+  color: white;
+  line-height: 1.1;
+  margin-right: 5px;
+}
+.vx [data-value="issue"] {
+  --dot: #ec866b;
+  --tagbg: var(--excluded-bg);
+  --tagfg: var(--excluded);
+}
+.vx [data-value="question"] {
+  --dot: #e8bc5c;
+  --tagbg: var(--warn-bg);
+  --tagfg: var(--warn);
+}
+.vx [data-value="explained"] {
+  --dot: #8caee2;
+  --tagbg: var(--outside-bg);
+  --tagfg: var(--outside);
+}
+.vx [data-value="verified"] {
+  --dot: #57c7ae;
+  --tagbg: var(--tag);
+  --tagfg: var(--accent);
+}
+.vx i {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: var(--dot);
+  flex: none;
+  border-radius: 50%;
+}
+.vx-segments {
+  display: flex;
+  gap: 4px;
+  margin: 15px 0 17px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+.vx-segments i {
+  flex-shrink: 1;
+  height: 8px;
+  border-radius: 0;
+}
+.vx-countgrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px 22px;
+}
+.vx-countgrid button {
+  font-weight: 450;
+  justify-content: start;
+  font-size: 12.5px;
+  text-align: left;
+  color: #e6f0ee;
+}
+.vx-countgrid b {
+  margin-left: auto;
+  color: white;
+}
+.vx-stories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 15px 0 25px;
+}
+.vx-story,
+.vx-index,
+.vx-detail,
+.vx-section {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.vx .vx-story {
+  align-items: stretch;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 18px 20px;
+  text-align: left;
+  gap: 7px;
+}
+.vx-story span,
+.vx-story b {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.vx-story span {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 650;
+  justify-content: space-between;
+}
+.vx-story small {
+  font-size: 11.5px;
+}
+.vx-story b {
+  font-size: 16px;
+  line-height: 1.35;
+  letter-spacing: -0.025em;
+  justify-content: space-between;
+}
+.vx-story svg {
+  color: var(--muted);
+}
+.vx-story:hover,
+.vx-actions button:first-child:hover {
+  border-color: var(--accent);
+  background: var(--wash);
+}
+.vx-focus,
+.vx-detail {
+  scroll-margin: 12px;
+}
+.vx-tabs {
+  border-bottom: 1px solid var(--outline);
+  gap: clamp(13px, 2.4vw, 35px);
+  margin: 0 0 17px;
+}
+.vx-tabs button {
+  min-height: 43px;
+  border-bottom: 3px solid transparent;
+  color: var(--muted);
+  gap: 7px;
+  margin-bottom: -1px;
+}
+.vx-tabs button[aria-pressed="true"] {
+  border-color: var(--fill);
+  font-weight: 660;
+}
+.vx-tabs button:hover,
+.vx-indexhead button,
+.vx-pager button,
+.vx-bottom button,
+.vx-eq button {
+  color: var(--accent);
+}
+.vx-controls {
+  margin-bottom: 15px;
+}
+.vx-org {
+  padding: 3px;
+  gap: 2px;
+}
+.vx-org button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  min-height: 31px;
+  color: var(--body);
+}
+.vx-org button[aria-pressed="true"] {
+  background: var(--tag);
+}
+.vx-search {
+  margin-left: auto;
+  max-width: 340px;
+  flex: auto;
+  min-width: 115px;
+  color: var(--muted);
+}
+.vx-search input {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  width: 100%;
+  min-width: 0;
+  color: var(--ink);
+  font-size: 13px;
+}
+.vx-search:focus-within {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+.vx-controls select {
+  font-size: 13px;
+  max-width: 100%;
+  font-weight: 520;
+  cursor: pointer;
+}
+.vx-board {
+  display: grid;
+  grid-template-columns: minmax(292px, 32%) 1fr;
+  align-items: start;
+  gap: 18px;
+}
+.vx-index {
+  overflow: hidden;
+  position: sticky;
+  top: 10px;
+}
+.vx-indexhead {
+  padding: 14px 18px;
+  font-size: 13px;
+  border-bottom: 1px solid var(--line);
+}
+.vx .vx-indexhead button {
+  font-size: 12px;
+}
+.vx-scroll {
+  max-height: min(78vh, 810px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--outline) transparent;
+  scrollbar-width: thin;
+}
+.vx-scroll button {
+  display: block;
+  width: 100%;
+  padding: 14px 37px 15px 17px;
+  text-align: left;
+  position: relative;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.37;
+}
+.vx-scroll button[aria-pressed="true"] {
+  background: var(--wash);
+  box-shadow: inset 3px 0 var(--fill);
+  color: var(--ink);
+}
+.vx-scroll button:hover {
+  background: var(--faint);
+}
+.vx-scroll button small {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  margin-bottom: 6px;
+  font-size: 11.5px;
+}
+.vx-scroll button b {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+}
+.vx-scroll button svg {
+  position: absolute;
+  right: 13px;
+  top: calc(50% - 8px);
+  color: var(--muted);
+}
+.vx-detail {
+  position: relative;
+}
+.vx-entry {
+  padding: var(--pad);
+}
+.vx-tags {
+  font-size: 12px;
+  color: var(--muted);
+  flex-wrap: wrap;
+  margin-right: 100px;
+}
+.vx-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  line-height: 1.35;
+  font-weight: 620;
+  border-radius: 6px;
+  padding: 5px 8px;
+  color: var(--tagfg);
+  background: var(--tagbg);
+  white-space: nowrap;
+}
+.vx-badge i {
+  background: currentColor;
+  width: 6px;
+  height: 6px;
+}
+.vx-entry h2 {
+  font: 540 clamp(26px, 2.35vw, 35px)/1.14 var(--title);
+  margin: 18px 0 8px;
+  letter-spacing: -0.034em;
+}
+.vx-entry p,
+.vx-method p {
+  font-size: 15px;
+}
+.vx .vx-lede {
+  font-size: 17px;
+  font-weight: 475;
+  line-height: 1.5;
+  color: var(--ink);
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.vx-next {
+  background: var(--faint);
+  border-radius: 9px;
+  padding: 14px 17px;
+  margin-top: 18px;
+  line-height: 1.56;
+  color: var(--body);
+}
+.vx-next b,
+.vx-refs b {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--ink);
+}
+.vx-refs {
+  margin-top: 8px;
+}
+.vx-refs a {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  font-size: 12.5px;
+  line-height: 1.4;
+  padding: 12px 0;
+}
+.vx-refs a svg:last-child {
+  margin-left: auto;
+}
+.vx-refs b {
+  font-size: 13px;
+}
+.vx-pager {
+  position: absolute;
+  top: var(--pad);
+  right: var(--pad);
+  gap: 6px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.vx-pager button {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  min-width: 27px;
+  height: 27px;
+}
+.vx-pager button:first-child {
+  display: none;
+}
+.vx-bottom {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 20px 2px;
+}
+.vx-bottom button {
+  white-space: nowrap;
+}
+.vx-section {
+  padding: var(--pad);
+}
+.vx-section h2 {
+  margin-bottom: 10px;
+}
+.vx-section h2:not(:first-child) {
+  margin-top: 32px;
+}
+.vx-section p {
+  max-width: 94ch;
+  margin-bottom: 17px;
+}
+.vx-section summary {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 25% 16px;
+  gap: 18px;
+  cursor: pointer;
+  padding: 13px 0;
+  list-style: none;
+}
+.vx-section summary::-webkit-details-marker {
+  display: none;
+}
+.vx-section summary small {
+  display: block;
+}
+.vx-section details {
+  border-top: 1px solid var(--line);
+}
+.vx-section details[open] summary svg:last-child {
+  transform: rotate(180deg);
+}
+.vx-section summary:hover,
+.vx-jump:hover {
+  color: var(--accent);
+}
+.vx-section .vx-file summary {
+  grid-template-columns: 140px minmax(0, 1fr) 16px;
+}
+.vx-file summary > span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.vx-file > div {
+  padding: 0 0 16px;
+}
+.vx-file a {
+  display: block;
+  margin-top: 7px;
+}
+.vx-file > div p {
+  margin: 5px 0;
+}
+.vx code {
+  font-size: 12px;
+  color: var(--body);
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.vx-section .vx-eq summary {
+  grid-template-columns: minmax(0, 1fr) 80px 80px 16px;
+}
+.vx-calc,
+.vx-reasons {
+  padding: 15px;
+  background: var(--wash);
+  border-radius: 10px;
+  margin: 15px 0;
+}
+.vx-calc > div,
+.vx-reasons div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 5px 0;
+  flex-wrap: wrap;
+}
+.vx-calc code {
+  display: block;
+  margin: 7px 0;
+}
+.vx-eq button {
+  margin-bottom: 18px;
+}
+.vx-fractions h3 {
+  margin-bottom: 7px;
+}
+.vx-fractions a {
+  border-top: 1px solid var(--line);
+  padding: 6px 2px;
+  display: grid;
+  grid-template-columns: 15% 34% 23% 28%;
+  font-size: 13px;
+}
+.vx-trial h3,
+.vx-trial > small {
+  display: block;
+  margin-bottom: 9px;
+}
+.vx-meter {
+  display: flex;
+  height: 7px;
+  background: var(--line);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 5px;
+}
+.vx-meter i {
+  height: 100%;
+  border-radius: 0;
+  background: var(--fill);
+}
+.vx-jump {
+  display: flex;
+  justify-content: start;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  text-align: left;
+  padding: 15px 0;
+}
+.vx-jump svg:last-child {
+  margin-left: auto;
+}
+.vx-methodrow {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin: 10px 0;
+}
+.vx-methodrow p {
+  margin: 0;
+}
+.vx-print {
+  display: none;
+}
+@media (max-width: 1120px) {
+  .vx-summary {
+    grid-template-columns: 1.35fr 1fr;
+    gap: 25px;
+  }
+  .vx-counts {
+    padding-left: 22px;
+  }
+  .vx-controls {
+    flex-wrap: wrap;
+  }
+  .vx-org {
+    flex-shrink: 0;
+  }
+  .vx-tabs {
+    gap: 15px;
+    justify-content: space-between;
+  }
+  .vx-tabs svg {
+    display: none;
+  }
+}
+@media (max-width: 920px) {
+  .vx-summary {
+    grid-template-columns: 1fr;
+  }
+  .vx-counts {
+    padding: 18px 0 0;
+    border-left: none;
+    border-top: 1px solid #ffffff25;
+  }
+  .vx-countgrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .vx-counts > div:first-child b {
+    font-size: 23px;
+  }
+  .vx-summary-links {
+    margin-bottom: -6px;
+  }
+  .vx-search {
+    max-width: none;
+  }
+  .vx-story span {
+    flex-wrap: wrap;
+    gap: 3px 8px;
+  }
+  .vx-tags {
+    margin-right: 0;
+  }
+  .vx-pager {
+    position: static;
+    justify-content: flex-end;
+    padding: 16px var(--pad) 0;
+  }
+  .vx-controls select {
+    flex: auto;
+  }
+}
+@media (max-width: 820px) {
+  .vx-board {
+    display: block;
+  }
+  .vx-index {
+    position: static;
+  }
+  .vx-scroll {
+    max-height: 270px;
+    overscroll-behavior: auto;
+  }
+  .vx-detail {
+    margin-top: 15px;
+  }
+  .vx-pager button:first-child {
+    display: inline-flex;
+    margin-right: auto;
+    border: 0;
+  }
+  .vx-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .vx .vx-story {
+    padding: 14px;
+  }
+  .vx-story b {
+    font-size: 14px;
+  }
+  .vx-countgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .vx-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+  .vx-story svg {
+    display: none;
+  }
+  .vx-entry p {
+    font-size: 14.5px;
+  }
+  .vx-summary {
+    gap: 19px;
+  }
+}
+@media (max-width: 620px) {
+  .vx {
+    --pad: 17px;
+    padding-top: 22px;
+  }
+  .vx-kicker {
+    font-size: 10px;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .vx-kicker span {
+    width: 12px;
+  }
+  .vx-actions {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .vx-actions button,
+  .vx-actions .vx-pdf {
+    padding: 0 10px;
+    min-height: 36px;
+    font-size: 12px;
+  }
+  .vx-summary {
+    margin-top: 15px;
+    border-radius: 14px;
+  }
+  .vx-summary h2 {
+    font-size: 18px;
+  }
+  .vx-summary p {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  .vx-summary-links {
+    gap: 6px 12px;
+  }
+  .vx-summary-links button,
+  .vx-countgrid button {
+    font-size: 11.5px;
+  }
+  .vx-countgrid {
+    gap: 9px 14px;
+  }
+  .vx-countgrid button {
+    gap: 5px;
+  }
+  .vx-stories {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    margin: 10px 0 14px;
+  }
+  .vx .vx-story {
+    gap: 4px;
+    padding: 12px 14px;
+  }
+  .vx-story svg {
+    display: block;
+  }
+  .vx-org {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+  }
+  .vx-org button {
+    padding: 5px;
+    font-size: 11.5px;
+  }
+  .vx-tabs button {
+    font-size: 12px;
+    line-height: 1.2;
+  }
+  .vx-controls {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .vx-controls select {
+    width: 100%;
+    min-width: 0;
+    padding: 0 4px;
+    font-size: 12px;
+  }
+  .vx-search,
+  .vx-org {
+    grid-column: span 2;
+    width: 100%;
+  }
+  .vx-section .vx-file summary,
+  .vx-section summary {
+    grid-template-columns: minmax(0, 1fr) 16px;
+    gap: 5px;
+  }
+  .vx-section summary svg {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+  .vx-section .vx-eq summary {
+    grid-template-columns: 1fr 1fr 16px;
+  }
+  .vx-eq summary > div:first-child {
+    grid-column: span 2;
+  }
+  .vx-section .vx-eq summary svg {
+    grid-column: 3;
+  }
+  .vx-methodrow {
+    display: block;
+  }
+  .vx-methodrow p {
+    font-size: 14px;
+  }
+  .vx-fractions a {
+    font-size: 11px;
+  }
+  .vx-section h2 {
+    font-size: 20px;
+  }
+  .vx-tags {
+    gap: 7px;
+  }
+  .vx .vx-lede {
+    font-size: 16px;
+  }
+}
+@media print {
+  @page {
+    size: A4;
+    margin: 16mm 17mm 18mm;
+  }
+  .workspace .mast,
+  .vx-screen {
+    display: none !important;
+  }
+  .workspace,
+  .workspace[data-theme="dark"] {
+    color-scheme: light;
+    --bg: white;
+    --paper: white;
+    --ink: #152d35;
+    --body: #2a404b;
+    --muted: #546b75;
+    --accent: #006455;
+    --line: #dbe4e6;
+    --faint: #f3f6f7;
+    --wash: #eef7f6;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .workspace .shell {
+    width: 100%;
+  }
+  .vx {
+    padding: 0;
+  }
+  .vx-print {
+    display: block;
+    font-size: 10pt;
+  }
+  .vx-print h1 {
+    font-size: 27pt;
+    margin: 12px 0 15px;
+  }
+  .vx-print h2 {
+    font-size: 16pt;
+    margin: 12px 0 6px;
+  }
+  .vx-print h3 {
+    margin-top: 10px;
+    font-size: 11pt;
+  }
+  .vx-print p,
+  .vx-print .vx-entry p,
+  .vx-print-method p {
+    font-size: 10.4pt;
+    line-height: 1.42;
+    margin-top: 5px;
+  }
+  .vx-print .vx-lede,
+  .vx-print .vx-entry .vx-lede {
+    font-size: 11.5pt;
+    line-height: 1.42;
+    padding: 0 0 10px;
+  }
+  .vx-print .vx-badge {
+    background: #edf4f4;
+    color: #20404b;
+  }
+  .vx-print .vx-badge i {
+    background: var(--dot);
+  }
+  .vx-chapter,
+  .vx-print-method {
+    break-before: page;
+  }
+  .vx-print-entry {
+    break-inside: avoid;
+    border-top: 2px solid #195d5c;
+    padding: 15px 0 14px;
+  }
+  .vx-print .vx-next,
+  .vx-print .vx-calc {
+    margin: 10px 0 4px;
+    padding: 9px 12px;
+    font-size: 10pt;
+  }
+  .vx-print .vx-next b,
+  .vx-print .vx-refs b {
+    display: inline;
+    margin-right: 5px;
+  }
+  .vx-print .vx-refs a {
+    padding: 5px 0;
+    gap: 7px;
+    font-size: 9pt;
+    break-inside: avoid;
+  }
+  .vx-print .vx-refs b {
+    font-size: 9pt;
+  }
+  .vx-print .vx-refs svg {
+    width: 12px;
+  }
+  .vx-print h1,
+  .vx-print h2,
+  .vx-print h3 {
+    break-after: avoid;
+  }
+  .vx-print-file {
+    break-inside: avoid;
+    padding: 9px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .vx-print-file p {
+    font-size: 9pt;
+  }
+  .vx-print-file code {
+    font-size: 8pt;
+  }
+  .vx-print-file a {
+    font-weight: 620;
+  }
+  .vx-front h3 {
+    margin-top: 20px;
+  }
+}
+.vx-matrix {
+  margin: 16px 0 12px;
+}
+.vx-matrix table {
+  width: 100%;
+  border-spacing: 0;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  overflow: hidden;
+  font-size: 13px;
+  table-layout: fixed;
+}
+.vx-matrix th,
+.vx-matrix td {
+  padding: 9px 13px;
+  text-align: right;
+  font-weight: 560;
+}
+.vx-matrix th:first-child {
+  text-align: left;
+  width: 42%;
+}
+.vx-matrix thead th {
+  background: var(--wash);
+  color: var(--accent);
+  font-size: 12px;
+}
+.vx-matrix tbody th {
+  color: var(--body);
+  font-weight: 490;
+}
+.vx-matrix tbody tr + tr > * {
+  border-top: 1px solid var(--line);
+}
+.vx-matrix small {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+@media (max-width: 620px) {
+  .vx-matrix th,
+  .vx-matrix td {
+    padding: 7px 5px;
+    font-size: 12px;
+  }
+  .vx-matrix thead th {
+    font-size: 11px;
+  }
+}
+@media print {
+  .vx-print .vx-print-method p {
+    font-size: 9.6pt;
+    line-height: 1.34;
+  }
+  .vx-print .vx-methodrow {
+    margin: 5px 0;
+  }
+  .vx-print .vx-matrix {
+    margin: 9px 0;
+  }
+  .vx-print .vx-matrix th,
+  .vx-print .vx-matrix td {
+    font-size: 9.5pt;
+    padding: 4px 9px;
+  }
+  .vx-print .vx-matrix small {
+    font-size: 9pt;
+  }
+  .vx-print .vx-quant p {
+    font-size: 10pt;
+    line-height: 1.4;
+    margin-top: 10px;
+  }
+  .vx-print .vx-entry h2 {
+    margin-top: 11px;
+  }
+}
+
+.vx-pdf {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 560;
+  gap: 6px;
+}
+.vx-pdf:hover {
+  background: #056558;
+  text-decoration: none;
+}
+.vx-screen .vx-quant {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.vx-screen .vx-quant p {
+  margin: 9px 0;
+}
+.vx-print .vx-quant h2 {
+  font: 530 25pt/1.2 var(--title);
+}

@@ -1,0 +1,229 @@
+.dz .dz-hero,
+.dz-panel {
+  border-radius: 20px;
+  display: grid;
+  align-items: center;
+  gap: clamp(20px, 4vw, 70px);
+  grid-template-columns: 1fr 1.15fr;
+  background: #103638;
+  color: #fff;
+  padding: clamp(21px, 2.7vw, 39px);
+  margin: 18px 0;
+}
+.dz .dz-hero h2 {
+  line-height: 1.04;
+}
+.dz .dz-hero .dz-key {
+  font-size: 13px;
+  color: #a6e6d3;
+}
+.dz .cp-controls label:first-child {
+  flex-basis: 160px;
+}
+.dz .cp-controls label:nth-child(4) {
+  flex-basis: 149px;
+}
+.dz .dz-legend,
+.dz-scale,
+.dz-line > div:first-child,
+.dz-bars > div > div:first-child {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  gap: 12px;
+  color: #d4ede6;
+}
+.dz .dz-scale {
+  margin: 0 -4px 8px;
+  line-height: 1.1;
+}
+.dz-line {
+  border-top: 1px solid #ffffff3d;
+  margin: 13px 0;
+  padding: 16px 0 7px;
+}
+.dz .dz-line > div:first-child {
+  font-size: 16px;
+  color: #fff;
+  flex-wrap: wrap;
+}
+.dz-line strong {
+  width: 80px;
+}
+.dz-line span {
+  color: #bcf4e3;
+}
+.dz-line b {
+  margin-left: auto;
+  font-variant-numeric: tabular-nums;
+}
+.dz .dz-forest small,
+.dz .dz-bars small {
+  color: #c6e4db;
+}
+.dz .dz-line b small {
+  margin-left: 7px;
+  font-size: 13px;
+}
+.dz-rail {
+  height: 5px;
+  margin: 17px 0 0;
+  background: #ffffff1a;
+  position: relative;
+  border-radius: 4px;
+}
+.dz-rail span,
+.dz-rail i,
+.dz-rail:after {
+  position: absolute;
+  background: #8ef1ca;
+}
+.dz-rail span {
+  height: 3px;
+  top: 1px;
+  border-radius: 3px;
+}
+.dz-rail:after {
+  content: "";
+  left: 50%;
+  top: -9px;
+  bottom: -9px;
+  background: #ffffff96;
+  width: 1px;
+}
+.dz-rail i {
+  width: 13px;
+  height: 13px;
+  border-radius: 8px;
+  transform: translate(-50%, -4px);
+  outline: 2px solid #103638;
+  z-index: 2;
+}
+.dz .rw-card + .rw-card,
+.dz .dz-days + section,
+.dz .rw-note + section {
+  margin-top: 19px;
+}
+.dz .rw-card h3 {
+  font-size: 19px;
+}
+.dz-panel .vx-kicker {
+  color: #a7e8d5;
+}
+.dz-large strong {
+  display: block;
+  color: #9be9cd;
+  font: 530 63px/1.05 var(--title);
+  margin: 17px 0 0;
+}
+.dz-large span {
+  font-size: 14px;
+  color: #cdf2e2;
+}
+.dz .dz-large p {
+  color: #fff;
+  font-size: 15px;
+}
+.dz-bars > div:not(:first-child) {
+  margin-top: 16px;
+}
+.dz .dz-bars > div > div:first-child {
+  color: #fff;
+  font-size: 15px;
+}
+.dz-bar {
+  margin: 5px 0;
+  height: 9px;
+  background: #ffffff20;
+  border-radius: 6px;
+}
+.dz-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 6px;
+  background: #88ebc5;
+}
+.dz-bars > div:last-child i {
+  background: #ffcf89;
+}
+.dz .dz-days > div {
+  background: var(--wash);
+  padding: 21px;
+}
+.dz .dz-days + section {
+  margin-top: 19px;
+}
+.dz .rw-table td {
+  font-variant-numeric: tabular-nums;
+}
+.dz .dz-formula {
+  background: var(--faint);
+  color: var(--ink);
+  font-weight: 550;
+  line-height: 1.7;
+  border-radius: 12px;
+  padding: 17px 20px;
+  margin-top: 16px;
+}
+.dz .dz-panel .rw-note {
+  grid-column: 1/-1;
+  margin: 0;
+}
+.dz .ft-note button {
+  margin-left: 6px;
+  vertical-align: middle;
+}
+@media (max-width: 940px) {
+  .dz .dz-hero,
+  .dz-panel {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 610px) {
+  .rw-phases[aria-label="Mortality reports"] {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 0.87fr 1.13fr 1fr;
+  }
+  .rw-phases[aria-label="Mortality reports"] a {
+    padding: 7px 4px;
+    line-height: 1.2;
+    font-size: 0;
+    gap: 0;
+    justify-content: center;
+    text-align: center;
+  }
+  .rw-phases[aria-label="Mortality reports"] span {
+    font-size: 12px;
+  }
+  .dz .dz-line > div:first-child {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .dz .dz-line b small {
+    font-size: 12px;
+    margin-left: 4px;
+  }
+  .dz-line strong {
+    width: auto;
+  }
+  .dz .dz-legend {
+    font-size: 11px;
+  }
+  .dz .dz-hero .vx-kicker {
+    font-size: 10px;
+  }
+  .dz .dz-hero h2 {
+    font-size: 30px;
+  }
+  .dz .cp-controls label:first-child {
+    grid-column: 1/-1;
+  }
+  .dz .vx-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .dz .vx-tabs button {
+    font-size: 12px;
+  }
+}

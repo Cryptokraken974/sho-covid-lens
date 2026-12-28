@@ -1,0 +1,2524 @@
+{
+  "sources": [
+    {
+      "id": "effectiveness-andrews",
+      "title": "Covid-19 Vaccine Effectiveness against the Omicron (B.1.1.529) Variant",
+      "issuer": "Andrews et al. · New England Journal of Medicine",
+      "date": "2022-03-02",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8908811.1/PMC8908811.1.pdf",
+      "file": "effectiveness-andrews.pdf"
+    },
+    {
+      "id": "effectiveness-andrews-sup",
+      "title": "Covid-19 Vaccine Effectiveness against the Omicron (B.1.1.529) Variant · Supplementary appendix",
+      "issuer": "Andrews et al. · New England Journal of Medicine",
+      "date": "2022-03-02",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8908811.1/NEJMoa2119451_appendix.pdf",
+      "file": "effectiveness-andrews-sup.pdf"
+    },
+    {
+      "id": "effectiveness-altarawneh",
+      "title": "Effects of Previous Infection and Vaccination on Symptomatic Omicron Infections",
+      "issuer": "Altarawneh et al. · New England Journal of Medicine",
+      "date": "2022-06-15",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9258753.1/PMC9258753.1.pdf",
+      "file": "effectiveness-altarawneh.pdf"
+    },
+    {
+      "id": "effectiveness-altarawneh-sup",
+      "title": "Effects of Previous Infection and Vaccination on Symptomatic Omicron Infections · Supplementary appendix",
+      "issuer": "Altarawneh et al. · New England Journal of Medicine",
+      "date": "2022-06-15",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9258753.1/NEJMoa2203965_appendix.pdf",
+      "file": "effectiveness-altarawneh-sup.pdf"
+    },
+    {
+      "id": "effectiveness-abu-raddad",
+      "title": "Waning mRNA-1273 Vaccine Effectiveness against SARS-CoV-2 Infection in Qatar",
+      "issuer": "Abu-Raddad et al. · New England Journal of Medicine",
+      "date": "2022-01-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8809505.1/PMC8809505.1.pdf",
+      "file": "effectiveness-abu-raddad.pdf"
+    },
+    {
+      "id": "effectiveness-abu-raddad-sup",
+      "title": "Waning mRNA-1273 Vaccine Effectiveness against SARS-CoV-2 Infection in Qatar · Supplementary appendix",
+      "issuer": "Abu-Raddad et al. · New England Journal of Medicine",
+      "date": "2022-01-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8809505.1/NEJMc2119432_appendix.pdf",
+      "file": "effectiveness-abu-raddad-sup.pdf"
+    }
+  ],
+  "estimates": [
+    {
+      "id": "effectiveness-eng-pfizer-delta-2",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 90.9,
+      "low": 89.6,
+      "high": 92.0,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, BNT162b2 dose 2, 2–4 wk, Delta (240 cases, 9,516 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "2–4 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates. Table S2 labels this band 2–5 weeks, overlapping its 5–9 band. We use the main table.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-delta-5",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 85.5,
+      "low": 84.5,
+      "high": 86.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, BNT162b2 dose 2, 5–9 wk, Delta (981 cases, 20,163 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "5–9 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-delta-10",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 78.7,
+      "low": 78.0,
+      "high": 79.4,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, BNT162b2 dose 2, 10–14 wk, Delta (5,562 cases, 61,014 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "10–14 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-delta-15",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 74.4,
+      "low": 73.8,
+      "high": 74.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 dose 2, 15–19 wk, Delta (17,077 cases, 144,172 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "15–19 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-delta-20",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 67.4,
+      "low": 66.5,
+      "high": 68.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 dose 2, 20–24 wk, Delta (10,348 cases, 72,018 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "20–24 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-delta-25",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 62.7,
+      "low": 61.6,
+      "high": 63.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 dose 2, ≥25 wk, Delta (8,531 cases, 51,625 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "≥25 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-omicron-2",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 65.5,
+      "low": 63.9,
+      "high": 67.0,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, BNT162b2 dose 2, 2–4 wk, Omicron (3,369 cases, 9,516 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "2–4 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates. Table S2 labels this band 2–5 weeks, overlapping its 5–9 band. We use the main table.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-omicron-5",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 48.7,
+      "low": 47.1,
+      "high": 50.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, BNT162b2 dose 2, 5–9 wk, Omicron (8,768 cases, 20,163 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "5–9 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-omicron-10",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 30.1,
+      "low": 28.7,
+      "high": 31.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, BNT162b2 dose 2, 10–14 wk, Omicron (25,178 cases, 61,014 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "10–14 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-omicron-15",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 15.4,
+      "low": 14.2,
+      "high": 16.6,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 dose 2, 15–19 wk, Omicron (82,221 cases, 144,172 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "15–19 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-omicron-20",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 11.5,
+      "low": 10.1,
+      "high": 12.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 dose 2, 20–24 wk, Omicron (55,719 cases, 72,018 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "20–24 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-omicron-25",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 8.8,
+      "low": 7.0,
+      "high": 10.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 dose 2, ≥25 wk, Omicron (33,983 cases, 51,625 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "≥25 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-delta-2",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 94.5,
+      "low": 90.5,
+      "high": 96.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 2–4 wk, Delta (13 cases, 855 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "2–4 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates. Table S2 labels this band 2–5 weeks, overlapping its 5–9 band. We use the main table.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-delta-5",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 91.8,
+      "low": 89.6,
+      "high": 93.6,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 5–9 wk, Delta (73 cases, 2,286 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "5–9 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-delta-10",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 84.1,
+      "low": 82.7,
+      "high": 85.3,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 10–14 wk, Delta (674 cases, 9,822 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "10–14 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-delta-15",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 82.8,
+      "low": 81.8,
+      "high": 83.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 15–19 wk, Delta (1,627 cases, 20,017 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "15–19 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-delta-20",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 76.2,
+      "low": 74.7,
+      "high": 77.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 20–24 wk, Delta (1,224 cases, 8,961 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "20–24 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-delta-25",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 80.4,
+      "low": 67.3,
+      "high": 88.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, ≥25 wk, Delta (16 cases, 474 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "≥25 weeks",
+      "limitations": "Only 474 test-negative controls at ≥25 weeks. Wider intervals limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-omicron-2",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 75.1,
+      "low": 70.8,
+      "high": 78.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 2–4 wk, Omicron (236 cases, 855 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "2–4 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates. Table S2 labels this band 2–5 weeks, overlapping its 5–9 band. We use the main table.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-omicron-5",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 52.8,
+      "low": 48.2,
+      "high": 57.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 5–9 wk, Omicron (791 cases, 2,286 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "5–9 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-omicron-10",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 35.6,
+      "low": 32.7,
+      "high": 38.4,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 10–14 wk, Omicron (3,828 cases, 9,822 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "10–14 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-omicron-15",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 25.3,
+      "low": 23.2,
+      "high": 27.4,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 15–19 wk, Omicron (11,269 cases, 20,017 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "15–19 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-omicron-20",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 15.0,
+      "low": 11.6,
+      "high": 18.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, 20–24 wk, Omicron (6,106 cases, 8,961 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "20–24 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-omicron-25",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 14.9,
+      "low": 3.9,
+      "high": 24.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 dose 2, ≥25 wk, Omicron (731 cases, 474 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "≥25 weeks",
+      "limitations": "Only 474 test-negative controls at ≥25 weeks. Wider intervals limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-delta-2",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 82.8,
+      "low": 74.5,
+      "high": 88.4,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 2–4 wk, Delta (28 cases, 476 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "2–4 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates. Table S2 labels this band 2–5 weeks, overlapping its 5–9 band. We use the main table.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-delta-5",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 76.5,
+      "low": 70.3,
+      "high": 81.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 5–9 wk, Delta (85 cases, 894 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "5–9 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-delta-10",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 69.2,
+      "low": 64.7,
+      "high": 73.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 10–14 wk, Delta (274 cases, 1,659 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "10–14 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-delta-15",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 53.6,
+      "low": 51.6,
+      "high": 55.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 15–19 wk, Delta (4,013 cases, 10,788 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "15–19 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-delta-20",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 47.4,
+      "low": 46.2,
+      "high": 48.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 20–24 wk, Delta (29,100 cases, 68,757 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "20–24 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-delta-25",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 43.5,
+      "low": 42.4,
+      "high": 44.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, ≥25 wk, Delta (46,103 cases, 147,721 controls)"
+        }
+      ],
+      "variant": "Delta",
+      "dose": "Dose 2",
+      "window": "≥25 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-omicron-2",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 48.9,
+      "low": 39.2,
+      "high": 57.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 2–4 wk, Omicron (236 cases, 476 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "2–4 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates. Table S2 labels this band 2–5 weeks, overlapping its 5–9 band. We use the main table.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-omicron-5",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 33.7,
+      "low": 25.0,
+      "high": 41.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 5–9 wk, Omicron (505 cases, 894 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "5–9 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-omicron-10",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 28.6,
+      "low": 20.9,
+      "high": 35.6,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 10–14 wk, Omicron (767 cases, 1,659 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "10–14 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-omicron-15",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 17.8,
+      "low": 13.4,
+      "high": 21.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 15–19 wk, Omicron (2,974 cases, 10,788 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "15–19 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-omicron-20",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 4.0,
+      "low": 1.9,
+      "high": 6.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, 20–24 wk, Omicron (23,122 cases, 68,757 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "20–24 weeks",
+      "limitations": "Different ages, rollout dates, exposures and undiagnosed infections can affect the estimates.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-omicron-25",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": -2.7,
+      "low": -4.2,
+      "high": -1.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 dose 2, ≥25 wk, Omicron (98,970 cases, 147,721 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Dose 2",
+      "window": "≥25 weeks",
+      "limitations": "A small negative estimate can reflect selection or differences in past infection and exposure. It cannot establish vaccine harm.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-pfizer-boost-omicron-2",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 67.2,
+      "low": 66.5,
+      "high": 67.8,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 then BNT162b2 booster, 2–4 wk, Omicron (21,886 cases, 64,874 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Pfizer ×2 + Pfizer booster",
+      "window": "2–4 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-pfizer-boost-omicron-5",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 55.0,
+      "low": 54.2,
+      "high": 55.8,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 then BNT162b2 booster, 5–9 wk, Omicron (42,854 cases, 110,306 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Pfizer ×2 + Pfizer booster",
+      "window": "5–9 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-pfizer-boost-omicron-10",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 45.7,
+      "low": 44.7,
+      "high": 46.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 then BNT162b2 booster, ≥10 wk, Omicron (41,569 cases, 61,534 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Pfizer ×2 + Pfizer booster",
+      "window": "≥10 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-moderna-boost-omicron-2",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 66.3,
+      "low": 63.7,
+      "high": 68.8,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 then mRNA-1273 booster, 2–4 wk, Omicron (1,149 cases, 1,913 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Moderna ×2 + Moderna booster",
+      "window": "2–4 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-az-boost-omicron-2",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 55.6,
+      "low": 44.4,
+      "high": 64.6,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then ChAdOx1 booster, 2–4 wk, Omicron (131 cases, 294 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + AstraZeneca booster",
+      "window": "2–4 weeks",
+      "limitations": "AstraZeneca boosters were unusual in England. Contraindications to alternatives could select a different population.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-az-boost-omicron-5",
+      "products": [
+        "az"
+      ],
+      "measure": "VE",
+      "value": 46.7,
+      "low": 34.3,
+      "high": 56.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then ChAdOx1 booster, 5–9 wk, Omicron (164 cases, 264 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + AstraZeneca booster",
+      "window": "5–9 weeks",
+      "limitations": "AstraZeneca boosters were unusual in England. Contraindications to alternatives could select a different population.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-pfizer-boost-omicron-2",
+      "products": [
+        "az",
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 62.4,
+      "low": 61.8,
+      "high": 63.0,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then BNT162b2 booster, 2–4 wk, Omicron (49,169 cases, 114,050 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + Pfizer booster",
+      "window": "2–4 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-pfizer-boost-omicron-5",
+      "products": [
+        "az",
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 52.9,
+      "low": 52.1,
+      "high": 53.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then BNT162b2 booster, 5–9 wk, Omicron (55,864 cases, 98,853 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + Pfizer booster",
+      "window": "5–9 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-pfizer-boost-omicron-10",
+      "products": [
+        "az",
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 39.6,
+      "low": 38.0,
+      "high": 41.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then BNT162b2 booster, ≥10 wk, Omicron (15,570 cases, 18,168 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + Pfizer booster",
+      "window": "≥10 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-moderna-boost-omicron-2",
+      "products": [
+        "az",
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 70.1,
+      "low": 69.5,
+      "high": 70.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then mRNA-1273 booster, 2–4 wk, Omicron (23,165 cases, 53,353 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + Moderna booster",
+      "window": "2–4 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-az-moderna-boost-omicron-5",
+      "products": [
+        "az",
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 60.9,
+      "low": 59.7,
+      "high": 62.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, ChAdOx1 then mRNA-1273 booster, 5–9 wk, Omicron (8,736 cases, 13,917 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "AstraZeneca ×2 + Moderna booster",
+      "window": "5–9 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-moderna-boost-omicron-2",
+      "products": [
+        "pfizer",
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 73.9,
+      "low": 73.1,
+      "high": 74.6,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 then mRNA-1273 booster, 2–4 wk, Omicron (7,288 cases, 20,045 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Pfizer ×2 + Moderna booster",
+      "window": "2–4 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-pfizer-moderna-boost-omicron-5",
+      "products": [
+        "pfizer",
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 64.4,
+      "low": 62.6,
+      "high": 66.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, BNT162b2 then mRNA-1273 booster, 5–9 wk, Omicron (2,807 cases, 5,311 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Pfizer ×2 + Moderna booster",
+      "window": "5–9 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-eng-moderna-pfizer-boost-omicron-2",
+      "products": [
+        "moderna",
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 64.9,
+      "low": 62.3,
+      "high": 67.3,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA-1273 then BNT162b2 booster, 2–4 wk, Omicron (1,339 cases, 2,063 controls)"
+        }
+      ],
+      "variant": "Omicron",
+      "dose": "Moderna ×2 + Pfizer booster",
+      "window": "2–4 weeks",
+      "limitations": "Booster ≥175 days after dose 2. Short follow-up and differences in eligibility and exposure limit comparisons.",
+      "study": "Andrews et al. 2022",
+      "location": "England",
+      "period": "27 Nov 2021 – 12 Jan 2022",
+      "population": "Adults ≥18 with symptoms, community PCR within 10 days of onset",
+      "outcome": "Symptomatic disease",
+      "design": "Test-negative case-control",
+      "comparator": "Unvaccinated symptomatic testers",
+      "prior": "Excluded tests within 90 days of a prior positive. Adjusted for previous positive tests.",
+      "adjustment": "100 × (1 − odds ratio). Logistic regression by variant. Age, sex, deprivation, ethnicity, travel, region, test day, care work, clinical risk, extreme vulnerability and prior positivity."
+    },
+    {
+      "id": "effectiveness-qa-pfizer-0-prior",
+      "products": [
+        "infection"
+      ],
+      "measure": "Protection",
+      "value": 46.1,
+      "low": 39.5,
+      "high": 51.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 9,
+          "at": "Table 2, BA.2, prior infection only, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 6,
+          "at": "Table 1, BA.2 sample"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 5,
+          "at": "BNT162b2 against BA.2, median intervals"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Pfizer analysis, 20,693 pairs, median age 33",
+      "prior": "PCR-positive ≥90 days before testing, presumed pre-Omicron.",
+      "dose": "Prior infection only",
+      "window": "≥90 days after positive PCR, median 319 days",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-pfizer-2",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": -1.1,
+      "low": -7.1,
+      "high": 4.6,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 9,
+          "at": "Table 2, BA.2, 2 doses alone, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 6,
+          "at": "Table 1, BA.2 sample"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 5,
+          "at": "BNT162b2 against BA.2, median intervals"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Pfizer analysis, 20,693 pairs, median age 33",
+      "prior": "No recorded previous positive PCR. Recent positives excluded.",
+      "dose": "2 doses alone",
+      "window": "≥14 days after dose 2, median 270 days",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-pfizer-2-prior",
+      "products": [
+        "pfizer",
+        "infection"
+      ],
+      "measure": "VE",
+      "value": 55.1,
+      "low": 50.9,
+      "high": 58.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 9,
+          "at": "Table 2, BA.2, 2 doses + prior infection, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 6,
+          "at": "Table 1, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Pfizer analysis, 20,693 pairs, median age 33",
+      "prior": "PCR-positive ≥90 days before testing, presumed pre-Omicron.",
+      "dose": "2 doses + prior infection",
+      "window": "≥14 days after dose 2",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "Joint protection vs neither exposure. BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-pfizer-3",
+      "products": [
+        "pfizer"
+      ],
+      "measure": "VE",
+      "value": 52.2,
+      "low": 48.1,
+      "high": 55.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 9,
+          "at": "Table 2, BA.2, 3 doses alone, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 6,
+          "at": "Table 1, BA.2 sample"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 5,
+          "at": "BNT162b2 against BA.2, median intervals"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Pfizer analysis, 20,693 pairs, median age 33",
+      "prior": "No recorded previous positive PCR. Recent positives excluded.",
+      "dose": "3 doses alone",
+      "window": "≥7 days after dose 3, median 43 days",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-pfizer-3-prior",
+      "products": [
+        "pfizer",
+        "infection"
+      ],
+      "measure": "VE",
+      "value": 77.3,
+      "low": 72.4,
+      "high": 81.4,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 9,
+          "at": "Table 2, BA.2, 3 doses + prior infection, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 6,
+          "at": "Table 1, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Pfizer analysis, 20,693 pairs, median age 33",
+      "prior": "PCR-positive ≥90 days before testing, presumed pre-Omicron.",
+      "dose": "3 doses + prior infection",
+      "window": "≥7 days after dose 3",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "Joint protection vs neither exposure. BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-moderna-0-prior",
+      "products": [
+        "infection"
+      ],
+      "measure": "Protection",
+      "value": 43,
+      "low": 36,
+      "high": 49.3,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 16,
+          "at": "Table S5, BA.2, prior infection only, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 15,
+          "at": "Table S4, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Moderna analysis, 10,646 pairs, median age 29",
+      "prior": "PCR-positive ≥90 days before testing, presumed pre-Omicron.",
+      "dose": "Prior infection only",
+      "window": "≥90 days after positive PCR",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-moderna-2",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": -7.3,
+      "low": -15.6,
+      "high": 0.3,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 16,
+          "at": "Table S5, BA.2, 2 doses alone, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 15,
+          "at": "Table S4, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Moderna analysis, 10,646 pairs, median age 29",
+      "prior": "No recorded previous positive PCR. Recent positives excluded.",
+      "dose": "2 doses alone",
+      "window": "≥14 days after dose 2",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-moderna-2-prior",
+      "products": [
+        "moderna",
+        "infection"
+      ],
+      "measure": "VE",
+      "value": 47.9,
+      "low": 40.8,
+      "high": 54.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 16,
+          "at": "Table S5, BA.2, 2 doses + prior infection, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 15,
+          "at": "Table S4, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Moderna analysis, 10,646 pairs, median age 29",
+      "prior": "PCR-positive ≥90 days before testing, presumed pre-Omicron.",
+      "dose": "2 doses + prior infection",
+      "window": "≥14 days after dose 2",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "Joint protection vs neither exposure. BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-moderna-3",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 52.9,
+      "low": 43,
+      "high": 61.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 16,
+          "at": "Table S5, BA.2, 3 doses alone, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 15,
+          "at": "Table S4, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Moderna analysis, 10,646 pairs, median age 29",
+      "prior": "No recorded previous positive PCR. Recent positives excluded.",
+      "dose": "3 doses alone",
+      "window": "≥7 days after dose 3",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-qa-moderna-3-prior",
+      "products": [
+        "moderna",
+        "infection"
+      ],
+      "measure": "VE",
+      "value": 69.8,
+      "low": 50.1,
+      "high": 81.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 16,
+          "at": "Table S5, BA.2, 3 doses + prior infection, symptomatic column"
+        },
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 15,
+          "at": "Table S4, BA.2 sample"
+        }
+      ],
+      "population": "Symptomatic PCR testers, Moderna analysis, 10,646 pairs, median age 29",
+      "prior": "PCR-positive ≥90 days before testing, presumed pre-Omicron.",
+      "dose": "3 doses + prior infection",
+      "window": "≥7 days after dose 3",
+      "study": "Altarawneh et al. 2022",
+      "location": "Qatar",
+      "period": "23 Dec 2021 – 21 Feb 2022",
+      "variant": "Omicron BA.2",
+      "outcome": "Symptomatic disease",
+      "design": "Matched test-negative case-control",
+      "comparator": "Unvaccinated without documented prior infection",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression with 1 to 1 matching by sex, ten-year age band, nationality and PCR test week.",
+      "limitations": "Joint protection vs neither exposure. BA.2 assigned by PCR proxy. Missed infections and differences in timing or health can affect results. No adjustment for multiple comparisons."
+    },
+    {
+      "id": "effectiveness-moderna-m1",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 88.5,
+      "low": 87.2,
+      "high": 89.7,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 24,
+          "at": "Table S5, month 1 after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · main analysis",
+      "prior": "Prior infection and health worker status added only in the sensitivity analysis.",
+      "window": "Month 1 (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m1-adjusted",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 85.3,
+      "low": 83.5,
+      "high": 86.9,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 25,
+          "at": "Table S6, month 1 after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · sensitivity analysis",
+      "prior": "Adjusted for prior infection and health worker status at Hamad Medical Corporation.",
+      "window": "Month 1 (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week. Additional adjustment for prior infection and health work.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m6",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 70.6,
+      "low": 62.7,
+      "high": 76.8,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 24,
+          "at": "Table S5, month 6 after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · main analysis",
+      "prior": "Prior infection and health worker status added only in the sensitivity analysis.",
+      "window": "Month 6 (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m6-adjusted",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 50.6,
+      "low": 34.5,
+      "high": 62.8,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 25,
+          "at": "Table S6, month 6 after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · sensitivity analysis",
+      "prior": "Adjusted for prior infection and health worker status at Hamad Medical Corporation.",
+      "window": "Month 6 (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week. Additional adjustment for prior infection and health work.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m7",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 29.9,
+      "low": 13.1,
+      "high": 43.5,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 24,
+          "at": "Table S5, month 7 after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · main analysis",
+      "prior": "Prior infection and health worker status added only in the sensitivity analysis.",
+      "window": "Month 7 (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m7-adjusted",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": -3.5,
+      "low": -32.3,
+      "high": 19.1,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 25,
+          "at": "Table S6, month 7 after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · sensitivity analysis",
+      "prior": "Adjusted for prior infection and health worker status at Hamad Medical Corporation.",
+      "window": "Month 7 (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week. Additional adjustment for prior infection and health work.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m8",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": 3.5,
+      "low": -33.2,
+      "high": 30.2,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 24,
+          "at": "Table S5, month 8 or later after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · main analysis",
+      "prior": "Prior infection and health worker status added only in the sensitivity analysis.",
+      "window": "Month 8 or later (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    },
+    {
+      "id": "effectiveness-moderna-m8-adjusted",
+      "products": [
+        "moderna"
+      ],
+      "measure": "VE",
+      "value": -29.5,
+      "low": -84,
+      "high": 8.8,
+      "unit": "%",
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 25,
+          "at": "Table S6, month 8 or later after dose 2, any infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, achieved matching ratio"
+        },
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Study setting and design"
+        }
+      ],
+      "dose": "Dose 2 · sensitivity analysis",
+      "prior": "Adjusted for prior infection and health worker status at Hamad Medical Corporation.",
+      "window": "Month 8 or later (30-day months)",
+      "adjustment": "100 × (1 − odds ratio). Conditional logistic regression. Matched by age band, sex, nationality, PCR test reason and week. Additional adjustment for prior infection and health work.",
+      "limitations": "Few late vaccine recipients and imbalance by testing reason. The main and sensitivity models use the same observations.",
+      "study": "Abu-Raddad et al. 2022",
+      "location": "Qatar",
+      "period": "1 Jan – 5 Dec 2021",
+      "variant": "Mainly Beta and Delta",
+      "outcome": "Infection",
+      "design": "Matched test-negative case-control",
+      "population": "PCR testers with or without symptoms, median age 30. Travel and border screening excluded.",
+      "comparator": "Unvaccinated PCR testers"
+    }
+  ],
+  "findings": [
+    {
+      "id": "effectiveness-waning",
+      "title": "Symptomatic protection changed with time and variant",
+      "summary": "In England, all three two-dose courses had lower effectiveness against early Omicron than against Delta in every reported time band.",
+      "evidence": "At 2–4 weeks, Delta and Omicron estimates were 90.9% and 65.5% for Pfizer, 94.5% and 75.1% for Moderna, and 82.8% and 48.9% for AstraZeneca. At ≥25 weeks Omicron estimates reached 8.8%, 14.9% and −2.7%, respectively.",
+      "interpretation": "The original trial percentages cannot be carried forward unchanged. The abstract summarizes AstraZeneca as having no effect from week 20. The table shows small estimates on opposite sides of zero, 4.0% at 20–24 weeks and −2.7% thereafter.",
+      "limitations": "The time bands compare different people. Residual differences in exposure and past infection could contribute to waning or a negative estimate. These data cannot establish enhanced disease or protection against death.",
+      "estimateIds": [
+        "effectiveness-eng-pfizer-delta-2",
+        "effectiveness-eng-pfizer-omicron-2",
+        "effectiveness-eng-pfizer-omicron-25",
+        "effectiveness-eng-moderna-delta-2",
+        "effectiveness-eng-moderna-omicron-2",
+        "effectiveness-eng-moderna-omicron-25",
+        "effectiveness-eng-az-delta-2",
+        "effectiveness-eng-az-omicron-2",
+        "effectiveness-eng-az-omicron-25",
+        "effectiveness-eng-az-omicron-20"
+      ],
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 1,
+          "at": "Abstract, Results"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, AstraZeneca and Pfizer"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, Pfizer and Moderna"
+        },
+        {
+          "id": "effectiveness-andrews-sup",
+          "page": 4,
+          "at": "Table S2, primary dose models"
+        },
+        {
+          "id": "effectiveness-andrews-sup",
+          "page": 5,
+          "at": "Table S2, Moderna"
+        }
+      ]
+    },
+    {
+      "id": "effectiveness-delta-rows",
+      "title": "Pfizer case counts shift between two tables",
+      "summary": "The English study gives conflicting Delta counts for the first Pfizer dose. These two effectiveness rows are excluded from the comparison.",
+      "evidence": "At 0–3 and ≥4 weeks after dose 1, Table 2 gives 944 and 5,381 cases. Table 3 gives 5,381 and 466. Table 2 places 466 in the first two weeks after dose 2. At ≥4 weeks, the adjusted odds ratio of 0.55 in Table S2 implies about 45% effectiveness, versus 72.3% in Table 3.",
+      "interpretation": "A displaced column is plausible. The dose 2 counts here match Table 2. All 36 dose 2 estimates agree within 0.55 percentage points with the rounded model outputs in row order, though Table S2 labels the first included band 2–5 weeks instead of 2–4.",
+      "limitations": "The paper also dates record linkage to 18 Jan 2021, before the study, while stating registry access on 18 Jan 2022. The source code and dated linkage log would resolve both issues. Neither discrepancy establishes intent or implicates the manufacturer.",
+      "estimateIds": [
+        "effectiveness-eng-pfizer-delta-2",
+        "effectiveness-eng-pfizer-delta-25"
+      ],
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 6,
+          "at": "Table 2, Pfizer, Delta counts"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, Pfizer, dose 1 and dose 2"
+        },
+        {
+          "id": "effectiveness-andrews-sup",
+          "page": 4,
+          "at": "Table S2, Pfizer Delta odds ratios"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 3,
+          "at": "Vaccination Data, NIMS access"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 5,
+          "at": "Linkage date, left column"
+        },
+        {
+          "id": "effectiveness-andrews-sup",
+          "page": 5,
+          "at": "Table S2, Moderna"
+        }
+      ]
+    },
+    {
+      "id": "effectiveness-boosters",
+      "title": "Booster estimates depend on follow-up and case counts",
+      "summary": "Recent boosters were associated with higher protection against symptomatic Omicron than late two-dose estimates. One Delta estimate warrants a precision check.",
+      "evidence": "After two Pfizer doses and a Pfizer booster, Omicron effectiveness was 67.2% at 2–4 weeks and 45.7% at ≥10 weeks. With an AstraZeneca primary course and Pfizer booster it was 62.4% and 39.6%. Three Moderna doses gave an early Omicron estimate of 66.3%.",
+      "interpretation": "Table 3 reports 96.4% against Delta after three Moderna doses at 2–4 weeks with just 5 Delta cases and 1,913 controls. This falls below both stated thresholds of 10 cases or 2,000 controls if applied per variant. We leave that Delta estimate out of the comparison.",
+      "limitations": "The same row contains 1,149 Omicron cases. The authors may have counted cases across variants for the threshold. Booster comparisons use unvaccinated controls and cannot isolate the extra effect of the third dose.",
+      "estimateIds": [
+        "effectiveness-eng-pfizer-pfizer-boost-omicron-2",
+        "effectiveness-eng-pfizer-pfizer-boost-omicron-10",
+        "effectiveness-eng-az-pfizer-boost-omicron-2",
+        "effectiveness-eng-az-pfizer-boost-omicron-10",
+        "effectiveness-eng-moderna-moderna-boost-omicron-2"
+      ],
+      "refs": [
+        {
+          "id": "effectiveness-andrews",
+          "page": 10,
+          "at": "Table 3, AstraZeneca course with Pfizer booster"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 11,
+          "at": "Table 3, mRNA courses, final Moderna rows and precision footnote"
+        },
+        {
+          "id": "effectiveness-andrews",
+          "page": 7,
+          "at": "Table 2, Moderna booster counts"
+        }
+      ]
+    },
+    {
+      "id": "effectiveness-hybrid",
+      "title": "Previous infection changes the BA.2 comparison",
+      "summary": "In Qatar, people with both prior infection and three vaccine doses had the highest point estimates against symptomatic BA.2 within each mRNA analysis.",
+      "evidence": "In the Pfizer analysis, prior infection alone gave 46.1% protection. Two and three doses without documented infection gave −1.1% and 52.2%. With previous infection they gave 55.1% and 77.3%. The corresponding Moderna three-dose estimates were 52.9% and 69.8%.",
+      "interpretation": "All estimates use the unvaccinated group without documented infection as reference. Direct subtraction cannot establish how much benefit an individual gained from another dose. In the Pfizer vaccine-only groups, the median time since dose 2 was 270 days versus 43 days since dose 3.",
+      "limitations": "Undetected infections, a young population and unequal time since exposure limit comparisons. This design omits harms incurred during earlier infections. The two product analyses share a national registry.",
+      "estimateIds": [
+        "effectiveness-qa-pfizer-0-prior",
+        "effectiveness-qa-pfizer-2",
+        "effectiveness-qa-pfizer-2-prior",
+        "effectiveness-qa-pfizer-3",
+        "effectiveness-qa-pfizer-3-prior",
+        "effectiveness-qa-moderna-3",
+        "effectiveness-qa-moderna-3-prior"
+      ],
+      "refs": [
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 9,
+          "at": "Table 2, symptomatic BA.2"
+        },
+        {
+          "id": "effectiveness-altarawneh",
+          "page": 5,
+          "at": "BA.2 timing by exposure"
+        },
+        {
+          "id": "effectiveness-altarawneh-sup",
+          "page": 16,
+          "at": "Table S5, symptomatic BA.2"
+        }
+      ]
+    },
+    {
+      "id": "effectiveness-moderna-model",
+      "title": "The late Moderna estimate changes under adjustment",
+      "summary": "In Qatar, adjusting for prior infection and healthcare work materially changed the seventh-month estimate against PCR-detected infection.",
+      "evidence": "After dose 2, the main estimate at month 7 was 29.9% (95% CI 13.1 to 43.5). The sensitivity model gave −3.5% (−32.3 to 19.1) using the same sample. At month 1, estimates were 88.5% and 85.3%.",
+      "interpretation": "Both analyses support waning. The late magnitude is sensitive to model choice. The letter describes one control per case. The appendix describes a target of two and about 1.4 for suspected clinical cases. Month 7 has 146,628 controls for 86,843 cases, about 1.69 overall.",
+      "limitations": "The appendix explains the shortfall from two controls. The discrepancy with the letter remains. Late exposure counts are small and adjustment changes two factors together. Neither a causal increase in infections nor deliberate manipulation follows from this result.",
+      "estimateIds": [
+        "effectiveness-moderna-m1",
+        "effectiveness-moderna-m1-adjusted",
+        "effectiveness-moderna-m7",
+        "effectiveness-moderna-m7-adjusted"
+      ],
+      "refs": [
+        {
+          "id": "effectiveness-abu-raddad",
+          "page": 1,
+          "at": "Methods and sensitivity analysis"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 6,
+          "at": "Section S1, matching targets"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 12,
+          "at": "Section S1, clinical suspicion matching"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 22,
+          "at": "Table S4, month 7 group sizes"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 24,
+          "at": "Table S5, infection"
+        },
+        {
+          "id": "effectiveness-abu-raddad-sup",
+          "page": 25,
+          "at": "Table S6, adjusted infection"
+        }
+      ]
+    }
+  ]
+}

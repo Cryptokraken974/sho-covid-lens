@@ -1,0 +1,519 @@
+{
+  "snapshot": "2026-12-27",
+  "sources": [
+    {
+      "id": "effectiveness-andrews",
+      "title": "Covid-19 Vaccine Effectiveness against the Omicron (B.1.1.529) Variant",
+      "issuer": "Andrews et al. · New England Journal of Medicine",
+      "date": "2022-03-02",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8908811.1/PMC8908811.1.pdf",
+      "file": "effectiveness-andrews.pdf",
+      "sha256": "8215ebe8945527deeadf6e8f3161aa0265b0fb6df706189c253c8b08acd6614c",
+      "bytes": 537518
+    },
+    {
+      "id": "effectiveness-andrews-sup",
+      "title": "Covid-19 Vaccine Effectiveness against the Omicron (B.1.1.529) Variant · Supplementary appendix",
+      "issuer": "Andrews et al. · New England Journal of Medicine",
+      "date": "2022-03-02",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8908811.1/NEJMoa2119451_appendix.pdf",
+      "file": "effectiveness-andrews-sup.pdf",
+      "sha256": "c76782c3717bb75d4745e7ef14916a5d4d6e22cbb676e1ce13f32438b77d5188",
+      "bytes": 411298
+    },
+    {
+      "id": "effectiveness-altarawneh",
+      "title": "Effects of Previous Infection and Vaccination on Symptomatic Omicron Infections",
+      "issuer": "Altarawneh et al. · New England Journal of Medicine",
+      "date": "2022-06-15",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9258753.1/PMC9258753.1.pdf",
+      "file": "effectiveness-altarawneh.pdf",
+      "sha256": "fff8b2e3c91b23625d4fbf21e49d5ebe14c5156419df56f476bf52c21039233c",
+      "bytes": 784533
+    },
+    {
+      "id": "effectiveness-altarawneh-sup",
+      "title": "Effects of Previous Infection and Vaccination on Symptomatic Omicron Infections · Supplementary appendix",
+      "issuer": "Altarawneh et al. · New England Journal of Medicine",
+      "date": "2022-06-15",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9258753.1/NEJMoa2203965_appendix.pdf",
+      "file": "effectiveness-altarawneh-sup.pdf",
+      "sha256": "a91be64f731e3a665a0fe9263d9b11b0a0d37846ec61131cfc699998cd9d0e18",
+      "bytes": 1218429
+    },
+    {
+      "id": "effectiveness-abu-raddad",
+      "title": "Waning mRNA-1273 Vaccine Effectiveness against SARS-CoV-2 Infection in Qatar",
+      "issuer": "Abu-Raddad et al. · New England Journal of Medicine",
+      "date": "2022-01-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8809505.1/PMC8809505.1.pdf",
+      "file": "effectiveness-abu-raddad.pdf",
+      "sha256": "3a7bc93e4a92da6b788c147a3d718ea806b4569f2a0131c78e035e51c7cc76bb",
+      "bytes": 407275
+    },
+    {
+      "id": "effectiveness-abu-raddad-sup",
+      "title": "Waning mRNA-1273 Vaccine Effectiveness against SARS-CoV-2 Infection in Qatar · Supplementary appendix",
+      "issuer": "Abu-Raddad et al. · New England Journal of Medicine",
+      "date": "2022-01-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8809505.1/NEJMc2119432_appendix.pdf",
+      "file": "effectiveness-abu-raddad-sup.pdf",
+      "sha256": "912a769007da07480963d30443838529a3e8d19a36ec55423e0e48b265d3839c",
+      "bytes": 621258
+    },
+    {
+      "id": "pcr-uk",
+      "file": "pouwels.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8674129.1/PMC8674129.1.pdf",
+      "issuer": "Pouwels et al. · Nature Medicine",
+      "date": "2021-10-14",
+      "title": "Effect of Delta variant on viral burden and vaccine effectiveness against new SARS-CoV-2 infections in the UK",
+      "sha256": "a41c8ac453f97b0d576b74978bb6488021576bffec9474c2d028bf843c8ea3d4",
+      "bytes": 6672744
+    },
+    {
+      "id": "pcr-us",
+      "file": "bruxvoort.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8671836.1/PMC8671836.1.pdf",
+      "issuer": "Bruxvoort et al. · BMJ",
+      "date": "2021-12-15",
+      "title": "Effectiveness of mRNA-1273 against delta, mu, and other emerging variants of SARS-CoV-2",
+      "sha256": "ddcc071260a844989504ae3f6ce0e10e0e32d04feedc2a8f77b39b73887831b0",
+      "bytes": 421486
+    },
+    {
+      "id": "severe-fr",
+      "title": "Effectiveness of BNT162b2, mRNA-1273, and ChAdOx1-S vaccines against severe covid-19 outcomes in a nationwide mass vaccination setting: cohort study",
+      "issuer": "Bouillon et al. · BMJ Medicine",
+      "date": "2022-06-13",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9978755.1/PMC9978755.1.pdf",
+      "file": "severe-fr.pdf",
+      "sha256": "c7169607bc5078ea873ba6885be19a50c15d4cb3c7e362ba8ace82906e986965",
+      "bytes": 589922
+    },
+    {
+      "id": "severe-fr-supp",
+      "title": "French national cohort · Supplemental Tables 1–8 and variant distribution",
+      "issuer": "Bouillon et al. · BMJ Medicine",
+      "date": "2022-06-13",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9978755.1/bmjmed-2021-000104supp001.pdf",
+      "file": "severe-fr-supp.pdf",
+      "sha256": "3b81edd80e7573a5d6f6e3f73608d692dd478f52cb29419f664403c8ce16089f",
+      "bytes": 330207
+    },
+    {
+      "id": "severe-uk",
+      "title": "Effectiveness of COVID-19 vaccines against Omicron and Delta hospitalisation, a test negative case-control study",
+      "issuer": "Stowe et al. · Nature Communications",
+      "date": "2022-09-30",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523190.2/PMC9523190.2.pdf",
+      "file": "severe-uk.pdf",
+      "sha256": "09eda1e9748fa9165974dd3a4b889dc3140e9a01b989fdc5964c8bef048c5ec4",
+      "bytes": 820264
+    },
+    {
+      "id": "severe-uk-supp",
+      "title": "Omicron and Delta hospitalisation · Supplementary information, methods and Tables S1–S16",
+      "issuer": "Stowe et al. · Nature Communications",
+      "date": "2022-09-30",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523190.2/41467_2022_33378_MOESM1_ESM.pdf",
+      "file": "severe-uk-supp.pdf",
+      "sha256": "039f57d422b2bbc28f01d500e01ef424e65e3bf05956b3fb5af8f6a3548621c0",
+      "bytes": 1172852
+    },
+    {
+      "id": "safety-patone",
+      "title": "Risk of Myocarditis After Sequential Doses of COVID-19 Vaccine and SARS-CoV-2 Infection by Age and Sex",
+      "issuer": "Patone et al. · Circulation",
+      "date": "2022-08-22",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9439633/",
+      "file": "safety-patone.html",
+      "sha256": "ea47a9399ce1c4ac16cb1c47636cc5a528272e2c7b0265be5cab63d5a779fd51",
+      "bytes": 170776
+    },
+    {
+      "id": "safety-patone-t4",
+      "title": "Table 4 · Excess myocarditis events per million exposed",
+      "issuer": "Patone et al. · Circulation",
+      "date": "2022-08-22",
+      "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/98dc/9473712/e5ec2d8ac5af/cir-146-743-g005.jpg",
+      "file": "safety-patone-t4.jpg",
+      "sha256": "05466ed8e56cb15ec9ee09bec95e9d201c9ec61819dcebb3664046c7c9dae76f",
+      "bytes": 96594
+    },
+    {
+      "id": "safety-nordic",
+      "title": "SARS-CoV-2 Vaccination and Myocarditis in a Nordic Cohort Study of 23 Million Residents",
+      "issuer": "Karlstad et al. · JAMA Cardiology",
+      "date": "2022-04-20",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9021987/",
+      "file": "safety-nordic.txt",
+      "sha256": "36781520ea7e4ddea0fa5bae0f9da07a9cde4646dc202472cccd5dddd8046772",
+      "bytes": 61337
+    },
+    {
+      "id": "safety-nordic-suppl",
+      "title": "Nordic myocarditis cohort · Supplement 1",
+      "issuer": "Karlstad et al. · JAMA Cardiology",
+      "date": "2022-04-20",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9021987.1/jamacardiol-e220583-s001.pdf",
+      "file": "safety-nordic-suppl.pdf",
+      "sha256": "813bc88b6d9b315618ff29d3c94d617cccddaff4f55932f0e221aacffea8098a",
+      "bytes": 857127
+    },
+    {
+      "id": "safety-cox",
+      "title": "Risk of thrombocytopenia and thromboembolism after covid-19 vaccination and SARS-CoV-2 positive testing",
+      "issuer": "Hippisley-Cox et al. · The BMJ",
+      "date": "2021-08-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8388189.1/PMC8388189.1.pdf",
+      "file": "safety-cox.pdf",
+      "sha256": "98ed7c338ffaccdab49b84342d0eea7d1dd62c2f2c752f207123aa9bbddf7a15",
+      "bytes": 450872
+    },
+    {
+      "id": "safety-cox-suppl",
+      "title": "Thrombocytopenia and thromboembolism · Supplementary tables and figures",
+      "issuer": "Hippisley-Cox et al. · The BMJ",
+      "date": "2021-08-26",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8388189.1/hipj066873.ww.pdf",
+      "file": "safety-cox-suppl.pdf",
+      "sha256": "5e57db478fca578783d2156f09fc1d85ace8fba9261400e5f8d286b0b7541efe",
+      "bytes": 1415371
+    },
+    {
+      "id": "ons.xlsx",
+      "title": "Deaths by vaccination status, England · corrected tables",
+      "issuer": "ONS",
+      "file": "ons.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsbyvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023/referencetableaug2023.xlsx",
+      "date": "2023-08-29",
+      "sha256": "8756f708a76a267bad58fcf4582175d51ff4ae8a44f3a24d5dd767b5647af438",
+      "bytes": 908289
+    },
+    {
+      "id": "ons-v1.xlsx",
+      "title": "Deaths by vaccination status, England · superseded tables",
+      "issuer": "ONS",
+      "file": "ons-v1.xlsx",
+      "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsbyvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023/previous/v1/referencetableaug2023.xlsx",
+      "date": "2023-08-25",
+      "sha256": "ba458e1784e93846644dfb80da046d27622985127e9ec5c44b86f445a10c317a",
+      "bytes": 917726
+    },
+    {
+      "id": "ons.html",
+      "title": "Deaths involving COVID-19 · bulletin with correction",
+      "issuer": "ONS",
+      "file": "ons.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19byvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023",
+      "date": "2023-08-29",
+      "sha256": "9990d8bcd092060763f11597abfc4bdd0da6dace73c16b351d323a25a844d0f0",
+      "bytes": 62499
+    },
+    {
+      "id": "ons-bulletin-v1.html",
+      "title": "Deaths involving COVID-19 · original bulletin",
+      "issuer": "ONS",
+      "file": "ons-bulletin-v1.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsinvolvingcovid19byvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023/previous/v1",
+      "date": "2023-08-25",
+      "sha256": "2785b1954ed3ecdbd15658e7d1edb474d2a8b8b3a79bb557ac1f4e7d8f4007e8",
+      "bytes": 62821
+    },
+    {
+      "id": "ons-versions.html",
+      "title": "Release history and correction notice",
+      "issuer": "ONS",
+      "file": "ons-versions.html",
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsbyvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023",
+      "date": "2023-08-29",
+      "sha256": "423134127ea0a59cc782d26771c25efe135a65bd25cd392afee112aef03a636b",
+      "bytes": 37128
+    },
+    {
+      "id": "az-ema-tts",
+      "url": "https://www.ema.europa.eu/en/documents/prac-recommendation/signal-assessment-report-embolic-thrombotic-events-smq-covid-19-vaccine-chadox1-s-recombinant-vaxzevria-previously-covid-19-vaccine-astrazeneca-other-viral-vaccines_en.pdf",
+      "file": "az-ema-tts.pdf",
+      "title": "Clotting and low platelets signal review · EMA/205598/2021",
+      "issuer": "EMA · PRAC",
+      "date": "2021-04-08",
+      "phase1": true,
+      "sha256": "84d63cb84ac63b9b224bfa2a560148f1b055a4b2dceaadf6a697df2f23eb03f4",
+      "bytes": 3670610
+    },
+    {
+      "id": "az-oxford",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7723445.1/PMC7723445.1.pdf",
+      "file": "az-oxford.pdf",
+      "title": "Oxford pooled interim trial report · corrected edition",
+      "issuer": "Voysey et al. · Oxford COVID Vaccine Trial Group",
+      "date": "2020-12-08",
+      "phase1": true,
+      "sha256": "2bfb94b10445fb4219ebf622d918871e50de796b2d4f2cf2078df3552c340b28",
+      "bytes": 598318
+    },
+    {
+      "id": "az-safety",
+      "url": "https://www.astrazeneca.com/media-centre/press-releases/2021/update-on-the-safety-of-covid-19-vaccine-astrazeneca.html",
+      "file": "az-safety.html",
+      "title": "Statement on clotting and platelet safety",
+      "issuer": "AstraZeneca",
+      "date": "2021-03-14",
+      "phase1": true,
+      "sha256": "d56c9b74f64a66b0c4ce28d1b7abba5dc3d35ee71b65a33f42098cb46e2081c6",
+      "bytes": 137330
+    },
+    {
+      "id": "moderna-brief",
+      "title": "mRNA-1273 advisory committee briefing",
+      "issuer": "ModernaTX",
+      "date": "2020-12-17",
+      "url": "https://www.fda.gov/media/144452/download",
+      "file": "moderna-144452.pdf",
+      "phase1": true,
+      "sha256": "1ff9871ded03d8f0d11c7316a42694c5ca243a3a4b33529001f4e70e71f65e87",
+      "bytes": 1960652
+    },
+    {
+      "id": "pfizer-brief",
+      "title": "Pfizer-BioNTech vaccine advisory committee briefing",
+      "issuer": "FDA",
+      "date": "2020-12-10",
+      "url": "https://www.fda.gov/media/144245/download",
+      "file": "pfizer-brief.pdf",
+      "phase1": true,
+      "sha256": "d5da2e874d5a8ca314afa2c02bbc09a2f2ec6e2368529a9d5e4af0f565beeb85",
+      "bytes": 1185884
+    },
+    {
+      "id": "warning-moderna",
+      "title": "Spikevax · EUA fact sheet amendments",
+      "issuer": "FDA",
+      "date": "2021-06-25",
+      "url": "https://www.fda.gov/media/150387/download",
+      "file": "warning-moderna.pdf",
+      "company": "moderna",
+      "phase1": true,
+      "sha256": "18b245cfc398f9f640ed60fd8d069510cce927403af75e50510aa286a4c47671",
+      "bytes": 91815
+    },
+    {
+      "id": "warning-mrna",
+      "title": "Myocarditis and pericarditis safety review",
+      "issuer": "EMA / PRAC",
+      "date": "2021-07-09",
+      "url": "https://www.ema.europa.eu/en/news/comirnaty-spikevax-possible-link-very-rare-cases-myocarditis-pericarditis",
+      "file": "warning-mrna.html",
+      "company": "shared",
+      "phase1": true,
+      "sha256": "38e5c2ca5b05625cbbc0e7c53858ff0036b579934fbaa163354b7c7d95ae1778",
+      "bytes": 65014
+    }
+  ],
+  "trials": [
+    {
+      "product": "pfizer",
+      "id": "pfizer-primary",
+      "calc": {
+        "type": "rate",
+        "cases": [
+          8,
+          162
+        ],
+        "base": [
+          2214,
+          2222
+        ],
+        "reported": 95.0
+      },
+      "low": 90.3,
+      "high": 97.6,
+      "level": "95% credible interval",
+      "window": "≥7 days · no evidence of prior infection, age ≥16",
+      "refs": [
+        {
+          "id": "pfizer-brief",
+          "at": "Table 6, p. 24",
+          "page": 24
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Transmission limitations, p. 48",
+          "page": 48
+        }
+      ],
+      "warning": "pfizer-label",
+      "warningText": "The July 2021 EMA review recommended adding myocarditis and pericarditis to the product information for both mRNA vaccines.",
+      "safetyRefs": [
+        {
+          "id": "warning-mrna",
+          "at": "Committee recommendation and review history"
+        }
+      ]
+    },
+    {
+      "product": "moderna",
+      "id": "moderna-primary",
+      "calc": {
+        "type": "rate",
+        "cases": [
+          11,
+          185
+        ],
+        "base": [
+          3304.9,
+          3273.7
+        ],
+        "reported": 94.1
+      },
+      "low": 89.3,
+      "high": 96.8,
+      "level": "95% CI",
+      "window": "≥14 days · baseline negative, age ≥18",
+      "refs": [
+        {
+          "id": "moderna-brief",
+          "at": "Table 18, cases and person-years",
+          "page": 50
+        }
+      ],
+      "warning": "moderna-label",
+      "warningText": "FDA agreed to change the Moderna fact sheet on 25 June 2021. EMA followed with a 9 July recommendation.",
+      "safetyRefs": [
+        {
+          "id": "warning-moderna",
+          "at": "Warning 5.2, p. 1",
+          "page": 1
+        },
+        {
+          "id": "warning-mrna",
+          "at": "Committee recommendation"
+        }
+      ]
+    },
+    {
+      "product": "az",
+      "id": "az-oxford-interim",
+      "calc": {
+        "type": "rate",
+        "cases": [
+          30,
+          101
+        ],
+        "base": [
+          248299,
+          247228
+        ],
+        "reported": 70.4
+      },
+      "low": 54.8,
+      "high": 80.6,
+      "level": "95.8% CI",
+      "window": ">14 days · baseline negative, adults, two schedules pooled",
+      "refs": [
+        {
+          "id": "az-oxford",
+          "at": "Table 2, person-days and symptoms, PDF p. 8",
+          "page": 8
+        }
+      ],
+      "warning": "az-tts",
+      "warningText": "The March reassurance and the April regulatory assessment addressed different event definitions and evidence windows.",
+      "safetyRefs": [
+        {
+          "id": "az-safety",
+          "at": "Opening safety assessment and 8 March reporting cutoff"
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "Sponsor position on product information §4.8, p. 102",
+          "page": 102
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "PRAC conclusion and label changes, pp. 104–105",
+          "page": 104
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "Clinician communication template, p. 115",
+          "page": 115
+        }
+      ]
+    }
+  ],
+  "france": {
+    "pfizer": {
+      "admit": [
+        810,
+        8250,
+        3702098
+      ],
+      "death": [
+        183,
+        1778,
+        3702098
+      ],
+      "ageSum": [
+        810,
+        8250,
+        3702098
+      ],
+      "gap": [
+        0,
+        0,
+        0
+      ]
+    },
+    "moderna": {
+      "admit": [
+        48,
+        831,
+        426617
+      ],
+      "death": [
+        7,
+        163,
+        426617
+      ],
+      "ageSum": [
+        48,
+        831,
+        426617
+      ],
+      "gap": [
+        0,
+        0,
+        0
+      ]
+    },
+    "az": {
+      "admit": [
+        62,
+        617,
+        1001776
+      ],
+      "death": [
+        5,
+        45,
+        1001776
+      ],
+      "ageSum": [
+        56,
+        592,
+        972192
+      ],
+      "gap": [
+        6,
+        25,
+        29584
+      ]
+    }
+  },
+  "counts": {
+    "studies": 10,
+    "estimates": 170,
+    "findings": 17
+  }
+}

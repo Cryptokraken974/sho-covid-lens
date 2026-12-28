@@ -1,0 +1,79 @@
+{
+  "activ-original": {
+    "date": "2023-02-20",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2801827",
+    "locator": "JAMA article header · Published Online",
+    "note": "The date identifies the journal release. The original abstract indexed under PMID 36807465 describes 1,206 participants.",
+    "kind": "article"
+  },
+  "activ-notice": {
+    "date": "2024-05-16",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2818993",
+    "locator": "JAMA correction · Published Online and opening paragraph",
+    "note": "JAMA announced that the original analysis had excluded 226 participants in error.",
+    "kind": "correction"
+  },
+  "activ-updated": {
+    "date": "2024-05-16",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9941969/",
+    "locator": "Article information · Correction, below Published Online",
+    "note": "The article dates this revision to the day of the correction notice. The updated analysis includes 1,432 participants.",
+    "kind": "article"
+  },
+  "recovery-preprint": {
+    "date": "2020-07-15",
+    "url": "https://www.medrxiv.org/content/10.1101/2020.07.15.20151852v1.full.pdf",
+    "locator": "medRxiv version 1 · PDF header, posting date",
+    "note": "This preliminary report gives its own posting date. The analysis used a June data cutoff.",
+    "kind": "preprint"
+  },
+  "recovery-final": {
+    "date": "2020-10-08",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2022926",
+    "locator": "NEJM article header · Published",
+    "note": "The journal posted the final trial report online with updated 28-day follow-up.",
+    "kind": "article"
+  },
+  "orchid-final": {
+    "date": "2020-11-09",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2772922",
+    "locator": "JAMA article header · Published Online",
+    "note": "The online report includes 28-day mortality as a secondary outcome.",
+    "kind": "article"
+  },
+  "boulware-final": {
+    "date": "2020-06-03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32492293/",
+    "locator": "PubMed citation · Epub, following the DOI",
+    "note": "The publication record dates the online postexposure prophylaxis report to June.",
+    "kind": "article"
+  },
+  "gautret-article": {
+    "date": "2020-03-20",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32205204/",
+    "locator": "PubMed citation · Epub, following the DOI",
+    "note": "The online journal article describes a nonrandomized study of viral clearance.",
+    "kind": "article"
+  },
+  "gautret-notice": {
+    "date": "2024-12-26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39730229/",
+    "locator": "PubMed citation · Epub for the separate retraction notice",
+    "note": "This date applies to the standalone notice. The date the article page first displayed a retraction warning is uncertain.",
+    "kind": "retraction"
+  },
+  "mehra-article": {
+    "date": "2020-05-22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32450107/",
+    "locator": "PubMed citation · online publication, PMID 32450107",
+    "note": "The journal released the multinational registry analysis online ahead of print.",
+    "kind": "article"
+  },
+  "mehra-notice": {
+    "date": "2020-06-04",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7274594/pdf/#page=4",
+    "locator": "The Lancet, p. 1820 · Published Online beside the retraction, DOI ending 31324-6",
+    "note": "The journal PDF dates the retraction to June 4. PubMed lists June 5 for the electronic publication.",
+    "kind": "retraction"
+  }
+}

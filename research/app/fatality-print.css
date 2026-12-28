@@ -1,0 +1,238 @@
+/* A4 body is 176 × 263 mm inside the shared margins in vaccines.css. */
+@media print {
+  .vx.ft {
+    padding: 0;
+  }
+  .ft-print {
+    color: #17373a;
+    font:
+      9.6pt/1.4 "Inter Variable",
+      Arial,
+      sans-serif;
+    font-variant-numeric: tabular-nums;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    letter-spacing: -0.014em;
+  }
+  .ft-print .fp-sheet {
+    display: flex;
+    flex-direction: column;
+    min-height: 259mm;
+    margin: 0;
+    padding: 0;
+  }
+  .ft-print .fp-sheet + .fp-sheet {
+    break-before: page;
+  }
+  .ft-print .fp-banner,
+  .ft-print .fp-foot {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    border-top: 2px solid #00685e;
+    padding-top: 9px;
+    color: #4b6367;
+    font-weight: 550;
+    font-size: 8.1pt;
+  }
+  .ft-print .fp-banner {
+    letter-spacing: 0.025em;
+  }
+  .ft-print .fp-banner b {
+    font-size: 11.2pt;
+    color: #00685e;
+    font-weight: 720;
+    letter-spacing: -0.035em;
+  }
+  .ft-print .fp-banner strong {
+    margin-left: auto;
+    font-size: 7.8pt;
+    font-weight: 640;
+    text-transform: uppercase;
+    letter-spacing: 0.075em;
+  }
+  .ft-print .fp-foot {
+    margin-top: auto;
+    padding-top: 7px;
+    border-top: 1px solid #c1d5d4;
+    font-weight: 450;
+  }
+  .ft-print .fp-foot b {
+    white-space: nowrap;
+    margin-left: auto;
+  }
+  .ft-print a {
+    color: #005f53;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+    text-decoration-color: #91b9b1;
+  }
+  .ft-print .fp-foot a,
+  .ft-print .fp-check a,
+  .ft-print .fp-register a {
+    display: inline-block;
+    margin-right: 12px;
+  }
+  .ft-print .fp-sheet h1,
+  .ft-print .fp-sheet h2 {
+    font:
+      525 23.5pt/1.07 "Newsreader Variable",
+      Georgia,
+      serif;
+    color: #103c3b;
+    letter-spacing: -0.035em;
+    margin: 20px 0 0;
+  }
+  .ft-print .fp-sheet h1 {
+    font-size: 36pt;
+    margin: 34px 0 0;
+    max-width: 620px;
+  }
+  .ft-print .fp-sheet h3 {
+    font-size: 11.8pt;
+    margin: 16px 0 0;
+    color: #123b40;
+    line-height: 1.28;
+  }
+  .ft-print .fp-sheet p {
+    margin: 7px 0 0;
+    color: #27474a;
+    font-size: 9.6pt;
+    line-height: 1.4;
+  }
+  .ft-print .fp-sheet .fp-intro {
+    margin: 10px 0 5px;
+    font-size: 11.2pt;
+    color: #224248;
+    line-height: 1.42;
+  }
+  .ft-print .fp-sheet .fp-small {
+    font-size: 8.6pt;
+    margin: 8px 0 0;
+    color: #52686c;
+  }
+  .ft-print .fp-sheet > *:nth-last-child(2) {
+    margin-bottom: 14px;
+  }
+  .ft-print .fp-note {
+    margin-top: 14px;
+    border-left: 3px solid #007867;
+    background: #eff7f5;
+    padding: 10px 13px;
+    color: #005f57;
+  }
+  .ft-print .fp-note p {
+    margin: 3px 0 0;
+    font-size: 9.3pt;
+  }
+  .ft-print .fp-curve {
+    margin: 8px 0 0;
+    display: block;
+    width: 100%;
+    font-size: 10px;
+    fill: #4e666c;
+  }
+  .ft-print .fp-table {
+    width: 100%;
+    margin: 9px 0 0;
+    border-collapse: collapse;
+    font-size: 9pt;
+    line-height: 1.25;
+  }
+  .ft-print .fp-table th,
+  .ft-print .fp-table td {
+    text-align: right;
+    font-weight: 450;
+    border-bottom: 1px solid #dce8e7;
+    padding: 5px 7px;
+  }
+  .ft-print .fp-table td {
+    white-space: nowrap;
+  }
+  .ft-print .fp-table th:first-child {
+    text-align: left;
+  }
+  .ft-print .fp-table tbody th {
+    font-weight: 550;
+  }
+  .ft-print .fp-table thead th {
+    font-weight: 650;
+    color: #174f4d;
+    font-size: 0.94em;
+    background: #e2f1ee;
+    border-top: 1px solid #a7ccc5;
+  }
+  .ft-print .fp-table tbody tr:nth-child(even) {
+    background: #f6f9f9;
+  }
+  .ft-print .fp-dense {
+    font-size: 8.5pt;
+  }
+  .ft-print .fp-dense td,
+  .ft-print .fp-dense th {
+    padding: 2.5px 6px;
+  }
+  .ft-print .fp-leads {
+    margin: 22px 0 5px;
+    padding: 3px 19px;
+    background: #edf6f3;
+  }
+  .ft-print .fp-leads div {
+    display: grid;
+    grid-template-columns: 147px 1fr;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 0;
+  }
+  .ft-print .fp-leads div + div {
+    border-top: 1px solid #c5dbd7;
+  }
+  .ft-print .fp-leads b {
+    color: #00695a;
+    font:
+      520 25pt/1.1 "Newsreader Variable",
+      Georgia,
+      serif;
+    letter-spacing: -0.02em;
+  }
+  .ft-print .fp-key {
+    display: grid;
+    grid-template-columns: 162px 1fr;
+    gap: 12px 10px;
+    margin: 12px 0 5px;
+  }
+  .ft-print .fp-key dt {
+    font-weight: 650;
+    color: #0b665a;
+  }
+  .ft-print .fp-key dd {
+    margin: 0;
+  }
+  .ft-print .fp-check {
+    margin-top: 12px;
+    padding-top: 11px;
+    border-top: 1px solid #b8cfce;
+  }
+  .ft-print .fp-check h3 {
+    margin: 0;
+  }
+  .ft-print .fp-check h3 span {
+    color: #8f5309;
+    margin-right: 6px;
+  }
+  .ft-print .fp-check div {
+    margin-top: 7px;
+    font-size: 8.1pt;
+  }
+  .ft-print .fp-register {
+    margin: 8px 0 0;
+    font-size: 8.6pt;
+  }
+  .ft-print .fp-register > div {
+    display: grid;
+    grid-template-columns: 43% 1fr;
+    gap: 9px;
+    border-bottom: 1px solid #dce8e7;
+    padding: 7px 0;
+  }
+}

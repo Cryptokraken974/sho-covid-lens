@@ -1,0 +1,810 @@
+{
+  "sources": [
+    {
+      "id": "NCT04368728",
+      "title": "NCT04368728 · C4591001 · Registry and results",
+      "issuer": "BioNTech SE / ClinicalTrials.gov",
+      "date": "2026-03-25",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04368728",
+      "file": "NCT04368728.json",
+      "company": "pfizer"
+    },
+    {
+      "id": "NCT04470427",
+      "title": "NCT04470427 · mRNA-1273-P301 · Registry and results",
+      "issuer": "ModernaTX, Inc. / ClinicalTrials.gov",
+      "date": "2024-03-21",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04470427",
+      "file": "NCT04470427.json",
+      "company": "moderna"
+    },
+    {
+      "id": "NCT04516746",
+      "title": "NCT04516746 · D8110C00001 · Registry and results",
+      "issuer": "AstraZeneca / ClinicalTrials.gov",
+      "date": "2024-02-05",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04516746",
+      "file": "NCT04516746.json",
+      "company": "az"
+    },
+    {
+      "id": "NCT04324606",
+      "title": "NCT04324606 · COV001 · Registration only",
+      "issuer": "University of Oxford / ClinicalTrials.gov",
+      "date": "2025-09-03",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04324606",
+      "file": "NCT04324606.json",
+      "company": "az"
+    },
+    {
+      "id": "NCT04400838",
+      "title": "NCT04400838 · COV002 · Registration only",
+      "issuer": "University of Oxford / ClinicalTrials.gov",
+      "date": "2025-09-03",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04400838",
+      "file": "NCT04400838.json",
+      "company": "az"
+    },
+    {
+      "id": "NCT04444674",
+      "title": "NCT04444674 · ChAdOx1 nCoV-19_ZA_phI/II v4.1 · Registration only",
+      "issuer": "University of Oxford / ClinicalTrials.gov",
+      "date": "2020-11-27",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04444674",
+      "file": "NCT04444674.json",
+      "company": "az"
+    },
+    {
+      "id": "NCT04754594",
+      "title": "NCT04754594 · C4591015 · Registry and results",
+      "issuer": "BioNTech SE / ClinicalTrials.gov",
+      "date": "2024-12-06",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04754594",
+      "file": "NCT04754594.json",
+      "company": "pfizer"
+    },
+    {
+      "id": "NCT04816643",
+      "title": "NCT04816643 · C4591007 · Registry and results",
+      "issuer": "BioNTech SE / ClinicalTrials.gov",
+      "date": "2026-05-28",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04816643",
+      "file": "NCT04816643.json",
+      "company": "pfizer"
+    },
+    {
+      "id": "NCT04796896",
+      "title": "NCT04796896 · mRNA-1273-P204 · Registry and results",
+      "issuer": "ModernaTX, Inc. / ClinicalTrials.gov",
+      "date": "2025-06-13",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04796896",
+      "file": "NCT04796896.json",
+      "company": "moderna"
+    },
+    {
+      "id": "NCT04649151",
+      "title": "NCT04649151 · mRNA-1273-P203 · Registry and results",
+      "issuer": "ModernaTX, Inc. / ClinicalTrials.gov",
+      "date": "2025-09-15",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04649151",
+      "file": "NCT04649151.json",
+      "company": "moderna"
+    },
+    {
+      "id": "eu-pfizer-1",
+      "title": "C4591001 · European results, version 1",
+      "issuer": "BioNTech SE / EU Clinical Trials Register",
+      "date": "2023-08-26",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002641-42/results/historical/version/1",
+      "file": "eu-pfizer-1.html",
+      "company": "pfizer"
+    },
+    {
+      "id": "eu-pfizer",
+      "title": "C4591001 · European results, version 2",
+      "issuer": "BioNTech SE / EU Clinical Trials Register",
+      "date": "2023-09-28",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-002641-42/results",
+      "file": "eu-pfizer.html",
+      "company": "pfizer"
+    },
+    {
+      "id": "eu-az",
+      "title": "D8110C00001 · European results",
+      "issuer": "AstraZeneca AB / EU Clinical Trials Register",
+      "date": "2023-11-23",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005226-28/results",
+      "file": "eu-az.html",
+      "company": "az"
+    },
+    {
+      "id": "warning-mrna",
+      "title": "Myocarditis and pericarditis safety review",
+      "issuer": "EMA / PRAC",
+      "date": "2021-07-09",
+      "url": "https://www.ema.europa.eu/en/news/comirnaty-spikevax-possible-link-very-rare-cases-myocarditis-pericarditis",
+      "file": "warning-mrna.html",
+      "company": "shared"
+    },
+    {
+      "id": "warning-moderna",
+      "title": "Spikevax · EUA fact sheet amendments",
+      "issuer": "FDA",
+      "date": "2021-06-25",
+      "url": "https://www.fda.gov/media/150387/download",
+      "file": "warning-moderna.pdf",
+      "company": "moderna"
+    },
+    {
+      "id": "warning-az",
+      "title": "Vaxzevria · Final Article 5(3) assessment",
+      "issuer": "EMA / CHMP",
+      "date": "2021-09-16",
+      "url": "https://www.ema.europa.eu/en/documents/opinion-any-scientific-matter/use-vaxzevria-prevent-covid-19-article-53-procedure-final-assessment-report_en.pdf",
+      "file": "warning-az.pdf",
+      "company": "az"
+    },
+    {
+      "id": "maternal",
+      "title": "C4591015 · Maternal study, amendment 5",
+      "issuer": "Pfizer",
+      "date": "2022-03-08",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/94/NCT04754594/Prot_000.pdf",
+      "file": "maternal.pdf",
+      "company": "pfizer"
+    },
+    {
+      "id": "ped-m",
+      "title": "Studies 203 and 204 · Pediatric advisory briefing",
+      "issuer": "ModernaTX",
+      "date": "2022-06-14",
+      "url": "https://www.fda.gov/media/159157/download",
+      "file": "ped-m.pdf",
+      "company": "moderna"
+    },
+    {
+      "id": "ped-p",
+      "title": "C4591007 · Updated efficacy after dose three",
+      "issuer": "FDA",
+      "date": "2022-11-18",
+      "url": "https://www.fda.gov/media/167190/download",
+      "file": "ped-p.pdf",
+      "company": "pfizer"
+    },
+    {
+      "id": "fda-approval",
+      "title": "First approval and timeline of adolescent authorization",
+      "issuer": "FDA",
+      "date": "2021-08-23",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-covid-19-vaccine",
+      "file": "fda-approval.html",
+      "company": "shared"
+    }
+  ],
+  "findings": [
+    {
+      "id": "pfizer-eu-deaths",
+      "area": "Versions",
+      "state": "issue",
+      "title": "The first EU results showed zeros in every death column",
+      "summary": "The August 2023 adverse-event table conflicts with the participant-flow section in the same record. The September revision changed the table.",
+      "evidence": "On 26 August the all-cause death row showed 0 in all 28 reporting groups. Yet the blinded phase already listed 18 and 16 deaths among participants aged 16 or older, and the open phase listed 67 and 68. On 28 September six of the 28 adverse-event columns showed nonzero counts, including 60 and 21 in the two final age 16+ groups. The reporting window changed from 9,999 days after the last dose to six months.",
+      "interpretation": "The zero row was unreliable as displayed. The implausible time field suggests a placeholder or data transfer problem. Deaths were disclosed elsewhere in version 1. Group order changed and populations overlap, so adding columns or inferring concealed deaths would be unsound.",
+      "next": "Obtain both submitted XML files, the registry validation logs and the reason for the revision. Identify whether the error occurred in submission, transfer or display.",
+      "refs": [
+        {
+          "id": "eu-pfizer-1",
+          "at": "Adverse events · all-cause deaths and timeframe"
+        },
+        {
+          "id": "eu-pfizer-1",
+          "at": "Subject disposition · periods 3 and 4"
+        },
+        {
+          "id": "eu-pfizer",
+          "at": "Adverse events · all-cause deaths and timeframe"
+        }
+      ]
+    },
+    {
+      "id": "pfizer-crossover",
+      "area": "Safety",
+      "state": "issue",
+      "title": "The FDA review understates event percentages and reverses the comparison",
+      "summary": "On page 67, 4,885 of 19,525 is 25.02%. The FDA prints 2.5% and describes the lower group as higher.",
+      "evidence": "Among former placebo recipients after vaccination, any, related and severe adverse events calculate to 25.02%, 23.09% and 0.73%. The review prints 2.5%, 2.3% and 0.1%. For original vaccine recipients it lists 6,947, 5,246 and 356 out of 21,926, which give 31.68%, 23.93% and 1.62%. Every pair points in the opposite direction to the text.",
+      "interpretation": "The errors appear in an FDA-authored memo. Both groups had received vaccine in the periods being described. Different observation windows and crossover selection prevent a causal comparison. An event after vaccination can be unrelated to it.",
+      "next": "Check the source safety tables, exposure windows and correction history before using these figures in any risk comparison.",
+      "refs": [
+        {
+          "id": "pfizer-clinical",
+          "at": "Open-label safety comparison, p. 67",
+          "page": 67
+        }
+      ]
+    },
+    {
+      "id": "pfizer-crossover-serious",
+      "area": "Safety",
+      "state": "issue",
+      "title": "Serious events and discontinuations also fail arithmetic",
+      "summary": "The FDA review reports 0.03% for 65 serious-event participants among 19,525. The fraction gives 0.333%.",
+      "evidence": "On page 75, 19 withdrawals among 19,525 are 0.097%, shown as 0.01%. The related-event discontinuation count of 12 is 0.061%, exceeding the printed bound of less than 0.01%. These are three overlapping categories in an open-label follow-up.",
+      "interpretation": "The same decimal pattern recurs on page 67. A systematic reporting error is plausible. This comparison checks the printed fractions only. Serious events and severe symptoms have distinct definitions.",
+      "next": "Verify against the clinical study report and identify any later correction of the FDA memo.",
+      "refs": [
+        {
+          "id": "pfizer-clinical",
+          "at": "Open-label serious events, p. 75",
+          "page": 75
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Open-label adverse events, p. 67",
+          "page": 67
+        }
+      ]
+    },
+    {
+      "id": "pfizer-withdrawal",
+      "area": "Safety",
+      "state": "issue",
+      "title": "Withdrawal percentages repeat the next row",
+      "summary": "Two FDA reviews carry the same pair of incorrect withdrawal percentages.",
+      "evidence": "In the all-enrolled rows, 37 of 21,621 and 30 of 21,631 withdrew due to adverse events. These yield 0.17% and 0.14%. The printed 0.6% and 0.5% instead fit the serious-event row immediately below, with 126 and 111 participants. A separate later FDA table shows 81/2,191 as 0.4%, whereas it gives 3.70%.",
+      "interpretation": "A copied row or a dropped digit could explain the errors. The same text in two reports may come from a single table. The printed counts cannot be independently certified from these percentages.",
+      "next": "Check table generation and resolve the later placebo denominator from the dose-one recipients.",
+      "refs": [
+        {
+          "id": "pfizer-brief",
+          "at": "Table 14, p. 33",
+          "page": 33
+        },
+        {
+          "id": "pfizer-eua",
+          "at": "Safety overview, p. 32",
+          "page": 32
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 24, p. 57",
+          "page": 57
+        }
+      ]
+    },
+    {
+      "id": "pfizer-open",
+      "area": "Participants",
+      "state": "question",
+      "title": "More than 9,600 open-label exits have no specific reason",
+      "summary": "Among participants aged 16 or older, 44.9% of the original vaccine group and 16.9% of the original placebo group fall into the catch-all exit category.",
+      "evidence": "Of 21,500 and 21,351 entering open follow-up, 14,546 and 10,923 did not complete it. The category Other accounts for 9,647 and 3,608. Separately, protocol violations account for 1,254 and 2,422. The European record shows the same counts. There is no arithmetic shortfall.",
+      "interpretation": "Amendment 20 ended outstanding procedures for active participants. Rules also required withdrawal for some other trials or outside vaccination. The public counts do not map those rules to the catch-all category. These open-period departures occurred after the initial efficacy analysis.",
+      "next": "Obtain reason codes, exit dates, crossover dates and end-of-study dispositions. Recompute follow-up by original assignment before attributing selective removal.",
+      "refs": [
+        {
+          "id": "NCT04368728",
+          "at": "Participant flow · open label FG014 and FG015"
+        },
+        {
+          "id": "eu-pfizer",
+          "at": "Subject disposition · period 4"
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "§4.4, p. 88",
+          "page": 88
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "§7.2, pp. 104–105",
+          "page": 105
+        }
+      ]
+    },
+    {
+      "id": "pfizer-periods",
+      "area": "Safety",
+      "state": "explained",
+      "title": "The death counts cover different lengths of follow-up",
+      "summary": "The two final registry columns labeled PC cover about 18 months for vaccine recipients and six months for placebo recipients.",
+      "evidence": "The US event description explicitly includes about 12 open months in the original vaccine group. For ages 16+ the final columns list 61/22,010 and 23/22,012 deaths. The participant summary across ages instead lists 85 after initial vaccine, 23 before placebo crossover and 62 after crossover. The counts for the original placebo path sum to 85. The flow rows across ages also total 18 + 67 and 16 + 68 + 1.",
+      "interpretation": "Comparing 61 directly with 23 ignores unequal exposure. Nor does an equal total establish equal risk. The EU group descriptions suggest blinded observation, which needs clarification. EU event denominators of 21,910 and 21,911 also differ from the US denominators.",
+      "next": "Reconstruct person-time and vital status at a common cutoff by randomized arm. Verify exclusions, including the HIV cohort, and any deaths after loss to follow-up.",
+      "refs": [
+        {
+          "id": "NCT04368728",
+          "at": "Adverse events · description and EG009–011"
+        },
+        {
+          "id": "NCT04368728",
+          "at": "Participant flow · blinded and open periods"
+        },
+        {
+          "id": "pfizer-results",
+          "at": "Participant summary, p. 54",
+          "page": 54
+        },
+        {
+          "id": "eu-pfizer",
+          "at": "Safety reporting group descriptions and denominators"
+        }
+      ]
+    },
+    {
+      "id": "pfizer-flow",
+      "area": "Participants",
+      "state": "question",
+      "title": "Enrollment and assigned participants differ by 35",
+      "summary": "The US record shows 46,969 enrolled and 46,934 assigned. The 35-record difference also appears in phase 2/3 when we compare Pfizer’s released file with the final flow table.",
+      "evidence": "The final registry counts 195 + 46,406 + 333 at the three distinct entry stages, totaling 46,934. Replacing the middle number with 46,441 phase 2/3 randomizations from the earlier subject file gives exactly 46,969. The file flags 12 multiple enrollments. Removing these alone would still leave 23 to reconcile. The sponsor’s summary also shows 46,406 starters and 46,297 dosed.",
+      "interpretation": "The comparison locates a change in counting, without identifying all the records or why they changed. Neither registration numbers nor successive enrollments necessarily correspond one-to-one with people. Open follow-up represents an existing cohort.",
+      "next": "Request the screen-to-randomization reconciliation and the population definition for each registry.",
+      "refs": [
+        {
+          "id": "NCT04368728",
+          "at": "Study design · enrollment and participant flow"
+        },
+        {
+          "id": "eu-pfizer",
+          "at": "Trial information · country totals"
+        },
+        {
+          "id": "pfizer-results",
+          "at": "Study participation, p. 12",
+          "page": 12
+        },
+        {
+          "id": "pfizer-s1",
+          "at": "Phase 2/3 · RANDFL, MULENRFL and RAND1FL"
+        }
+      ]
+    },
+    {
+      "id": "pfizer-maternal",
+      "area": "Participants",
+      "state": "question",
+      "title": "The pregnancy trial randomized 348 mothers",
+      "summary": "The registry headline of 726 includes 335 infants and 391 enrolled mothers. Recruitment stopped in October 2021.",
+      "evidence": "The maternal count reconciles as 391 minus 41 screen failures and two others who were not randomized. The 348 remaining mothers split 174 per arm. Of 167 and 168 infants starting follow-up, 152 and 139 completed it. Amendment 5 explains that vaccination recommendations and availability made placebo recruitment difficult.",
+      "interpretation": "The study has limited ability to detect uncommon outcomes. Differential infant follow-up deserves review. Calendar timing and missing outcomes matter, and infants and mothers cannot be treated as independent pregnancies.",
+      "next": "Link anonymized pregnancy outcomes, deliveries and infant follow-up by maternal allocation, including timing and reasons for missing assessments.",
+      "refs": [
+        {
+          "id": "NCT04754594",
+          "at": "Pre-assignment and infant disposition"
+        },
+        {
+          "id": "maternal",
+          "at": "Amendment 5, p. 44",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "id": "pfizer-children",
+      "area": "Efficacy",
+      "state": "question",
+      "title": "The under-five estimate followed a change to three doses",
+      "summary": "FDA explicitly classed the updated efficacy analysis as exploratory after the two-dose immune comparison missed its criteria.",
+      "evidence": "The analysis from seven days after dose three shows 14 versus 23 cases over approximately 149 and 67 person-years. Efficacy was 72.5% (95% interval 44.3–86.9). The reviewer cited repeated analyses, intervals of 8 to 35 weeks between doses two and three, prior unblinding and crossover.",
+      "interpretation": "The event rates reproduce the estimate within the precision of rounded exposure. Remaining blinded children may differ from everyone randomized. This question concerns the amended pediatric study during Omicron.",
+      "next": "Recover visit-level masking and retention by arm at each amendment, including children who did not proceed to dose three.",
+      "refs": [
+        {
+          "id": "ped-p",
+          "at": "Table 5 and reviewer comment, p. 7",
+          "page": 7
+        },
+        {
+          "id": "NCT04816643",
+          "at": "C4591007 · participant flow"
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          14,
+          23
+        ],
+        "base": [
+          149,
+          67
+        ],
+        "reported": 72.5
+      }
+    },
+    {
+      "id": "moderna-teen",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "Two Moderna tables disagree on adolescent cases",
+      "summary": "The sponsor’s summary counts two vaccine cases. Its detailed table counts one. Both give 93.3% efficacy.",
+      "evidence": "Table 6 for study 203 lists 2/2,139 versus 7/1,045 using the CDC definition. Table 21 lists 1/2,139 versus 7/1,042 for the same age group and definition, from day 14 after dose two. It gives incidence rates 1.9 and 29.0 per 1,000 person-years, consistent with about 93% efficacy. The detailed table specifies 8 May 2021.",
+      "interpretation": "The summary does not give a separate data cutoff for the row. Its counts alone cannot reproduce a person-time analysis. A mismatched snapshot or a transcription error could explain the disagreement. One case matters when there are this few events.",
+      "next": "Obtain the two table outputs and adjudication dates, and check the unrounded exposure for each analysis.",
+      "refs": [
+        {
+          "id": "ped-m",
+          "at": "Table 6, PDF p. 18",
+          "page": 18
+        },
+        {
+          "id": "ped-m",
+          "at": "Table 21, PDF p. 50",
+          "page": 50
+        },
+        {
+          "id": "NCT04649151",
+          "at": "TeenCOVE · study 203"
+        }
+      ]
+    },
+    {
+      "id": "moderna-teen-date",
+      "area": "Versions",
+      "state": "issue",
+      "title": "The adolescent unblinding timeline runs backwards",
+      "summary": "Moderna’s narrative dates authorization to May 2022 and the subsequent crossover to October 2021.",
+      "evidence": "Section 4.2.2.2 describes the switch to open follow-up after authorization on 10 May 2022. It also says crossover started in October 2021. FDA dates the US expansion of Pfizer vaccination to 12–15 year olds to 10 May 2021.",
+      "interpretation": "A year error would explain the chronology. This narrative cannot establish the date any particular family learned their assignment.",
+      "next": "Use dated protocol amendments, site notices and individual disclosure records to reconstruct the blinded risk sets.",
+      "refs": [
+        {
+          "id": "ped-m",
+          "at": "§4.2.2.2, PDF p. 50",
+          "page": 50
+        },
+        {
+          "id": "fda-approval",
+          "at": "Authorization history, second paragraph on the vaccine"
+        }
+      ]
+    },
+    {
+      "id": "moderna-children",
+      "area": "Reporting",
+      "state": "question",
+      "title": "The 6–11 year estimate starts after the first dose",
+      "summary": "One table compares age groups using different observation windows and circulating variants.",
+      "evidence": "For ages 6–11, Table 6 lists 7/2,680 and 18/875 with 88.0% efficacy. Unblinding limited cases after the second dose, so the analysis began 14 days after the first. The same table lists 36.8% for ages 2–5 and 50.6% for ages 6–23 months during Omicron.",
+      "interpretation": "The sponsor discloses the window change directly above the table. The 88% estimate cannot isolate protection after dose two or identify age effects across different variant periods.",
+      "next": "Use a common start date and comparable variant exposure for within-study comparisons, and report which randomized participants contributed.",
+      "refs": [
+        {
+          "id": "ped-m",
+          "at": "Table 6 and preceding limitations, PDF p. 18",
+          "page": 18
+        },
+        {
+          "id": "NCT04796896",
+          "at": "KidCOVE · study 204"
+        }
+      ]
+    },
+    {
+      "id": "moderna-attended",
+      "area": "Safety",
+      "state": "issue",
+      "title": "An FDA subgroup has more related events than total events",
+      "summary": "For participants testing negative at baseline, the FDA table lists 178 people with medically attended events and 197 with related events.",
+      "evidence": "Table 30 uses 14,750 as the denominator in both vaccine rows. The printed 12.1% and 3.1% would be 1.21% and 1.34% from the counts. Table 29 lists 1,819 and 198 overall. Another cell in Table 30 gives 79.9% for 11,459/14,377, which is 79.7%.",
+      "interpretation": "With the same period and population, a subset cannot exceed its parent. The overall counts suggest a missing digit and a transposition, but the correct subgroup totals need confirmation. This is a defect in the FDA review.",
+      "next": "Compare the study report tables cited in the footnotes and request a corrected subgroup table before relying on these percentages.",
+      "refs": [
+        {
+          "id": "moderna-clinical",
+          "at": "Tables 29–30, pp. 62–63",
+          "page": 63
+        }
+      ]
+    },
+    {
+      "id": "moderna-subgroup-review",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "Small subgroup percentages do not match the cases",
+      "summary": "Two FDA calculations and an EMA row disagree with their numerators and denominators.",
+      "evidence": "The FDA placebo rows for positive and missing baseline status give 2/337 as under 0.1% and 3/81 as 3.6%. These yield 0.59% and 3.70%. EMA lists 2/8,403 as 1.4% in an older at-risk subgroup, which gives 0.024%.",
+      "interpretation": "This identifies inconsistent fields, leaving open which values were transcribed incorrectly. The groups and analysis dates differ between reviews.",
+      "next": "Check the original subgroup table, decimal precision and risk-stratum definitions. Avoid reconstructing a risk estimate from a suspect denominator.",
+      "refs": [
+        {
+          "id": "moderna-clinical",
+          "at": "Baseline status rows, p. 45",
+          "page": 45
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Age and severe-disease risk, p. 101",
+          "page": 101
+        }
+      ]
+    },
+    {
+      "id": "moderna-units",
+      "area": "Versions",
+      "state": "explained",
+      "title": "An FDA briefing puts person-years in percentage slots",
+      "summary": "The later authorization memo separates the six person-time values from the actual case percentages.",
+      "evidence": "Table 15 initially paired 7/996 with 87.5 and 39/1,079 with 96.7 under a percentage heading. The later memo labels 87.5 and 96.7 as follow-up years and gives the percentages as 0.7% and 3.6%. The same unit shift accounts for the four other cells. The point estimate is 80.2%.",
+      "interpretation": "The later labels explain the apparent discrepancy. This one-dose subgroup was selected by subsequent dosing and had short follow-up. It cannot establish durability of a single-dose regimen.",
+      "next": "Retain both versions. Use the corrected units and avoid treating the six display mismatches as independent problems.",
+      "refs": [
+        {
+          "id": "moderna-fda",
+          "at": "Table 15, p. 28",
+          "page": 28
+        },
+        {
+          "id": "moderna-eua",
+          "at": "Table 15, p. 30",
+          "page": 30
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          7,
+          39
+        ],
+        "base": [
+          87.5,
+          96.7
+        ],
+        "reported": 80.2
+      }
+    },
+    {
+      "id": "moderna-flow",
+      "area": "Participants",
+      "state": "question",
+      "title": "Blinded-period noncompletion differed by 1.86 points",
+      "summary": "The registry shows 548/15,209 vaccine recipients and 831/15,206 controls did not complete Part A.",
+      "evidence": "The proportions are 3.60% and 5.46%. The registry combines discontinuations into one Part A category. It lists 16 and 18 deaths in the randomized set. FDA’s May 2021 safety analysis lists 16 and 16 deaths in Part A. The registry uses separate as-treated populations of 15,184 and 15,162 for serious events.",
+      "interpretation": "The Part A label spans different cutoffs and analysis populations. The extra two placebo deaths in the registry need a dated reconciliation. Noncompletion can include failure to continue into the next part. This contrast alone cannot establish selective exclusion.",
+      "next": "Reconcile the timeline by randomized and actual treatment, external vaccination, unblinding, cause of departure and final vital status. Confirm the basis for the FDA’s 35.7% cardiac share, which cannot be obtained by rounding a whole number out of 17 placebo deaths.",
+      "refs": [
+        {
+          "id": "NCT04470427",
+          "at": "Participant flow · Part A and safety event groups EG000–001"
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Mortality and attribution, pp. 79–80",
+          "page": 79
+        }
+      ]
+    },
+    {
+      "id": "az-attrition",
+      "area": "Participants",
+      "state": "question",
+      "title": "Overall noncompletion differed by 7.73 points",
+      "summary": "By study end 5,535/21,634 vaccine and 3,603/10,816 placebo assignments were listed as incomplete.",
+      "evidence": "Overall noncompletion was 25.58% versus 33.31%. Withdrawal by participant accounted for 1,946 versus 1,696 (9.00% versus 15.68%). Lost contact affected 3,431 versus 1,831. The reported reasons add to each total.",
+      "interpretation": "The 2:1 design makes raw counts misleading. Later withdrawal after outside vaccine access and unblinding may explain some imbalance. Overall attrition cannot be assigned to the primary efficacy window.",
+      "next": "Compare withdrawal dates with the first efficacy cutoff, first outside dose and unblinding. Analyze follow-up before and after each transition.",
+      "refs": [
+        {
+          "id": "NCT04516746",
+          "at": "Participant flow · overall study, withdrawal reasons"
+        },
+        {
+          "id": "eu-az",
+          "at": "Subject disposition · overall study"
+        }
+      ]
+    },
+    {
+      "id": "az-masking",
+      "area": "Conduct",
+      "state": "explained",
+      "title": "The Oxford program used different masking arrangements",
+      "summary": "UK and South African records specify different people who knew assignment. The US protocol was separate.",
+      "evidence": "The UK COV001 and COV002 registrations list participant-only masking. The South African registration lists four masked roles but allows allocation access for pharmacy and vaccination personnel, and the monitoring board for a safety signal. The US-led study is a distinct randomized trial.",
+      "interpretation": "An authorized dispenser knowing allocation does not establish that a participant or an outcome assessor knew it. The registry descriptions alone cannot confirm compliance. The South African snapshot has unknown status.",
+      "next": "Check the original role lists, blind-break logs and assessor independence by site and date. Keep the studies separate in later comparisons.",
+      "refs": [
+        {
+          "id": "NCT04324606",
+          "at": "Design · masking"
+        },
+        {
+          "id": "NCT04400838",
+          "at": "Design · masking"
+        },
+        {
+          "id": "NCT04444674",
+          "at": "Design · masking description"
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Design · masking"
+        }
+      ]
+    },
+    {
+      "id": "az-ae-register",
+      "area": "Safety",
+      "state": "verified",
+      "title": "Two registries agree on aggregate serious events",
+      "summary": "The European and US safety tables both show 1,039/21,587 and 467/10,793 participants with serious events.",
+      "evidence": "For vaccine and placebo these proportions are 4.81% and 4.33%. The reports describe adverse events during the double-blind period and all-cause mortality across the full study. These windows must remain separate.",
+      "interpretation": "The same sponsor provided the tables. Agreement supports transcription consistency. It cannot settle unequal follow-up or establish the cause of an event.",
+      "next": "Compare serious-event ascertainment and person-time using aligned windows before evaluating the difference.",
+      "refs": [
+        {
+          "id": "eu-az",
+          "at": "Adverse events · reporting groups and totals"
+        },
+        {
+          "id": "NCT04516746",
+          "at": "Adverse events · description and EG000–001"
+        }
+      ]
+    },
+    {
+      "id": "pfizer-figures",
+      "area": "Images",
+      "state": "explained",
+      "title": "The same curve appears in two FDA documents",
+      "summary": "Figure 2 in the briefing and the authorization memo uses identical image pixels for the same first-dose analysis.",
+      "evidence": "The two documents give matching endpoint and population labels. A separate sponsor illustration of neutralization in ages 65–85 also closely matches the EMA assessment. Its figure number changes from 7 to 8, with the same population and assay.",
+      "interpretation": "The records describe the same experiments. Reusing these figures is consistent with review of a common submission. Count each result once.",
+      "next": "Compare source data and plotting code if the time points or curve values are challenged.",
+      "refs": [
+        {
+          "id": "pfizer-brief",
+          "at": "Figure 2, p. 30",
+          "page": 30
+        },
+        {
+          "id": "pfizer-eua",
+          "at": "Figure 2, p. 29",
+          "page": 29
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Figure 7, p. 27",
+          "page": 27
+        },
+        {
+          "id": "pfizer-ema",
+          "at": "Figure 8, p. 66",
+          "page": 66
+        }
+      ]
+    },
+    {
+      "id": "moderna-figures",
+      "area": "Images",
+      "state": "explained",
+      "title": "An unchanged efficacy image survived a table correction",
+      "summary": "Two FDA versions reproduce the same cumulative incidence plot. The underlying clinical population is labeled consistently.",
+      "evidence": "The decoded image for Figure 2 matches exactly between pages 28 and 30. Both describe first COVID-19 after randomization in the modified intention-to-treat population. The nearby single-dose table changed its units.",
+      "interpretation": "The duplicate image reflects repeated presentation of one analysis. The corrected table does not imply a change to this chart.",
+      "next": "Use event times and censoring to rebuild the curve before judging its accuracy.",
+      "refs": [
+        {
+          "id": "moderna-fda",
+          "at": "Figure 2, p. 28",
+          "page": 28
+        },
+        {
+          "id": "moderna-eua",
+          "at": "Figure 2, p. 30",
+          "page": 30
+        }
+      ]
+    },
+    {
+      "id": "az-figures",
+      "area": "Images",
+      "state": "explained",
+      "title": "A matching image spans two different mortality panels",
+      "summary": "The embedded object is identical on pages 9 and 10. Rendering the pages reveals two different parts of one figure.",
+      "evidence": "Page 9 displays the all-cause mortality panel. Page 10 shows the COVID-19 mortality panel, with different axes and curves. The PDF stores both in a single composite and clips it differently on the two pages.",
+      "interpretation": "This is a layout artifact. The underlying image hash alone could have produced a misleading accusation.",
+      "next": "Request the event series and censoring times for numerical validation of the curves.",
+      "refs": [
+        {
+          "id": "az-followup",
+          "at": "Figure 2A, p. 9",
+          "page": 9
+        },
+        {
+          "id": "az-followup",
+          "at": "Figure 2B, p. 10",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "pfizer-label",
+      "area": "Safety",
+      "state": "explained",
+      "title": "The later heart inflammation warning changed the safety record",
+      "summary": "The July 2021 EMA review recommended adding myocarditis and pericarditis to the product information for both mRNA vaccines.",
+      "evidence": "The FDA clinical review describes one vaccine-group pericarditis report and a placebo-group myocarditis report during blinded observation. EMA considered additional reports after authorization when recommending a warning.",
+      "interpretation": "The early trial counts were too small to settle the risk. The later decision changes what a complete safety summary should disclose. Its timing alone cannot establish what was known at launch.",
+      "next": "Compare dated reporting and labeling milestones. In the next study, estimate excess events by age, sex, dose and risk interval against suitable background and infection comparisons.",
+      "refs": [
+        {
+          "id": "pfizer-clinical",
+          "at": "Myocarditis and pericarditis, p. 75",
+          "page": 75
+        },
+        {
+          "id": "warning-mrna",
+          "at": "Committee recommendation and review history"
+        }
+      ]
+    },
+    {
+      "id": "moderna-label",
+      "area": "Safety",
+      "state": "explained",
+      "title": "The 2021 warning identified a limit of early follow-up",
+      "summary": "FDA agreed to change the Moderna fact sheet on 25 June 2021. EMA followed with a 9 July recommendation.",
+      "evidence": "The FDA letter describes reports suggesting elevated myocarditis and pericarditis risk, especially after dose two. It notes uncertainty about longer-term outcomes. Both agencies were considering evidence collected after wider use.",
+      "interpretation": "These warnings belong in the safety timeline. Neither early trial silence nor spontaneous reports alone provide a reliable age-specific causal incidence rate.",
+      "next": "Compare reporting dates with company communications and estimate absolute risk in matched age and sex strata in the separate population analysis.",
+      "refs": [
+        {
+          "id": "warning-moderna",
+          "at": "Warning 5.2, p. 1",
+          "page": 1
+        },
+        {
+          "id": "warning-mrna",
+          "at": "Committee recommendation"
+        }
+      ]
+    },
+    {
+      "id": "az-scope",
+      "area": "Safety",
+      "state": "explained",
+      "title": "The safety review moved to age-specific benefit and harm",
+      "summary": "After the clotting signal, the European Commission asked for a more detailed assessment in April 2021.",
+      "evidence": "The September CHMP report describes the 9 April request to stratify the benefit and risk of Vaxzevria by age, sex and other available factors after unusual clots with low platelets were reported. It also distinguishes questions about subsequent doses.",
+      "interpretation": "A comparison of all clots combined is inadequate for assessing that specific syndrome. The later assessment should be distinguished from evidence available when the first announcements were made.",
+      "next": "For the population comparison, verify the syndrome definition, dose, risk window and infection pressure for each subgroup.",
+      "refs": [
+        {
+          "id": "warning-az",
+          "at": "§1, p. 3",
+          "page": 3
+        },
+        {
+          "id": "az-ema-tts",
+          "at": "Signal assessment, cover and conclusions",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "pfizer-subgroup-sae",
+      "area": "Safety",
+      "state": "issue",
+      "title": "An FDA safety paragraph contradicts the table below it",
+      "summary": "For the HIV subgroup, FDA prose gives serious event rates of 6.6% and 6.9%. The table and its explanatory text show 2% in each arm.",
+      "evidence": "The preceding page introduces the blinded period beginning with dose one. On page 91 the first paragraph refers readers to Table 41. Its two groups have 100 participants each. The serious event row lists two people per arm and the paragraph beneath confirms four participants in total.",
+      "interpretation": "With 100 participants per arm, neither decimal percentage can be an unadjusted proportion of people with the stated event. A misplaced sentence or a different denominator could account for the conflict. The inconsistency belongs to the FDA document.",
+      "next": "Reconcile the cited event listings and denominators before quoting subgroup percentages.",
+      "refs": [
+        {
+          "id": "pfizer-clinical",
+          "at": "Introduction to Table 41, p. 90",
+          "page": 90
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 41 and adjacent text, p. 91",
+          "page": 91
+        }
+      ]
+    }
+  ]
+}

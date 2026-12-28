@@ -1,0 +1,447 @@
+/* Keep all ten destinations visible without a horizontally scrolling menu. */
+@media (min-width: 1411px) {
+  .bar {
+    gap: 26px;
+  }
+  .bar nav {
+    gap: 19px;
+  }
+  .bar nav button {
+    font-size: 13px;
+    gap: 5px;
+  }
+}
+@media (min-width: 1011px) and (max-width: 1250px) {
+  .bar {
+    gap: 15px;
+  }
+  .bar nav {
+    gap: 1vw;
+  }
+  .bar nav button {
+    font-size: clamp(11.5px, 1.05vw, 13px);
+  }
+}
+@media (max-width: 740px) {
+  .bar nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    height: 87px;
+  }
+  .bar nav button,
+  .bar nav button:nth-child(5) {
+    font-size: clamp(10.5px, 2.95vw, 12.5px);
+  }
+}
+.ft .vx-heading h1 {
+  font-size: clamp(32px, 3.35vw, 50px);
+}
+.ft .vx-tabs {
+  gap: 0 clamp(16px, 2.45vw, 38px);
+}
+.ft-hero,
+.ft-split {
+  display: grid;
+  grid-template-columns: 0.84fr 1.16fr;
+  align-items: center;
+  gap: clamp(25px, 3vw, 54px);
+}
+.ft-hero {
+  background: #0d3439;
+  border-radius: 20px;
+  padding: clamp(24px, 3vw, 43px);
+  color: white;
+}
+.ft-hero .vx-kicker {
+  color: #8deacf;
+}
+.ft-hero h2 {
+  font: 510 clamp(30px, 2.9vw, 44px)/1.08 var(--title);
+  margin: 14px 0;
+}
+.ft-hero p {
+  color: #d3e6e5;
+  line-height: 1.55;
+  margin-top: 12px;
+}
+.ft-pick,
+.ft-rate,
+.ft-output {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.ft-pick {
+  margin: 23px 0;
+  font-weight: 600;
+  font-size: 16px;
+}
+.ft-pick span {
+  min-width: 76px;
+}
+.ft-pick input {
+  width: 100%;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #86e1c4;
+  min-height: 26px;
+}
+.ft-rate strong,
+.ft-output strong {
+  font: 540 clamp(42px, 4.1vw, 64px)/1 var(--title);
+  letter-spacing: -0.04em;
+  color: #a6f1dc;
+}
+.ft-rate span,
+.ft-output span {
+  padding-left: 16px;
+  border-left: 1px solid #ffffff47;
+  font-size: 13px;
+}
+.ft-output {
+  margin: 26px 0 15px;
+  flex-wrap: wrap;
+}
+.ft-output strong {
+  color: var(--accent);
+}
+.ft-output span {
+  border-color: var(--line);
+}
+.ft-curve {
+  min-width: 0;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 16px;
+  padding: 20px;
+}
+.ft-split .ft-curve {
+  border: 1px solid var(--line);
+}
+.ft-curve > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: space-between;
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.ft-curve > div span,
+.ft-curve small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.ft-curve > div span:before {
+  content: "";
+  display: inline-block;
+  width: 11px;
+  height: 11px;
+  background: var(--fill);
+  opacity: 0.28;
+  margin-right: 6px;
+  border-radius: 2px;
+}
+.ft-curve svg {
+  display: block;
+  width: 100%;
+  margin: 12px 0 5px;
+  cursor: crosshair;
+  overflow: visible;
+}
+.ft-curve line {
+  stroke: var(--line);
+}
+.ft-curve polygon {
+  fill: var(--fill);
+  opacity: 0.22;
+}
+.ft-curve text {
+  font:
+    15px "Inter Variable",
+    sans-serif;
+  fill: var(--muted);
+}
+.ft-curve polyline {
+  stroke: var(--accent);
+  stroke-linejoin: round;
+}
+.ft-curve path {
+  stroke: var(--muted);
+}
+.ft-curve circle {
+  fill: var(--accent);
+}
+.ft-curve .ft-marker {
+  stroke: var(--paper);
+  stroke-width: 3;
+}
+.ft .rw-feature strong {
+  font-size: clamp(28px, 2.65vw, 37px);
+}
+.ft .rw-card + section.rw-card {
+  margin-top: 19px;
+}
+.ft summary,
+.ft-link {
+  color: var(--accent);
+  cursor: pointer;
+  font-weight: 590;
+  font-size: 14px;
+}
+.ft-context {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 15px;
+}
+.ft-context dl {
+  font-size: 13px;
+  margin: 12px 0;
+}
+.ft-context dl div {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 9px;
+  padding: 6px 0;
+  color: var(--body);
+}
+.ft-context dt {
+  font-weight: 620;
+  color: var(--ink);
+}
+.ft-context .rw-refs,
+.ft-note .rw-refs {
+  margin: 10px 0;
+}
+.ft-link:hover {
+  text-decoration: underline;
+}
+.ft-inline {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 14px;
+  margin: 16px 0;
+  max-width: 900px;
+}
+.ft-note {
+  background: var(--faint);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-top: 18px;
+}
+.ft .rw-table small {
+  display: block;
+  white-space: normal;
+  color: var(--muted);
+  font-size: 12px;
+}
+.ft .rw-table th:first-child {
+  white-space: normal;
+  min-width: 110px;
+}
+.ft .rw-table .ft-locator {
+  text-align: left;
+  font-size: 12px;
+  min-width: 215px;
+  max-width: 360px;
+  white-space: normal;
+}
+.ft .rw-table td {
+  min-width: 110px;
+}
+.ft .ft-matrix .rw-table :is(th, td) {
+  min-width: 0;
+  padding: 9px 5px;
+  text-align: center;
+  font-weight: 580;
+}
+.ft .ft-matrix tbody td {
+  border-left: 2px solid var(--paper);
+  border-bottom: 2px solid var(--paper);
+}
+.ft .rw-field select {
+  max-width: 680px;
+}
+.ft .rw-search {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.ft .ft-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 15px 0;
+}
+.ft-tags button {
+  padding: 6px 11px;
+  background: var(--faint);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--accent);
+}
+.ft-tags button:hover {
+  background: var(--tag);
+}
+.ft-bar {
+  display: flex;
+  text-align: center;
+  margin: 20px 0 30px;
+  background: var(--line);
+  border-radius: 9px;
+  color: var(--body);
+  font-weight: 620;
+  overflow: hidden;
+}
+.ft-bar span {
+  padding: 10px 2px;
+}
+.ft-bar span:first-child {
+  background: var(--btn);
+  color: white;
+}
+.ft-bar span:last-child {
+  flex: 1;
+}
+.ft-meter {
+  display: inline-block;
+  width: clamp(85px, 15vw, 230px);
+  margin-right: 12px;
+  background: var(--line);
+  height: 9px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.ft-meter i {
+  display: block;
+  background: var(--fill);
+  height: 100%;
+}
+.ft-finding {
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+}
+.ft-finding p {
+  max-width: 95ch;
+}
+.ft-finding code {
+  font-size: 12px;
+  color: var(--muted);
+}
+@media (max-width: 1010px) {
+  .ft-hero,
+  .ft-split {
+    grid-template-columns: 1fr;
+  }
+  .ft-hero {
+    gap: 20px;
+  }
+  .ft-curve {
+    margin: auto;
+    width: 100%;
+    max-width: 730px;
+  }
+  .ft .vx-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 5px 10px;
+  }
+  .ft .vx-tabs button {
+    font-size: 13px;
+  }
+  .ft .ft-inline {
+    grid-auto-flow: row;
+  }
+}
+@media (max-width: 630px) {
+  .ft {
+    --pad: 16px;
+  }
+  .ft .vx-tabs {
+    grid-template-columns: 1fr 1fr 1.35fr 1fr;
+    gap: 3px;
+  }
+  .ft .vx-tabs button {
+    font-size: clamp(10px, 2.85vw, 13px);
+    line-height: 1.15;
+  }
+  .ft-hero {
+    padding: 19px 15px;
+  }
+  .ft-hero h2 {
+    font-size: 30px;
+  }
+  .ft-pick {
+    margin: 14px 0;
+  }
+  .ft-pick span {
+    min-width: 65px;
+  }
+  .ft-rate {
+    gap: 11px;
+    flex-wrap: wrap;
+  }
+  .ft-rate span {
+    font-size: 12px;
+    padding-left: 9px;
+  }
+  .ft-curve {
+    padding: 12px;
+  }
+  .ft-curve > div {
+    gap: 2px 6px;
+  }
+  .ft-curve > div span,
+  .ft-curve small {
+    font-size: 11px;
+  }
+  .ft-curve text {
+    font-size: 19px;
+  }
+  .ft-context dl div {
+    grid-template-columns: 1fr;
+    gap: 1px;
+  }
+  .ft .rw-table :is(td, th) {
+    padding: 10px 9px;
+    font-size: 12px;
+  }
+  .ft .rw-table td {
+    min-width: 97px;
+  }
+  .ft .rw-table th:first-child {
+    min-width: 63px;
+  }
+  .ft .rw-table tbody th:first-child {
+    max-width: 140px;
+    background: var(--paper);
+    position: sticky;
+    left: 0;
+    box-shadow: 1px 0 var(--line);
+  }
+  .ft .ft-matrix .rw-table :is(th, td) {
+    min-width: 0;
+    padding: 8px 2px;
+  }
+  .ft .ft-meter {
+    display: none;
+  }
+  .ft-bar {
+    font-size: 11px;
+  }
+}
+
+.ft-hero .ft-infant {
+  margin-top: 12px;
+  color: #a6f1dc;
+}
+.ft .rw-table {
+  background:
+    linear-gradient(to left, var(--paper) 50%, transparent) 100% 0 / 40px 100% no-repeat local,
+    linear-gradient(to left, #0c525323, transparent) 100% 0 / 16px 100% no-repeat scroll;
+}
+@media (max-width: 630px) {
+  .ft .ft-curve text {
+    font-size: 17px;
+  }
+}

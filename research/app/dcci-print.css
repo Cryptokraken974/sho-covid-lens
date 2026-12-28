@@ -1,0 +1,58 @@
+@media print {
+  .dc-print .fp-sheet h1 {
+    font-size: 30pt;
+    max-width: 595px;
+    margin-top: 23px;
+  }
+  .dc-print .dc-forest {
+    display: block;
+    width: 100%;
+    margin-top: 11px;
+    fill: #17373a;
+    font-size: 12px;
+    flex-shrink: 0;
+  }
+  .dc-print .fp-sheet p {
+    font-size: 9.5pt;
+    line-height: 1.41;
+  }
+  .dc-print .fp-sheet .fp-intro {
+    font-size: 11pt;
+  }
+  .dc-print .fp-sheet .fp-small {
+    font-size: 8.8pt;
+  }
+  .dc-print .fp-note p {
+    font-size: 9.35pt;
+  }
+  .dc-print .fp-table {
+    font-size: 8.55pt;
+  }
+  .dc-print .fp-table th,
+  .dc-print .fp-table td {
+    padding: 3.7px 5px;
+  }
+  .dc-print .fp-key {
+    grid-template-columns: 125px 1fr;
+  }
+
+  .dc-print .fp-sheet:is(:nth-of-type(3), :nth-of-type(4), :nth-of-type(8)) .fp-table :is(th, td) {
+    padding-block: 2.35px;
+  }
+  .dc-print .fp-sheet:nth-of-type(4) h3 {
+    margin-top: 11px;
+  }
+  .dc-print .fp-sheet:nth-of-type(4) :is(p, .fp-small) {
+    line-height: 1.32;
+  }
+
+  .dc-print .fp-sheet:nth-of-type(9) .fp-table :is(th, td) {
+    padding-block: 2.4px;
+  }
+  .dc-print .fp-sheet:nth-of-type(9) :is(p, .fp-small) {
+    line-height: 1.32;
+  }
+  .dc-print .fp-sheet:nth-of-type(9) h3 {
+    margin-top: 11px;
+  }
+}

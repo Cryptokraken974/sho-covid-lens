@@ -1,0 +1,1653 @@
+{
+  "sources": [
+    {
+      "id": "severe-fr",
+      "title": "Effectiveness of BNT162b2, mRNA-1273, and ChAdOx1-S vaccines against severe covid-19 outcomes in a nationwide mass vaccination setting: cohort study",
+      "issuer": "Bouillon et al. · BMJ Medicine",
+      "date": "2022-06-13",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9978755.1/PMC9978755.1.pdf",
+      "file": "severe-fr.pdf"
+    },
+    {
+      "id": "severe-fr-supp",
+      "title": "French national cohort · Supplemental Tables 1–8 and variant distribution",
+      "issuer": "Bouillon et al. · BMJ Medicine",
+      "date": "2022-06-13",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9978755.1/bmjmed-2021-000104supp001.pdf",
+      "file": "severe-fr-supp.pdf"
+    },
+    {
+      "id": "severe-uk",
+      "title": "Effectiveness of COVID-19 vaccines against Omicron and Delta hospitalisation, a test negative case-control study",
+      "issuer": "Stowe et al. · Nature Communications",
+      "date": "2022-09-30",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523190.2/PMC9523190.2.pdf",
+      "file": "severe-uk.pdf"
+    },
+    {
+      "id": "severe-uk-supp",
+      "title": "Omicron and Delta hospitalisation · Supplementary information, methods and Tables S1–S16",
+      "issuer": "Stowe et al. · Nature Communications",
+      "date": "2022-09-30",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523190.2/41467_2022_33378_MOESM1_ESM.pdf",
+      "file": "severe-uk-supp.pdf"
+    }
+  ],
+  "estimates": [
+    {
+      "id": "severe-fr-admit-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 91,
+      "low": 91,
+      "high": 92,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 810 vs 8,250 events in 3,702,098 per group (vaccinated first). Median follow-up 62 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, BNT162b2, dose 2, ≥14 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-admit-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 95,
+      "low": 93,
+      "high": 96,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 48 vs 831 events in 426,617 per group (vaccinated first). Median follow-up 64 vs 63 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, mRNA-1273, dose 2, ≥14 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-admit-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 91,
+      "low": 89,
+      "high": 94,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 62 vs 617 events in 1,001,776 per group (vaccinated first). Median follow-up 43 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Mixed second doses and shorter follow-up limit comparisons.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, ChAdOx1-S, dose 2, ≥14 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-death-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 91,
+      "low": 90,
+      "high": 93,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "COVID-19 death",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. Death in hospital attributed to COVID-19. 183 vs 1,778 events in 3,702,098 per group (vaccinated first). Median follow-up 62 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "The data cover in-hospital deaths only.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 9,
+          "at": "Table 3, BNT162b2, dose 2, ≥14 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-death-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 96,
+      "low": 92,
+      "high": 98,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "COVID-19 death",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. Death in hospital attributed to COVID-19. 7 vs 163 events in 426,617 per group (vaccinated first). Median follow-up 64 vs 63 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "The data cover in-hospital deaths only.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 9,
+          "at": "Table 3, mRNA-1273, dose 2, ≥14 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-death-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 88,
+      "low": 68,
+      "high": 95,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "COVID-19 death",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. Death in hospital attributed to COVID-19. 5 vs 45 events in 1,001,776 per group (vaccinated first). Median follow-up 43 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Mixed second doses and shorter follow-up limit comparisons.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 9,
+          "at": "Table 3, ChAdOx1-S, dose 2, ≥14 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-first-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 71,
+      "low": 69,
+      "high": 73,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "1 dose",
+      "window": "0–6 days after dose 1",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 815 vs 3,513 events in 7,161,658 per group (vaccinated first). Median follow-up 6 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Timing check only. Deferral during illness could inflate early estimates.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, BNT162b2, dose 1, 0–6 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-second-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 33,
+      "low": 29,
+      "high": 36,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "1 dose",
+      "window": "7–13 days after dose 1",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 2,025 vs 3,131 events in 6,518,914 per group (vaccinated first). Median follow-up 6 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Timing check only. Deferral during illness could inflate early estimates.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, BNT162b2, dose 1, 7–13 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-first-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 77,
+      "low": 70,
+      "high": 82,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "1 dose",
+      "window": "0–6 days after dose 1",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 75 vs 407 events in 856,599 per group (vaccinated first). Median follow-up 6 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Timing check only. Deferral during illness could inflate early estimates.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, mRNA-1273, dose 1, 0–6 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-second-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 24,
+      "low": 10,
+      "high": 36,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "1 dose",
+      "window": "7–13 days after dose 1",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 241 vs 344 events in 783,793 per group (vaccinated first). Median follow-up 6 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Timing check only. Deferral during illness could inflate early estimates.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, mRNA-1273, dose 1, 7–13 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-first-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 80,
+      "low": 76,
+      "high": 83,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "1 dose",
+      "window": "0–6 days after dose 1",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 165 vs 1,083 events in 3,238,575 per group (vaccinated first). Median follow-up 6 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Timing check only. Deferral during illness could inflate early estimates.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, ChAdOx1-S, dose 1, 0–6 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-second-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 41,
+      "low": 35,
+      "high": 47,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥50 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "1 dose",
+      "window": "7–13 days after dose 1",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 582 vs 949 events in 3,023,849 per group (vaccinated first). Median follow-up 6 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Timing check only. Deferral during illness could inflate early estimates.",
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, ChAdOx1-S, dose 1, 7–13 days, Model 2 and VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age50-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 93,
+      "low": 91,
+      "high": 94,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 50–64 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 91 vs 890 events in 964,839 per group (vaccinated first). Median follow-up 59 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 50–64 years, BNT162b2, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age50-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 89,
+      "low": 80,
+      "high": 94,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 50–64 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 15 vs 97 events in 128,756 per group (vaccinated first). Median follow-up 59 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 50–64 years, mRNA-1273, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age50-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 96,
+      "low": 93,
+      "high": 98,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 50–64 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 17 vs 321 events in 554,588 per group (vaccinated first). Median follow-up 42 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "No ≥85 AstraZeneca row in Table 7. Age totals do not reconcile.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 50–64 years, ChAdOx1-S, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age65-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 94,
+      "low": 93,
+      "high": 95,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 65–74 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 106 vs 1,298 events in 1,085,149 per group (vaccinated first). Median follow-up 64 vs 63 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 65–74 years, BNT162b2, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age65-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 97,
+      "low": 93,
+      "high": 99,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 65–74 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 6 vs 138 events in 137,694 per group (vaccinated first). Median follow-up 64 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 65–74 years, mRNA-1273, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age65-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 89,
+      "low": 83,
+      "high": 92,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 65–74 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 31 vs 240 events in 382,312 per group (vaccinated first). Median follow-up 44 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "No ≥85 AstraZeneca row in Table 7. Age totals do not reconcile.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 65–74 years, ChAdOx1-S, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age75-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 95,
+      "low": 94,
+      "high": 96,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 75–84 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 221 vs 3,141 events in 995,104 per group (vaccinated first). Median follow-up 57 vs 56 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 75–84 years, BNT162b2, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age75-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 98,
+      "low": 96,
+      "high": 99,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 75–84 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 8 vs 313 events in 95,893 per group (vaccinated first). Median follow-up 69 vs 67 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 75–84 years, mRNA-1273, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age75-az",
+      "measure": "VE",
+      "unit": "%",
+      "value": 80,
+      "low": 52,
+      "high": 91,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 75–84 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 8 vs 31 events in 35,292 per group (vaccinated first). Median follow-up 55 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "No ≥85 AstraZeneca row in Table 7. Age totals do not reconcile.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, 75–84 years, ChAdOx1-S, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age85-pfizer",
+      "measure": "VE",
+      "unit": "%",
+      "value": 90,
+      "low": 89,
+      "high": 91,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥85 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 392 vs 2,921 events in 657,006 per group (vaccinated first). Median follow-up 86 vs 83 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, ≥85 years, BNT162b2, adjusted VE"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age85-moderna",
+      "measure": "VE",
+      "unit": "%",
+      "value": 95,
+      "low": 92,
+      "high": 97,
+      "study": "Bouillon et al. 2022",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥85 years",
+      "location": "France",
+      "period": "27 Dec 2020 – 30 Apr 2021 entry, follow-up to 20 Aug 2021",
+      "variant": "Alpha then Delta predominant by period",
+      "dose": "2 doses · grouped by first product",
+      "window": "≥14 days after dose 2",
+      "comparator": "Unvaccinated matched 1:1 on vaccination date. Pairs censored on control vaccination.",
+      "prior": "Adjusted for prior recorded positive test or COVID-19 admission.",
+      "design": "National matched cohort. COVID-19 admission by primary or secondary diagnosis. 19 vs 283 events in 64,274 per group (vaccinated first). Median follow-up 94 vs 92 days.",
+      "adjustment": "100 × (1 − adjusted hazard ratio). Age, sex, region, nursing home at ≥75, deprivation, prior COVID-19, flu vaccination, frailty and comorbidities.",
+      "limitations": "Residual confounding and incidental diagnoses remain possible.",
+      "refs": [
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, ≥85 years, mRNA-1273, adjusted VE"
+        },
+        {
+          "id": "severe-fr-supp",
+          "page": 18,
+          "at": "Table 7 continued, mRNA-1273 vaccinated row"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-az-two-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 53.0,
+      "low": 41.7,
+      "high": 62.0,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × AstraZeneca",
+      "window": "≥175 days after dose 2",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 406 positives and 877 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 2 × AstraZeneca, ≥175 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-pfizer-two-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 65.1,
+      "low": 51.3,
+      "high": 74.9,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × Pfizer",
+      "window": "≥175 days after dose 2",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 108 positives and 272 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 2 × Pfizer, ≥175 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-az-pfizer-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 88.9,
+      "low": 83.8,
+      "high": 92.4,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "az",
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × AstraZeneca + Pfizer",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 63 positives and 415 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 2 × AstraZeneca + Pfizer, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-az-moderna-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 93.0,
+      "low": 86.4,
+      "high": 96.4,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "az",
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × AstraZeneca + Moderna",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 16 positives and 127 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 2 × AstraZeneca + Moderna, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-pfizer-pfizer-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 79.7,
+      "low": 66.3,
+      "high": 87.7,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × Pfizer + Pfizer",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 44 positives and 168 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 2 × Pfizer + Pfizer, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-pfizer-moderna-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 94.3,
+      "low": 85.0,
+      "high": 97.8,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "pfizer",
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × Pfizer + Moderna",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 10 positives and 50 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 2 × Pfizer + Moderna, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-stay-early-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 88.6,
+      "low": 84.9,
+      "high": 91.5,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 134 positives and 762 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 18–64, dose 3, 14–34 days, ≥2 days, primary respiratory"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 17,
+          "at": "Table S9, Omicron, dose 3, 14–34 days, ≥2 days, primary respiratory"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-stay-late-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 67.4,
+      "low": 53.1,
+      "high": 77.4,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "≥105 days after dose 3",
+      "comparator": "Unvaccinated (1,016 positive, 696 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 124 positives and 120 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 18–64, dose 3, ≥105 days, ≥2 days, primary respiratory"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 17,
+          "at": "Table S9, Omicron, dose 3, ≥105 days, ≥2 days, primary respiratory"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-support-early-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 97.1,
+      "low": 92.2,
+      "high": 98.9,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization with oxygen, ventilation or ICU",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (227 positive, 87 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital and oxygen, ventilation or ICU. Vaccinated sample of 9 positives and 107 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 18–64, dose 3, 14–34 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 18,
+          "at": "Table S9, Omicron, dose 3, 14–34 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-support-late-18",
+      "measure": "VE",
+      "unit": "%",
+      "value": 75.9,
+      "low": 15.8,
+      "high": 93.1,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization with oxygen, ventilation or ICU",
+      "population": "Adults 18–64 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "≥105 days after dose 3",
+      "comparator": "Unvaccinated (227 positive, 87 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital and oxygen, ventilation or ICU. Vaccinated sample of 11 positives and 12 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ. The late subgroup is sparse.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 18–64, dose 3, ≥105 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 18,
+          "at": "Table S9, Omicron, dose 3, ≥105 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-az-two-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 53.1,
+      "low": 43.4,
+      "high": 61.2,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "az"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × AstraZeneca",
+      "window": "≥175 days after dose 2",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 640 positives and 1,815 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, 2 × AstraZeneca, ≥175 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-pfizer-two-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 65.4,
+      "low": 56.6,
+      "high": 72.5,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × Pfizer",
+      "window": "≥175 days after dose 2",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 273 positives and 918 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, 2 × Pfizer, ≥175 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-az-pfizer-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 91.3,
+      "low": 88.5,
+      "high": 93.5,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "az",
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × AstraZeneca + Pfizer",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 96 positives and 1,536 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, 2 × AstraZeneca + Pfizer, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-az-moderna-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 92.9,
+      "low": 87.7,
+      "high": 95.9,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "az",
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × AstraZeneca + Moderna",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 22 positives and 223 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, 2 × AstraZeneca + Moderna, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-pfizer-pfizer-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 90.0,
+      "low": 85.4,
+      "high": 93.2,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × Pfizer + Pfizer",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 51 positives and 822 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, 2 × Pfizer + Pfizer, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-pfizer-moderna-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 92.9,
+      "low": 83.0,
+      "high": 97.1,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "pfizer",
+        "moderna"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "2 × Pfizer + Moderna",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 8 positives and 112 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, 2 × Pfizer + Moderna, 14–34 days, ≥2 days primary respiratory, left column"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-stay-early-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 91.3,
+      "low": 89.1,
+      "high": 93.1,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 177 positives and 2,693 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 65+, dose 3, 14–34 days, ≥2 days, primary respiratory"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 20,
+          "at": "Table S10, Omicron, dose 3, 14–34 days, ≥2 days, primary respiratory"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-stay-late-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 85.3,
+      "low": 82.4,
+      "high": 87.6,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "≥105 days after dose 3",
+      "comparator": "Unvaccinated (894 positive, 667 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital. Vaccinated sample of 847 positives and 2,036 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 65+, dose 3, ≥105 days, ≥2 days, primary respiratory"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 20,
+          "at": "Table S10, Omicron, dose 3, ≥105 days, ≥2 days, primary respiratory"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-support-early-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 95.8,
+      "low": 91.3,
+      "high": 97.9,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization with oxygen, ventilation or ICU",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "14–34 days after dose 3",
+      "comparator": "Unvaccinated (215 positive, 70 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital and oxygen, ventilation or ICU. Vaccinated sample of 17 positives and 236 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 65+, dose 3, 14–34 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 21,
+          "at": "Table S10, Omicron, dose 3, 14–34 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-support-late-65",
+      "measure": "VE",
+      "unit": "%",
+      "value": 86.8,
+      "low": 77.1,
+      "high": 92.3,
+      "study": "Stowe et al. 2022",
+      "products": [
+        "mixed"
+      ],
+      "outcome": "Hospitalization with oxygen, ventilation or ICU",
+      "population": "Adults ≥65 years",
+      "location": "England",
+      "period": "Nov 2021 – Feb 2022 (approximate, conflicting dates in supplement)",
+      "variant": "Omicron",
+      "dose": "3 doses · all schedules",
+      "window": "≥105 days after dose 3",
+      "comparator": "Unvaccinated (215 positive, 70 negative). Both groups meet the same admission criteria.",
+      "prior": "Adjusted for prior recorded infection. Tests within 90 days of a prior positive excluded.",
+      "design": "Test-negative study. Primary respiratory diagnosis, ≥2 days in hospital and oxygen, ventilation or ICU. Vaccinated sample of 95 positives and 118 negatives.",
+      "adjustment": "100 × (1 − adjusted odds ratio). Age, sex, week, region, ethnicity, deprivation, prior positives, clinical risk and age-specific factors.",
+      "limitations": "Test-negative sampling precludes absolute risk estimates. Care, coding and testing patterns may differ.",
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, Omicron, age 65+, dose 3, ≥105 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 21,
+          "at": "Table S10, Omicron, dose 3, ≥105 days, ≥2 days, primary respiratory and oxygen, ventilation or ICU"
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "severe-fr-benefit",
+      "title": "Fewer severe outcomes in France across all three products",
+      "summary": "Adults aged 50 and over had lower adjusted rates of COVID-19 admission and in-hospital COVID-19 death from day 14 after dose two.",
+      "evidence": "Admission effectiveness was 91% for Pfizer, 95% for Moderna and 91% for AstraZeneca. In-hospital death estimates were 91%, 96% and 88%. AstraZeneca had 5 vs 45 deaths among 1,001,776 per group, with a wide 68–95% confidence interval for effectiveness.",
+      "interpretation": "The trial headlines concerned symptomatic illness. These data support a separate conclusion on severe disease in the Alpha and Delta era. Comparing each vaccine with its own controls cannot establish the paper’s claim of equal effectiveness.",
+      "limitations": "Among 11,256,832 matched pairs at dose one, 5,130,491 contributed to this analysis. Follow-up ended when a control received a vaccine, among other reasons. Products were grouped by first dose. Median follow-up here was 43 days for AstraZeneca and 62–64 days for the vaccinated mRNA groups.",
+      "estimateIds": [
+        "severe-fr-admit-pfizer",
+        "severe-fr-admit-moderna",
+        "severe-fr-admit-az",
+        "severe-fr-death-pfizer",
+        "severe-fr-death-moderna",
+        "severe-fr-death-az"
+      ],
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 1,
+          "at": "Abstract, conclusions"
+        },
+        {
+          "id": "severe-fr",
+          "page": 3,
+          "at": "Pair matching, censoring and ICD-10 endpoints"
+        },
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, dose two ≥14 days"
+        },
+        {
+          "id": "severe-fr",
+          "page": 9,
+          "at": "Table 3, dose two ≥14 days"
+        },
+        {
+          "id": "severe-fr-supp",
+          "page": 16,
+          "at": "Table 6, sensitivity excluding mixed courses"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-timing",
+      "title": "An early advantage signals selection bias",
+      "summary": "French admission rates already differed sharply in the first week after dose one, when a large protective effect is implausible.",
+      "evidence": "Adjusted effectiveness on days 0–6 was 71% for Pfizer, 77% for Moderna and 80% for AstraZeneca. On days 7–13 the estimates fell to 33%, 24% and 41%. Pfizer alone had 815 admissions versus 3,513 among controls in week one, with 7,161,658 people per group.",
+      "interpretation": "The authors flag this pattern. People who feel ill may postpone a vaccination. Matching on age and adjusting for chronic illness may miss a difference in acute illness on the day of vaccination.",
+      "limitations": "This timing check cannot quantify how much bias remains after dose two. Subtracting the early estimate from a later one would assume constant bias as the risk sets change.",
+      "estimateIds": [
+        "severe-fr-first-pfizer",
+        "severe-fr-second-pfizer",
+        "severe-fr-first-moderna",
+        "severe-fr-second-moderna",
+        "severe-fr-first-az",
+        "severe-fr-second-az"
+      ],
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, dose one, 0–6 and 7–13 days"
+        },
+        {
+          "id": "severe-fr",
+          "page": 11,
+          "at": "Limitations, first week after dose one"
+        },
+        {
+          "id": "severe-fr",
+          "page": 12,
+          "at": "Residual healthy vaccinee bias"
+        }
+      ]
+    },
+    {
+      "id": "severe-fr-age-gap",
+      "title": "The AstraZeneca age breakdown leaves 29,584 pairs unaccounted for",
+      "summary": "The French supplement stops at age 84 for AstraZeneca. The discussion extends the 75–84 estimate of 80% to everyone 75 and older.",
+      "evidence": "AstraZeneca age rows sum to 972,192 per group and 56 vs 592 admissions. Table 2 gives 1,001,776 per group and 62 vs 617. The difference is 29,584 per group and 6 vs 25 admissions. Sex totals reconcile, as do the Pfizer and Moderna age totals.",
+      "interpretation": "Request the ≥85 row and confirm subgroup definitions before generalizing. A second wording issue concerns the claim of at least 90% for mRNA vaccines in every age group. Moderna at 50–64 was 89% (80–94%).",
+      "limitations": "A missing row could reflect a reporting choice or omission. The difference alone cannot identify the ages, establish exclusions from the overall analysis or recover an adjusted effect.",
+      "estimateIds": [
+        "severe-fr-admit-az",
+        "severe-fr-age50-pfizer",
+        "severe-fr-age50-moderna",
+        "severe-fr-age50-az",
+        "severe-fr-age65-pfizer",
+        "severe-fr-age65-moderna",
+        "severe-fr-age65-az",
+        "severe-fr-age75-pfizer",
+        "severe-fr-age75-moderna",
+        "severe-fr-age75-az",
+        "severe-fr-age85-pfizer",
+        "severe-fr-age85-moderna"
+      ],
+      "refs": [
+        {
+          "id": "severe-fr",
+          "page": 4,
+          "at": "Methods, four age bands"
+        },
+        {
+          "id": "severe-fr",
+          "page": 6,
+          "at": "Subgroup results, ages 75–84 and mRNA claim"
+        },
+        {
+          "id": "severe-fr",
+          "page": 8,
+          "at": "Table 2, ≥14 days after dose two"
+        },
+        {
+          "id": "severe-fr",
+          "page": 11,
+          "at": "Discussion, ages ≥75"
+        },
+        {
+          "id": "severe-fr-supp",
+          "page": 17,
+          "at": "Table 7, admissions by product and age"
+        },
+        {
+          "id": "severe-fr-supp",
+          "page": 18,
+          "at": "Table 7 ends after the Moderna row"
+        },
+        {
+          "id": "severe-fr-supp",
+          "page": 19,
+          "at": "Table 8, admissions by sex"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-severity",
+      "title": "Age, time and the admission definition change the estimate",
+      "summary": "In England during Omicron, the apparent decline after dose three was larger at ages 18–64 than at ages 65 and over.",
+      "evidence": "For primary respiratory stays of at least two days, effectiveness at 14–34 versus ≥105 days was 88.6% vs 67.4% at ages 18–64 and 91.3% vs 85.3% at ≥65. Requiring oxygen, ventilation or intensive care raised the younger estimates to 97.1% and 75.9%.",
+      "interpretation": "Restricting to severe respiratory disease reduces incidental diagnoses and changes the outcome. These comparisons pool products. Time since vaccination also tracks who became eligible first.",
+      "limitations": "The younger late estimate for the stricter endpoint has a 15.8–93.1% interval, based on only 11 positive and 12 negative tests in that vaccinated stratum. A difference between point estimates alone cannot establish differing waning rates.",
+      "estimateIds": [
+        "severe-uk-stay-early-18",
+        "severe-uk-stay-late-18",
+        "severe-uk-support-early-18",
+        "severe-uk-support-late-18",
+        "severe-uk-stay-early-65",
+        "severe-uk-stay-late-65",
+        "severe-uk-support-early-65",
+        "severe-uk-support-late-65"
+      ],
+      "refs": [
+        {
+          "id": "severe-uk",
+          "page": 4,
+          "at": "Table 1, dose three, primary respiratory ≥2 days with and without interventions"
+        },
+        {
+          "id": "severe-uk",
+          "page": 7,
+          "at": "Table 2, endpoints 9 and 12"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 18,
+          "at": "Table S9, Omicron intervention counts"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 21,
+          "at": "Table S10, Omicron intervention counts"
+        }
+      ]
+    },
+    {
+      "id": "severe-uk-calendar",
+      "title": "The Omicron study prints an impossible date range",
+      "summary": "The supplement starts the Omicron analysis in November 2022 and ends it in February 2022. The main methods place the final control sampling period in November 2021 to February 2022.",
+      "evidence": "For adults ≥65 primed with AstraZeneca, effectiveness against a primary respiratory stay of at least two days was 53.1% from day 175 after dose two, 91.3% at 14–34 days after a Pfizer third dose and 92.9% after a Moderna third dose in that same window.",
+      "interpretation": "Each regimen uses unvaccinated people as the reference. These point estimates do not measure the incremental benefit of boosting directly. Check the actual date filters against code before reproducing them.",
+      "limitations": "A transcription error is plausible. Supplementary methods give 23 February 2022 as the test cutoff, but the flow diagram gives 2 February. We retain approximate months and leave the exact analysis dates unresolved.",
+      "estimateIds": [
+        "severe-uk-az-two-65",
+        "severe-uk-az-pfizer-65",
+        "severe-uk-az-moderna-65",
+        "severe-uk-pfizer-two-65",
+        "severe-uk-pfizer-pfizer-65",
+        "severe-uk-pfizer-moderna-65",
+        "severe-uk-az-two-18",
+        "severe-uk-az-pfizer-18",
+        "severe-uk-az-moderna-18",
+        "severe-uk-pfizer-two-18",
+        "severe-uk-pfizer-pfizer-18",
+        "severe-uk-pfizer-moderna-18"
+      ],
+      "refs": [
+        {
+          "id": "severe-uk-supp",
+          "page": 1,
+          "at": "Text S1, final sentence on variant classification"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 2,
+          "at": "Secondary care hospital admission data, test cutoff"
+        },
+        {
+          "id": "severe-uk",
+          "page": 6,
+          "at": "Selection of PCR negative controls"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 25,
+          "at": "Table S13, 18–64, primary respiratory stays"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 26,
+          "at": "Table S14, ≥65, primary respiratory stays"
+        },
+        {
+          "id": "severe-uk-supp",
+          "page": 28,
+          "at": "Figure S1, dates on flow diagram"
+        }
+      ]
+    }
+  ]
+}

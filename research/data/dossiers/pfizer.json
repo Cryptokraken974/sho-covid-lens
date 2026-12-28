@@ -1,0 +1,843 @@
+{
+  "sources": [
+    {
+      "id": "pfizer-interim",
+      "title": "First interim analysis of the phase 3 trial",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2020-11-09",
+      "url": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2020/11/pfizer-and-biontech-announce-vaccine-candidate-against-covid-19.html",
+      "file": "pfizer-interim.html"
+    },
+    {
+      "id": "pfizer-nov",
+      "title": "Phase 3 efficacy announcement",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2020-11-18",
+      "url": "https://www.biontech.com/us/en/home/mediaroom/news/press-releases/2020/11/pfizer-and-biontech-conclude-phase-3-study-covid-19-vaccine.html",
+      "file": "pfizer-nov.html"
+    },
+    {
+      "id": "pfizer-sponsor",
+      "title": "BNT162b2 sponsor briefing for the FDA advisory committee",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2020-12-10",
+      "url": "https://www.fda.gov/media/144246/download",
+      "file": "pfizer-sponsor.pdf"
+    },
+    {
+      "id": "pfizer-brief",
+      "title": "Pfizer-BioNTech vaccine advisory committee briefing",
+      "issuer": "FDA",
+      "date": "2020-12-10",
+      "url": "https://www.fda.gov/media/144245/download",
+      "file": "pfizer-brief.pdf"
+    },
+    {
+      "id": "pfizer-eua",
+      "title": "Original Pfizer-BioNTech emergency authorization review",
+      "issuer": "FDA",
+      "date": "2020-12-11",
+      "url": "https://www.fda.gov/media/144416/download",
+      "file": "pfizer-eua.pdf"
+    },
+    {
+      "id": "pfizer-apr",
+      "title": "Six-month update on efficacy and safety (German edition)",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2021-04-01",
+      "url": "https://www.biontech.com/de/de/home/mediaroom/news/press-releases/2021/04/pfizer-and-biontech-confirm-high-efficacy-and-no-serious-safety.html",
+      "file": "pfizer-apr.html"
+    },
+    {
+      "id": "pfizer-youth",
+      "title": "Emergency authorization review for ages 12–15",
+      "issuer": "FDA",
+      "date": "2021-05-10",
+      "url": "https://www.fda.gov/media/149528/download",
+      "file": "pfizer-youth.pdf"
+    },
+    {
+      "id": "pfizer-clinical",
+      "title": "Comirnaty clinical review, revised safety sections",
+      "issuer": "FDA",
+      "date": "2021-08-23",
+      "url": "https://www.fda.gov/media/152256/download",
+      "file": "pfizer-clinical.pdf"
+    },
+    {
+      "id": "pfizer-stats",
+      "title": "Comirnaty statistical review for original licensure, STN 125742/0",
+      "issuer": "FDA",
+      "date": "2021-08",
+      "url": "https://www.fda.gov/media/152253/download",
+      "file": "pfizer-stats.pdf"
+    },
+    {
+      "id": "pfizer-basis",
+      "title": "Comirnaty summary basis for regulatory action",
+      "issuer": "FDA",
+      "date": "2021-11-08",
+      "url": "https://www.fda.gov/media/151733/download",
+      "file": "pfizer-basis.pdf"
+    },
+    {
+      "id": "pfizer-protocol",
+      "title": "C4591001 protocol, amendment 20 and change history",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2022-09-15",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/28/NCT04368728/Prot_000.pdf",
+      "file": "pfizer-protocol.pdf"
+    },
+    {
+      "id": "pfizer-sap",
+      "title": "C4591001 statistical analysis plan, version 10",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2022-10-07",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/28/NCT04368728/SAP_001.pdf",
+      "file": "pfizer-sap.pdf"
+    },
+    {
+      "id": "pfizer-ema",
+      "title": "Comirnaty initial assessment, second correction",
+      "issuer": "EMA",
+      "date": "2023-10-20",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/comirnaty-epar-public-assessment-report_en.pdf",
+      "file": "pfizer-ema.pdf"
+    },
+    {
+      "id": "pfizer-results",
+      "title": "C4591001 results for participants, phases 1–3",
+      "issuer": "Pfizer / BioNTech",
+      "date": "2023-11-03",
+      "url": "https://www.pfizer.com/sites/default/files/plsr-studies/C4591001%20Plain%20Language%20Study%20Results%20Summary%20%28PLSRS%29%20Phase%202-4.pdf",
+      "file": "pfizer-results.pdf"
+    }
+  ],
+  "findings": [
+    {
+      "id": "pfizer-episode",
+      "area": "Conduct",
+      "state": "issue",
+      "title": "FDA rejected a merged placebo case",
+      "summary": "The sponsor counted a case that began after unblinding, then removed it after FDA review.",
+      "evidence": "An illness ending December 11, 2020 had a negative PCR result. The participant learned their assignment on December 16. A new illness with a positive test began December 17. The sponsor linked the episodes through hospitalization. FDA found the gap exceeded the four-day rule and hospitalization alone did not establish continuity. Revised tables arrived August 5, 2021.",
+      "interpretation": "Counting this case favored the vaccine. Keeping published person-time fixed, using 834 instead of 833 placebo cases would raise the age 16+ estimate from 91.113% to 91.124%. Both round to 91.1%. Nine other placebo cases began on the day of unblinding and were retained.",
+      "next": "Check time-stamped symptom and unblinding logs in both arms. Apply one episode rule to every case near unblinding.",
+      "refs": [
+        {
+          "id": "pfizer-stats",
+          "at": "Reviewer comments 2–3, p. 18",
+          "page": 18
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Corrected Table 4, p. 17",
+          "page": 17
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "Amendment 7 history, p. 9",
+          "page": 9
+        },
+        {
+          "id": "pfizer-sap",
+          "at": "Appendix 3, p. 94",
+          "page": 94
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          77,
+          833
+        ],
+        "base": [
+          6092,
+          5857
+        ],
+        "reported": 91.1
+      }
+    },
+    {
+      "id": "pfizer-consent",
+      "area": "Conduct",
+      "state": "issue",
+      "title": "One randomization lacked signed consent",
+      "summary": "The sponsor disclosed a missing signature and two dosing errors in the November safety cohort.",
+      "evidence": "The protocol requires written consent before enrollment or procedures. A footnote to sponsor Table 5 records one randomization without signed consent and exclusion from analysis. It separately records two people who received both study products and an additional unscheduled vaccine dose. A larger, later FDA table lists four such dosing errors.",
+      "interpretation": "These are documented process failures. The records do not establish whether the person lacking a signature received a dose. The two and four reports cover different cohorts and may overlap.",
+      "next": "Check the consent audit trail, drug accountability and corrective actions. Link dosing errors to as-treated safety and randomized efficacy records.",
+      "refs": [
+        {
+          "id": "pfizer-sponsor",
+          "at": "Table 5 notes, p. 34",
+          "page": 34
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Table 2, p. 18",
+          "page": 18
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "Phase 2/3 visit 1, §8.11.2.1, pp. 144–145",
+          "page": 144
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 13 notes, p. 43",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "id": "pfizer-oversight",
+      "area": "Participants",
+      "state": "issue",
+      "title": "Oversight failures led to 43 exclusions",
+      "summary": "FDA restored 43 excluded people in a sensitivity analysis and obtained the same rounded efficacy after dose one.",
+      "evidence": "The analysis plan defines the dose-one population as all randomized participants given at least one injection. A quality event involving inadequate investigator oversight removed 21 vaccine and 22 placebo recipients. FDA restored them, moving case counts from 128 versus 998 to 129 versus 1,003. Both estimates were 87.6%. The safety table separately excludes 10 for inadequate oversight.",
+      "interpretation": "This departure from the dosing rule matters for auditability. The sensitivity test addresses this particular efficacy analysis. It cannot establish the validity of the underlying records or explain the smaller safety exclusion count. FDA reported no deficiencies affecting submitted data at nine inspected sites. The study involved 153 sites.",
+      "next": "Obtain the quality investigation, source-record verification and participant-level reconciliation of the 43 and 10 exclusions. Check other sites for the same failure.",
+      "refs": [
+        {
+          "id": "pfizer-stats",
+          "at": "Reviewer comments, pp. 15–16",
+          "page": 15
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Table 7 and sensitivity analysis, p. 21",
+          "page": 21
+        },
+        {
+          "id": "pfizer-sap",
+          "at": "Analysis sets, p. 41",
+          "page": 41
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Tables 12–13, pp. 41–43",
+          "page": 42
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "§3.2, p. 15",
+          "page": 15
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "§6.1.6, p. 10",
+          "page": 10
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          128,
+          998
+        ],
+        "base": [
+          8155,
+          7874
+        ],
+        "reported": 87.6
+      }
+    },
+    {
+      "id": "pfizer-imbalance",
+      "area": "Participants",
+      "state": "question",
+      "title": "More exclusions for deviations in the vaccine arm",
+      "summary": "Other major deviations excluded about four times as many vaccine recipients as placebo recipients in the March review.",
+      "evidence": "In November 2020, 1,790 of 21,823 versus 1,584 of 21,828 randomized participants fell outside the day-seven evaluable set. Other important deviations affected 311 versus 60. In the later age 16+ review the equivalent category was 240 of 22,085 versus 58 of 22,080, a 4.14-fold ratio. FDA prose says 60 placebo deviations, while both later tables say 58. Reasons can overlap.",
+      "interpretation": "FDA attributed 203 vaccine and 23 placebo deviations to product administration, including 76 vaccine dilution errors and 110 vaccine storage or shipping excursions. These explain much of the asymmetry. The broader March analysis from seven days after dose two gave 91.0% versus 90.9% in evaluable participants regardless of prior infection.",
+      "next": "Compare dated deviation decisions, site and lot clusters, and COVID-19 outcomes among excluded people. Reconcile 58 versus 60 and the changing populations.",
+      "refs": [
+        {
+          "id": "pfizer-brief",
+          "at": "Table 2, p. 18",
+          "page": 18
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Reason breakdown, p. 40",
+          "page": 40
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 12, p. 41",
+          "page": 41
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Disposition and reviewer comments, pp. 14–15",
+          "page": 15
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Tables 6–7, pp. 20–21",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "pfizer-symptoms",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "FDA’s symptom counts do not add up",
+      "summary": "The FDA clinical review gives three incompatible totals for people with symptoms but no confirmed case.",
+      "evidence": "For the second primary endpoint through March 13, 2021, FDA reports 4,931 participants. Its arm counts total 2,285 + 2,636 = 4,921. The PCR categories total 4,331 negative + 699 unknown or unavailable = 5,030. The 699 missing results do break down correctly into 477 swabs not taken, 168 outside the window and 54 unavailable results.",
+      "interpretation": "The arm total falls short by 10. The category sum exceeds the stated total by 99. A transcription error or multiple episodes per person could contribute. The paragraph describes participants and treats the categories as a partition. This is a reporting inconsistency in the FDA memo. It cannot establish fabricated observations.",
+      "next": "Request the original sponsor table, distinguishing unique people from illness episodes, and intersect the negative and missing groups before recomputing proportions.",
+      "refs": [
+        {
+          "id": "pfizer-clinical",
+          "at": "Suspected COVID-19 cases, p. 70",
+          "page": 70
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Revision note on omitted safety material, p. 1",
+          "page": 1
+        }
+      ]
+    },
+    {
+      "id": "pfizer-missing",
+      "area": "Efficacy",
+      "state": "question",
+      "title": "Missing swabs affected who counted as at risk",
+      "summary": "FDA questioned exclusion of people with unconfirmed illness even after they had entered the efficacy window.",
+      "evidence": "For the March analysis without prior infection, 279 vaccine and 369 placebo recipients reported symptoms but lacked usable PCR results. Across 500 imputations per scenario the reported average efficacy was 90.76% assuming missingness at random. A stress test assigning 85.9% positivity among missing vaccine tests versus 28.5% for placebo gave 66.85%.",
+      "interpretation": "These estimates depend on modeling assumptions. The 648 people in this analysis differ in scope from the 699 in the broader endpoint. Neither count should be combined with the earlier 3,410 unconfirmed illnesses, which spanned the study and included symptoms shortly after injection.",
+      "next": "Obtain swab dates, negative results, reasons and site-level missingness. Recalculate with censoring at first missing test and alternative assumptions by arm.",
+      "refs": [
+        {
+          "id": "pfizer-stats",
+          "at": "Reviewer comment 4, p. 18",
+          "page": 18
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Table 5, p. 19",
+          "page": 19
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Broader population, p. 70",
+          "page": 70
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "November cutoff, p. 42",
+          "page": 42
+        }
+      ]
+    },
+    {
+      "id": "pfizer-timing",
+      "area": "Safety",
+      "state": "issue",
+      "title": "FDA’s death timeline omits early events in its summary",
+      "summary": "The clinical review describes a 62–142 day range, yet its own table includes six shorter intervals.",
+      "evidence": "FDA counted 21 deaths after vaccination, including two people who crossed over from placebo. Table 32 lists intervals of 3, 4, 25, 30, 35 and 41 days after the last dose, all below 62. The December 2020 review already described a death three days after dose one. The March cutoff included 15 versus 14 deaths during blinded follow-up, and 21 versus 17 grouped by exposure through the full cutoff.",
+      "interpretation": "The inconsistency concerns the FDA narrative. The deaths are listed. Different follow-up times and crossover limit crude comparisons. FDA considered a vaccine relationship unlikely. Timing alone cannot establish cause.",
+      "next": "Verify event onset versus death dates, last dose and treatment histories. Separate randomized blinded time from post-crossover person-time before comparing rates.",
+      "refs": [
+        {
+          "id": "pfizer-clinical",
+          "at": "§6.1.12.3, p. 70",
+          "page": 70
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 32, pp. 71–72",
+          "page": 71
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Deaths, p. 41",
+          "page": 41
+        },
+        {
+          "id": "pfizer-basis",
+          "at": "Deaths, p. 23",
+          "page": 23
+        }
+      ]
+    },
+    {
+      "id": "pfizer-cutoff",
+      "area": "Versions",
+      "state": "question",
+      "title": "Pfizer’s participant summary gives a later end date",
+      "summary": "The 2023 summary shows the original November counts under a December 3 monitoring date.",
+      "evidence": "Pfizer’s Figure 3 shows 8 of 18,198 versus 162 of 18,325 and 9 of 19,965 versus 169 of 20,172. The sponsor’s original Tables 9 and 10 show those same counts and denominators, with November 14, 2020 as the cutoff and November 16 as the snapshot. The later summary calls December 3 the end of monitoring for these results.",
+      "interpretation": "The eight numbers match across both sources. Monitoring, data extraction and analysis may have different dates. The summary leaves the additional 19 days unexplained. Identical counts alone do not show whether anyone was omitted.",
+      "next": "Request the date definitions and cumulative event listing for November 15 to December 3. Check how censored participants contributed time.",
+      "refs": [
+        {
+          "id": "pfizer-results",
+          "at": "Figure 3 and surrounding text, pp. 13–14",
+          "page": 13
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Tables 9–10, pp. 55–56",
+          "page": 55
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Event-driven analysis, p. 43",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "id": "pfizer-review",
+      "area": "Conduct",
+      "state": "question",
+      "title": "Blinded case review changed after the first results",
+      "summary": "The protocol changed after the November analysis and the later tables record 44 versus 11 early unblindings.",
+      "evidence": "The observer-blind design separated vaccine handlers and injectors from blinded safety evaluators. Three medically qualified Pfizer staff reviewed cases while blinded through the final efficacy analysis. Amendment 10 on December 1, 2020 removed this requirement for further cases and allowed placebo recipients to be vaccinated. Eligibility-based unblinding began December 14.",
+      "interpretation": "The age 16+ table excludes 44 vaccine versus 11 placebo participants unblinded before day seven after dose two. The counts leave timing, reason and assessor knowledge unresolved. Unblinded preparation was planned. Removing the reviewer requirement does not establish that later assessors actually knew assignments.",
+      "next": "Check the contemporaneous blinding plan, case reviewer assignments, break-code reasons and site access logs against symptom and adjudication dates.",
+      "refs": [
+        {
+          "id": "pfizer-protocol",
+          "at": "Amendment 10 history, p. 7",
+          "page": 7
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "Site and sponsor roles, pp. 98–99",
+          "page": 98
+        },
+        {
+          "id": "pfizer-protocol",
+          "at": "Case reviewers, p. 218",
+          "page": 218
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Continuation plan, pp. 16–17",
+          "page": 16
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Unblinding timeline, p. 3",
+          "page": 3
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Disposition, p. 15",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "pfizer-duration",
+      "area": "Reporting",
+      "state": "question",
+      "title": "Six-month follow-up mixed blinded and open periods",
+      "summary": "The April announcement cites over 12,000 vaccinees followed for six months, but only 1,778 reached that milestone while blinded.",
+      "evidence": "The March 13 cutoff contains 12,006 vaccine recipients with six months of combined safety follow-up. In the blinded safety comparison, 1,778 of 22,026 vaccine recipients and 1,304 of 22,021 placebo recipients reached six months after dose two. In the broader efficacy analysis, the reported estimates were 96.0% from day seven to under two months, 90.1% at two to four months and 83.7% from four months onward.",
+      "interpretation": "The 12,000 figure is supported for cumulative safety. The pooled efficacy estimate from day seven cannot describe protection precisely at month six. Calendar time, exposure and who remained blinded could influence later estimates.",
+      "next": "Separate blinded safety time from open-label time. Fit calendar-time and site-adjusted estimates with sensitivity to informative unblinding.",
+      "refs": [
+        {
+          "id": "pfizer-apr",
+          "at": "Opening safety and efficacy claims"
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Tables 10–11, p. 40",
+          "page": 40
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 13, p. 42",
+          "page": 42
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 20, pp. 51–52",
+          "page": 51
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Safety follow-up definitions, p. 56",
+          "page": 56
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          24,
+          128
+        ],
+        "base": [
+          1028,
+          893
+        ],
+        "reported": 83.7
+      }
+    },
+    {
+      "id": "pfizer-primary",
+      "area": "Efficacy",
+      "state": "verified",
+      "title": "The November 95% estimate reproduces",
+      "summary": "Person-time and confirmed symptomatic cases reproduce both primary estimates within reported rounding.",
+      "evidence": "Among participants without prior evidence of infection, 8 cases in 2,214 vaccine person-years versus 162 in 2,222 placebo person-years give 95.04% efficacy. The reported 95% credible interval was 90.3% to 97.6%. Across prior-infection groups, 9 in 2,332 versus 169 in 2,345 give 94.64%. Both round to the press release’s 95% at whole-percent precision.",
+      "interpretation": "The window starts seven days after dose two. The crude case fractions using 18,198 and 18,325 give a difference of 0.84 percentage points over this short observation period. The endpoint does not measure transmission, all infections, or mortality.",
+      "next": "For comparisons, retain the symptomatic case definition, eligibility, exposure time and calendar cutoff. Do not treat this as annual protection.",
+      "refs": [
+        {
+          "id": "pfizer-nov",
+          "at": "First two paragraphs"
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Tables 9–10, pp. 55–56",
+          "page": 55
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Table 6, p. 24",
+          "page": 24
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Transmission limitations, p. 48",
+          "page": 48
+        },
+        {
+          "id": "pfizer-sap",
+          "at": "Symptomatic case definition, p. 94",
+          "page": 94
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          8,
+          162
+        ],
+        "base": [
+          2214,
+          2222
+        ],
+        "reported": 95.0
+      }
+    },
+    {
+      "id": "pfizer-severe",
+      "area": "Reporting",
+      "state": "explained",
+      "title": "Ten severe cases shrink to four under the later window",
+      "summary": "The November release cited one severe case versus nine across the trial, while the key day-seven analysis counted one versus three.",
+      "evidence": "The press figures match sponsor Table 18 after dose one. Table 16 starts seven days after dose two in evaluable participants without prior infection. It shows a 66.4% estimate with a 95% interval spanning −124.8% to 96.3%. FDA marked that secondary endpoint unsuccessful at the November cutoff.",
+      "interpretation": "The reported severe case count was real in a broader population. The announcement put it alongside the narrower primary efficacy result without spelling out the different window. The early four cases left substantial uncertainty about severe disease.",
+      "next": "Compare severe outcomes using identical analysis sets and time windows. Keep the later March update separate.",
+      "refs": [
+        {
+          "id": "pfizer-nov",
+          "at": "Severe cases, second paragraph"
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Table 18, p. 67",
+          "page": 67
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Table 16, p. 65",
+          "page": 65
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Table 11, p. 31",
+          "page": 31
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          1,
+          3
+        ],
+        "base": [
+          2215,
+          2232
+        ],
+        "reported": 66.4
+      }
+    },
+    {
+      "id": "pfizer-severedef",
+      "area": "Efficacy",
+      "state": "question",
+      "title": "A 100% severe-disease estimate depended on case rules",
+      "summary": "The April update distinguished two definitions, and FDA later documented a fatal vaccine breakthrough outside the efficacy counts.",
+      "evidence": "The release reported 100% under the CDC definition and 95.3% under FDA criteria. For ages 16+, the FDA review shows 0 versus 31 and 1 versus 21 respectively. The qualifying vaccine case had oxygen saturation of 93% without hospitalization. A different vaccine recipient died of COVID-19 pneumonia. FDA reported that the positive test did not meet protocol specifications for efficacy.",
+      "interpretation": "The death appears in the safety record. A zero in a restricted efficacy table does not mean no deaths. The release’s 32 severe placebo cases under CDC criteria also differ by one from the later review. The records here do not identify which case changed.",
+      "next": "Check assay documentation and timing for all seven deaths attributed to COVID-19, including whether participants were still blinded. Recalculate using a uniform clinical definition across arms.",
+      "refs": [
+        {
+          "id": "pfizer-apr",
+          "at": "Über die Datenanalyse, severe outcomes"
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Table 21, p. 53",
+          "page": 53
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "CDC definition, p. 55",
+          "page": 55
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Deaths and test eligibility, pp. 70–71",
+          "page": 70
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Appendix C, p. 106",
+          "page": 106
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Table 10, p. 24",
+          "page": 24
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          1,
+          21
+        ],
+        "base": [
+          6103,
+          5971
+        ],
+        "reported": 95.3
+      }
+    },
+    {
+      "id": "pfizer-later",
+      "area": "Versions",
+      "state": "explained",
+      "title": "The April update’s extra 17 placebo cases can be traced",
+      "summary": "The April 91.3% and FDA’s 91.1% estimates align after accounting for age range and a later case correction.",
+      "evidence": "The April release gave 77 versus 850 cases through March 13. The registry’s posted rates and person-time imply those same counts. For ages 16+, FDA’s corrected table has 77 versus 833. Ages 12–15 contributed 0 versus 16 cases without prior infection. FDA also documented removal of one additional placebo case. Thus 833 + 16 + 1 = 850.",
+      "interpretation": "The aggregate numbers fit. The contribution of the corrected case to the earlier announcement remains an inference because the release does not provide case identifiers. The estimates share participants and cannot be counted as independent evidence.",
+      "next": "Obtain the dated April analysis dataset and the August revision log to confirm the bridge at participant level.",
+      "refs": [
+        {
+          "id": "pfizer-apr",
+          "at": "Über die Datenanalyse, 927 cases"
+        },
+        {
+          "id": "NCT04368728",
+          "at": "Primary outcome 55, incidence without prior infection, 6.247 and 6.003 thousand person-years"
+        },
+        {
+          "id": "pfizer-youth",
+          "at": "Table 12, p. 21",
+          "page": 21
+        },
+        {
+          "id": "pfizer-stats",
+          "at": "Table 4 and reviewer comment 3, pp. 17–18",
+          "page": 17
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          77,
+          850
+        ],
+        "base": [
+          6247,
+          6003
+        ],
+        "reported": 91.3
+      }
+    },
+    {
+      "id": "pfizer-interim",
+      "area": "Versions",
+      "state": "explained",
+      "title": "The first look moved from 32 to 94 cases",
+      "summary": "The sponsor disclosed the change, and the dated protocol history places it before the interim review.",
+      "evidence": "Amendment 9 dated October 29, 2020 removed the 32-case look and specified thresholds of at least 62, 92 and 120. The November 9 announcement said 94 cases were available when FDA discussions ended. The monitoring committee reviewed them on November 8. The sponsor later reported 4 versus 90 and a 95.5% estimate. The updated plan retains the original design table and notes the skipped look.",
+      "interpretation": "The case threshold was a minimum. This record supports a disclosed amendment. The protocol and analysis plan here are later consolidated versions and do not independently establish who saw results before the change.",
+      "next": "Check signed contemporaneous versions, monitoring committee minutes and first-access timestamps to verify the decision preceded any treatment-level look.",
+      "refs": [
+        {
+          "id": "pfizer-protocol",
+          "at": "Amendment 9 history, p. 8",
+          "page": 8
+        },
+        {
+          "id": "pfizer-interim",
+          "at": "Timing of first analysis"
+        },
+        {
+          "id": "pfizer-ema",
+          "at": "Interim chronology, pp. 94–95",
+          "page": 94
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Interim analysis, p. 54",
+          "page": 54
+        },
+        {
+          "id": "pfizer-sap",
+          "at": "Table 12 and design note, p. 87",
+          "page": 87
+        }
+      ]
+    },
+    {
+      "id": "pfizer-pregnancy",
+      "area": "Versions",
+      "state": "explained",
+      "title": "The next FDA memo reconciles four missing pregnancies",
+      "summary": "Four timing categories in the December 10 briefing sum to 19, although the briefing reports 23 pregnancies.",
+      "evidence": "Relative to the last menstrual period, the briefing reports 5 before, 8 within 30 days, 1 later and 5 unknown. The arm-level numbers give 6, 10, 2 and 5. The December 11 authorization review uses the latter totals, reconciling all 23. Both versions use the November 14 cutoff.",
+      "interpretation": "This pattern supports an error in the earlier FDA totals. It gives no evidence that outcomes were removed. The later clinical review says birth outcomes, ongoing pregnancies and unknown outcomes were missing from the standard clinical database report.",
+      "next": "Reconcile exposure dates and completed outcomes with separate pregnancy follow-up records before estimating risks.",
+      "refs": [
+        {
+          "id": "pfizer-brief",
+          "at": "Pregnancies, p. 42",
+          "page": 42
+        },
+        {
+          "id": "pfizer-eua",
+          "at": "Pregnancies, pp. 41–42",
+          "page": 41
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "§9.1.1 and Tables 35–36, pp. 83–84",
+          "page": 84
+        }
+      ]
+    },
+    {
+      "id": "pfizer-before",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "EMA’s narrative conflicts with its own first-dose table",
+      "summary": "EMA says 36 of 50 vaccine cases occurred before dose two, while both EMA and sponsor tables show 39.",
+      "evidence": "The matched rows for the November cutoff show 39 + 2 + 9 = 50 vaccine cases and 82 + 21 + 172 = 275 placebo cases across non-overlapping dose intervals. The pre-dose-two estimate is 100 × (1 − 39/82) = 52.4%. Using 36 instead would yield 56.1%.",
+      "interpretation": "The sponsor and EMA tables and the reported 52.4% estimate agree. A transcription error in EMA’s narrative is plausible. This conflict does not alter the separate 95% primary result.",
+      "next": "Use the tabulated split for reproduction. Confirm the discrepancy against the source case listing and any further EMA correction.",
+      "refs": [
+        {
+          "id": "pfizer-ema",
+          "at": "Narrative, p. 95",
+          "page": 95
+        },
+        {
+          "id": "pfizer-ema",
+          "at": "Table 7, p. 82",
+          "page": 82
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Table 11, p. 57",
+          "page": 57
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          50,
+          275
+        ],
+        "base": [
+          4015,
+          3982
+        ],
+        "reported": 82.0
+      }
+    },
+    {
+      "id": "pfizer-safety",
+      "area": "Safety",
+      "state": "question",
+      "title": "The safety headline left numerical imbalances unstated",
+      "summary": "The monitoring committee’s assessment in November differed in scope from the full adverse-event tables.",
+      "evidence": "The companies reported no serious safety concern from the monitoring committee. They disclosed severe fatigue at 3.8% and headache at 2.0% after dose two, matching the sponsor briefing. That briefing also lists 64 versus 6 reports of enlarged lymph nodes. FDA noted 4 versus 0 reports of Bell’s palsy by November, later 4 versus 2 during blinded follow-up and three more after placebo recipients crossed over.",
+      "interpretation": "An assessment that no serious signal warranted action can coexist with serious events. FDA flagged the lymph-node imbalance as plausibly related and discussed a possible facial paralysis association. The three later cases lacked a concurrent placebo comparison. The trial had limited power for rare harms.",
+      "next": "Review onset windows, background rates, multiple event comparisons and blinded person-time. Track the later regulatory warnings on myocarditis and anaphylaxis separately in the real-world analysis.",
+      "refs": [
+        {
+          "id": "pfizer-nov",
+          "at": "Monitoring committee and reactogenicity paragraphs"
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Severe solicited symptoms, p. 38",
+          "page": 38
+        },
+        {
+          "id": "pfizer-sponsor",
+          "at": "Unsolicited events, p. 47",
+          "page": 47
+        },
+        {
+          "id": "pfizer-brief",
+          "at": "Facial paralysis, p. 38",
+          "page": 38
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Safety assessment, p. 82",
+          "page": 82
+        },
+        {
+          "id": "pfizer-clinical",
+          "at": "Pharmacovigilance, p. 16",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "pfizer-population",
+      "area": "Participants",
+      "state": "explained",
+      "title": "The first efficacy denominator changes three times",
+      "summary": "The sponsor describes 36,621 participants, its efficacy table lists 36,523 and the registry uses 34,922 at risk.",
+      "evidence": "The sponsor’s November narrative gives 18,242 and 18,379. Table 9 gives 18,198 and 18,325, then 17,411 and 17,511 at risk. EMA’s disposition table includes participants with HIV who were excluded from the main analysis. The registry explicitly states this exclusion and uses the at-risk numbers for its emergency authorization endpoint.",
+      "interpretation": "The distinctions between the initial cohort, analytic population and at-risk set are documented. The available notes support a plausible explanation for the 98-person gap. They do not independently itemize every exclusion or why another 1,601 people did not contribute risk time.",
+      "next": "Obtain participant flags for prior infection, HIV, PCR availability and entry into surveillance. Reproduce the flow one person at a time.",
+      "refs": [
+        {
+          "id": "pfizer-sponsor",
+          "at": "Narrative and Table 9, pp. 54–55",
+          "page": 54
+        },
+        {
+          "id": "pfizer-ema",
+          "at": "Disposition table and footnote, p. 79",
+          "page": 79
+        },
+        {
+          "id": "NCT04368728",
+          "at": "Primary outcome 56, EUA analysis without prior infection, population and denominators"
+        }
+      ]
+    }
+  ]
+}

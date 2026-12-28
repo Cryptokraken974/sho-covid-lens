@@ -1,0 +1,204 @@
+{
+  "sources": [
+    {
+      "id": "germany-children",
+      "file": "germany-children.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9374569.2/PMC9374569.2.pdf",
+      "title": "Severe COVID-19 and PIMS-TS in children in Germany",
+      "issuer": "Sorg et al. · European Journal of Pediatrics",
+      "date": "2022-08-13"
+    },
+    {
+      "id": "germany-children-xml",
+      "file": "germany-children.xml",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9374569.2/PMC9374569.2.xml",
+      "title": "Severe COVID-19 and PIMS-TS in children in Germany · machine-readable tables",
+      "issuer": "Sorg et al. · European Journal of Pediatrics",
+      "date": "2022-08-13"
+    }
+  ],
+  "series": [
+    {
+      "id": "germany-children",
+      "title": "Germany · children by health history",
+      "study": "Sorg et al. 2022",
+      "country": "Germany",
+      "period": "Mar 2020 – May 2021",
+      "population": "Children aged 0–17 in Germany before broad pediatric vaccination. The subgroup without a recorded condition is part of the total.",
+      "measure": "IFR",
+      "unit": "%",
+      "interval": "95% CI",
+      "numerator": "Deaths attributed to COVID-19 by the reporting physician. National surveillance identified 14 deaths. The pediatric hospital registry captured 13.",
+      "denominator": "Estimated infections from a 10.8% antibody prevalence applied to each age band. The authors assumed 71.2% of infected children had no relevant pre-existing condition.",
+      "method": "The antibody survey recruited 10,358 inpatients and outpatients at 14 pediatric hospitals. The health history estimate came from 1,602 children in a separate hospital registry.",
+      "limitations": "Hospital patients may differ from children in the community. The intervals reflect uncertainty in seroprevalence alone. Differences between totals and subgroups cannot reliably identify deaths with a condition.",
+      "refs": [
+        {
+          "id": "germany-children",
+          "at": "Tables 1–2 · Death due to COVID-19",
+          "page": 6
+        },
+        {
+          "id": "germany-children",
+          "at": "Comorbidity assumptions and reported fatalities",
+          "page": 4
+        },
+        {
+          "id": "germany-children",
+          "at": "SARS-CoV-2 KIDS serosurvey",
+          "page": 2
+        },
+        {
+          "id": "germany-children-xml",
+          "at": "Tables 1–2"
+        }
+      ],
+      "rows": [
+        {
+          "age": "0–4",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0019,
+          "low": 0.0016,
+          "high": 0.0023,
+          "deaths": 8,
+          "base": 428667,
+          "at": "Table 1 · < 5 · Death due to COVID-19",
+          "note": "Rate and bounds retain published rounding. The interval varies estimated infections and holds deaths fixed."
+        },
+        {
+          "age": "5–11",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0007,
+          "low": 0.0006,
+          "high": 0.0009,
+          "deaths": 4,
+          "base": 568916,
+          "at": "Table 1 · 5–11 · Death due to COVID-19",
+          "note": "Rate and bounds retain published rounding. The interval varies estimated infections and holds deaths fixed."
+        },
+        {
+          "age": "12–17",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0004,
+          "low": 0.0003,
+          "high": 0.0005,
+          "deaths": 2,
+          "base": 486763,
+          "at": "Table 1 · 12–17 · Death due to COVID-19",
+          "note": "Rate and bounds retain published rounding. The interval varies estimated infections and holds deaths fixed."
+        },
+        {
+          "age": "0–17",
+          "sex": "Both",
+          "condition": "All",
+          "value": 0.0009,
+          "low": 0.0008,
+          "high": 0.0012,
+          "deaths": 14,
+          "base": 1484346,
+          "at": "Table 1 · Total · Death due to COVID-19",
+          "note": "Rate and bounds retain published rounding. The interval varies estimated infections and holds deaths fixed."
+        },
+        {
+          "age": "0–4",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.001,
+          "low": 0.0008,
+          "high": 0.0012,
+          "deaths": 3,
+          "base": 305044,
+          "at": "Table 2 · < 5 · Death due to COVID-19",
+          "note": "Rate and bounds retain published rounding. The interval varies estimated infections and holds deaths fixed."
+        },
+        {
+          "age": "5–11",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0,
+          "low": null,
+          "high": null,
+          "deaths": 0,
+          "base": 404847,
+          "at": "Table 2 · 5–11 · Death due to COVID-19",
+          "note": "Zero deaths were reported. The table gives no rate interval. The observed zero cannot rule out a small risk."
+        },
+        {
+          "age": "12–17",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0,
+          "low": null,
+          "high": null,
+          "deaths": 0,
+          "base": 346386,
+          "at": "Table 2 · 12–17 · Death due to COVID-19",
+          "note": "Zero deaths were reported. The table gives no rate interval. The observed zero cannot rule out a small risk."
+        },
+        {
+          "age": "0–17",
+          "sex": "Both",
+          "condition": "No recorded comorbidity",
+          "value": 0.0003,
+          "low": 0.0002,
+          "high": 0.0004,
+          "deaths": 3,
+          "base": 1056276,
+          "at": "Table 2 · Total · Death due to COVID-19",
+          "note": "Rate and bounds retain published rounding. The interval varies estimated infections and holds deaths fixed."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "germany-pediatric-rate",
+      "title": "Fourteen pediatric deaths in Germany’s early waves",
+      "summary": "The study reported 14 deaths attributed to COVID-19 among about 1.48 million estimated infections in children through May 2021.",
+      "evidence": "There were 8 deaths at ages 0–4, 4 at 5–11 and 2 at 12–17. The published rates were approximately 19, 7 and 4 per million infections respectively.",
+      "interpretation": "These are estimated risks per infection. The denominator includes children who may never have had a positive PCR test.",
+      "limitations": "The study applied a common seroprevalence to all three age bands. Its intervals hold the small death counts fixed and therefore omit an important source of uncertainty.",
+      "seriesIds": [
+        "germany-children"
+      ],
+      "refs": [
+        {
+          "id": "germany-children",
+          "at": "Tables 1–2 · Death due to COVID-19",
+          "page": 6
+        },
+        {
+          "id": "germany-children",
+          "at": "SARS-CoV-2 KIDS serosurvey",
+          "page": 2
+        }
+      ]
+    },
+    {
+      "id": "germany-pediatric-history",
+      "title": "How many infected children had no recorded condition?",
+      "summary": "The German study estimated this subgroup from hospital records because the population share was unknown.",
+      "evidence": "The authors used the 462 of 1,602 registry patients with a prior condition to estimate that 71.2% of infected children had none. They reported three deaths in the latter group, all under age five.",
+      "interpretation": "No deaths were reported at ages 5–17 in this subgroup. That observation leaves open the possibility of rare deaths.",
+      "limitations": "The registry captured 13 of the 14 national deaths. Children in hospitals may have more underlying conditions than children in the community.",
+      "seriesIds": [
+        "germany-children"
+      ],
+      "refs": [
+        {
+          "id": "germany-children",
+          "at": "Comorbidity assumptions and reported fatalities",
+          "page": 4
+        },
+        {
+          "id": "germany-children",
+          "at": "Tables 1–2 · Death due to COVID-19",
+          "page": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+import {
+  pFromT,
+  pFromF,
+  pFromR,
+  pFromChi2,
+  pFromZ,
+} from "./forensics/statcheck.mts";
+export const methods = {
+  product: ["Multiplication", "Factor", "Multiplier"],
+  ratio: ["Ratio", "Numerator", "Denominator"],
+  percent: ["Percentage", "Count", "Total"],
+  sum: ["Sum", "First value", "Second value"],
+  sum4: ["Four-group total", "Group 1", "Group 2", "Group 3", "Group 4"],
+  f1Bound: [
+    "Mean F1 upper bound",
+    "Precision (0–1)",
+    "Recall (0–1)",
+    "Input decimal places",
+  ],
+  accuracyRange: [
+    "Binary accuracy range",
+    "Sensitivity",
+    "Specificity",
+    "Input decimal places",
+  ],
+  ciBound: ["Confidence interval bound", "Lower limit", "Upper limit"],
+  oddsRatio2x2: [
+    "2×2 odds ratio",
+    "Group 1 events",
+    "Group 1 non-events",
+    "Group 2 events",
+    "Group 2 non-events",
+  ],
+  fisher2x2: [
+    "2×2 Fisher exact test",
+    "Group 1 events",
+    "Group 1 total",
+    "Group 2 events",
+    "Group 2 total",
+  ],
+  ppv: [
+    "Positive predictive value",
+    "Sensitivity",
+    "Specificity",
+    "Prevalence",
+  ],
+  npv: [
+    "Negative predictive value",
+    "Sensitivity",
+    "Specificity",
+    "Prevalence",
+  ],
+  difference: ["Difference", "First value", "Second value"],
+  frequency: ["Whole-person percentage", "Group size"],
+  grim: ["GRIM integer mean", "Sample size"],
+  eta: ["Partial η²", "F statistic", "Effect df", "Error df"],
+  t: ["Two-sided t test", "t statistic", "Degrees of freedom"],
+  F: ["F test", "F statistic", "Numerator df", "Denominator df"],
+  chi2: ["Chi-squared test", "χ² statistic", "Degrees of freedom"],
+  r: ["Two-sided correlation", "Pearson r", "Degrees of freedom"],
+  z: ["Two-sided z test", "z statistic"],
+};
+export type Proof = {
+  method: string;
+  inputs: number[];
+  reported: string;
+  operator: string;
+};
+export type DraftMeta = {
+  paperTitle?: string;
+  journal?: string;
+  year?: number;
+  source?: string;
+  pmid?: string;
+  pmcid?: string;
+};
+export type Draft = {
+  doi: string;
+  location: string;
+  excerpt: string;
+  assumption: string;
+  agent: string;
+  proof: Proof;
+  meta?: DraftMeta;
+};
+export function normalizeIdentifier(raw: string) {
+  const trimmed = raw.trim();
+  const pmid = trimmed.match(
+    /^(?:pmid[:\s]*|https?:\/\/pubmed\.ncbi\.nlm\.nih\.gov\/)(\d{5,9})\/?$/i,
+  );
+  if (pmid) return "PMID:" + pmid[1];
+  const arxiv = trimmed.match(
+    /^(?:arxiv:\s*|https?:\/\/arxiv\.org\/(?:abs|pdf|html)\/)(\d{4}\.\d{4,5})(?:v\d+)?\/?$/i,
+  );
+  if (arxiv) return "10.48550/arXiv." + arxiv[1];
+  const doi = trimmed.match(
+    /^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*)?(10\.\d{4,9}\/[-._;()/:a-z0-9]+)$/i,
+  );
+  if (doi) return doi[1];
+  return trimmed;
+}
+function logFactorial(n: number): number {
+  if (n <= 1) return 0;
+  let sum = 0;
+  if (n <= 50) {
+    for (let i = 2; i <= n; i++) sum += Math.log(i);
+    return sum;
+  }
+  const x = n + 1;
+  return (
+    (x - 0.5) * Math.log(x) -
+    x +
+    0.5 * Math.log(2 * Math.PI) +
+    1 / (12 * x) -
+    1 / (360 * x * x * x) +
+    1 / (1260 * x * x * x * x * x)
+  );
+}
+function logChoose(n: number, k: number): number {
+  if (k < 0 || k > n) return -Infinity;
+  return logFactorial(n) - logFactorial(k) - logFactorial(n - k);
+}
+export function pFromFisher2x2(a: number, n1: number, b: number, n2: number): number {
+  if (
+    !Number.isInteger(a) ||
+    !Number.isInteger(n1) ||
+    !Number.isInteger(b) ||
+    !Number.isInteger(n2) ||
+    a < 0 ||
+    b < 0 ||
+    n1 <= 0 ||
+    n2 <= 0 ||
+    a > n1 ||
+    b > n2 ||
+    n1 + n2 > 200000
+  )
+    return NaN;
+  const s = a + b;
+  const lo = Math.max(0, s - n2);
+  const hi = Math.min(n1, s);
+  const logDenom = logChoose(n1 + n2, s);
+  const logObs = logChoose(n1, a) + logChoose(n2, b) - logDenom;
+  const cutoff = logObs + 1e-12;
+  let p = 0;
+  for (let k = lo; k <= hi; k++) {
+    const lp = logChoose(n1, k) + logChoose(n2, s - k) - logDenom;
+    if (lp <= cutoff) p += Math.exp(lp);
+  }
+  return Math.min(1, p);
+}
+export const repo = "https://github.com/dnncha/pubbug";
+export const blank: Draft = {
+  doi: "",
+  location: "",
+  excerpt: "",
+  assumption: "",
+  agent: "",
+  proof: {
+    method: "product",
+    inputs: [7000, 60],
+    reported: "42000",
+    operator: "=",
+  },
+};
+function compare(value: number, reported: number, op: string, rounding: number, approximate: boolean) {
+  const margin = Math.max(1, Math.abs(value), Math.abs(reported)) * Number.EPSILON * 8 +
+    (approximate ? 1e-7 : 0);
+  const delta = value - reported;
+  if (op === "=")
+    return { mismatch: Math.abs(delta) > rounding + margin, inconclusive: false };
+  const strict = op === "<" || op === ">";
+  const excess = op.startsWith("<") ? delta : -delta;
+  if (!approximate && delta === 0)
+    return { mismatch: strict, inconclusive: false };
+  return { mismatch: excess > margin, inconclusive: Math.abs(delta) <= margin };
+}
+
+export function calculate(p: Proof) {
+  const { method: m, inputs, operator: op, reported } = p;
+  if (
+    typeof m !== "string" ||
+    !Object.hasOwn(methods, m) ||
+    !Array.isArray(inputs) ||
+    inputs.length !== methods[m as keyof typeof methods].length - 1 ||
+    !inputs.every((n) => Number.isFinite(n) && Math.abs(n) <= 1e12) ||
+    typeof op !== "string" ||
+    typeof reported !== "string" ||
+    !/^-?(?:\d{1,13}(?:\.\d{1,9})?|\.\d{1,9})$/.test(reported) ||
+    !["=", "<", ">", "<=", ">="].includes(op)
+  )
+    throw Error("Check the input numbers and reported precision.");
+  const [a, b, c, d] = inputs,
+    y = Number(reported),
+    places = reported.split(".")[1]?.length || 0;
+  const tolerance = 0.5 * 10 ** -places;
+  if (m === "ciBound") {
+    if (op !== "=" || a > b)
+      throw Error("Use an equality and ensure lower limit ≤ upper limit.");
+    const lo = a;
+    const hi = b;
+    return {
+      formula: "Point estimate must sit inside [" + lo + ", " + hi + "]",
+      result: lo + " to " + hi,
+      mismatch: y + tolerance < lo - 1e-12 || y - tolerance > hi + 1e-12,
+      inconclusive: false,
+    };
+  }
+  if (m === "ppv" || m === "npv") {
+    if ([a, b, c, y].some((n) => n < 0))
+      throw Error("Use non-negative values for sensitivity, specificity, prevalence and predictive value.");
+    const isPercent = Math.max(a, b, c, y) > 1;
+    const scale = isPercent ? 100 : 1;
+    if ([a, b, c, y].some((n) => n > scale))
+      throw Error("Use one scale throughout (either 0–1 or 0–100).");
+    const sens = a / scale;
+    const spec = b / scale;
+    const prev = c / scale;
+    const denom =
+      m === "ppv"
+        ? sens * prev + (1 - spec) * (1 - prev)
+        : spec * (1 - prev) + (1 - sens) * prev;
+    if (denom <= 0) throw Error("Undefined predictive value for these inputs.");
+    const val =
+      (m === "ppv" ? (sens * prev) / denom : (spec * (1 - prev)) / denom) *
+      scale;
+    return {
+      ...compare(val, y, op, tolerance, true),
+      result: String(Number(val.toPrecision(6))) + (isPercent ? "%" : ""),
+      formula:
+        m === "ppv"
+          ? "PPV = (Sens × Prev) ÷ (Sens × Prev + (1 − Spec) × (1 − Prev))"
+          : "NPV = (Spec × (1 − Prev)) ÷ (Spec × (1 − Prev) + (1 − Sens) × Prev)",
+    };
+  }
+  if (m === "oddsRatio2x2") {
+    if (
+      [a, b, c, d].some((n) => !Number.isInteger(n) || n < 0) ||
+      b === 0 ||
+      c === 0
+    )
+      throw Error("Use non-negative integer counts with non-zero denominators.");
+    const val = (a * d) / (b * c);
+    return {
+      ...compare(val, y, op, tolerance, false),
+      result: String(Number(val.toPrecision(6))),
+      formula: "(" + a + " × " + d + ") ÷ (" + b + " × " + c + ")",
+    };
+  }
+  if (m === "fisher2x2") {
+    if (y < 0 || y > 1)
+      throw Error("Reported p-value must be between 0 and 1.");
+    const val = pFromFisher2x2(a, b, c, d);
+    if (!Number.isFinite(val))
+      throw Error("Use non-negative integer event counts ≤ group totals.");
+    return {
+      ...compare(val, y, op, tolerance, true),
+      result: String(Number(val.toPrecision(6))),
+      formula:
+        "Two-sided Fisher exact test for " +
+        a +
+        "/" +
+        b +
+        " vs. " +
+        c +
+        "/" +
+        d,
+    };
+  }
+  if (m === "accuracyRange" || m === "f1Bound") {
+    if (
+      op !== "=" ||
+      !Number.isInteger(c) ||
+      c < 0 ||
+      c > 9 ||
+      [a, b, y].some((n) => n < 0) ||
+      [a, b].some((n) => Number(n.toFixed(c)) !== n)
+    )
+      throw Error(
+        "Use matching input precision and an equality. F1 uses values from 0 to 1.",
+      );
+    let scale = 1;
+    if (m === "accuracyRange") {
+      if (
+        (Math.max(a, b) <= 1 && y > 1) ||
+        (Math.min(a, b) > 1 && y <= 1) ||
+        (Math.min(a, b) <= 1 && Math.max(a, b) > 1 && Math.max(a, b) >= 10)
+      )
+        throw Error(
+          "Use one scale throughout for sensitivity, specificity and accuracy (either 0–1 or 0–100).",
+        );
+      scale = Math.max(a, b, y) <= 1 ? 1 : 100;
+    }
+    if ([a, b, y].some((n) => n > scale))
+      throw Error(
+        "Use matching input precision and an equality. F1 uses values from 0 to 1.",
+      );
+    const pad = 0.5 * 10 ** -c;
+    const lo = Math.max(0, Math.min(a, b) - pad),
+      hi = Math.min(scale, Math.max(a, b) + pad);
+    if (m === "accuracyRange")
+      return {
+        formula:
+          "Accuracy lies between sensitivity and specificity (" +
+          a +
+          ", " +
+          b +
+          "), allowing ±" +
+          pad +
+          " for input rounding.",
+        result: Number(lo.toFixed(c + 1)) + " to " + Number(hi.toFixed(c + 1)),
+        mismatch: y + tolerance < lo - 1e-12 || y - tolerance > hi + 1e-12,
+        inconclusive: false,
+      };
+    const p = Math.min(1, a + pad),
+      r = Math.min(1, b + pad),
+      upper = p + r === 0 ? 0 : (2 * p * r) / (p + r);
+    return {
+      formula:
+        "Mean F1 ≤ 2 × " +
+        Number(p.toFixed(c + 1)) +
+        " × " +
+        Number(r.toFixed(c + 1)) +
+        " ÷ (" +
+        Number(p.toFixed(c + 1)) +
+        " + " +
+        Number(r.toFixed(c + 1)) +
+        ") with common weights",
+      result: "≤ " + Math.ceil(upper * 1e10) / 1e10,
+      mismatch: y - tolerance > upper + 1e-12,
+      inconclusive: false,
+    };
+  }
+  if (m === "grim" || m === "frequency") {
+    if (
+      !Number.isInteger(a) ||
+      a < 2 ||
+      a > 1e7 ||
+      op !== "=" ||
+      Math.abs(y) > 1e6 ||
+      (m === "frequency" && (y < 0 || y > 100))
+    )
+      throw Error("Use an integer sample size and an exact reported value.");
+    const ceiling = (m === "frequency" ? 100 : 1) * 10 ** places;
+    if (a >= ceiling)
+      return {
+        mismatch: false,
+        inconclusive: true,
+        result: "Inconclusive",
+        formula:
+          "With N = " +
+          a +
+          " at " +
+          places +
+          " decimal place" +
+          (places === 1 ? "" : "s") +
+          ", every rounded value is achievable (granularity test requires N < " +
+          ceiling +
+          ").",
+      };
+    const step = (m === "frequency" ? 100 : 1) / a;
+    const n = Math.round(y / step),
+      possible = Math.abs(n * step - y) <= tolerance + 1e-9;
+    const low = Math.floor(y / step),
+      high = Math.ceil(y / step);
+    return {
+      mismatch: !possible,
+      inconclusive: false,
+      result: possible
+        ? "Possible"
+        : [low, high].map((i) => (i * step).toFixed(places)).join(" or "),
+      formula: [low, high]
+        .map((i) => i + " ÷ " + a + (m === "frequency" ? " × 100" : ""))
+        .join("   ·   "),
+    };
+  }
+  const stat = ["t", "F", "chi2", "r", "z"].includes(m);
+  if (
+    ((stat || m === "eta") &&
+      (y < 0 || y > 1 || inputs.slice(1).some((n) => n <= 0 || n > 1e6))) ||
+    (m === "eta" && a < 0) ||
+    (m === "percent" && (a < 0 || b <= 0 || a > b))
+  )
+    throw Error("Check the statistic, degrees of freedom and reported range.");
+  const [v, formula]: [number, string] = (
+    {
+      product: () => [a * b, a + " × " + b],
+      sum4: () => [inputs.reduce((s, n) => s + n, 0), inputs.join(" + ")],
+      sum: () => [a + b, a + " + " + b],
+      difference: () => [a - b, a + " − " + b],
+      ratio: () => [a / b, a + " ÷ " + b],
+      percent: () => [(100 * a) / b, a + " ÷ " + b + " × 100"],
+      eta: () => [
+        (a * b) / (a * b + c),
+        a + " × " + b + " ÷ (" + a + " × " + b + " + " + c + ")",
+      ],
+      t: () => [pFromT(a, b), "t(" + b + ") = " + a],
+      F: () => [pFromF(a, b, c), "F(" + b + ", " + c + ") = " + a],
+      r: () => [pFromR(a, b), "r(" + b + ") = " + a],
+      chi2: () => [pFromChi2(a, b), "χ²(" + b + ") = " + a],
+      z: () => [pFromZ(a), "z = " + a],
+    } as Record<string, () => [number, string]>
+  )[m]();
+  if (
+    !Number.isFinite(v) ||
+    Math.abs(v) > 1e13 ||
+    (stat && (v < 0 || v > 1.000001))
+  )
+    throw Error("Undefined result. Check the inputs.");
+  return {
+    ...compare(v, y, op, tolerance, stat),
+    result: String(Number(v.toPrecision(10))),
+    formula,
+  };
+}
+export function missingFields(d: Draft) {
+  const missing: string[] = [];
+  const id = typeof d.doi === "string" ? normalizeIdentifier(d.doi) : "";
+  if (
+    id.length < 6 ||
+    id.length > 180 ||
+    (!/^PMID:\d{5,9}$/i.test(id) &&
+      !/^10\.\d{4,9}\/[-._;()/:a-z0-9]+$/i.test(id))
+  )
+    missing.push("Paper DOI or PMID");
+  if (typeof d.location !== "string" || d.location.trim().length < 3 || d.location.length > 120)
+    missing.push("Location");
+  if (typeof d.excerpt !== "string" || d.excerpt.trim().length < 8 || d.excerpt.length > 400)
+    missing.push("Source values");
+  if (typeof d.assumption !== "string" || d.assumption.trim().length < 8 || d.assumption.length > 320)
+    missing.push("Assumptions");
+  if (typeof d.agent !== "string" || d.agent.length > 60)
+    missing.push("Agent used");
+  return missing;
+}
+export function validate(d: Draft) {
+  const missing = missingFields(d);
+  if (missing.length)
+    throw Error("Check or add: " + missing.join(", ") + ".");
+  const run = calculate(d.proof);
+  if (run.inconclusive) throw Error("The supplied precision cannot resolve this comparison.");
+  if (!run.mismatch)
+    throw Error("These values are consistent at the supplied precision.");
+  return run;
+}

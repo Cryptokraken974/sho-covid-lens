@@ -1,0 +1,541 @@
+{
+  "sources": [
+    {
+      "id": "pcr-uk",
+      "file": "pouwels.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8674129.1/PMC8674129.1.pdf",
+      "issuer": "Pouwels et al. · Nature Medicine",
+      "date": "2021-10-14",
+      "title": "Effect of Delta variant on viral burden and vaccine effectiveness against new SARS-CoV-2 infections in the UK"
+    },
+    {
+      "id": "pcr-us",
+      "file": "bruxvoort.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8671836.1/PMC8671836.1.pdf",
+      "issuer": "Bruxvoort et al. · BMJ",
+      "date": "2021-12-15",
+      "title": "Effectiveness of mRNA-1273 against delta, mu, and other emerging variants of SARS-CoV-2"
+    }
+  ],
+  "estimates": [
+    {
+      "id": "pcr-uk-pfizer-any",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Infection",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Vaccinees included regardless of previous positivity.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "VE",
+      "value": 82,
+      "low": 79,
+      "high": 85,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · All infections, BNT162b2 ≥14 d",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-pfizer-sym",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "Symptomatic disease",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Vaccinees included regardless of previous positivity.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "VE",
+      "value": 86,
+      "low": 83,
+      "high": 88,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · Self-reported symptoms, BNT162b2 ≥14 d",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-pfizer-asym",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "pfizer"
+      ],
+      "outcome": "No reported symptoms",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Vaccinees included regardless of previous positivity.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "VE",
+      "value": 74,
+      "low": 69,
+      "high": 78,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · No self-reported symptoms, BNT162b2 ≥14 d",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-az-any",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "az"
+      ],
+      "outcome": "Infection",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Vaccinees included regardless of previous positivity.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "VE",
+      "value": 67,
+      "low": 62,
+      "high": 71,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · All infections, ChAdOx1 ≥14 d",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-az-sym",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "az"
+      ],
+      "outcome": "Symptomatic disease",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Vaccinees included regardless of previous positivity.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "VE",
+      "value": 70,
+      "low": 66,
+      "high": 74,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · Self-reported symptoms, ChAdOx1 ≥14 d",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-az-asym",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "az"
+      ],
+      "outcome": "No reported symptoms",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Vaccinees included regardless of previous positivity.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "VE",
+      "value": 57,
+      "low": 51,
+      "high": 63,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · No self-reported symptoms, ChAdOx1 ≥14 d",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-infection-any",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "infection"
+      ],
+      "outcome": "Infection",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Prior positive, unvaccinated",
+      "window": "Variable time since prior positive",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Prior infection based on earlier PCR or antibody evidence.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "Protection",
+      "value": 73,
+      "low": 59,
+      "high": 82,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · All infections, previously positive",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-infection-sym",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "infection"
+      ],
+      "outcome": "Symptomatic disease",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Prior positive, unvaccinated",
+      "window": "Variable time since prior positive",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Prior infection based on earlier PCR or antibody evidence.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "Protection",
+      "value": 83,
+      "low": 74,
+      "high": 88,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · Self-reported symptoms, previously positive",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-uk-infection-asym",
+      "study": "Pouwels et al. 2021",
+      "products": [
+        "infection"
+      ],
+      "outcome": "No reported symptoms",
+      "population": "18–64 years, private households",
+      "location": "UK",
+      "period": "17 May – 1 Aug 2021",
+      "variant": "Delta dominant",
+      "dose": "Prior positive, unvaccinated",
+      "window": "Variable time since prior positive",
+      "comparator": "Unvaccinated, no prior positive, ≥21 days before any vaccination",
+      "prior": "Prior infection based on earlier PCR or antibody evidence.",
+      "design": "Community survey with repeat scheduled PCR and symptom reports",
+      "measure": "Protection",
+      "value": 51,
+      "low": 26,
+      "high": 67,
+      "unit": "%",
+      "adjustment": "Logistic model with clustered errors. Adjustments include age, region, time, sex, ethnicity, deprivation, occupation, health, household and visits.",
+      "limitations": "Averaged over follow-up. Missed prior infections, self-report and differing time since exposure limit comparisons. A new positive test does not measure onward transmission.",
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · No self-reported symptoms, previously positive",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-us-overall",
+      "study": "Bruxvoort et al. 2021",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Infection",
+      "population": "≥18 years, Kaiser Permanente members",
+      "location": "Southern California, US",
+      "period": "1 Mar – 27 Jul 2021",
+      "variant": "Delta, sequenced",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated members tested in the same system",
+      "prior": "Excluded recorded infection 18 Dec 2020 – 28 Feb 2021 or within 90 days before positive test.",
+      "design": "Matched test-negative case-control, with or without symptoms",
+      "measure": "VE",
+      "value": 86.7,
+      "low": 84.3,
+      "high": 88.7,
+      "unit": "%",
+      "adjustment": "Matched on age, sex, race/ethnicity and collection date. Conditional logistic regression with selected clinical and care covariates.",
+      "limitations": "Differential testing and sequencing failure can select cases. Moderna funded this study and employees participated in its design and conduct.",
+      "refs": [
+        {
+          "id": "pcr-us",
+          "at": "Abstract · Results, Delta, ≥18 years, ≥14 days",
+          "page": 1
+        },
+        {
+          "id": "pcr-us",
+          "at": "Funding statement",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "pcr-us-early",
+      "study": "Bruxvoort et al. 2021",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Infection",
+      "population": "≥18 years, Kaiser Permanente members",
+      "location": "Southern California, US",
+      "period": "1 Mar – 27 Jul 2021",
+      "variant": "Delta, sequenced",
+      "dose": "Dose 2",
+      "window": "14–60 days",
+      "comparator": "Unvaccinated members tested in the same system",
+      "prior": "Excluded recorded infection 18 Dec 2020 – 28 Feb 2021 or within 90 days before positive test.",
+      "design": "Matched test-negative case-control, with or without symptoms",
+      "measure": "VE",
+      "value": 94.1,
+      "low": 90.5,
+      "high": 96.3,
+      "unit": "%",
+      "adjustment": "Matched on age, sex, race/ethnicity and collection date. Conditional logistic regression with selected clinical and care covariates.",
+      "limitations": "Differential testing and sequencing failure can select cases. Moderna funded this study and employees participated in its design and conduct.",
+      "refs": [
+        {
+          "id": "pcr-us",
+          "at": "Abstract · Results, Delta, ≥18 years, 14–60 days",
+          "page": 1
+        },
+        {
+          "id": "pcr-us",
+          "at": "Funding statement",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "pcr-us-late",
+      "study": "Bruxvoort et al. 2021",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Infection",
+      "population": "≥18 years, Kaiser Permanente members",
+      "location": "Southern California, US",
+      "period": "1 Mar – 27 Jul 2021",
+      "variant": "Delta, sequenced",
+      "dose": "Dose 2",
+      "window": "151–180 days",
+      "comparator": "Unvaccinated members tested in the same system",
+      "prior": "Excluded recorded infection 18 Dec 2020 – 28 Feb 2021 or within 90 days before positive test.",
+      "design": "Matched test-negative case-control, with or without symptoms",
+      "measure": "VE",
+      "value": 80,
+      "low": 70.2,
+      "high": 86.6,
+      "unit": "%",
+      "adjustment": "Matched on age, sex, race/ethnicity and collection date. Conditional logistic regression with selected clinical and care covariates.",
+      "limitations": "Differential testing and sequencing failure can select cases. Moderna funded this study and employees participated in its design and conduct.",
+      "refs": [
+        {
+          "id": "pcr-us",
+          "at": "Abstract · Results, Delta, ≥18 years, 151–180 days",
+          "page": 1
+        },
+        {
+          "id": "pcr-us",
+          "at": "Funding statement",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "pcr-us-younger",
+      "study": "Bruxvoort et al. 2021",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Infection",
+      "population": "18–64 years, Kaiser Permanente members",
+      "location": "Southern California, US",
+      "period": "1 Mar – 27 Jul 2021",
+      "variant": "Delta, sequenced",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated members tested in the same system",
+      "prior": "Excluded recorded infection 18 Dec 2020 – 28 Feb 2021 or within 90 days before positive test.",
+      "design": "Matched test-negative case-control, with or without symptoms",
+      "measure": "VE",
+      "value": 87.9,
+      "low": 85.5,
+      "high": 89.9,
+      "unit": "%",
+      "adjustment": "Matched on age, sex, race/ethnicity and collection date. Conditional logistic regression with selected clinical and care covariates.",
+      "limitations": "Differential testing and sequencing failure can select cases. Moderna funded this study and employees participated in its design and conduct.",
+      "refs": [
+        {
+          "id": "pcr-us",
+          "at": "Abstract · Results, Delta, 18–64 years, ≥14 days",
+          "page": 1
+        },
+        {
+          "id": "pcr-us",
+          "at": "Funding statement",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "pcr-us-older",
+      "study": "Bruxvoort et al. 2021",
+      "products": [
+        "moderna"
+      ],
+      "outcome": "Infection",
+      "population": "≥65 years, Kaiser Permanente members",
+      "location": "Southern California, US",
+      "period": "1 Mar – 27 Jul 2021",
+      "variant": "Delta, sequenced",
+      "dose": "Dose 2",
+      "window": "≥14 days",
+      "comparator": "Unvaccinated members tested in the same system",
+      "prior": "Excluded recorded infection 18 Dec 2020 – 28 Feb 2021 or within 90 days before positive test.",
+      "design": "Matched test-negative case-control, with or without symptoms",
+      "measure": "VE",
+      "value": 75.2,
+      "low": 59.6,
+      "high": 84.8,
+      "unit": "%",
+      "adjustment": "Matched on age, sex, race/ethnicity and collection date. Conditional logistic regression with selected clinical and care covariates.",
+      "limitations": "Differential testing and sequencing failure can select cases. Moderna funded this study and employees participated in its design and conduct.",
+      "refs": [
+        {
+          "id": "pcr-us",
+          "at": "Abstract · Results, Delta, ≥65 years, ≥14 days",
+          "page": 1
+        },
+        {
+          "id": "pcr-us",
+          "at": "Funding statement",
+          "page": 8
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "pcr-endpoints",
+      "title": "A positive swab and illness answer different questions",
+      "summary": "Scheduled UK testing found protection against new PCR positives even without reported symptoms. The estimates were lower than for symptomatic infection.",
+      "evidence": "In ages 18–64 during Delta dominance, ≥14 days after dose two, Pfizer estimates were 86% for symptomatic and 74% for symptom-free positives. AstraZeneca estimates were 70% and 57%. All new positives gave 82% and 67%.",
+      "interpretation": "The survey tested households regardless of symptoms. Unvaccinated people with documented prior infection also had reduced odds of a new positive, estimated protection 73% (95% CI 59–82).",
+      "limitations": "The same survey contributes all these results. Vaccinee groups include previous infections. The outcome cannot establish how often one person infected another.",
+      "estimateIds": [
+        "pcr-uk-pfizer-any",
+        "pcr-uk-pfizer-sym",
+        "pcr-uk-pfizer-asym",
+        "pcr-uk-az-any",
+        "pcr-uk-az-sym",
+        "pcr-uk-az-asym",
+        "pcr-uk-infection-any",
+        "pcr-uk-infection-sym",
+        "pcr-uk-infection-asym"
+      ],
+      "refs": [
+        {
+          "id": "pcr-uk",
+          "at": "Table 2 · all, symptomatic and symptom-free rows",
+          "page": 5
+        }
+      ]
+    },
+    {
+      "id": "pcr-funding",
+      "title": "The same percentage describes two different endpoints",
+      "summary": "The California estimate of 94.1% for early protection against detected Delta infection happens to equal Moderna’s original trial headline for symptomatic disease.",
+      "evidence": "At 14–60 days after dose two, the California estimate was 94.1% (90.5–96.3). At 151–180 days it was 80.0% (70.2–86.6). Across follow-up, estimates were 87.9% at ages 18–64 and 75.2% at 65 or older.",
+      "interpretation": "Agreement to one decimal does not replicate the trial. The trial compared randomized groups. This study compared vaccination odds in test-positive and test-negative members.",
+      "limitations": "Testing, sequencing success and vaccination timing could differ by age. Moderna funded the study and employees were involved, limiting its independence.",
+      "estimateIds": [
+        "pcr-us-overall",
+        "pcr-us-early",
+        "pcr-us-late",
+        "pcr-us-younger",
+        "pcr-us-older"
+      ],
+      "refs": [
+        {
+          "id": "pcr-us",
+          "at": "Abstract and results",
+          "page": 1
+        },
+        {
+          "id": "pcr-us",
+          "at": "Funding",
+          "page": 8
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 18",
+          "page": 50
+        }
+      ]
+    }
+  ]
+}

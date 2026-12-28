@@ -1,0 +1,389 @@
+{
+  "source": "a4e94aa6e589e576e6d9e0b928a89bf0e6b2d32cd0f146332f9da782afd39ac0",
+  "window": {
+    "firstMonday": "2022-01-03",
+    "lastMonday": "2023-12-25",
+    "weeks": 104,
+    "lastFullWeekInCatalogue": "2024-W34"
+  },
+  "confirmed": {
+    "status": "Not estimable",
+    "missing": [
+      "linked resident registration and departures",
+      "continuous insurance intervals",
+      "claims observability history",
+      "independent ascertainment of vital status"
+    ],
+    "fieldsReviewed": [
+      "ID",
+      "Infekce",
+      "Pohlavi",
+      "RokNarozeni",
+      "DatumPozitivity",
+      "DatumVysledku",
+      "Vylecen",
+      "Umrti",
+      "Symptom",
+      "TypTestu",
+      "Datum_Prvni_davka",
+      "Datum_Druha_davka",
+      "Datum_Treti_davka",
+      "Datum_Ctvrta_davka",
+      "Datum_Pata_davka",
+      "Datum_Sesta_davka",
+      "Datum_Sedma_davka",
+      "OckovaciLatkaKod_Prvni_davka",
+      "OckovaciLatkaKod_Druha_davka",
+      "OckovaciLatkaKod_Treti_davka",
+      "OckovaciLatkaKod_Ctvrta_davka",
+      "OckovaciLatkaKod_Pata_davka",
+      "OckovaciLatkaKod_Sesta_davka",
+      "OckovaciLatkaKod_Sedma_davka",
+      "PrimPricinaHospCOVID",
+      "bin_Hospitalizace",
+      "min_Hospitalizace",
+      "dni_Hospitalizace",
+      "max_Hospitalizace",
+      "bin_JIP",
+      "min_JIP",
+      "dni_JIP",
+      "max_JIP",
+      "bin_STAN",
+      "min_STAN",
+      "dni_STAN",
+      "max_STAN",
+      "bin_Kyslik",
+      "min_Kyslik",
+      "dni_Kyslik",
+      "max_Kyslik",
+      "bin_HFNO",
+      "min_HFNO",
+      "dni_HFNO",
+      "max_HFNO",
+      "bin_UPV_ECMO",
+      "min_UPV_ECMO",
+      "dni_UPV_ECMO",
+      "max_UPV_ECMO",
+      "Mutace",
+      "DatumUmrtiLPZ",
+      "Long_COVID",
+      "DCCI"
+    ],
+    "arms": [
+      {
+        "arm": "Unvaccinated",
+        "confirmedRecords": 0,
+        "deaths": null,
+        "personWeeks": null,
+        "rate": null
+      },
+      {
+        "arm": "Vaccinated",
+        "confirmedRecords": 0,
+        "deaths": null,
+        "personWeeks": null,
+        "rate": null
+      }
+    ],
+    "ratio": null,
+    "low": null,
+    "high": null
+  },
+  "opening": {
+    "startU": 566,
+    "startV": 466,
+    "switch": {
+      "records": 15,
+      "deaths": 6,
+      "laterDeath": 1,
+      "laterDoseOnly": 0,
+      "noLaterDeathOrDose": 8,
+      "dateLimitedDeath": 1,
+      "dateLimitedDoseOnly": 0
+    },
+    "stayedU": {
+      "records": 551,
+      "deaths": 69,
+      "laterDeath": 19,
+      "laterDoseOnly": 0,
+      "noLaterDeathOrDose": 463,
+      "dateLimitedDeath": 18,
+      "dateLimitedDoseOnly": 0
+    },
+    "vaccinated": {
+      "records": 466,
+      "deaths": 110,
+      "laterDeath": 42,
+      "laterDoseOnly": 11,
+      "noLaterDeathOrDose": 303,
+      "dateLimitedDeath": 41,
+      "dateLimitedDoseOnly": 3
+    },
+    "fixedBothYears": 482,
+    "fixedAnyMatched": 422,
+    "fixedAllMatched": 283,
+    "fixedMatchedAtEnd": 374,
+    "fixedDatedAtEnd": 18
+  },
+  "allU": {
+    "contributed": 834,
+    "entryAfterStart": 268,
+    "deaths": 99,
+    "atYearEnd": {
+      "records": 718,
+      "deaths": 0,
+      "laterDeath": 30,
+      "laterDoseOnly": 1,
+      "noLaterDeathOrDose": 687,
+      "dateLimitedDeath": 28,
+      "dateLimitedDoseOnly": 0
+    }
+  },
+  "allV": {
+    "contributed": 481,
+    "entryAfterStart": 15,
+    "deaths": 117,
+    "atYearEnd": {
+      "records": 364,
+      "deaths": 0,
+      "laterDeath": 43,
+      "laterDoseOnly": 11,
+      "noLaterDeathOrDose": 310,
+      "dateLimitedDeath": 42,
+      "dateLimitedDoseOnly": 3
+    }
+  },
+  "participantsBoth": 15,
+  "newlyDosedOther": 2,
+  "chronology": {
+    "eligible": 1387,
+    "anyLPZ": 366,
+    "through2023LPZ": 293,
+    "laterDose": 0,
+    "laterHospital": 0,
+    "laterLongClaim": 0,
+    "laterRecovery": 1,
+    "laterResult": 0,
+    "laterPositive": 0,
+    "sameWeekLastDose": 2,
+    "surveillanceReported": 0
+  },
+  "closing": [
+    {
+      "year": 2022,
+      "matched": false,
+      "arm": "Unvaccinated",
+      "atYearEnd": 545,
+      "laterDeath": 58,
+      "laterDoseOnly": 2,
+      "onlyClinicalField": 1,
+      "noLaterEvent": 484
+    },
+    {
+      "year": 2022,
+      "matched": false,
+      "arm": "Vaccinated",
+      "atYearEnd": 429,
+      "laterDeath": 108,
+      "laterDoseOnly": 72,
+      "onlyClinicalField": 0,
+      "noLaterEvent": 249
+    },
+    {
+      "year": 2022,
+      "matched": true,
+      "arm": "Unvaccinated",
+      "atYearEnd": 462,
+      "laterDeath": 52,
+      "laterDoseOnly": 1,
+      "onlyClinicalField": 1,
+      "noLaterEvent": 408
+    },
+    {
+      "year": 2022,
+      "matched": true,
+      "arm": "Vaccinated",
+      "atYearEnd": 429,
+      "laterDeath": 108,
+      "laterDoseOnly": 72,
+      "onlyClinicalField": 0,
+      "noLaterEvent": 249
+    },
+    {
+      "year": 2023,
+      "matched": false,
+      "arm": "Unvaccinated",
+      "atYearEnd": 718,
+      "laterDeath": 30,
+      "laterDoseOnly": 1,
+      "onlyClinicalField": 0,
+      "noLaterEvent": 687
+    },
+    {
+      "year": 2023,
+      "matched": false,
+      "arm": "Vaccinated",
+      "atYearEnd": 364,
+      "laterDeath": 43,
+      "laterDoseOnly": 11,
+      "onlyClinicalField": 0,
+      "noLaterEvent": 310
+    },
+    {
+      "year": 2023,
+      "matched": true,
+      "arm": "Unvaccinated",
+      "atYearEnd": 378,
+      "laterDeath": 19,
+      "laterDoseOnly": 0,
+      "onlyClinicalField": 0,
+      "noLaterEvent": 359
+    },
+    {
+      "year": 2023,
+      "matched": true,
+      "arm": "Vaccinated",
+      "atYearEnd": 364,
+      "laterDeath": 43,
+      "laterDoseOnly": 11,
+      "onlyClinicalField": 0,
+      "noLaterEvent": 310
+    }
+  ],
+  "weeks": [
+    {
+      "period": "2022",
+      "arm": "Unvaccinated",
+      "matched": false,
+      "weeks": 29482,
+      "deathWeek": 42,
+      "laterLPZ": 4088,
+      "laterDoseOnly": 177,
+      "noLaterDeathOrDose": 25175
+    },
+    {
+      "period": "2023",
+      "arm": "Unvaccinated",
+      "matched": false,
+      "weeks": 38783,
+      "deathWeek": 57,
+      "laterLPZ": 2868,
+      "laterDoseOnly": 141,
+      "noLaterDeathOrDose": 35717
+    },
+    {
+      "period": "2022–23",
+      "arm": "Unvaccinated",
+      "matched": false,
+      "weeks": 68265,
+      "deathWeek": 99,
+      "laterLPZ": 6956,
+      "laterDoseOnly": 318,
+      "noLaterDeathOrDose": 60892
+    },
+    {
+      "period": "2022",
+      "arm": "Unvaccinated",
+      "matched": true,
+      "weeks": 24677,
+      "deathWeek": 31,
+      "laterLPZ": 3577,
+      "laterDoseOnly": 106,
+      "noLaterDeathOrDose": 20963
+    },
+    {
+      "period": "2023",
+      "arm": "Unvaccinated",
+      "matched": true,
+      "weeks": 21585,
+      "deathWeek": 32,
+      "laterLPZ": 1715,
+      "laterDoseOnly": 46,
+      "noLaterDeathOrDose": 19792
+    },
+    {
+      "period": "2022–23",
+      "arm": "Unvaccinated",
+      "matched": true,
+      "weeks": 46262,
+      "deathWeek": 63,
+      "laterLPZ": 5292,
+      "laterDoseOnly": 152,
+      "noLaterDeathOrDose": 40755
+    },
+    {
+      "period": "2022",
+      "arm": "Vaccinated",
+      "matched": false,
+      "weeks": 23519,
+      "deathWeek": 52,
+      "laterLPZ": 6850,
+      "laterDoseOnly": 6584,
+      "noLaterDeathOrDose": 10033
+    },
+    {
+      "period": "2023",
+      "arm": "Vaccinated",
+      "matched": false,
+      "weeks": 20334,
+      "deathWeek": 65,
+      "laterLPZ": 3577,
+      "laterDoseOnly": 3151,
+      "noLaterDeathOrDose": 13541
+    },
+    {
+      "period": "2022–23",
+      "arm": "Vaccinated",
+      "matched": false,
+      "weeks": 43853,
+      "deathWeek": 117,
+      "laterLPZ": 10427,
+      "laterDoseOnly": 9735,
+      "noLaterDeathOrDose": 23574
+    },
+    {
+      "period": "2022",
+      "arm": "Vaccinated",
+      "matched": true,
+      "weeks": 23519,
+      "deathWeek": 52,
+      "laterLPZ": 6850,
+      "laterDoseOnly": 6584,
+      "noLaterDeathOrDose": 10033
+    },
+    {
+      "period": "2023",
+      "arm": "Vaccinated",
+      "matched": true,
+      "weeks": 20334,
+      "deathWeek": 65,
+      "laterLPZ": 3577,
+      "laterDoseOnly": 3151,
+      "noLaterDeathOrDose": 13541
+    },
+    {
+      "period": "2022–23",
+      "arm": "Vaccinated",
+      "matched": true,
+      "weeks": 43853,
+      "deathWeek": 117,
+      "laterLPZ": 10427,
+      "laterDoseOnly": 9735,
+      "noLaterDeathOrDose": 23574
+    }
+  ],
+  "methods": [
+    "Only the original first-infection record is used. DCCI zero, ages reached in 2021 of 87–101. Both entry checks required.",
+    "Weeks assigned by Monday. Exposure starts in the first dose week, even if death has the same week. Matched weeks have both groups within sex, five-year birth band and 13-week first-positive block.",
+    "Year-end counts start from those assumed to survive the final week. Later events are mutually exclusive in order of LPZ death, dose, hospital field or Long COVID claim. A clinical field alone is counted as a record only. No contact rule establishes follow-up.",
+    "Week totals classify each original person-week by LPZ death that week, later LPZ, later dose without LPZ or neither. They do not measure verified time. No future event was used to calculate mortality.",
+    "The release extends beyond its stated August 2024 window. The separate date-limited check uses events through ISO week 34, the last full week before the cutoff.",
+    "No linked observation or residence spells. The restricted person-time, deaths and ratio are unknown. No medical contact proxy was substituted."
+  ],
+  "links": {
+    "source": "https://www.nzip.cz/data/2135-covid-19-prehled-populace",
+    "methods": "https://www.nzip.cz/data/isin-covid/metodicke-popisy/Otevrena-data-NR-26-30-covid-19-prehled-populace-2024-01.pdf#page=2",
+    "insurance": "https://www.uzis.cz/res/file/registry/nrhzs/nrhzs-datove-rozhrani-005-002.pdf#page=20",
+    "request": "https://www.nzip.cz/zadosti-o-data"
+  }
+}

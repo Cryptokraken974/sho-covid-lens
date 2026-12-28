@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Early mortality in other countries",
+    "level": "Clinical evidence",
+    "answer": "Studies in the US and England found no general increase in deaths after vaccination. An English subgroup had more cardiac deaths after a first non-mRNA dose.",
+    "evidence": "Among females aged 12–29 in England, the cardiac death incidence ratio over 12 weeks was 3.52 (95% CI 1.71–7.26) after first non-mRNA vaccination. For first mRNA doses it was 0.87 (0.41–1.85). The non-mRNA estimate for all registered deaths was 1.13 (0.85–1.49). Across eight US data sites, a self-controlled study found no elevated all-cause mortality signal for the primary series.",
+    "limits": "The English study compared periods within individuals. Its subgroup spans 12 weeks and clinical vulnerability affected who received early non-mRNA doses. It cannot identify an immediate effect of a specific manufacturer. People near death may defer vaccination, distorting even short-term comparisons.",
+    "sources": [
+      {
+        "label": "England · ages 12–29",
+        "url": "https://www.nature.com/articles/s41467-023-36494-0"
+      },
+      {
+        "label": "US · self-controlled study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38388239/"
+      },
+      {
+        "label": "Czech selection analysis",
+        "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2026.1841713/full"
+      }
+    ]
+  },
+  {
+    "title": "Manufacturing, lipid quality and vial storage",
+    "level": "Regulatory review",
+    "answer": "The European regulator documented differences between initial Pfizer trial batches and commercial batches and required further data.",
+    "evidence": "EMA reported somewhat more shortened or modified RNA in commercial material. Its 2022 renewal report records completion of the additional characterization requirement on 17 February 2022. The agency separately reviewed impurity controls for the lipids ALC-0315 and ALC-0159. In 2021 additional stability data extended the historical refrigerated storage period for unopened thawed vials from five to 31 days.",
+    "limits": "These records concern manufacturing and storage outside the body. They cannot establish persistent production in recipients. The Czech analysis has no validated link between individual vials, their storage or laboratory release results and health outcomes.",
+    "sources": [
+      {
+        "label": "EMA · original assessment, p. 137",
+        "url": "https://www.ema.europa.eu/en/documents/assessment-report/comirnaty-epar-public-assessment-report_en.pdf#page=137"
+      },
+      {
+        "label": "EMA · renewal, table 3",
+        "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-r-0137-epar-assessment-report-renewal_en.pdf#page=6"
+      },
+      {
+        "label": "EMA · lipid controls, p. 54",
+        "url": "https://www.ema.europa.eu/en/documents/procedural-steps-after/comirnaty-epar-procedural-steps-taken-scientific-information-after-authorisation-archive_en.pdf#page=54"
+      },
+      {
+        "label": "EMA · storage change",
+        "url": "https://www.ema.europa.eu/en/news/more-flexible-storage-conditions-biontech-pfizers-covid-19-vaccine"
+      }
+    ]
+  },
+  {
+    "title": "Immediate allergic reactions and the lipid carrier",
+    "level": "Established risk",
+    "answer": "Anaphylaxis can begin within minutes of mRNA vaccination. The responsible ingredient may vary.",
+    "evidence": "US surveillance confirmed 55 cases on days 0–1. Of these, 98% occurred on the vaccination day and 87% began within 30 minutes. Investigators estimated 4.8 cases per million Pfizer doses and 5.1 per million Moderna doses. In a separate clinical series, 10 of 11 tested patients showed a cellular response to polyethylene glycol (PEG), part of the lipid coating.",
+    "limits": "These are rates of severe allergic reactions. They cannot tell us how many people died. The small testing series cannot establish PEG as the cause in every patient, and this reaction does not require infection.",
+    "sources": [
+      {
+        "label": "US surveillance · table 5",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34477808/"
+      },
+      {
+        "label": "Clinical allergy series",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34533570/"
+      }
+    ]
+  }
+]

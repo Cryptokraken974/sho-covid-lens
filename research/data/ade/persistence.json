@@ -1,0 +1,106 @@
+[
+  {
+    "title": "Vaccine mRNA and lipids in blood",
+    "answer": "Pfizer and Moderna deliver non-replicating mRNA instructing cells to make spike. Both RNA and lipids can enter the bloodstream. AstraZeneca uses a chimpanzee adenovirus vector, distinct from SV40.",
+    "level": "Biological signal",
+    "evidence": "In 19 Moderna booster recipients, vaccine mRNA and the lipid SM-102 peaked in blood on days 1–2. Researchers could still quantify vaccine RNA in 37% on days 14–15, and a Danish study detected RNA sequences in 10 of 108 hepatitis C patient samples, as late as day 28. A study of 73 participants across three vaccine platforms found that Pfizer’s lipid ALC-0315 persisted longer in blood than its apparently intact mRNA.",
+    "limits": "A lipid measurement cannot tell us whether the entire nanoparticle remains intact. These measurements do not establish ongoing spike production, accumulation in organs or injury.",
+    "sources": [
+      {
+        "label": "Moderna blood kinetics · 19 recipients",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39298422/"
+      },
+      {
+        "label": "Danish plasma samples · up to day 28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36647776/"
+      },
+      {
+        "label": "Three platforms · 73 participants",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42937588/"
+      },
+      {
+        "label": "EMA · Vaxzevria",
+        "url": "https://www.ema.europa.eu/en/documents/product-information/vaxzevria-epar-product-information_en.pdf#page=2"
+      },
+      {
+        "label": "EMA · Comirnaty",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/comirnaty"
+      },
+      {
+        "label": "EMA · Spikevax",
+        "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/spikevax"
+      }
+    ]
+  },
+  {
+    "title": "Tissue findings and late spike detection",
+    "answer": "Human studies document vaccine material beyond the injection site. The duration of active spike production remains uncertain.",
+    "level": "Biological signal",
+    "evidence": "Researchers detected vaccine RNA and spike antigen in lymph nodes up to 60 days after dose two. One autopsy series found Pfizer RNA in heart tissue from 3 of 20 vaccinated people, all within 30 days, and attributed none of the deaths to vaccination. Another series detected no vaccine RNA or spike in the organs sampled outside muscle.",
+    "limits": "A Yale preprint comparing 42 people with chronic symptoms after vaccination and 22 controls reported circulating S1 in some samples up to 709 days after the last known exposure. The cross-sectional study could not establish the source of each signal, continuous production over that interval or the cause of symptoms.",
+    "sources": [
+      {
+        "label": "Röltgen et al. · figure 7",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8786601/"
+      },
+      {
+        "label": "Krauson et al. · cardiac tissue",
+        "url": "https://www.nature.com/articles/s41541-023-00742-7"
+      },
+      {
+        "label": "Human autopsy series · 2026",
+        "url": "https://www.nature.com/articles/s41598-026-47568-6"
+      },
+      {
+        "label": "Yale LISTEN · preprint, figure 5",
+        "url": "https://www.medrxiv.org/content/10.1101/2025.02.18.25322379v1.full"
+      }
+    ]
+  },
+  {
+    "title": "Residual DNA and the SV40 sequence",
+    "answer": "Researchers detected an SV40 regulatory sequence from the manufacturing template in Pfizer vials. It contains no genes encoding SV40 proteins such as large T antigen and cannot produce the virus.",
+    "level": "Unresolved",
+    "evidence": "An Ontario study of 32 vials from 16 lots found the sequence only in Pfizer samples and reported estimates above 10 nanograms per dose for this target in 2 of 6 Pfizer lots. Australian regulators reported all 28 batches they tested within the limit. A separate analysis of 15 Pfizer and Moderna batches using four methods also found levels below the limit.",
+    "limits": "The studies tested different lots. Measurement methods, interference from other ingredients and the selected DNA targets complicate comparisons. Vial measurements cannot establish integration into a recipient’s chromosomes or cancer risk.",
+    "sources": [
+      {
+        "label": "Ontario · 16 lots",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40913499/"
+      },
+      {
+        "label": "Australia · 28 batches",
+        "url": "https://www.tga.gov.au/resources/publication/tga-laboratory-testing-reports/summary-report-residual-dna-and-endotoxin-covid-19-mrna-vaccines-conducted-tga-laboratories"
+      },
+      {
+        "label": "Independent study · 15 batches",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41390528/"
+      },
+      {
+        "label": "FDA · SV40 and integration",
+        "url": "https://www.fda.gov/media/174875/download"
+      }
+    ]
+  },
+  {
+    "title": "Genome integration and cancer",
+    "answer": "The studies reviewed do not establish vaccine DNA integration in recipients or a causal increase in cancer.",
+    "level": "Clinical evidence",
+    "evidence": "A matched Seoul cohort of 2,975,035 people reported higher one-year diagnoses of six cancers after vaccination, including lung cancer across vaccine types (hazard ratio 1.53, 95% CI 1.25–1.87). The journal flagged concerns on 22 October 2025. A nationwide Korean analysis of 36,024,394 people found no statistically detectable change in cancer trends over 50 months after the rollout reached 50% first-dose coverage.",
+    "limits": "The first study could reflect screening differences or previously undetected disease. The second compared population trends, could miss small or delayed effects and excluded older birth cohorts. Neither measured SV40 exposure. A separate finding of vaccine-related DNA in a liver cancer cell line did not demonstrate chromosomal integration in patients.",
+    "sources": [
+      {
+        "label": "Seoul cohort · journal notice",
+        "url": "https://link.springer.com/article/10.1186/s40364-025-00831-w"
+      },
+      {
+        "label": "Korean national trends · 50 months",
+        "url": "https://link.springer.com/article/10.1186/s40364-026-01027-6"
+      },
+      {
+        "label": "Liver cell-line experiment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35723296/"
+      }
+    ]
+  }
+]

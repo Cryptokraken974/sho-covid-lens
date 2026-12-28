@@ -1,0 +1,673 @@
+{
+  "sources": [
+    {
+      "id": "hospital-nhs",
+      "file": "hospital-nhs.xlsx",
+      "date": "2023-03-30",
+      "issuer": "NHS England",
+      "title": "COVID-19 total announced deaths · final weekly supplement",
+      "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/03/COVID-19-total-announced-deaths-30-March-2023-supplementary-file.xlsx"
+    }
+  ],
+  "series": [
+    {
+      "id": "hospital-presence",
+      "title": "Hospital deaths · condition status by age",
+      "study": "NHS England hospital deaths",
+      "country": "England",
+      "period": "Cumulative through 4pm on 29 Mar 2023",
+      "population": "Patients reported by NHS providers and NHS-funded services who died in hospitals in England and tested positive for COVID-19. Vaccination history unavailable in these tables.",
+      "numerator": "Hospital deaths with a positive test and the selected pre-existing condition status.",
+      "denominator": "All reported positive-test hospital deaths in the selected age group, including unknown condition status.",
+      "measure": "Death share",
+      "unit": "%",
+      "interval": "Not reported",
+      "method": "Divide each provider response by its age-group total. Counts reconcile with all weekly columns and the separate breakdown by gender.",
+      "limitations": "The general status field is separate from individual diagnosis fields. A No response cannot establish prior good health. Three deaths have unknown age. A positive test alone does not establish cause of death. There are no counts of surviving patients or all infections here.",
+      "refs": [
+        {
+          "id": "hospital-nhs",
+          "at": "Contents · C3:C7"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab3 · B16:G24"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab3a · D16:FK46"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab2 · B16:H24"
+        }
+      ],
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 133951,
+          "base": 140145,
+          "value": 95.58029184059367,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D17 / G17",
+          "note": ""
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 6194,
+          "base": 140145,
+          "value": 4.419708159406329,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E17 / G17",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 140145,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F17 / G17",
+          "note": ""
+        },
+        {
+          "age": "0–19",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 119,
+          "base": 167,
+          "value": 71.25748502994011,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D19 / G19",
+          "note": ""
+        },
+        {
+          "age": "0–19",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 48,
+          "base": 167,
+          "value": 28.74251497005988,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E19 / G19",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "0–19",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 167,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F19 / G19",
+          "note": ""
+        },
+        {
+          "age": "20–39",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 1012,
+          "base": 1211,
+          "value": 83.56729975227086,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D20 / G20",
+          "note": ""
+        },
+        {
+          "age": "20–39",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 199,
+          "base": 1211,
+          "value": 16.432700247729148,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E20 / G20",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "20–39",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 1211,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F20 / G20",
+          "note": ""
+        },
+        {
+          "age": "40–59",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 9079,
+          "base": 10089,
+          "value": 89.98909703637625,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D21 / G21",
+          "note": ""
+        },
+        {
+          "age": "40–59",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 1010,
+          "base": 10089,
+          "value": 10.01090296362375,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E21 / G21",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "40–59",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 10089,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F21 / G21",
+          "note": ""
+        },
+        {
+          "age": "60–79",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 49957,
+          "base": 52386,
+          "value": 95.36326499446417,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D22 / G22",
+          "note": ""
+        },
+        {
+          "age": "60–79",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 2429,
+          "base": 52386,
+          "value": 4.63673500553583,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E22 / G22",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "60–79",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 52386,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F22 / G22",
+          "note": ""
+        },
+        {
+          "age": "80+",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 73784,
+          "base": 76289,
+          "value": 96.71643356185034,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D23 / G23",
+          "note": ""
+        },
+        {
+          "age": "80+",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 2505,
+          "base": 76289,
+          "value": 3.2835664381496676,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E23 / G23",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "80+",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 76289,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F23 / G23",
+          "note": ""
+        },
+        {
+          "age": "Unknown age",
+          "sex": "Both",
+          "condition": "At least one condition",
+          "deaths": 0,
+          "base": 3,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · D24 / G24",
+          "note": ""
+        },
+        {
+          "age": "Unknown age",
+          "sex": "Both",
+          "condition": "None recorded",
+          "deaths": 3,
+          "base": 3,
+          "value": 100.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · E24 / G24",
+          "note": "The provider marked No. Medical history may be incomplete."
+        },
+        {
+          "age": "Unknown age",
+          "sex": "Both",
+          "condition": "Unknown status",
+          "deaths": 0,
+          "base": 3,
+          "value": 0.0,
+          "low": null,
+          "high": null,
+          "at": "Tab3 · F24 / G24",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "hospital-named",
+      "title": "Hospital conditions · all eligible deaths",
+      "study": "NHS England hospital deaths",
+      "country": "England",
+      "period": "Cumulative through 4pm on 29 Mar 2023",
+      "population": "Patients reported by NHS providers and NHS-funded services who died in hospitals in England and tested positive for COVID-19. Vaccination history unavailable in these tables.",
+      "numerator": "Hospital deaths with a positive test and the selected recorded condition.",
+      "denominator": "All reported positive-test hospital deaths since each field was introduced, including unknown and unreported status.",
+      "measure": "Death share",
+      "unit": "%",
+      "interval": "Not reported",
+      "method": "Use each field’s introduction date and eligible total. NHS collects mental health treatment and learning disability or autism separately. Cross-checked the reported percentages against counts and weekly totals.",
+      "limitations": "Conditions overlap. The table has no age split for individual conditions. Provider records can be incomplete. Excluding missing responses can change the mix of patients. A positive test alone does not establish cause of death. There are no counts of surviving patients or all infections here.",
+      "refs": [
+        {
+          "id": "hospital-nhs",
+          "at": "Contents · C3:C7"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab4 · B15:H27 and notes 30–34"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab4a · B17:FM31"
+        }
+      ],
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Received treatment for a Mental Health condition",
+          "deaths": 2889,
+          "base": 140145,
+          "value": 2.061436369474473,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D16 / F16",
+          "note": "Field introduced 24 Mar 2020. Unknown or unreported for 29,468 of 140,145 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Learning Disability and or Autism",
+          "deaths": 1558,
+          "base": 140145,
+          "value": 1.1117057333476044,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D17 / F17",
+          "note": "Field introduced 24 Mar 2020. Unknown or unreported for 21,992 of 140,145 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Asthma",
+          "deaths": 10066,
+          "base": 138549,
+          "value": 7.265299641282145,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D19 / F19",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic Kidney Disease",
+          "deaths": 23725,
+          "base": 138549,
+          "value": 17.12390562183776,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D20 / F20",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic Neurological Disorder",
+          "deaths": 3557,
+          "base": 138549,
+          "value": 2.56732275223928,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D21 / F21",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic Pulmonary Disease",
+          "deaths": 22165,
+          "base": 138549,
+          "value": 15.997950183689525,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D22 / F22",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Dementia",
+          "deaths": 19610,
+          "base": 138549,
+          "value": 14.153837270568536,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D23 / F23",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Diabetes",
+          "deaths": 33939,
+          "base": 138549,
+          "value": 24.49602667648269,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D24 / F24",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Rheumatological Disorder",
+          "deaths": 4816,
+          "base": 138549,
+          "value": 3.4760265321294272,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D25 / F25",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Ischaemic Heart Disease",
+          "deaths": 15278,
+          "base": 119731,
+          "value": 12.76027094069205,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D26 / F26",
+          "note": "Field introduced 1 May 2020. Unknown or unreported for 0 of 119,731 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Other",
+          "deaths": 101839,
+          "base": 138549,
+          "value": 73.50395888819118,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D27 / F27",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        }
+      ]
+    },
+    {
+      "id": "hospital-known",
+      "title": "Hospital conditions · known status only",
+      "study": "NHS England hospital deaths",
+      "country": "England",
+      "period": "Cumulative through 4pm on 29 Mar 2023",
+      "population": "Patients reported by NHS providers and NHS-funded services who died in hospitals in England and tested positive for COVID-19. Vaccination history unavailable in these tables.",
+      "numerator": "Hospital deaths with a positive test and the selected recorded condition.",
+      "denominator": "Reported positive-test hospital deaths since each field was introduced, excluding unknown and unreported status for that field.",
+      "measure": "Death share",
+      "unit": "%",
+      "interval": "Not reported",
+      "method": "Use each field’s introduction date and eligible total. NHS collects mental health treatment and learning disability or autism separately. Cross-checked the reported percentages against counts and weekly totals.",
+      "limitations": "Conditions overlap. The table has no age split for individual conditions. Provider records can be incomplete. Excluding missing responses can change the mix of patients. A positive test alone does not establish cause of death. There are no counts of surviving patients or all infections here.",
+      "refs": [
+        {
+          "id": "hospital-nhs",
+          "at": "Contents · C3:C7"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab4 · B15:H27 and notes 30–34"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab4a · B17:FM31"
+        }
+      ],
+      "rows": [
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Received treatment for a Mental Health condition",
+          "deaths": 2889,
+          "base": 110677,
+          "value": 2.6102984359894106,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D16 / (F16 − E16)",
+          "note": "Field introduced 24 Mar 2020. Unknown or unreported for 29,468 of 140,145 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Learning Disability and or Autism",
+          "deaths": 1558,
+          "base": 118153,
+          "value": 1.31862923497499,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D17 / (F17 − E17)",
+          "note": "Field introduced 24 Mar 2020. Unknown or unreported for 21,992 of 140,145 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Asthma",
+          "deaths": 10066,
+          "base": 138549,
+          "value": 7.265299641282145,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D19 / (F19 − E19)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic Kidney Disease",
+          "deaths": 23725,
+          "base": 138549,
+          "value": 17.12390562183776,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D20 / (F20 − E20)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic Neurological Disorder",
+          "deaths": 3557,
+          "base": 138549,
+          "value": 2.56732275223928,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D21 / (F21 − E21)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Chronic Pulmonary Disease",
+          "deaths": 22165,
+          "base": 138549,
+          "value": 15.997950183689525,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D22 / (F22 − E22)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Dementia",
+          "deaths": 19610,
+          "base": 138549,
+          "value": 14.153837270568536,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D23 / (F23 − E23)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Diabetes",
+          "deaths": 33939,
+          "base": 138549,
+          "value": 24.49602667648269,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D24 / (F24 − E24)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Rheumatological Disorder",
+          "deaths": 4816,
+          "base": 138549,
+          "value": 3.4760265321294272,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D25 / (F25 − E25)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Ischaemic Heart Disease",
+          "deaths": 15278,
+          "base": 119731,
+          "value": 12.76027094069205,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D26 / (F26 − E26)",
+          "note": "Field introduced 1 May 2020. Unknown or unreported for 0 of 119,731 deaths."
+        },
+        {
+          "age": "All ages",
+          "sex": "Both",
+          "condition": "Other",
+          "deaths": 101839,
+          "base": 138549,
+          "value": 73.50395888819118,
+          "low": null,
+          "high": null,
+          "at": "Tab4 · D27 / (F27 − E27)",
+          "note": "Field introduced 31 Mar 2020. Unknown or unreported for 0 of 138,549 deaths."
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "hospital-age",
+      "title": "The share with no recorded condition varies by age",
+      "summary": "Among hospital patients in England who died with a positive COVID-19 test, providers marked no pre-existing condition more often at younger ages.",
+      "evidence": "Through 29 March 2023, 48 of 167 people aged 0–19 (28.7%) and 2,505 of 76,289 aged 80+ (3.3%) were marked No. Across all ages the total was 6,194 of 140,145 (4.4%).",
+      "interpretation": "The percentages describe the patients who died. They cannot tell us how often infected people of any age died.",
+      "limitations": "The hospital series requires a positive test. COVID-19 need not have initiated the fatal sequence. The records may omit illnesses and the youngest group had relatively few deaths.",
+      "seriesIds": [
+        "hospital-presence"
+      ],
+      "refs": [
+        {
+          "id": "hospital-nhs",
+          "at": "Tab3 · C4:C8 and D17:G24"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab4 · notes 32–34"
+        }
+      ]
+    },
+    {
+      "id": "hospital-missing",
+      "title": "The denominator changes with missing information",
+      "summary": "The overall condition field has zero unknown responses, yet two separately collected fields have thousands of missing responses.",
+      "evidence": "Mental health treatment was recorded for 2,889 of 140,145 deaths (2.06%). Excluding 29,468 missing responses gives 2,889 of 110,677 (2.61%). Learning disability or autism had 21,992 unknown or unreported responses.",
+      "interpretation": "Both percentages reproduce NHS figures. They answer different questions about the same deaths.",
+      "limitations": "The true frequency among unreported cases is unknown. Several conditions may be recorded for one patient, and providers began collecting different fields at different dates.",
+      "seriesIds": [
+        "hospital-named",
+        "hospital-known",
+        "hospital-presence"
+      ],
+      "refs": [
+        {
+          "id": "hospital-nhs",
+          "at": "Tab3 · F17"
+        },
+        {
+          "id": "hospital-nhs",
+          "at": "Tab4 · B15:H27 and notes 30–34"
+        }
+      ]
+    }
+  ]
+}

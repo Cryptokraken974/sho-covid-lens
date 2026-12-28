@@ -1,0 +1,919 @@
+{
+  "sources": [
+    {
+      "id": "moderna-release",
+      "title": "COVE primary efficacy announcement",
+      "issuer": "Moderna",
+      "date": "2020-11-30",
+      "url": "https://s29.q4cdn.com/435878511/files/doc_news/2020/11/30/moderna-announces-primary-efficacy-analysis-phase-3-cove-study.pdf",
+      "file": "moderna-announcement.pdf"
+    },
+    {
+      "id": "moderna-brief",
+      "title": "mRNA-1273 advisory committee briefing",
+      "issuer": "ModernaTX",
+      "date": "2020-12-17",
+      "url": "https://www.fda.gov/media/144452/download",
+      "file": "moderna-144452.pdf"
+    },
+    {
+      "id": "moderna-addendum",
+      "title": "Briefing addendum and corrections",
+      "issuer": "ModernaTX",
+      "date": "2020-12-17",
+      "url": "https://www.fda.gov/media/144453/download",
+      "file": "moderna-144453.pdf"
+    },
+    {
+      "id": "moderna-slides",
+      "title": "Emergency authorization presentation",
+      "issuer": "ModernaTX",
+      "date": "2020-12-17",
+      "url": "https://www.fda.gov/media/144583/download",
+      "file": "moderna-144583.pdf"
+    },
+    {
+      "id": "moderna-fda",
+      "title": "Moderna vaccine advisory committee briefing",
+      "issuer": "FDA",
+      "date": "2020-12-17",
+      "url": "https://www.fda.gov/media/144434/download",
+      "file": "moderna-144434.pdf"
+    },
+    {
+      "id": "moderna-review",
+      "title": "Efficacy and safety presentation",
+      "issuer": "FDA",
+      "date": "2020-12-17",
+      "url": "https://www.fda.gov/media/144585/download",
+      "file": "moderna-144585.pdf"
+    },
+    {
+      "id": "moderna-eua",
+      "title": "Emergency authorization review memorandum, EUA 27073",
+      "issuer": "FDA",
+      "date": "2020-12-18",
+      "url": "https://www.fda.gov/media/144673/download",
+      "file": "moderna-144673.pdf"
+    },
+    {
+      "id": "moderna-original",
+      "title": "COVE P301 protocol and September 2020 statistical plan, published supplement",
+      "issuer": "ModernaTX via Baden et al.",
+      "date": "2020-12-30",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7787219.1/NEJMoa2035389_protocol.pdf",
+      "file": "moderna-eua-protocol.pdf"
+    },
+    {
+      "id": "moderna-first",
+      "title": "COVE initial report, supplementary appendix",
+      "issuer": "Baden et al. · NEJM",
+      "date": "2020-12-30",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7787219.1/NEJMoa2035389_appendix.pdf",
+      "file": "moderna-eua-appendix.pdf"
+    },
+    {
+      "id": "moderna-ema",
+      "title": "Initial Moderna assessment, EMA/15689/2021 Corr.1",
+      "issuer": "EMA · CHMP",
+      "date": "2021-03-11",
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/spikevax-previously-covid-19-vaccine-moderna-epar-public-assessment-report_en.pdf",
+      "file": "moderna-epar.pdf"
+    },
+    {
+      "id": "moderna-final",
+      "title": "COVE blinded phase, supplementary appendix",
+      "issuer": "El Sahly et al. · NEJM",
+      "date": "2021-09-22",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8482810.1/NEJMoa2113017_appendix.pdf",
+      "file": "moderna-final-appendix.pdf"
+    },
+    {
+      "id": "moderna-consent",
+      "title": "Consent templates, July 2020 to October 2021",
+      "issuer": "ModernaTX · NCT04470427",
+      "date": "2021-10-15",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/ICF_002.pdf",
+      "file": "moderna-ICF_002.pdf"
+    },
+    {
+      "id": "moderna-clinical",
+      "title": "Spikevax clinical review, BLA 125752/0",
+      "issuer": "FDA",
+      "date": "2022-01-28",
+      "url": "https://www.fda.gov/media/156342/download",
+      "file": "moderna-156342.pdf"
+    },
+    {
+      "id": "moderna-approval",
+      "title": "Spikevax summary basis for regulatory action",
+      "issuer": "FDA",
+      "date": "2022-01-30",
+      "url": "https://www.fda.gov/media/155931/download",
+      "file": "moderna-155931.pdf"
+    },
+    {
+      "id": "moderna-protocol",
+      "title": "COVE P301 protocol amendment 10",
+      "issuer": "ModernaTX · NCT04470427",
+      "date": "2022-04-07",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/Prot_000.pdf",
+      "file": "moderna-Prot_000.pdf"
+    },
+    {
+      "id": "moderna-sap",
+      "title": "Statistical plans, including Part A v2 of 8 March 2021",
+      "issuer": "ModernaTX · NCT04470427",
+      "date": "2022-05-16",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf",
+      "file": "moderna-SAP_001.pdf"
+    }
+  ],
+  "findings": [
+    {
+      "id": "moderna-analysis-timing",
+      "area": "Conduct",
+      "state": "issue",
+      "title": "The trial changed when it examined efficacy",
+      "summary": "Moderna ran two analyses at 95 and 196 cases after planning three at approximately 53, 106 and 151.",
+      "evidence": "The September 2020 statistical plan specifies two interim analyses. Moderna cited rapid accrual and follow-up requirements. The first look had 5 vaccine and 90 placebo cases. Its one-sided p-value below 0.0001 cleared the recalculated 0.0047 boundary. The later Part A plan describes the 196-case analysis as supplementary after success at the first look.",
+      "interpretation": "EMA found the justification incomplete and could not exclude timing influenced by accumulating information. It judged the likely effect on the benefit assessment low. These two analyses share patients and events.",
+      "next": "Inspect dated monitoring board decisions, access logs and the timing of the change relative to unblinded results.",
+      "refs": [
+        {
+          "id": "moderna-original",
+          "at": "September plan, Table 3",
+          "page": 50
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Analysis timing, printed p. 42",
+          "page": 43
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 18",
+          "page": 50
+        },
+        {
+          "id": "moderna-sap",
+          "at": "Part A v2, pp. 53–54",
+          "page": 53
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Clinical discussion, pp. 107–108",
+          "page": 107
+        }
+      ]
+    },
+    {
+      "id": "moderna-safety-data",
+      "area": "Safety",
+      "state": "issue",
+      "title": "FDA required revised safety datasets",
+      "summary": "FDA identified errors in event duration and adverse event classification in the initial licensing submission.",
+      "evidence": "FDA reports that Moderna supplied revised data sufficient for review. In a separate duration check, counting only days with diary entries could miss intervening days. FDA requested an inclusive first-to-last-day calculation. Reported median durations stayed the same.",
+      "interpretation": "The submission problem is documented. Stable medians cannot establish that every participant record, prolonged reaction or category remained unchanged.",
+      "next": "Compare both submission versions by event ID, date, duration, severity and category. Examine the long-duration tail separately.",
+      "refs": [
+        {
+          "id": "moderna-clinical",
+          "at": "§3.1, submission quality",
+          "page": 17
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Reviewer comment on reaction duration",
+          "page": 72
+        }
+      ]
+    },
+    {
+      "id": "moderna-severe",
+      "area": "Reporting",
+      "state": "question",
+      "title": "What did the 100% severe disease headline count?",
+      "summary": "The November release accurately counted 0 versus 30 adjudicated severe cases at the cutoff. FDA later reported a severe case in a vaccine recipient confirmed after analysis.",
+      "evidence": "The participant was hospitalized with low oxygen. The central PCR was negative and an outside laboratory reported a positive test. Moderna disclosed a pending case in its December presentation. Of the original 30 severe cases, 9 required hospitalization. By March 2021 the counts were 2 versus 106 and estimated efficacy was 98.2% (95% CI 92.8–99.6).",
+      "interpretation": "Adding one vaccine case hypothetically to the November counts gives 96.7% crude relative risk reduction using 14,134 and 14,073 as denominators. This illustrates sensitivity to one case. The records do not show when the sponsor learned of confirmation or establish that a specific later record was this patient.",
+      "next": "Check the laboratory timeline, adjudication log and release sign-off against the November 21 cutoff.",
+      "refs": [
+        {
+          "id": "moderna-release",
+          "at": "Headline and severe case description",
+          "page": 1
+        },
+        {
+          "id": "moderna-fda",
+          "at": "After Table 14",
+          "page": 27
+        },
+        {
+          "id": "moderna-slides",
+          "at": "CO-43, footnote",
+          "page": 44
+        },
+        {
+          "id": "moderna-eua",
+          "at": "Table 18 and pp. 32–33",
+          "page": 32
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 20, March 26 update",
+          "page": 50
+        }
+      ]
+    },
+    {
+      "id": "moderna-sites",
+      "area": "Conduct",
+      "state": "issue",
+      "title": "Two inspected sites had conduct deficiencies",
+      "summary": "FDA retained both sites in its analyses after reviewing corrective actions.",
+      "evidence": "Of nine sites FDA inspected for emergency authorization, two raised monitoring concerns. FDA says sponsor monitoring had already found the deficiencies and corrective plans were in place. FDA expected little effect on efficacy or safety and reported no systemic concern. A further site was inspected for licensing.",
+      "interpretation": "This documents problems at individual sites. The inspection sample cannot estimate how common such deficiencies were across the trial.",
+      "next": "Obtain inspection reports and remediation logs. Refit the main outcomes with and without both sites.",
+      "refs": [
+        {
+          "id": "moderna-eua",
+          "at": "§5.6, site inspections",
+          "page": 54
+        },
+        {
+          "id": "moderna-eua",
+          "at": "Decision to retain site data",
+          "page": 19
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "§3.2, inspection follow-up",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "moderna-allocation",
+      "area": "Participants",
+      "state": "question",
+      "title": "Two participants were randomized twice",
+      "summary": "The later trial appendix documents eight exclusions from the original randomization population, including two repeat randomizations.",
+      "evidence": "The November sponsor flow shows 30,420 randomized. The later appendix starts from 30,423 and removes six major deviations and two repeat randomizations, leaving 30,415. FDA and the final registry both show 15,209 vaccine and 15,206 placebo assignments.",
+      "interpretation": "The later arithmetic reconciles. The appendix does not map each of the eight exclusions to the earlier 30,420 or give the timing and outcomes of each excluded record. Duplicate assignment alone cannot establish duplicate patients in the efficacy dataset.",
+      "next": "Match pseudonymous allocation and dosing records across freezes. Verify the reason and decision date for each removal and any safety follow-up.",
+      "refs": [
+        {
+          "id": "moderna-slides",
+          "at": "CO-34, randomization set",
+          "page": 35
+        },
+        {
+          "id": "moderna-final",
+          "at": "Figure S2 and footnote, printed p. 22",
+          "page": 23
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 10",
+          "page": 39
+        },
+        {
+          "id": "NCT04470427",
+          "at": "Participant flow, Part A started"
+        }
+      ]
+    },
+    {
+      "id": "moderna-masking",
+      "area": "Conduct",
+      "state": "question",
+      "title": "Early disclosure differed between trial arms",
+      "summary": "Before the December 29 rollout of routine unblinding, the flow chart lists 759 vaccine and 1,096 placebo participants as unblinded early.",
+      "evidence": "Using first-dose counts by assignment gives 759/15,180 (5.00%) versus 1,096/15,166 (7.23%). The observer-blind protocol separated injectors from endpoint assessors and specified an opaque syringe sleeve. The sponsor reports blinded case adjudication. Protocol exceptions included medical needs and later access to authorized vaccination.",
+      "interpretation": "The imbalance warrants checking for unequal follow-up or testing. These totals span dates before and after the November efficacy analysis. They cannot establish that assessors saw assignments or that early disclosure was unauthorized.",
+      "next": "Link code breaks to dates, reason, personnel, symptom reports and testing. Repeat analysis censoring at each disclosure.",
+      "refs": [
+        {
+          "id": "moderna-final",
+          "at": "Figure S2, early unblinding footnote",
+          "page": 23
+        },
+        {
+          "id": "moderna-original",
+          "at": "Amendment 5, §§6.2.8.1–2, PDF pp. 133–134",
+          "page": 133
+        },
+        {
+          "id": "moderna-brief",
+          "at": "§6.1.2, endpoint committee",
+          "page": 41
+        },
+        {
+          "id": "moderna-protocol",
+          "at": "Amendment 10, pp. 76–77",
+          "page": 76
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 7, follow-up rules",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "id": "moderna-second-dose",
+      "area": "Conduct",
+      "state": "question",
+      "title": "The second-dose window widened",
+      "summary": "EMA estimated that around 600 participants qualified under the broader dosing interval despite falling outside the original window.",
+      "evidence": "The protocol schedule allowed three days early or seven days late around the planned 28-day interval. EMA describes widening to 21–42 days when major deviations were defined. The March 2021 plan specifies 21–42 days after dose one. The initial paper appendix uses both day 22 and day 23 as lower bounds on the same page.",
+      "interpretation": "Elapsed days and study days can differ by one. EMA expected little impact but could not fully assess the change. The later plan cannot by itself date the original decision.",
+      "next": "Recover the signed deviation rules, day-count convention and change timestamp. Recompute efficacy with the original and expanded windows.",
+      "refs": [
+        {
+          "id": "moderna-original",
+          "at": "Amendment 5, Table 14",
+          "page": 186
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Dose interval discussion",
+          "page": 106
+        },
+        {
+          "id": "moderna-sap",
+          "at": "Part A v2, §5.4",
+          "page": 23
+        },
+        {
+          "id": "moderna-first",
+          "at": "Per-protocol rationale and Figure 3A notes",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "moderna-completion",
+      "area": "Participants",
+      "state": "question",
+      "title": "Two-dose eligibility exceeds recorded completions",
+      "summary": "EMA lists 28,207 participants in a two-dose analysis set but only 28,129 shown as completing both doses.",
+      "evidence": "In EMA Table 10, 14,134 − 14,104 = 30 vaccine and 14,073 − 14,025 = 48 placebo records differ. In the earlier FDA snapshot, 27,817 were in the per-protocol set and 26,382 were marked complete. Moderna describes per-protocol participants as having received two scheduled doses.",
+      "interpretation": "The records could reflect people still inside the allowable dosing window or different timing for data entry. A set membership count does not establish who actually contributed at-risk follow-up beyond 14 days after dose two.",
+      "next": "Reconcile actual dose dates, completion flags and time at risk at each cutoff, including participants awaiting dose two.",
+      "refs": [
+        {
+          "id": "moderna-ema",
+          "at": "Table 10, per-protocol rows",
+          "page": 95
+        },
+        {
+          "id": "moderna-fda",
+          "at": "Table 4, interim population",
+          "page": 18
+        },
+        {
+          "id": "moderna-slides",
+          "at": "CO-34, per-protocol definition",
+          "page": 35
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Analysis populations",
+          "page": 43
+        }
+      ]
+    },
+    {
+      "id": "moderna-primary",
+      "area": "Efficacy",
+      "state": "verified",
+      "title": "The 94.1% efficacy estimate checks out arithmetically",
+      "summary": "For symptomatic COVID-19 from 14 days after dose two, the November 21 data give a 94.11% reduction in crude incidence rates.",
+      "evidence": "Moderna reports 11 cases in 3,304.9 person-years versus 185 in 3,273.7. The published stratified hazard estimate was 94.1% (95% CI 89.3–96.8). Crude case proportions were 0.078% and 1.315%, a difference of 1.24 percentage points over observed follow-up.",
+      "interpretation": "The rate calculation corroborates the headline to the displayed precision. Exact hazard and interval replication requires individual times and strata. The endpoint does not measure transmission, death or later variants.",
+      "next": "Rebuild the time-to-event model with participant-level risk intervals, early cases and censoring dates.",
+      "refs": [
+        {
+          "id": "moderna-release",
+          "at": "Primary analysis",
+          "page": 1
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 18, cases and person-years",
+          "page": 50
+        },
+        {
+          "id": "moderna-original",
+          "at": "September plan, §§5.1–5.4",
+          "page": 23
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Final efficacy analysis",
+          "page": 108
+        }
+      ],
+      "calc": {
+        "type": "rate",
+        "cases": [
+          11,
+          185
+        ],
+        "base": [
+          3304.9,
+          3273.7
+        ],
+        "reported": 94.1
+      }
+    },
+    {
+      "id": "moderna-exclusions",
+      "area": "Participants",
+      "state": "verified",
+      "title": "All 2,213 primary analysis exclusions add up",
+      "summary": "The November per-protocol population was 28,207 of 30,420 assignments. A broader analysis gave a similar estimate.",
+      "evidence": "Vaccine and placebo exclusions respectively were 29/40 undosed, 631/572 with positive or unknown baseline status, 6/7 wrong product, 168/231 stopped before dose two, 138/154 missed dose two, 93/109 outside window and 11/24 other major deviations. Totals were 1,076 and 1,137. The broader analysis counted 12 versus 187 cases, including a vaccine assignee who received only placebo.",
+      "interpretation": "The full analysis includes dosed participants regardless of prior infection and retains the same endpoint window. Its reported 93.6% efficacy is close to 94.1%. Neither estimate counts all events from randomization.",
+      "next": "Check the allocation and case history of the 69 undosed participants and compare outcomes from randomization with no post-assignment exclusions.",
+      "refs": [
+        {
+          "id": "moderna-ema",
+          "at": "Table 11, pp. 95–96",
+          "page": 95
+        },
+        {
+          "id": "moderna-slides",
+          "at": "CO-34, analysis sets",
+          "page": 35
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 19, full analysis and footnotes",
+          "page": 52
+        },
+        {
+          "id": "moderna-original",
+          "at": "September plan, §5.2",
+          "page": 23
+        }
+      ],
+      "calc": {
+        "type": "risk",
+        "cases": [
+          12,
+          187
+        ],
+        "base": [
+          15181,
+          15170
+        ],
+        "reported": 93.6
+      }
+    },
+    {
+      "id": "moderna-missing-tests",
+      "area": "Efficacy",
+      "state": "question",
+      "title": "Sixty suspected cases lacked PCR results",
+      "summary": "FDA counted 21 vaccine and 39 placebo recipients with qualifying illness but no PCR result from 14 days after dose two.",
+      "evidence": "Using March counts of 55/14,287 and 744/14,164 gives a crude reduction of 92.67%. If all 60 were distinct eligible additional cases, 76 versus 783 gives 90.38%. Adding only the 21 vaccine cases gives 89.87%. Three placebo illnesses and no vaccine illnesses met severe clinical criteria.",
+      "interpretation": "These are hypothetical scenarios with fixed denominators. Membership, overlap and infection status are unverified. FDA reported 93.2% using a time-to-event model. None of the crude scenarios reproduces that model.",
+      "next": "Obtain missing-test reasons, illness dates and collection records by site and arm. Model differential under-ascertainment.",
+      "refs": [
+        {
+          "id": "moderna-clinical",
+          "at": "§6.1.11.5, suspected cases",
+          "page": 54
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 15, March 26 results",
+          "page": 43
+        },
+        {
+          "id": "moderna-approval",
+          "at": "Table 7, updated Part A",
+          "page": 20
+        }
+      ]
+    },
+    {
+      "id": "moderna-adjudication",
+      "area": "Conduct",
+      "state": "question",
+      "title": "The case review trail was incomplete",
+      "summary": "EMA could not fully trace how suspected illnesses reached the blinded committee and which ones were omitted at each snapshot.",
+      "evidence": "FDA identified 18 additional interim candidates awaiting review, one vaccine and 17 placebo. With fixed interim denominators, adding all 18 changes the crude estimate from 94.46% to 94.41%. At the March lock FDA described 13 further candidates, one vaccine and 12 placebo, including 11 pending and two with insufficient symptoms at review.",
+      "interpretation": "EMA expected little bias if case referral was blind but could not rule out optimistic estimates. The sets at different dates may overlap. The later plan limits its completeness claim to PCR-confirmed records with sufficient clinical data by cutoff.",
+      "next": "Compare all illness reports to referrals, laboratory results and signed decisions. Test whether delays varied by arm and site.",
+      "refs": [
+        {
+          "id": "moderna-ema",
+          "at": "Case processing assessment",
+          "page": 107
+        },
+        {
+          "id": "moderna-fda",
+          "at": "Table 9 and interim candidates",
+          "page": 23
+        },
+        {
+          "id": "moderna-sap",
+          "at": "Part A v2, cases referred",
+          "page": 54
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Cases outside updated analysis",
+          "page": 44
+        }
+      ]
+    },
+    {
+      "id": "moderna-secondary",
+      "area": "Efficacy",
+      "state": "question",
+      "title": "Secondary outcomes lacked a complete testing sequence",
+      "summary": "The trial investigators report that they could not run the entire planned sequence at the first interim analysis.",
+      "evidence": "The September plan put disease regardless of prior infection first, infection with or without symptoms second and severe disease third. Only 11 severe cases had accrued at the first look, below the planned 20 for early testing. Infection data were unavailable. EMA warned that false positives across secondary tests were not fully controlled.",
+      "interpretation": "This limits formal confidence in multiple simultaneous claims. EMA considered the primary conclusion unaffected. Point estimates may still be informative with their uncertainty.",
+      "next": "Obtain a dated record of the tests, sequence, stopping decisions and adjusted intervals for each release.",
+      "refs": [
+        {
+          "id": "moderna-original",
+          "at": "§6.5, PDF pp. 50–51",
+          "page": 50
+        },
+        {
+          "id": "moderna-final",
+          "at": "Statistical methods, printed p. 18",
+          "page": 19
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Multiplicity assessment",
+          "page": 108
+        }
+      ]
+    },
+    {
+      "id": "moderna-asymptomatic",
+      "area": "Efficacy",
+      "state": "explained",
+      "title": "Test choice changes the infection estimate",
+      "summary": "The headline 94.1% concerned symptomatic disease. Asymptomatic infection had a different estimate and detection limits.",
+      "evidence": "In December Moderna described 14 versus 38 positive swabs without symptoms before dose two as preliminary. The later post-dose-two analysis gave 63.0% (95% CI 56.6–68.5), 84.6% using nucleocapsid antibodies alone and 49.4% using PCR alone. Excluding anyone with recorded qualifying symptoms gave 61.0%.",
+      "interpretation": "FDA identified sparse sampling and possible differences in antibody detection. A positive swab at one visit and evidence of prior exposure measure different things. These endpoints do not directly measure transmission to others.",
+      "next": "Check visit timing, test completion and antibody conversion after confirmed infection by arm before comparing with population data.",
+      "refs": [
+        {
+          "id": "moderna-release",
+          "at": "Endpoints and counts",
+          "page": 1
+        },
+        {
+          "id": "moderna-addendum",
+          "at": "§4, pre-dose-two swabs",
+          "page": 7
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 22, asymptomatic infection",
+          "page": 52
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 23 and reviewer comment",
+          "page": 53
+        }
+      ]
+    },
+    {
+      "id": "moderna-cross-over",
+      "area": "Versions",
+      "state": "explained",
+      "title": "Unblinding shortened the randomized comparison",
+      "summary": "The original consent described two years of masking with emergency exceptions. A December amendment offered a choice to learn assignments.",
+      "evidence": "The December 24, 2020 consent addendum allowed continued blinding or disclosure. EMA objected to universal early disclosure on scientific grounds. FDA records a median 116 blinded days after dose two, with only 311 of 30,346 safety participants reaching six blinded months. FDA p. 26 dates scheduling to December 2021 but p. 33 and the trial timeline support December 2020.",
+      "interpretation": "Access to an authorized vaccine explains the change. The 2021 date appears to be a reporting error. Later follow-up cannot be treated as two years of continuous randomized placebo comparison.",
+      "next": "Verify participant-level consent, actual disclosure dates and time at risk before and after vaccination of placebo recipients.",
+      "refs": [
+        {
+          "id": "moderna-consent",
+          "at": "July 2020 consent, p. 2",
+          "page": 2
+        },
+        {
+          "id": "moderna-consent",
+          "at": "December 2020 addendum, p. 4",
+          "page": 24
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Discussion of amendment 6",
+          "page": 107
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Participant decision visits",
+          "page": 26
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Unblinding timeline",
+          "page": 33
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 13, blinded follow-up",
+          "page": 41
+        }
+      ]
+    },
+    {
+      "id": "moderna-sae",
+      "area": "Safety",
+      "state": "verified",
+      "title": "Serious events and severe reactions differ",
+      "summary": "The November serious event rates round to 1.0% in each arm, while severe solicited reactions were more frequent with vaccine.",
+      "evidence": "By November 25, 147/15,185 vaccine and 153/15,166 placebo recipients reported serious events (207 and 211 events). The later blinded review lists 268/15,184 versus 292/15,162 with serious events. It separately shows grade 3–4 systemic reactions within seven days in 2,640/15,178 (17.4%) versus 571/15,159 (3.8%).",
+      "interpretation": "Seriousness is a regulatory category based on consequences, while grades measure intensity. The release acknowledged more reactions after dose two. Similar aggregate serious event rates cannot rule out a rare specific harm.",
+      "next": "Review each serious event category, time from dose, diagnostic certainty and attributable risk with age and sex stratification.",
+      "refs": [
+        {
+          "id": "moderna-release",
+          "at": "Safety discussion",
+          "page": 1
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 27, participants and events",
+          "page": 69
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 29, Part A safety overview",
+          "page": 62
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Part A serious event totals",
+          "page": 7
+        }
+      ]
+    },
+    {
+      "id": "moderna-facial-palsy",
+      "area": "Safety",
+      "state": "question",
+      "title": "Facial paralysis was numerically imbalanced",
+      "summary": "FDA recorded three versus one early reports and later eight versus three during blinded follow-up.",
+      "evidence": "Blinded safety counts give 8/15,184 vaccine versus 3/15,162 placebo, a crude ratio of 2.66 and a difference of 3.29 per 10,000. A two-sided Fisher exact test gives p = 0.226. Only two versus one fell within 28 days of any dose.",
+      "interpretation": "The small count leaves substantial uncertainty. One reviewer judged an individual case possibly related, recommended disclosure and considered overall causal evidence insufficient. This exploratory comparison has no adjustment for multiple outcomes or unequal follow-up.",
+      "next": "Check diagnostic records and prespecified risk windows. Compare with age-specific background rates in the independent follow-up study.",
+      "refs": [
+        {
+          "id": "moderna-eua",
+          "at": "Early safety summary",
+          "page": 47
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Bell’s palsy, pp. 76–77",
+          "page": 76
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Safety population denominators",
+          "page": 62
+        }
+      ]
+    },
+    {
+      "id": "moderna-mortality",
+      "area": "Safety",
+      "state": "question",
+      "title": "Death-related discontinuations were recoded",
+      "summary": "One vaccine record changed from death to serious adverse event and one placebo record changed in the opposite direction during data cleaning.",
+      "evidence": "Moderna Table 16 lists death as the reason for stopping vaccination in 3 versus 2 people on November 11, then 2 versus 3 on November 25. Its footnotes disclose both changes. By December 3, separate mortality reporting counted 6 versus 7 deaths, matching FDA. The later blinded review records one COVID-19 death in a vaccine recipient who declined dose two after nausea and fatigue.",
+      "interpretation": "Stopping vaccination, leaving the trial and dying are distinct events. Changing a discontinuation reason need not change vital status. The single-dose death belongs in broader safety follow-up, outside a two-dose endpoint.",
+      "next": "Trace both recodings to dated case records and verify inclusion of all deaths after withdrawal, missed doses or crossover.",
+      "refs": [
+        {
+          "id": "moderna-brief",
+          "at": "Table 16, discontinuation footnotes",
+          "page": 45
+        },
+        {
+          "id": "moderna-slides",
+          "at": "CO-62, deaths to December 3",
+          "page": 63
+        },
+        {
+          "id": "moderna-review",
+          "at": "FDA slide 38, deaths",
+          "page": 39
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Deaths attributed to COVID-19",
+          "page": 51
+        }
+      ]
+    },
+    {
+      "id": "moderna-followup",
+      "area": "Versions",
+      "state": "explained",
+      "title": "Moderna corrected two safety descriptions",
+      "summary": "An addendum changed the primary median from eight to nine weeks and narrowed the label for a solicited local reaction.",
+      "evidence": "The median was 63 days. FDA reports 53.6% of safety participants reached two months after dose two. The addendum also corrected three references to lymphadenopathy because the diary specifically asked about swelling and tenderness under the arm on the vaccinated side.",
+      "interpretation": "The correction supports the release’s median follow-up claim. Nearly half had shorter observation. A local diary response has a different scope from a generalized diagnosis.",
+      "next": "Use the diary wording for solicited responses and review separately coded unsolicited events on their own terms.",
+      "refs": [
+        {
+          "id": "moderna-release",
+          "at": "Follow-up headline",
+          "page": 1
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Original median, printed p. 8",
+          "page": 9
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Local reactions, printed p. 58",
+          "page": 59
+        },
+        {
+          "id": "moderna-addendum",
+          "at": "§§1–2, corrections",
+          "page": 4
+        },
+        {
+          "id": "moderna-eua",
+          "at": "§4.2.3, duration",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "moderna-enrollment",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "Moderna mislabels the dosed population",
+      "summary": "The sponsor summary calls 30,351 people randomized while the final November flow shows 30,420 randomized and 30,351 dosed.",
+      "evidence": "The sponsor briefing describes 15,181 plus 15,170 as randomized. Table 16 shows 15,210 per arm at the November 25 snapshot. The difference is 29 vaccine and 40 placebo assignments with no first dose. The initial paper appendix also prints 15,208 and 15,210 under a 30,420 total, using the earlier vaccine count.",
+      "interpretation": "The 69-person difference reconciles with first-dose status. These population labels obscure how many randomized participants were evaluated. No evidence here identifies concealed outcomes.",
+      "next": "Correct the summary and retain separate randomized, treated and per-protocol populations by data freeze.",
+      "refs": [
+        {
+          "id": "moderna-brief",
+          "at": "Study 301, printed p. 10",
+          "page": 11
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 16, both snapshots",
+          "page": 45
+        },
+        {
+          "id": "moderna-slides",
+          "at": "CO-34, final November flow",
+          "page": 35
+        },
+        {
+          "id": "moderna-first",
+          "at": "Figure S1, top boxes",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "moderna-denominators",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "Regulatory tables carried interim totals forward",
+      "summary": "FDA and EMA final November tables display interim sample sizes with final case counts.",
+      "evidence": "FDA Table 17 and EMA Table 12 use 13,934 vaccine and 13,883 placebo as headers. The FDA age rows sum to 10,551 + 3,583 = 14,134 and 10,521 + 3,552 = 14,073. Moderna Table 18 confirms the latter pair. The initial paper appendix Table S16 repeats 14,073 in both headers.",
+      "interpretation": "The smaller pair matches the earlier 95-case analysis. The 196-case counts and exposure-based rates reconcile with the sponsor table. A header error does not show the model used those headers.",
+      "next": "Verify the denominator export against each analysis dataset before reusing aggregate rates.",
+      "refs": [
+        {
+          "id": "moderna-fda",
+          "at": "Table 17, age rows",
+          "page": 29
+        },
+        {
+          "id": "moderna-eua",
+          "at": "Table 17, final headers",
+          "page": 31
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Table 12, final headers",
+          "page": 96
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 18, both snapshots",
+          "page": 50
+        },
+        {
+          "id": "moderna-first",
+          "at": "Table S16, secondary endpoints",
+          "page": 36
+        }
+      ]
+    },
+    {
+      "id": "moderna-baseline",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "Baseline totals fail addition in FDA and EMA tables",
+      "summary": "FDA prints 26,862 baseline negatives where its own arm counts give 28,682. EMA separately prints 330,351 in a 30,420-person trial.",
+      "evidence": "FDA Table 7 gives 14,316 + 14,366 = 28,682. Dividing by 30,350 gives 94.5%, consistent with the displayed percentage. The missing row gives 527 + 465 = 992 against 993 printed, and 465/15,165 rounds to 3.1%, not the displayed 3.5%. EMA Table 10 gives 15,181 + 15,170 = 30,351.",
+      "interpretation": "The FDA errors also appear in its authorization memorandum. The arm-level sums point to table preparation errors. These discrepancies concern reporting by regulators and do not establish altered individual records.",
+      "next": "Check the source listing, especially the single unresolved missing-status count, against the safety population.",
+      "refs": [
+        {
+          "id": "moderna-fda",
+          "at": "Table 7, baseline status",
+          "page": 22
+        },
+        {
+          "id": "moderna-eua",
+          "at": "Table 7, same rows",
+          "page": 23
+        },
+        {
+          "id": "moderna-ema",
+          "at": "Table 10, full analysis row",
+          "page": 94
+        }
+      ]
+    },
+    {
+      "id": "moderna-later-count",
+      "area": "Versions",
+      "state": "issue",
+      "title": "A licensing table overcounts the vaccine arm by ten",
+      "summary": "FDA Table 10 shows 14,297 vaccine recipients in the March per-protocol set. Three checks support 14,287.",
+      "evidence": "The modified intention-to-treat count of 14,746 minus 459 exclusions gives 14,287. The total 28,451 minus 14,164 placebo also gives 14,287. FDA’s efficacy table and the posted trial results use 14,287.",
+      "interpretation": "The inconsistency is confined to the disposition count in this comparison. The displayed efficacy denominator and aggregate arithmetic agree.",
+      "next": "Use 14,287 for the March case proportions and verify against the clinical study report before secondary analysis.",
+      "refs": [
+        {
+          "id": "moderna-clinical",
+          "at": "Table 10, per-protocol row",
+          "page": 39
+        },
+        {
+          "id": "moderna-clinical",
+          "at": "Table 15, cases and population",
+          "page": 43
+        },
+        {
+          "id": "NCT04470427",
+          "at": "Participant flow, Part A per-protocol set"
+        }
+      ]
+    },
+    {
+      "id": "moderna-subgroup",
+      "area": "Reporting",
+      "state": "issue",
+      "title": "An age-stratum count repeats across slide columns",
+      "summary": "Moderna’s committee slide lists 3,749 in both older strata. The vaccine column then falls 14 short.",
+      "evidence": "The vaccine rows give 8,888 + 2,530 + 3,749 = 15,167 against 15,181. In the briefing’s age-and-risk strata the oldest vaccine group is 3,763. Substitution restores the total. The September plan capped higher-risk recruitment at 40%, raised to 50% in protocol amendment 4.",
+      "interpretation": "The matching values suggest a copied slide cell. The sponsor’s stratification counts give 12,577/30,351 = 41.4% in higher-risk strata, within the amended cap. The separate age-at-screening rows use different counts.",
+      "next": "Check the slide export against randomization strata and document the reason for discrepancies with screening age.",
+      "refs": [
+        {
+          "id": "moderna-slides",
+          "at": "CO-35, age and risk",
+          "page": 36
+        },
+        {
+          "id": "moderna-brief",
+          "at": "Table 17, age and health risk strata",
+          "page": 47
+        },
+        {
+          "id": "moderna-original",
+          "at": "September statistical plan, recruitment cap",
+          "page": 22
+        },
+        {
+          "id": "moderna-original",
+          "at": "Amendment 4, September 30",
+          "page": 214
+        }
+      ]
+    }
+  ]
+}

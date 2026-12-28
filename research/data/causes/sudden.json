@@ -1,0 +1,42 @@
+[
+  {
+    "title": "US cardiac deaths from day zero",
+    "answer": "Six US surveillance sites found no overall increase in deaths with an underlying cardiac cause in days 0–27.",
+    "evidence": "The self-controlled estimates for Pfizer doses one and two were 0.45 (95% CI 0.37–0.56) and 0.53 (0.43–0.65). Moderna estimates were 0.40 (0.33–0.49) and 0.69 (0.57–0.83). The first interval stopped at dose two. Days 0–13 also showed no overall increase.",
+    "limits": "Illness can delay vaccination and lower early rates. The sample was too small to test Florida’s finding in men under 40. Cardiac causes include more than sudden deaths.",
+    "sources": [
+      {"label":"US Vaccine Safety Datalink · table 5","url":"https://stacks.cdc.gov/view/cdc/158686/cdc_158686_DS1.pdf#page=16"}
+    ]
+  },
+  {
+    "title": "England’s signal in young women",
+    "answer": "Fifteen females aged 12–29 had a registered cardiac death in the 12 weeks after a first non-mRNA or unknown dose.",
+    "evidence": "Relative to later weeks, cardiac mortality rose after dose one (rate ratio 3.52, 95% CI 1.71–7.26). The paper also labels 1.88 (0.73–4.87) as dose one. Supplementary figure 5b places it at dose two.",
+    "limits": "The group mostly received AstraZeneca and included many clinically vulnerable patients. This estimate covers 12 weeks. Public code uses preassigned weeks and cannot verify day-zero handling.",
+    "sources": [
+      {"label":"ONS · deaths and eligibility","url":"https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/riskofdeathfollowingcovid19vaccinationorpositivesarscov2testinyoungpeopleengland/8december2020to25may2022"},
+      {"label":"Nafilyan et al. · subgroup results","url":"https://www.nature.com/articles/s41467-023-36494-0"},
+      {"label":"Supplementary figure 5b","url":"https://pmc-oa-opendata.s3.amazonaws.com/PMC10043280.1/41467_2023_36494_MOESM1_ESM.pdf#page=5"},
+      {"label":"Published ONS code","url":"https://github.com/ONS-Health-modelling-hub/Young_people_vaccination_SCCS/blob/v1.0.0/sccs_analysis_by_day_inc_unvacc.R#L29-L70"}
+    ]
+  },
+  {
+    "title": "Ontario’s sudden-death definition",
+    "answer": "Of 4,963 deaths meeting the study definition at ages 12–50, 4,448 occurred outside hospital with no confirmed cardiac cause available to researchers.",
+    "evidence": "A separate self-controlled analysis of vaccinated cases found relative incidences of 0.87, 0.94 and 0.87 over six weeks from day zero after doses one, two and three. All 95% intervals included one.",
+    "limits": "For dose three the text reports p = 0.10. Table S6 gives 0.75, consistent with the interval of 0.37–2.05. Neither value establishes a difference. A substantial increase remains statistically compatible with these data.",
+    "sources": [
+      {"label":"Ontario · methods and results","url":"https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1004924"},
+      {"label":"Supplementary table S6","url":"https://doi.org/10.1371/journal.pmed.1004924.s007"}
+    ]
+  },
+  {
+    "title": "Oregon’s unexplained deaths",
+    "answer": "Investigators reviewed 1,292 deaths at ages 16–30. They could not exclude a cardiac cause in 101 and found immunization records for 88.",
+    "evidence": "Two deaths in this subset followed mRNA vaccination within 28 days. A female died on day 4 with an unclear immediate cause and underlying respiratory failure from mitral stenosis. A male died on day 21 from heart failure attributed to hypertension.",
+    "limits": "One male death of undetermined cause occurred on day 45, outside this window. The examiner could neither confirm nor exclude a vaccine contribution. This certificate review has no comparison group.",
+    "sources": [
+      {"label":"Oregon Health Authority · death records","url":"https://www.cdc.gov/mmwr/volumes/73/wr/mm7314a5.htm"}
+    ]
+  }
+]

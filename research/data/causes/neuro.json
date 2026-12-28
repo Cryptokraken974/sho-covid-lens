@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Fatal clotting after AstraZeneca dose one",
+    "answer": "UK clinicians recorded 49 deaths among 220 definite or probable cases of vaccine-induced immune thrombotic thrombocytopenia (VITT). One outcome was unknown.",
+    "evidence": "Table 3 reports 32 deaths among 102 patients with cerebral venous sinus thrombosis and 22 among 47 with bleeding inside the skull. Among patients with recorded sex and outcome, 30 of 120 women and 18 of 97 men died.",
+    "limits": "The complications overlap. These fractions describe affected patients. Presentation occurred 5–48 days after vaccination, and the study does not give a day 0–27 death total.",
+    "sources": [
+      {"label": "UK expert panel · table 3", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2109908"}
+    ]
+  },
+  {
+    "title": "Three AstraZeneca autopsy timelines",
+    "answer": "Autopsies documented clotting and bleeding within four weeks. One report contains conflicting dates.",
+    "evidence": "Italian investigators described brain bleeds in a 50-year-old man and a 37-year-old woman with thrombosis and low platelets. They reported deaths on days 16 and 24. Separately, a 70-year-old man found dead on day 25 after dose one had cerebral venous clots, adrenal bleeding and antibodies against platelet factor 4.",
+    "limits": "The Italian report also places the man’s death four days after symptoms began on day 10, implying day 14. The day a person is found dead may differ from the day of death.",
+    "sources": [
+      {"label": "Italy · cases 1 and 2", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8229116/"},
+      {"label": "Postmortem findings · day 25", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9607767/"}
+    ]
+  },
+  {
+    "title": "Four brain bleed reports in Japan",
+    "answer": "Japanese reviewers could not determine whether Pfizer caused any of these four deaths after dose one.",
+    "evidence": "Women aged 61, 26, 72 and 69 died or were found dead on days 3, 4, 5 and 9 respectively. An autopsy confirmed bleeding in the 69-year-old. The 61-year-old had no imaging or autopsy. The 72-year-old developed symptoms on day 3, the event date in the ministry table.",
+    "limits": "France found no increase in stroke admissions among adults aged 18–74 within three weeks of Pfizer or Moderna vaccination. That analysis missed deaths outside hospital.",
+    "sources": [
+      {"label": "Japan · reports 1, 2, 3 and 6", "url": "https://www.mhlw.go.jp/content/10906000/000790071.pdf#page=2"},
+      {"label": "Clinical timelines", "url": "https://link.springer.com/article/10.1186/s40545-021-00326-7"},
+      {"label": "France · linked hospital data", "url": "https://pubmed.ncbi.nlm.nih.gov/35994748/"}
+    ]
+  },
+  {
+    "title": "Guillain–Barré and other neurological deaths",
+    "answer": "Australia’s regulator judged 13 deaths likely related to AstraZeneca dose one by June 2022.",
+    "evidence": "Two involved Guillain–Barré syndrome, two other nervous system conditions, eight clotting with low platelets and one immune thrombocytopenia. In a separate UK series of 70 Guillain–Barré reports after AstraZeneca or Pfizer, two patients died. One had a pulmonary embolism at day 29 and the other hospital-acquired pneumonia at day 61 after symptom onset.",
+    "limits": "The Australian summary gives no individual death dates. Both UK deaths fell outside the first 28 days after vaccination.",
+    "sources": [
+      {"label": "Australia · TGA assessment", "url": "https://www.tga.gov.au/news/covid-19-vaccine-safety-reports/covid-19-vaccine-safety-report-30-06-2022"},
+      {"label": "UK neurological surveillance · outcomes", "url": "https://neurologyopen.bmj.com/content/4/2/e000309"}
+    ]
+  }
+]
