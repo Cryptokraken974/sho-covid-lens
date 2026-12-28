@@ -10,7 +10,7 @@ use Throwable;
 // Web entry point and shared routines for the offline moderation CLI.
 final class Rejection extends RuntimeException {}
 
-function reject(int $code, string $reason): never
+function reject(int $code, string $reason): void
 {
     throw new Rejection($reason, $code);
 }
@@ -25,12 +25,12 @@ function store(): PDO
     }
     $dir = getenv('CVL_REVIEW_DIR') ?: ($viaCli ? '' : dirname($root) . '/covid19-review');
     $dir = rtrim($dir, '/');
-    if (!str_starts_with($dir, '/') || is_link($dir) || realpath(dirname($dir)) === false) {
+    if (strpos($dir, '/') !== 0 || is_link($dir) || realpath(dirname($dir)) === false) {
         throw new RuntimeException('Check CVL_REVIEW_DIR.');
     }
     $resolved = realpath($dir) ?: realpath(dirname($dir)) . '/' . basename($dir);
     foreach ([$root, __DIR__] as $location) {
-        if (str_starts_with($resolved . '/', $location . '/')) {
+        if (strpos($resolved . '/', $location . '/') === 0) {
             throw new RuntimeException('Storage must be outside the web root.');
         }
     }
@@ -75,7 +75,7 @@ function query(PDO $db, string $sql, array $params = []): \PDOStatement
     return $q;
 }
 
-function atomic(PDO $db, callable $work): mixed
+function atomic(PDO $db, callable $work)
 {
     $db->exec('BEGIN IMMEDIATE');
     try {
@@ -93,7 +93,7 @@ function timeNow(): string
     return gmdate('Y-m-d\TH:i:s\Z');
 }
 
-function finding(mixed $value): string
+function finding($value): string
 {
     if (!is_string($value) || !preg_match('/\A[a-z0-9][a-z0-9_.-]{0,119}\z/i', $value)) {
         reject(422, 'Select a valid finding.');
@@ -105,7 +105,7 @@ function finding(mixed $value): string
     return $value;
 }
 
-function receipt(mixed $id): string
+function receipt($id): string
 {
     if (!is_string($id) || !preg_match('/\A[a-f0-9]{32}\z/', $id)) {
         reject(404, 'Receipt not found.');
@@ -113,7 +113,7 @@ function receipt(mixed $id): string
     return $id;
 }
 
-function clean(mixed $text, string $label, int $min, int $max): string
+function clean($text, string $label, int $min, int $max): string
 {
     if (!is_string($text)) {
         reject(422, "Check the $label field.");
@@ -133,7 +133,7 @@ function clean(mixed $text, string $label, int $min, int $max): string
     return $text;
 }
 
-function evidence(mixed $url): string
+function evidence($url): string
 {
     if (!is_string($url)) {
         reject(422, 'Include a public HTTPS source.');
@@ -188,7 +188,7 @@ function acceptRequest(): array
         reject(413, 'Submission is too large.');
     }
     $payload = json_decode($body, true, 4);
-    if (!is_array($payload) || array_is_list($payload)
+    if (!is_array($payload) || !$payload || array_key_exists(0, $payload)
         || array_diff(array_keys($payload), ['finding','type','evidence','argument','correction','website'])
         || ($payload['website'] ?? '') !== '') {
         reject(400, 'Check the submission format.');
@@ -250,7 +250,7 @@ function readPublic(array $params): array
     return ['items' => query(store(), $sql, $params)->fetchAll()];
 }
 
-function respond(int $code, array $body): never
+function respond(int $code, array $body): void
 {
     http_response_code($code);
     echo json_encode($body, JSON_HEX_TAG | JSON_UNESCAPED_UNICODE | JSON_INVALID_UTF8_SUBSTITUTE);
