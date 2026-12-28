@@ -2,9 +2,15 @@
 
 [Explore the reports](https://djsho.eu/covid19/) · [Check public statements](https://djsho.eu/covid19/statements/) · [Challenge a finding](https://djsho.eu/covid19/challenge/) · [Read reviewer responses](https://djsho.eu/covid19/review/)
 
-COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and propose corrections. The first public edition includes 12 interactive reports and 82 statement checks.
+COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and propose corrections. The dashboard includes 12 research reports, 38 chart views and 82 statement checks.
 
 These investigations are selected examples. They cannot establish how common errors are, prove anyone’s intent or replace individual medical advice. They have not undergone full independent peer review. Read the [scientific charter](research/docs/SCIENTIFIC_CHARTER.md) and [assessment guide](research/docs/CLAIMS.md) before interpreting them.
+
+## Explore the evidence
+
+Press **/** to search the entire collection. Open a report and choose a measure above its chart. Use the arrow keys to inspect points and the table button to read the values. Download the current view as CSV with its population, time window, source and limitations. The address bar keeps the selected view for sharing.
+
+The [visual summaries](website/visuals.py) use the versioned data in [research/data](research/data/). The [trial](website/charts_trials.py), [mortality](website/charts_mortality.py) and [safety](website/charts_safety.py) adapters select the source rows and units. The overview compares two releases of the same official series. The statement breakdown describes only the selected records.
 
 ## Two ways to use the project
 

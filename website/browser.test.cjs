@@ -101,9 +101,106 @@ async function run() {
     console.log(
       "94 pages, 12 dashboards, 12 PDFs and responsive layouts passed",
     );
+    // Each tab should preserve its data in every representation and on small screens.
+    let chartCount = 0;
+    for (const [id, r] of Object.entries(titles)) {
+      if (r.section !== "reports") continue;
+      await page.goto(base + "reports/" + id + "/");
+      const panel = page.locator(".chart-panel");
+      const charts = JSON.parse(await panel.getAttribute("data-views"));
+      for (const [i, v] of charts.entries()) {
+        await panel.locator("[data-view]").nth(i).click();
+        assert.equal(
+          await panel.locator(".chart-caption h2").textContent(),
+          v.title,
+        );
+        const rows = panel.locator(".plot-row,.line-zones button");
+        assert.equal(await rows.count(), v.rows.length);
+        await rows.last().focus();
+        assert(
+          (await panel.locator(".chart-focus").textContent()).includes(
+            v.rows.at(-1).label,
+          ),
+        );
+        for (const width of [320, 390, 800, 1024, 1410]) {
+          await page.setViewportSize({ width, height: 780 });
+          const overflow = await page.evaluate(() => [
+            document.documentElement.scrollWidth - innerWidth,
+            ...Array.from(
+              document.querySelectorAll(
+                ".segments button,.plot-row,.chart-guide,.card-bottom",
+              ),
+              (el) => el.scrollWidth - el.clientWidth,
+            ),
+          ]);
+          assert(
+            Math.max(...overflow) <= 1,
+            id + " " + v.tab + " at " + width + " " + overflow,
+          );
+        }
+        if (await panel.locator(".unit-toggle").count()) {
+          const toggle = panel.locator(".unit-toggle"),
+            before = await toggle.getAttribute("aria-pressed");
+          await toggle.click();
+          assert.notEqual(await toggle.getAttribute("aria-pressed"), before);
+        }
+        await panel.locator("[data-display=table]").click();
+        assert.equal(await panel.locator("tbody tr").count(), v.rows.length);
+        const download = page.waitForEvent("download");
+        await panel.locator(".csv").click();
+        const csv = fs.readFileSync(await (await download).path(), "utf8");
+        assert(
+          csv.includes(v.title) &&
+            csv.includes(v.url) &&
+            csv.includes(v.rows[0].label),
+        );
+        await panel.locator("[data-display=plot]").click();
+        chartCount++;
+      }
+    }
+    assert.equal(chartCount, 38);
+    console.log("38 chart panels, data, CSVs and controls passed");
+    await page.goto(base);
+    assert.equal(await page.locator("#rateNow").textContent(), "100.0");
+    const file = page.waitForEvent("download");
+    await page.locator(".ons-download").click();
+    const lines = fs
+      .readFileSync(await (await file).path(), "utf8")
+      .split("\r\n");
+    assert.equal(lines.length, 21);
+    assert.equal(
+      lines[14],
+      "2022-11,COVID-19,358,1300249,100,88.7,111.4,2521832,10,8.9,11,507",
+    );
+    await page.locator('[data-option="Safety"]').click();
+    assert.equal(await page.locator(".report:visible").count(), 3);
+    await page.locator('.topic-tabs [data-option=""]').click();
+    assert.equal(await page.locator(".report:visible").count(), 12);
+    await page.selectOption("#cause", "all");
+    assert.equal(await page.locator("#rateNow").textContent(), "2,071.5");
+    await page.locator("#month").press("ArrowLeft");
+    assert.equal(await page.locator("#period").textContent(), "Oct 2022");
+    await page.locator('[data-slice="Contradicted"]').click();
+    assert.equal(await page.locator(".statement:visible").count(), 10);
+    await page.locator('[data-slice="Contradicted"]').click();
+    assert.equal(await page.locator(".statement:visible").count(), 82);
+    await page.locator('[data-dimension="country"]').click();
+    await page.locator('[data-option="France"]').click();
+    assert.equal(await page.locator(".statement:visible").count(), 7);
+    await page.locator(".launch").click();
+    await page.locator("#find-text").fill("skerritt");
+    await page.locator("#hits a").first().waitFor();
+    await page.locator("#find-text").press("Enter");
+    await page.waitForURL(/au-skerritt-infection/);
+    console.log(
+      "Search shortcut, clickable charts and multi-filter navigation passed",
+    );
+
     await page.goto(base);
     assert.equal(await page.locator(".report").count(), 12);
     await page.locator("[name=q]").fill("comorbidity");
+    assert.equal(await page.locator(".report:visible").count(), 2);
+    await page.locator("[name=q]").fill("comorbidity Charlson");
     assert.equal(await page.locator(".report:visible").count(), 1);
     await page.goto(base + "statements/");
     assert.equal(await page.locator(".statement").count(), 82);

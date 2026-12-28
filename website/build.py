@@ -11,6 +11,21 @@ from html import escape as h
 from pathlib import Path
 from urllib.parse import urlparse
 
+from visuals import (
+    chart_panel,
+    get_views,
+    group_bars,
+    icon,
+    mini,
+    navigation,
+    pager,
+    related_topic,
+    revision,
+    ring,
+    supporting,
+    verdicts,
+)
+
 HERE = Path(__file__).resolve().parent
 RESEARCH = HERE.parent / "research"
 OUT = HERE.parent / "dist" / "covid19"
@@ -18,7 +33,7 @@ BASE = "/covid19/"
 ORIGIN = "https://djsho.eu"
 GIT = "https://github.com/Cryptokraken974/sho-covid-lens"
 EDITION = "28 Dec 2026"
-ASSETS = ("lens.svg", "mark.svg", "main.css", "main.js")
+ASSETS = ("mark.svg", "main.css", "main.js", "explore.css", "explore.js")
 DATA = RESEARCH / "data" / "claims"
 
 
@@ -91,8 +106,10 @@ modes = dict(
         strict=True,
     )
 )
+views = get_views(DATA.parent, records, ORIGIN + BASE)
 nav = {
-    "": "Reports",
+    "": "Overview",
+    "#reports": "Reports",
     "statements/": "Statements",
     "review/": "Public review",
     "method/": "Method",
@@ -130,7 +147,7 @@ def sheet(path, title, description, content, active=""):
     links = "".join(
         f'<a href="{BASE}{key}" '
         + ('aria-current="page"' if key == active else "")
-        + f">{label}</a>"
+        + f">{icon(label)}<span>{label}</span></a>"
         for key, label in nav.items()
     )
     file = OUT / path / "index.html"
@@ -145,9 +162,10 @@ def sheet(path, title, description, content, active=""):
 <meta property="og:title" content="{name}"><meta property="og:description" content="{descriptor}">
 <meta property="og:type" content="article"><meta property="og:site_name" content="COVID Lens">
 <link rel="icon" href="{BASE}mark.svg"><link rel="stylesheet" href="{BASE}main.css?v={version}">
-<script defer src="{BASE}main.js?v={version}"></script></head><body>
+<link rel="stylesheet" href="{BASE}explore.css?v={version}">
+<script defer src="{BASE}main.js?v={version}"></script><script defer src="{BASE}explore.js?v={version}"></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar">{brand()}<nav aria-label="Main">{links}</nav>{button(BASE + "challenge/", "Challenge a finding", "primary", up)}</div></header>
+<header><div class="wrap bar">{brand()}<nav aria-label="Main">{links}</nav><div class="top-tools flex">{navigation(BASE)}{button(BASE + "challenge/", "Challenge a finding", "primary", icon("link"))}</div></div></header>
 <main id="main">{content}</main>
 <footer><div class="wrap"><div class="bar">{brand()}<div class="footlinks"><a href="{BASE}method/">Method &amp; limits</a><a href="{BASE}review/#track">Track a challenge</a><a href="{BASE}method/#privacy">Privacy</a><a href="{BASE}notices.txt">Credits</a>{external(GIT, "Source code")}</div></div>
 <p>An independent, AI-assisted review of selected COVID-19 evidence. For research and public scrutiny. No individual medical advice.</p></div></footer>
@@ -181,27 +199,47 @@ def attrs(r, keys):
 
 
 def report_card(i, r):
-    return f"""<a class="report result" href="{BASE}reports/{r["id"]}/" {attrs(r, ["category"])} data-search="{h(r["question"])}">
-<div class="meta"><span class="num">Nº {i:02}</span><span>{h(r["category"])}</span>{arrow}</div>
-<h3>{h(r["title"])}</h3><p>{h(r["summary"])}</p><small>Interactive report <i></i> {r["pages"]} pages</small></a>"""
+    series = views[r["id"]]
+    v = series[0]
+    tiny = v["kind"] == "interval"
+    return f"""<a class="report result {color(r)}" href="{BASE}reports/{r["id"]}/" {attrs(r, ["category"])} data-search="{h(r["question"] + " " + r["summary"] + " " + " ".join(c["tab"] + " " + c["title"] for c in series))}">
+<div class="flex between"><span class="subject">{icon(r["category"])}{h(r["category"])}</span>{icon("link")}</div>
+<h3>{h(r["title"])}</h3>
+<div class="card-chart">{mini(v)}
+<div><strong>{h(v["title"])}</strong><small>{h(v["tab"])}{" · 95% intervals" if tiny else (" · " + h(" / ".join(v["legend"])) if "legend" in v else "")}</small></div></div>
+<div class="card-bottom"><span>{icon("chart")}{len(series)} charts</span><span>{r["pages"]} pages</span><span>Open {icon("arrow")}</span></div></a>"""
+
+
+def color(r):
+    return {
+        "Trials": "aqua",
+        "Mortality": "indigo",
+        "Safety": "amber",
+        "Public statements": "pink",
+    }[r["category"]]
 
 
 def home():
-    hero = f"""<section class="hero"><div class="wrap"><div class="intro">
-<div class="eyebrow"><i></i> Independent evidence review</div>
-<h1>COVID-19 evidence,<br><em>open to review.</em></h1>
-<p>Trace the numbers behind medical studies and public statements. Check the original sources and challenge a finding with evidence of your own.</p>
-<div class="actions">{button("#reports", "Explore reports", "light", "↓")}{button(BASE + "statements/", "Check statements", "ghost")}</div>
-</div><img alt="" class="optics" src="{BASE}lens.svg" width="600" height="450"></div></section>"""
-    content = f"""{hero}<section id="reports" class="wrap library">
-<div class="heading"><div><div class="eyebrow">Research library</div><h2>All reports <sup>{len(reports)}</sup></h2></div>
-{filters(reports, [("category", "All topics")], "reports")}</div>
+    pills = "".join(
+        f'<button type="button" aria-pressed="false" data-select="category" data-option="{h(v)}">{h(v)}<span>{sum(1 for r in reports if r["category"] == v)}</span></button>'
+        for v in ("Trials", "Mortality", "Safety", "Public statements")
+    )
+    headline = f"""<section class="wrap overview">
+<div class="headrow flex between"><div><h1>COVID-19 evidence</h1>
+<p>{len(reports)} reports <i>·</i> {sum(map(len, views.values()))} charts <i>·</i> {len(records)} statement checks</p></div>
+<div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
+<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+    content = f"""{headline}<section id="reports" class="wrap library">
+<div class="lib-head"><h2>Research library</h2>
+<div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
+{filters(reports, [("category", "All topics")], "reports")}
+</div>
 <div class="grid">{"".join(report_card(i, r) for i, r in enumerate(reports, 1))}</div>
-<div class="notice"><div><h3>Found something we missed?</h3><p>Send a study, a calculation or a correction for public review.</p></div>{button(BASE + "challenge/", "Challenge a finding")}</div></section>"""
+</section>"""
     sheet(
         "",
-        "COVID-19 evidence, open to review",
-        "Find original sources and calculations in 12 research reports, check 82 public statements and submit evidence for review.",
+        "COVID-19 evidence dashboard",
+        "Interactive charts, original sources and open review for 12 COVID-19 reports and 82 public statements.",
         content,
     )
 
@@ -211,43 +249,59 @@ def claim_card(r):
     excerpt = ("“" + r["quote"] + "”") if r["quote"] else r["claim"]
     return f"""<a class="result statement" {attrs(r, keys)} data-search="{h(" ".join([r["role"], r["kind"], r["claim"], r["why"], r["id"], r["then"], r["later"]]))}" href="{BASE}statements/{r["id"]}/">
 <div class="who"><b>{h(r["who"])}</b><small>{h(r["country"])} · {fmt(r)}</small></div>
-<div class="ex"><small>{h(r["topic"])}</small><span dir="auto">{h(excerpt)}</span></div>{badge(r["verdict"])}{arrow}</a>"""
+<div class="ex"><small>{h(r["topic"])}</small><span dir="auto">{h(excerpt)}</span></div>{badge(r["verdict"])}{icon("next")}</a>"""
 
 
 def statements():
-    summary = "Compare 82 statements from 11 countries and EU institutions with evidence available then and subsequent findings."
-    content = f"""<div class="wrap library"><div class="eyebrow">Statements · {EDITION}</div><h1>Public statements</h1>
-<p class="lead">{summary} These are selected examples. A discrepancy alone cannot establish intent.</p>
-<div class="actions"><a href="{BASE}method/#ratings">How we assess statements {arrow}</a>
-<a href="{BASE}reports/public-statements/">View the full report {arrow}</a><a href="{BASE}statements.csv" download>Download CSV ↓</a></div>
-{filters(records, [("country", "All locations"), ("topic", "All topics"), ("kind", "All roles"), ("verdict", "All assessments")], "statements")}
-<div class="rows">{"".join(map(claim_card, records))}</div></div>"""
+    summary = "Compare 82 statements from 11 countries and European Union institutions."
+    content = f"""<div class="wrap library index">
+<div class="headrow flex between"><div><h1>Public statements</h1><p>Selected statements · 11 countries + EU institutions</p></div>
+<div class="flex index-actions"><a href="{BASE}method/#ratings">Assessment guide</a>
+<a href="{BASE}reports/public-statements/">Report {icon("link")}</a><a href="{BASE}statements.csv" download>{icon("download")} CSV</a></div></div>
+<div class="explore-claims">
+<section class="viz summary-viz"><div class="flex between"><h2>Assessment</h2><span class="count-note">Full sample</span></div>{ring(records, BASE, False)}</section>
+{group_bars(records)}</div>
+<div class="filter-tray"><div class="flex between"><h2>Statement index</h2><span class="live-total" aria-live="polite"></span></div>
+{filters(records, [("country", "All locations"), ("topic", "All topics"), ("kind", "All roles"), ("verdict", "All assessments")], "statements")}</div>
+<div class="rows">{"".join(map(claim_card, records))}</div>
+<a class="to-top" href="#main">Back to charts ↑</a></div>"""
     sheet("statements/", "Public statements", summary, content, "statements/")
 
 
 def reviews(finding=""):
     return f"""<section class="reviews" id="reviews"><h2>Public challenges</h2>
-<p>Approved submissions appear here with any reviewer responses. Publication means the challenge is open for scrutiny.</p>
 <div id="public" data-finding="{finding}" aria-live="polite">Loading challenges…</div>
 <noscript>Enable JavaScript to load the public discussion.</noscript></section>"""
+
+
+def challenge_tools(r):
+    return f"""<div class="quick-tools">
+{button(BASE + "challenge/?finding=" + r["id"], "Challenge this finding", "primary", icon("arrow"))}
+<div class="flex between"><a href="#reviews">Public review ↓</a>
+<button type="button" data-copy>Copy link</button></div></div>"""
 
 
 def detail(r, is_report):
     group = "reports" if is_report else "statements"
     path = f"{group}/{r['id']}/"
-    back = BASE if is_report else BASE + "statements/"
-    label = "Reports" if is_report else "Statements"
+    trail = pager(r, reports if is_report else records, BASE, group)
+    aside = challenge_tools(r)
     if is_report:
         title = r["title"]
         description = r["summary"]
-        copy = f"""<div class="eyebrow">{h(r["category"])} · {r["pages"]} pages</div>
-<h1>{h(title)}</h1><p class="lead">{h(description)}</p>
-<div class="actions">{button(BASE + "read/" + r["id"] + ".html", "Interactive report", "primary", up)}
-{button(BASE + "pdf/" + r["file"], "View PDF", "outline", up)}</div>
-<section class="block"><h2>Question for review</h2><p class="lead">{h(r["question"])}</p>
-<p>The interactive version includes the analysis and its sources. To dispute a result, cite the table, figure, passage or PDF page and give your alternative calculation or interpretation.</p>
-{'<p><a href="' + BASE + 'statements/">Browse individual statements →</a></p>' if r["id"] == "public-statements" else ""}
-</section>"""
+        copy = f"""<div class="headrow flex between"><div><span class="subject {color(r)}">{icon(r["category"])}{h(r["category"])}</span><h1>{h(title)}</h1></div>
+<div class="flex doc-actions">{button(BASE + "read/" + r["id"] + ".html", "Full analysis", "primary", icon("link"))}
+{button(BASE + "pdf/" + r["file"], f"PDF · {r['pages']} pages", "outline", icon("link"))}</div></div>
+<div class="pagegrid"><div>
+{chart_panel(views[r["id"]], r["id"])}
+<noscript><p>Enable JavaScript to interact with the charts or open the PDF above.</p></noscript>
+</div>
+<aside><section class="viz report-switcher"><div class="flag">Report guide</div>
+<p class="question">{h(r["question"])}</p>
+<details><summary>About this report</summary><p>{h(description)}</p></details>
+{"<a class='all-checks' href='" + BASE + "statements/'>Browse all 82 checks →</a>" if r["id"] == "public-statements" else ""}
+<label for="jump">Jump to report</label><select id="jump" data-route="reports">{"".join(f'''<option value="{s['id']}" {"selected" if r == s else ""}>{i:02} · {h(s["title"])}</option>''' for i, s in enumerate(reports, 1))}</select>
+{aside}</section></aside></div>"""
     else:
         title = r["who"] + " · " + r["topic"]
         description = r["claim"]
@@ -255,36 +309,28 @@ def detail(r, is_report):
         quote = (
             f'<blockquote dir="auto">“{h(r["quote"])}”</blockquote>'
             if r["quote"]
-            else '<p class="muted">Summary of the source</p>'
+            else '<p class="muted">Source summary</p>'
         )
         later = (
-            f'<section class="block"><h2>Follow-up on record</h2><p>{h(r["update"])}</p>{external(r["updateUrl"], "Read the follow-up")}</section>'
+            f'<section class="follow-up"><h3>Follow-up on record</h3><p>{h(r["update"])}</p>{external(r["updateUrl"], "Read the follow-up")}</section>'
             if r.get("update")
             else ""
         )
         extra = external(r["more"], "Additional evidence") if r.get("more") else ""
-        copy = f"""<div class="eyebrow">{h(r["country"])} · {fmt(r)} · {h(r["topic"])}</div>
-<h1>{h(r["who"])}</h1><p class="role">{h(r["role"])}</p>
-{quote}<p>{h(description)}</p>
-<p class="source">{external(r["source"], "Source record")} <span>{h(r["where"])}</span></p>
-<section class="block"><h2>Our assessment</h2>{badge(r["verdict"])}<p>{h(r["why"])}</p>
-<a href="{BASE}method/#ratings">How to read this assessment {arrow}</a></section>
-<section class="block"><h2>Evidence at the time</h2><p>{h(r["then"])}</p>
-<h2>Later evidence</h2><p>{h(r["later"])}</p>
-<div class="actions">{external(r["evidence"], "Check the evidence")}{extra}</div></section>{later}
-<section class="block"><div class="eyebrow">Related analysis · {h(b["title"])}</div>
-<h2>{h(b["metric"])}</h2><p>{h(b["detail"])}</p><p>{h(b["calculation"])}</p>
-<p class="muted">The population, time period or outcome may differ from the original statement.</p>
-{external(b["source"], "Study or record")}</section>"""
-    content = f"""<article class="wrap detail"><div>
-<a class="back" href="{back}">← {label}</a>{copy}</div>
-<aside><div class="sticky"><div class="panel"><div class="eyebrow">Open for review</div>
-<h2>Disagree with this finding?</h2><p>Point to a source, explain the issue and suggest a correction. No account needed.</p>
-{button(BASE + "challenge/?finding=" + r["id"], "Challenge this finding")}
-<a href="#reviews">Read public challenges ↓</a></div>
-<div class="tools"><button type="button" data-copy>Copy link</button><span>{h(r["id"])}</span></div></div></aside>
-{reviews(r["id"])}</article>"""
-    sheet(path, title, description, content, "" if is_report else "statements/")
+        copy = f"""<div class="headrow flex between"><div><div class="flag">{h(r["country"])} · {fmt(r)} · {h(r["topic"])}</div>
+<h1>{h(r["who"])}</h1><p>{h(r["role"])}</p></div>{badge(r["verdict"])}</div>
+<div class="pagegrid single-record"><section class="viz evidence">
+{quote}<p>{h(description)}</p><p class="source">{external(r["source"], "Source record")} <span>{h(r["where"])}</span></p>
+<div class="judgement tone-{r["verdict"]}">{badge(r["verdict"])}<strong>{h(r["why"])}</strong></div>
+<div class="sequence"><section><h3>At the time</h3><p>{h(r["then"])}</p></section>
+<section><h3>Later evidence</h3><p>{h(r["later"])}</p></section>{later}</div>
+<div class="flex cites">{external(r["evidence"], "Check the evidence")}{extra}
+<a href="{BASE}method/#ratings">Assessment guide {icon("arrow")}</a></div></section>
+<aside>{supporting(b, BASE)}<div class="viz">{aside}</div></aside></div>{related_topic(records, r, BASE)}"""
+    content = (
+        f'<article class="wrap detail-page">{trail}{copy}{reviews(r["id"])}</article>'
+    )
+    sheet(path, title, description, content, "#reports" if is_report else "statements/")
 
 
 def editorial():
@@ -295,10 +341,13 @@ def editorial():
         f"""
 <div class="wrap prose"><div class="eyebrow">Research notes · {EDITION}</div><h1>How to read this project</h1>
 <p class="lead">We compare what a source actually said with what its data can support. Every assessment is open to challenge.</p>
-<h2>How we reviewed the evidence</h2>
+<ol class="steps"><li>{icon("Method")}Source</li><li>{icon("chart")}Calculation</li><li>{icon("Statements")}Assessment</li><li>{icon("Public review")}Review</li></ol><h2>How we reviewed the evidence</h2>
 <p>This is an independent, AI-assisted collection of selected investigations. AI helped identify passages, translate material, write software and draft interpretations. Automated tests check the software. Independent expert review of the full collection is still pending.</p>
 <p>The reports describe their study designs, sources, endpoints and limitations. We distinguish published estimates from calculations we made from available data. Different time windows and populations can give different answers. An association on its own cannot establish causation.</p>
 <p>Our statement checks prioritize widely reported assurances, numerical claims, changes and corrections. We also include qualified statements and challenges to vaccine safety. This sample cannot be used to rank speakers or countries. We assess wording and evidence. We make no finding about intent, fraud or liability.</p>
+<details class="graph-help"><summary>How to read the charts</summary>
+<p>Bars start at zero. Dots show estimates and horizontal lines show 95% intervals. The dashed marker shows no difference when the measure has a reference value. On a log scale, equal distances represent equal ratios.</p>
+<p>Select a row or a point to check its details. The table shows all rows. Download the CSV for the underlying values, scope and source of that view.</p></details>
 <h2 id="ratings">Reading the assessments</h2>
 <p>Each check identifies its date, the record we relied on, what was known at the time and later evidence. Quotation marks identify short original-language excerpts. Other text is our summary. Some original recordings were unavailable and we relied on contemporary reporting. Some publishers restrict access.</p>
 {"".join('<div class="definition">' + badge(k) + "<p>" + v + "</p></div>" for k, v in labels.items())}
@@ -319,7 +368,7 @@ def editorial():
         "See published challenges, read decisions and check a submission by its receipt.",
         f"""
 <div class="wrap prose"><div class="eyebrow">Evidence and corrections</div><h1>Public review</h1>
-<p class="lead">Disagree with a number, a translation or an interpretation? Cite a public source and tell us what should change.</p>
+<ol class="steps"><li>{icon("link")}Cite evidence</li><li>{icon("search")}Review</li><li>{icon("check")}Publish decision</li></ol><p>Submissions stay in moderation until approved.</p>
 <div class="actions">{button(BASE + "challenge/", "Challenge a finding")}<a href="#track">Track a submission ↓</a></div>
 {reviews()}
 <section class="block" id="track"><h2>Track a submission</h2>
@@ -341,7 +390,7 @@ def editorial():
         "Submit a public source, describe a specific discrepancy and propose a correction.",
         f"""
 <div class="wrap prose"><div class="eyebrow">Public review</div><h1>Challenge a finding</h1>
-<p class="lead">A stronger source, a missing qualification or a different calculation can change the assessment.</p>
+<p class="lead">One public source. A specific correction. No account needed.</p>
 <noscript>Enable JavaScript to send a challenge or {external(GIT + "/issues/new/choose", "use GitHub")}.</noscript>
 <section id="confirmation" class="block" tabindex="-1" hidden><h2>Submission received</h2><p id="receiptHelp"></p>
 <label for="code">Save this receipt</label><div class="actions"><input id="code" readonly><button type="button" class="btn outline" data-copy="code">Copy receipt</button></div>
@@ -421,6 +470,28 @@ def build():
     for name in ("react", "react-dom", "lucide-react"):
         licenses.append((modules / name / "LICENSE").read_text())
     (OUT / "notices.txt").write_text("\n\n".join(licenses))
+    search_index = [
+        {
+            "section": "reports",
+            "id": r["id"],
+            "title": r["title"],
+            "meta": r["category"],
+            "keywords": r["summary"]
+            + " "
+            + " ".join(c["title"] + " " + c["tab"] for c in views[r["id"]]),
+        }
+        for r in reports
+    ] + [
+        {
+            "section": "statements",
+            "id": r["id"],
+            "title": r["who"],
+            "meta": r["topic"] + " · " + r["country"] + " · " + fmt(r),
+            "keywords": " ".join([r["quote"], r["claim"], r["verdict"], r["role"]]),
+        }
+        for r in records
+    ]
+    (OUT / "search.json").write_text(json.dumps(search_index, ensure_ascii=False))
     for r in reports:
         assert re.fullmatch(r"[a-z0-9-]+\.pdf", r["file"])
         copy(RESEARCH / "public" / "static" / r["file"], OUT / "pdf" / r["file"])
@@ -442,7 +513,7 @@ def build():
         guard = f"""<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{digest}'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer"><link rel="icon" href="{BASE}mark.svg">
 <style>.cvl-links{{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 4%;background:#073e3b;font:540 14px/1.5 'Inter Variable',sans-serif;flex-wrap:wrap}}.cvl-links a{{color:#f6fff7}}.cvl-links a:last-child{{color:#dffc95}}@media print{{.cvl-links{{display:none}}}}</style>"""
-        toolbar = f"""<div class="cvl-links"><a href="{BASE}reports/{r["id"]}/">← Report overview</a><a href="{BASE}challenge/?finding={r["id"]}">Challenge this report ↗</a></div>"""
+        toolbar = f"""<div class="cvl-links"><a href="{BASE}reports/{r["id"]}/">← Visual summary</a><a href="{BASE}#reports">All reports</a><a href="{BASE}challenge/?finding={r["id"]}">Challenge this report ↗</a></div>"""
         transformed = page.replace("<title>", guard + "<title>", 1).replace(
             "<body>", "<body>" + toolbar, 1
         )
