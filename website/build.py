@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 import mortality
+import respiratory
 from visuals import (
     chart_panel,
     get_views,
@@ -42,6 +43,8 @@ ASSETS = (
     "explore.js",
     "mortality.js",
     "mortality.css",
+    "respiratory.css",
+    "respiratory.js",
 )
 DATA = RESEARCH / "data" / "claims"
 
@@ -127,6 +130,10 @@ arrow = '<span class="arr" aria-hidden="true">→</span>'
 up = '<span class="up" aria-hidden="true">↗</span>'
 version = hashlib.sha256(
     b"".join((HERE / "static" / a).read_bytes() for a in ASSETS)
+    + b"".join(
+        (DATA.parent / "respiratory" / f"{name}.json").read_bytes()
+        for name in respiratory.SOURCES
+    )
 ).hexdigest()[:10]
 
 
@@ -159,6 +166,11 @@ def sheet(path, title, description, content, active=""):
         + f">{icon(label)}<span>{label}</span></a>"
         for key, label in nav.items()
     )
+    flu_css = (
+        f'<link rel="stylesheet" href="{BASE}respiratory.css?v={version}">'
+        if path.startswith("flu/")
+        else ""
+    )
     file = OUT / path / "index.html"
     file.parent.mkdir(parents=True, exist_ok=True)
     file.write_text(
@@ -173,7 +185,7 @@ def sheet(path, title, description, content, active=""):
 <link rel="icon" href="{BASE}mark.svg"><link rel="stylesheet" href="{BASE}main.css?v={version}">
 <link rel="stylesheet" href="{BASE}explore.css?v={version}">
 <link rel="stylesheet" href="{BASE}mortality.css?v={version}">
-<script defer src="{BASE}main.js?v={version}"></script><script defer src="{BASE}explore.js?v={version}"></script></head><body>
+{flu_css}<script defer src="{BASE}main.js?v={version}"></script><script defer src="{BASE}explore.js?v={version}"></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">{brand()}<nav aria-label="Main">{links}</nav><div class="top-tools flex">{navigation(BASE)}{button(BASE + "challenge/", "Challenge a finding", "primary", icon("link"))}</div></div></header>
 <main id="main">{content}</main>
@@ -514,8 +526,8 @@ def build():
             "section": "explorer",
             "id": "flu",
             "title": "COVID-19 vs seasonal flu",
-            "meta": "Emergency care",
-            "keywords": "severity severe death risk mortality intensive care ICU influenza Stockholm",
+            "meta": "Per 100,000 infections",
+            "keywords": "severity severe death risk mortality intensive care ICU influenza Stockholm infection age sex hospital comorbidities Qatar Emirates UAE Netherlands seasonal flu",
         },
     ]
     mortality.export(DATA.parent, OUT)
@@ -526,9 +538,23 @@ def build():
         mortality.explorer(BASE, GIT, version),
         "#reports",
     )
+    respiratory_studies = respiratory.export(DATA.parent, OUT / "flu")
     sheet(
         "flu/",
         "COVID-19 vs seasonal flu",
+        "Hospital admission, intensive care and deaths per 100,000 estimated infections by age, sex, medical risk and study period.",
+        respiratory.comparison(
+            BASE,
+            GIT,
+            version,
+            mortality.explore_header(BASE, True),
+            respiratory_studies,
+        ),
+        "#reports",
+    )
+    sheet(
+        "flu/emergency/",
+        "COVID-19 vs seasonal flu in emergency care",
         "Compare intensive care admission and 30-day mortality among emergency patients by age.",
         mortality.influenza(BASE, GIT),
         "#reports",

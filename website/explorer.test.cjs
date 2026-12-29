@@ -43,7 +43,7 @@ async function widths(page) {
           "page +" + (document.documentElement.scrollWidth - innerWidth),
         );
       for (const el of document.querySelectorAll(
-        ".segments button,.cohorts button,.mx-pair,.plot-row,.mx-line,.mx-grid,.chart-guide,.explorer-links a",
+        ".rp-card,.rp-line,.segments button,.cohorts button,.mx-pair,.plot-row,.mx-line,.mx-grid,.chart-guide,.explorer-links a",
       )) {
         if (el.scrollWidth > el.clientWidth + 1)
           bad.push(
@@ -226,8 +226,143 @@ async function mortality(page) {
   console.log("Both placebo trials and all eight simultaneous filters passed");
 }
 
-async function flu(page) {
+async function infections(page) {
+  const loc = (s) => page.locator(s);
+  const pick = (k) => loc('[data-example="' + k + '"]').click();
+  const row = (k) => loc('[data-row="' + k + '"]');
+  const rates = async (...expected) =>
+    assert.deepEqual(
+      await loc("#rp-rates .rp-summary-label strong").allTextContents(),
+      expected,
+      page.url(),
+    );
+  const empty = "—";
   await page.goto(base + "flu/");
+  await loc("#rp-ready").waitFor();
+  await widths(page);
+  await rates("2,100", "562", "360", empty, "830", "176");
+  assert.match(await loc("#rp-advice").textContent(), /excess deaths/);
+  assert.equal(await loc(".rp-point").count(), 9);
+  await loc("#rp-inventory summary").click();
+  assert.equal(await loc("#rp-inventory tbody tr").count(), 28);
+  assert.equal(await loc("#rp-inventory a").count(), 55);
+  await widths(page);
+  await loc("#rp-inventory summary").click();
+  const dataset = await csv(page, 'a[href="rates.csv"]');
+  assert.equal(dataset.length, 324);
+  assert.equal(new Set(dataset.map((r) => r.id)).size, 28);
+  for (const r of dataset) {
+    assert.match(r.unit, /100,000 estimated infections/);
+    assert.match(r.url, /^https:\/\//);
+    assert(r.definition && r.method && r.note && r.value !== "");
+    if (r.lo) assert(+r.lo <= +r.value && +r.value <= +r.hi);
+  }
+  await row("20–29").press("ArrowDown");
+  await page.keyboard.press("Enter");
+  assert(await row("30–39").evaluate((b) => b === document.activeElement));
+  await rates("590", "155", "76", empty, empty, empty);
+  assert.match(await loc("#rp-sources").textContent(), /994 \/ 169,000/);
+  await loc("#rp-scale").click();
+  assert.equal(await loc("#rp-scale").getAttribute("aria-pressed"), "false");
+  await loc("[data-group=period]").click();
+  assert.equal(await loc(".rp-point").count(), 4);
+  await row("nl-covid-3").click();
+  assert.equal(await loc("#rp-covid").inputValue(), "nl-covid-3");
+  await pick("qatar");
+  await rates("1,310", "562", "160", empty, "18.5", "176");
+  await loc("[data-outcome=death]").press("Space");
+  assert(await loc("#rp-scale").isHidden());
+  await row("0–9").click();
+  await rates("806", "957", "44", empty, "0", empty);
+  const download = await csv(page, "#rp-download");
+  assert.equal(download[2].value, "0");
+  assert.equal(download[2].infections, "");
+  assert.equal(download[5].value, "");
+  assert.equal(download[5].status, "Unavailable");
+  assert(download.some((r) => r.age === "80+" && r.value === "1757.6"));
+  await pick("uae");
+  await rates(empty, "562", empty, empty, "161", "176");
+  await row("uae-ifr-20200415").click();
+  await rates(empty, "562", empty, empty, "246", "176");
+  await loc("#rp-covid").selectOption("qatar-ifr-20200715");
+  await rates(empty, "562", empty, empty, "61", "176");
+  await pick("sex");
+  await row("Male").click();
+  await rates("1,905", empty, "485", empty, "454", empty);
+  await loc("#rp-age").selectOption("18–39");
+  await rates(empty, empty, empty, empty, empty, empty);
+  assert.match(await loc("#rp-advice").textContent(), /Neither source/);
+  await pick("risk");
+  await rates(empty, empty, empty, empty, "50.3", empty);
+  await row("Recorded comorbidity").click();
+  await rates(empty, empty, empty, empty, "412", empty);
+  await loc("#rp-health").selectOption("No recorded comorbidity");
+  await loc("#rp-sex").selectOption("Female");
+  await rates(empty, empty, empty, empty, "25.2", empty);
+  await widths(page);
+  await pick("fluRisk");
+  await row("High medical risk").click();
+  await rates(empty, "840", empty, empty, empty, "550");
+  await pick("kids");
+  await loc("#rp-health").selectOption("No recorded comorbidity");
+  await rates("89.8", empty, "8.85", empty, "0.9835", empty);
+  await pick("icu");
+  await rates("1,310", empty, "160", "17.5", "18.5", empty);
+  assert.match(await loc("#rp-explanation").textContent(), /high-dependency/);
+  await row("eng-flu-2012").click();
+  await rates("1,310", empty, "160", "8.41", "18.5", empty);
+  await widths(page);
+  await pick("hk");
+  await rates("981", "1,019", empty, empty, "33.9", "78.7");
+  await loc("[data-format=table]").click();
+  assert.equal(await loc("#rp-plot tbody tr").count(), 5);
+  await widths(page);
+  const link = page.url();
+  await loc("[data-copy]").click();
+  await page.waitForFunction((url) => window.copiedURL === url, link);
+  await page.reload();
+  await loc("#rp-ready").waitFor();
+  assert.equal(page.url(), link);
+  assert.equal(await loc("#rp-plot tbody tr").count(), 5);
+  const periods = (await csv(page, "#rp-download")).filter(
+    (r) => r.view === "period",
+  );
+  assert.equal(periods.length, 5);
+  assert.equal(periods.find((r) => r.id === "hk-h3n2-2-3").events, "409");
+  assert.equal(
+    periods.find((r) => r.id === "hk-h3n2-2-3").infections,
+    "520000",
+  );
+  await loc("#rp-reset").click();
+  await rates("2,100", "562", "360", empty, "830", "176");
+  await loc("[data-group=sex]").click();
+  assert(await loc(".rp-empty").isVisible());
+  await loc("[data-group=age]").click();
+  // All study switches must initialise to a published group for that virus.
+  for (const k of ["covid", "flu"]) {
+    const select = loc("#rp-" + k);
+    for (const id of await select
+      .locator("option")
+      .evaluateAll((opts) => opts.map((o) => o.value))) {
+      await select.selectOption(id);
+      const series = k === "covid" ? "cov" : "infl";
+      assert.notEqual(
+        await loc(
+          "[data-outcome][aria-pressed=true] ." + series + " strong",
+        ).textContent(),
+        empty,
+        id,
+      );
+      assert.equal(await loc('#rp-plot circle[cx*="NaN"]').count(), 0);
+    }
+  }
+  console.log(
+    "All 28 study periods, infection rates, missing profiles, ICU/HDU, intervals and downloads passed",
+  );
+}
+
+async function flu(page) {
+  await page.goto(base + "flu/emergency/");
   const views = JSON.parse(
     await page.locator(".chart-panel").getAttribute("data-views"),
   );
@@ -315,6 +450,7 @@ async function run() {
       [base + "mortality/", base + "flu/"],
     );
     await mortality(page);
+    await infections(page);
     await flu(page);
     assert.deepEqual(errors, []);
     console.log("Responsive layouts passed at widths from 320 to 1420 pixels");

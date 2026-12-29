@@ -3,6 +3,7 @@
 import json
 
 from charts_flu import charts
+from respiratory import modes
 from visuals import chart_panel, icon
 
 LINKS = (
@@ -12,7 +13,12 @@ LINKS = (
         "Vaccinated vs unvaccinated · from day 0",
         "trend",
     ),
-    ("flu", "COVID-19 vs flu", "Intensive care and 30-day deaths", "chart"),
+    (
+        "flu",
+        "COVID-19 vs flu",
+        "Hospital, ICU and death per 100,000 infections",
+        "chart",
+    ),
 )
 DATASETS = ("daily", "trials", *(f"weekly{i}" for i in range(6)))
 CORE = ["product", "age", "sex", "period", "window", "dose"]
@@ -82,7 +88,7 @@ def influenza(base, git):
     views = charts()
     return f"""<div class="wrap compare">{explore_header(base, True)}
     <div class="headrow flex between"><div><h1>COVID-19 vs seasonal flu</h1>
-    <p>Emergency care · Stockholm, Sweden · 2021–22</p></div><button type="button" class="btn outline" data-copy>Copy link</button></div>
+    <p>Emergency care · Stockholm, Sweden · 2021–22</p></div>{modes(base, True)}</div>
     <div class="pagegrid"><div>{chart_panel(views, "seasonal-flu")}
     <noscript>Enable JavaScript to see the charts or open the linked study.</noscript></div>
     <aside class="viz flu-guide"><div class="flag">Who was compared?</div>
@@ -90,7 +96,7 @@ def influenza(base, git):
     <p>All participants were adults who sought emergency care and tested positive. These percentages do not measure the risk for everyone infected.</p>
     <p>ICU admission is the measure of severe illness here. The death count includes all causes within 30 days of the emergency visit.</p>
     <p>The vaccination filters belong to a separate dataset.</p>
-    <a href="{git}/blob/main/research/docs/FLU.md">Study design &amp; calculations {icon("link")}</a>
+    <button type="button" class="btn outline" data-copy>Copy link</button><a href="{git}/blob/main/research/docs/FLU.md">Study design &amp; calculations {icon("link")}</a>
     <a href="{base}challenge/?finding=covid-mortality" class="btn primary">Challenge this comparison {icon("arrow")}</a></aside></div></div>"""
 
 

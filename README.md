@@ -8,7 +8,9 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
-[Compare all-cause mortality](https://djsho.eu/covid19/mortality/) from injection day or [compare COVID-19 and seasonal flu](https://djsho.eu/covid19/flu/) among emergency patients. The [mortality methods](research/docs/EXPLORER.md) explain the three data sources, separate filter options and follow-up limits. The [flu study notes](research/docs/FLU.md) show how the counts were verified.
+[Compare COVID-19 and seasonal flu](https://djsho.eu/covid19/flu/) per 100,000 estimated infections. Explore hospital admission, intensive care and death by age, sex, medical risk and study period where the data allow. The [methods and source tables](research/docs/RESPIRATORY.md) explain the infection estimates, uncertainty and missing groups.
+
+[Compare all-cause mortality](https://djsho.eu/covid19/mortality/) from injection day or view the [Stockholm emergency patients](https://djsho.eu/covid19/flu/emergency/). The [mortality methods](research/docs/EXPLORER.md) explain the three data sources, separate filter options and follow-up limits. The [emergency study notes](research/docs/FLU.md) show how the counts were verified.
 
 Press **/** to search the entire collection. Open a report and choose a measure above its chart. Use the arrow keys to inspect points and the table button to read the values. Download the current view as CSV with its population, time window, source and limitations. The address bar keeps the selected view for sharing.
 
