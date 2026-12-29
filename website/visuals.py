@@ -9,6 +9,7 @@ from urllib.parse import urlencode, urlparse
 from charts_mortality import charts as mortality
 from charts_safety import charts as safety
 from charts_trials import charts as trials
+from sentences import SENTENCES
 
 PATHS = {
     "Overview": "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
@@ -81,6 +82,7 @@ def get_views(data, records, base):
     for slug, views in groups.items():
         assert len(views) >= 2 and len({c["tab"] for c in views}) == len(views), slug
         for c in views:
+            c["sentence"] = SENTENCES[slug][c["tab"]]
             assert c["kind"] in {"line", "bars", "interval"}, slug
             assert (
                 urlparse(c["url"]).scheme == "https" and not urlparse(c["url"]).username
@@ -131,7 +133,7 @@ def revision(data, base):
 <div class="flex between"><div class="flag"><i></i>ONS · England</div>
 <div class="flex cause-actions"><button type="button" class="ons-download" aria-label="Download mortality revisions CSV" title="Download mortality revisions CSV">{icon("download")}</button><select id="cause" aria-label="Cause of death"><option value="covid">COVID-19</option><option value="all">All causes</option><option value="other">Non-COVID</option></select></div></div>
 <h2>Mortality rate revisions</h2>
-<p class="scope">21+ days after dose 3 or booster · age-standardised deaths per 100,000 person-years</p>
+<p class="scope">The lines compare original and corrected rates for the same people 21+ days after dose 3 or a booster.<br>Age-standardised deaths per 100,000 person-years</p>
 <div class="reading">
 <span class="readout"><i class="swatch fixed"></i>Corrected <strong id="rateNow"></strong></span>
 <span class="readout"><i class="swatch superseded"></i>Original <strong id="rateWas"></strong></span>
@@ -181,7 +183,7 @@ def verdicts(records, base):
     return f"""<section class="summary-viz viz">
 <div class="flex between"><div class="flag">{icon("Statements")} Public statements</div><a class="circle-link" aria-label="All statements" href="{base}statements/">{icon("link")}</a></div>
 <h2>Assessment breakdown</h2>
-<p class="scope">11 countries + EU institutions · selected statements</p>
+<p class="scope">The ring groups selected statements from 11 countries and EU institutions by assessment.</p>
 {ring(records, base)}
 <div class="ring-footer"><a href="{base}method/#ratings">Assessment guide</a>
 <a href="{base}statements/">All statements {icon("arrow")}</a></div></section>"""
@@ -250,7 +252,7 @@ def chart_panel(views, slug, small=False):
 <div class="segments" role="group" aria-label="Select measure">{tabs}</div>
 <div class="switch" role="group" aria-label="Display"><button data-display="plot" aria-label="Chart" title="Chart" aria-pressed="true">{icon("chart")}</button><button data-display="table" aria-label="Data table" title="Data table" aria-pressed="false">{icon("table")}</button></div></div>
 <div class="chart-caption"><h2>{h(views[0]["title"])}</h2><p>{h(views[0]["scope"])}</p></div>
-<div class="chart-guide"></div><div class="chart-body"></div><div class="chart-focus"></div>
+<p class="read-guide takeaway">{h(views[0]["sentence"])}</p><div class="chart-guide"></div><div class="chart-body"></div><div class="chart-focus"></div>
 <div class="plot-note">{icon("info")}<span>{h(views[0]["note"])}</span></div>
 <div class="chart-cite"><a class="citation" href="{h(views[0]["url"])}" rel="noopener noreferrer" target="_blank">{h(views[0]["source"])} ↗</a><button type="button" class="csv">{icon("download")} CSV</button></div></section>"""
 
@@ -271,7 +273,7 @@ def group_bars(records):
         lists.append(
             f'<div class="distribution" data-dim="{key}" {"" if i == 0 else "hidden"}>{"".join(links)}</div>'
         )
-    return f"""<section class="viz editorial-bars"><div class="flex between"><h2>Explore by</h2><div class="segments" role="group" aria-label="Statement breakdown">{switches}</div></div>{"".join(lists)}</section>"""
+    return f"""<section class="viz editorial-bars"><div class="flex between"><h2>Explore by</h2><div class="segments" role="group" aria-label="Statement breakdown">{switches}</div></div><p class="read-guide">Longer bars mean more statements in this selection.</p>{"".join(lists)}</section>"""
 
 
 def navigation(base):
@@ -379,4 +381,4 @@ def related_topic(records, r, base):
             f'<a href="{target}"><i class="swatch tone-{key}"></i>{key} <strong>{v}</strong></a>'
         )
     return f"""<section class="viz related"><div class="flex between"><h2>{h(r["topic"])} · {len(same)} statement checks</h2><a href="{h(path)}">See all {icon("arrow")}</a></div>
-    <div class="strip">{"".join(strips)}</div><div class="topic-legend">{"".join(legend)}</div></section>"""
+    <p class="read-guide">Each colour shows the share of checks with that assessment.</p><div class="strip">{"".join(strips)}</div><div class="topic-legend">{"".join(legend)}</div></section>"""

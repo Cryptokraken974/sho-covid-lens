@@ -11,6 +11,7 @@ from html import escape as h
 from pathlib import Path
 from urllib.parse import urlparse
 
+import mortality
 from visuals import (
     chart_panel,
     get_views,
@@ -33,7 +34,15 @@ BASE = "/covid19/"
 ORIGIN = "https://djsho.eu"
 GIT = "https://github.com/Cryptokraken974/sho-covid-lens"
 EDITION = "28 Dec 2026"
-ASSETS = ("mark.svg", "main.css", "main.js", "explore.css", "explore.js")
+ASSETS = (
+    "mark.svg",
+    "main.css",
+    "main.js",
+    "explore.css",
+    "explore.js",
+    "mortality.js",
+    "mortality.css",
+)
 DATA = RESEARCH / "data" / "claims"
 
 
@@ -163,6 +172,7 @@ def sheet(path, title, description, content, active=""):
 <meta property="og:type" content="article"><meta property="og:site_name" content="COVID Lens">
 <link rel="icon" href="{BASE}mark.svg"><link rel="stylesheet" href="{BASE}main.css?v={version}">
 <link rel="stylesheet" href="{BASE}explore.css?v={version}">
+<link rel="stylesheet" href="{BASE}mortality.css?v={version}">
 <script defer src="{BASE}main.js?v={version}"></script><script defer src="{BASE}explore.js?v={version}"></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">{brand()}<nav aria-label="Main">{links}</nav><div class="top-tools flex">{navigation(BASE)}{button(BASE + "challenge/", "Challenge a finding", "primary", icon("link"))}</div></div></header>
@@ -226,9 +236,9 @@ def home():
     )
     headline = f"""<section class="wrap overview">
 <div class="headrow flex between"><div><h1>COVID-19 evidence</h1>
-<p>{len(reports)} reports <i>·</i> {sum(map(len, views.values()))} charts <i>·</i> {len(records)} statement checks</p></div>
+<p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks</p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
-<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
 <div class="lib-head"><h2>Research library</h2>
 <div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
@@ -259,7 +269,7 @@ def statements():
 <div class="flex index-actions"><a href="{BASE}method/#ratings">Assessment guide</a>
 <a href="{BASE}reports/public-statements/">Report {icon("link")}</a><a href="{BASE}statements.csv" download>{icon("download")} CSV</a></div></div>
 <div class="explore-claims">
-<section class="viz summary-viz"><div class="flex between"><h2>Assessment</h2><span class="count-note">Full sample</span></div>{ring(records, BASE, False)}</section>
+<section class="viz summary-viz"><div class="flex between"><h2>Assessment</h2><span class="count-note">Full sample</span></div><p class="read-guide">Each segment counts statements with the same assessment.</p>{ring(records, BASE, False)}</section>
 {group_bars(records)}</div>
 <div class="filter-tray"><div class="flex between"><h2>Statement index</h2><span class="live-total" aria-live="polite"></span></div>
 {filters(records, [("country", "All locations"), ("topic", "All topics"), ("kind", "All roles"), ("verdict", "All assessments")], "statements")}</div>
@@ -292,6 +302,7 @@ def detail(r, is_report):
         copy = f"""<div class="headrow flex between"><div><span class="subject {color(r)}">{icon(r["category"])}{h(r["category"])}</span><h1>{h(title)}</h1></div>
 <div class="flex doc-actions">{button(BASE + "read/" + r["id"] + ".html", "Full analysis", "primary", icon("link"))}
 {button(BASE + "pdf/" + r["file"], f"PDF · {r['pages']} pages", "outline", icon("link"))}</div></div>
+{mortality.shortcuts(BASE) if r["category"] == "Mortality" else ""}
 <div class="pagegrid"><div>
 {chart_panel(views[r["id"]], r["id"])}
 <noscript><p>Enable JavaScript to interact with the charts or open the PDF above.</p></noscript>
@@ -491,6 +502,37 @@ def build():
         }
         for r in records
     ]
+    search_index += [
+        {
+            "section": "explorer",
+            "id": "mortality",
+            "title": "All-cause mortality from day 0",
+            "meta": "Interactive comparison",
+            "keywords": "death vaccinated unvaccinated trial placebo age sex comorbidity comorbidities DCCI prior infection dose period vaccine day zero Pfizer Moderna AstraZeneca",
+        },
+        {
+            "section": "explorer",
+            "id": "flu",
+            "title": "COVID-19 vs seasonal flu",
+            "meta": "Emergency care",
+            "keywords": "severity severe death risk mortality intensive care ICU influenza Stockholm",
+        },
+    ]
+    mortality.export(DATA.parent, OUT)
+    sheet(
+        "mortality/",
+        "All-cause mortality from day 0",
+        "Compare all-cause mortality with exact-day, prior-infection and placebo trial data.",
+        mortality.explorer(BASE, GIT, version),
+        "#reports",
+    )
+    sheet(
+        "flu/",
+        "COVID-19 vs seasonal flu",
+        "Compare intensive care admission and 30-day mortality among emergency patients by age.",
+        mortality.influenza(BASE, GIT),
+        "#reports",
+    )
     (OUT / "search.json").write_text(json.dumps(search_index, ensure_ascii=False))
     for r in reports:
         assert re.fullmatch(r"[a-z0-9-]+\.pdf", r["file"])

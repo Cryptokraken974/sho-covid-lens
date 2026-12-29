@@ -114,6 +114,11 @@ async function run() {
           await panel.locator(".chart-caption h2").textContent(),
           v.title,
         );
+        assert.equal(
+          await panel.locator(".takeaway").textContent(),
+          v.sentence,
+        );
+        assert(v.sentence.length > 30);
         const rows = panel.locator(".plot-row,.line-zones button");
         assert.equal(await rows.count(), v.rows.length);
         await rows.last().focus();

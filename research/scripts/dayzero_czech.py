@@ -150,7 +150,7 @@ def components(t1, d1, t0, d0):
     )
 
 
-def report(weekly, db, strict=False, pre_rollout=False):
+def report(weekly, db, strict=False, pre_rollout=False, *, explorer_product=None):
     base = dt.date(2020, 12, 21 if weekly else 27)
     n = (
         ((dt.date(2023, 12, 31) - base).days // 7 + 1)
@@ -272,28 +272,40 @@ def report(weekly, db, strict=False, pre_rollout=False):
 
     def push(t1, d1, p, w, dose):
         matrix = components(t1, d1, t0, d0)
+        if explorer_product:
+            # Standardise the two absolute rates to the same distribution.
+            weight = t1 * t0 / np.maximum(t1 + t0, 1)
+            matrix = np.concatenate((matrix, weight[None, :, :]))
         for period, L, H in divisions:
             summary = matrix[:, :, L:H].sum(axis=2)
             for ageband, sex, mask in geo:
                 vals = summary[:, mask].sum(axis=1)
-                if vals[1] + vals[-2] < 100:
+                if vals[1] + vals[7] < 100:
                     continue
                 numbers = [
-                    int(x) if i not in (4, 5, 6) else round(float(x), 10)
+                    int(x) if i not in (4, 5, 6, 9) else round(float(x), 10)
                     for i, x in enumerate(vals)
                 ]
                 result.append([p, ageband, sex, period, w, dose, *numbers])
 
     # A missing second-dose sequence number is common after Janssen.
     # First-product analysis retains later follow-up without redefining product.
-    for dose in (
-        ["First"] if weekly else ["First", "Dose 1", "Dose 2", "Dose 3", "Dose 4"]
-    ):
+    doses = ["First"] if weekly else ["First", "Dose 1", "Dose 2", "Dose 3", "Dose 4"]
+    if explorer_product:
+        assert not weekly
+        doses.extend(["Dose 5", "Dose 6", "Dose 7"])
+        aggregate = {"Latest": {}, "Dose 5+": {}}
+    for dose in doses:
         index = 1 if dose == "First" else int(dose[-1])
         nextdose = ",".join("d" + str(i) for i in range(index + 1, 8))
+        expression = (
+            explorer_product(f"p{index}")
+            if explorer_product
+            else f"case p{index} when 'CO01' then 1 when 'CO02' then 2 when 'CO03' then 3 else 0 end"
+        )
         g, dead, start, nxt, prod = (
             fetch(f"""g,coalesce(died,{n}) as d,least(d{index},{n}) as a,
-        least({nextdose},{n}) as b,case p{index} when 'CO01' then 1 when 'CO02' then 2 when 'CO03' then 3 else 0 end as p""")
+        {f"least({nextdose},{n})" if nextdose else n} as b,{expression} as p""")
         )
         stop = np.minimum(dead + 1, nxt if dose != "First" else n)
         good = (start < stop) & (prod > 0)
@@ -303,7 +315,11 @@ def report(weekly, db, strict=False, pre_rollout=False):
             group, orig, last, deaths = [x[idx] for x in (g, start, stop, dead)]
             byProduct.append((group, orig, last, deaths))
         for window, a, b in windows(weekly):
-            if dose != "First" and window not in ("0+", "0", "1–6", "7–13", "0–13"):
+            if (
+                not explorer_product
+                and dose != "First"
+                and window not in ("0+", "0", "1–6", "7–13", "0–13")
+            ):
                 continue
             totalT = np.zeros_like(t0)
             totalD = np.zeros_like(d0)
@@ -315,8 +331,17 @@ def report(weekly, db, strict=False, pre_rollout=False):
                 T, D = histogram(group, x, y, deaths, ng, n)
                 totalT += T
                 totalD += D
-                push(T, D, name, window, dose)
-            push(totalT, totalD, PRODUCTS[0], window, dose)
+                if index < 5:
+                    push(T, D, name, window, dose)
+                if explorer_product and dose != "First":
+                    for label in ["Latest", "Dose 5+"] if index >= 5 else ["Latest"]:
+                        pooled = aggregate[label]
+                        if (name, window) not in pooled:
+                            pooled[name, window] = np.zeros((2, ng, n), dtype=np.int64)
+                        pooled[name, window][0] += T
+                        pooled[name, window][1] += D
+            if index < 5:
+                push(totalT, totalD, PRODUCTS[0], window, dose)
             if dose == "First" and window == "0+":
                 stats["threeTime"] = int(totalT.sum())
                 stats["threeDeaths"] = int(totalD.sum())
@@ -324,6 +349,16 @@ def report(weekly, db, strict=False, pre_rollout=False):
                 stats["threeDay0"] = int(totalD.sum())
             if dose == "First" and window in ("0–13", "0–1"):
                 stats["threeEarlyDeaths"] = int(totalD.sum())
+    if explorer_product:
+        # Pool exposure and deaths first, so each comparator enters only once.
+        for label, pooled in aggregate.items():
+            for window, _, _ in windows(False):
+                combined = np.zeros((2, ng, n), dtype=np.int64)
+                for name in PRODUCTS[1:]:
+                    pair = pooled[name, window]
+                    combined += pair
+                    push(*pair, name, window, label)
+                push(*combined, PRODUCTS[0], window, label)
     stats["otherDeaths"] = (
         stats["deaths"] - stats["threeDeaths"] - stats["unvaccinatedDeaths"]
     )
@@ -331,7 +366,8 @@ def report(weekly, db, strict=False, pre_rollout=False):
         stats["followup"] - stats["threeTime"] - stats["unvaccinatedTime"]
     )
     assert stats["otherDeaths"] >= 0 and stats["otherTime"] >= 0
-    return dict(columns=COLUMNS, stats=stats, rows=result)
+    fields = COLUMNS + (["weight"] if explorer_product else [])
+    return dict(columns=fields, stats=stats, rows=result)
 
 
 def run(weekly):

@@ -54,12 +54,19 @@
       for (const [i, r] of hits.entries()) {
         const link = add(results, "a", "");
         link.id = "hit-" + i;
-        link.href = base + r.section + "/" + r.id + "/";
+        link.href =
+          base + (r.section === "explorer" ? "" : r.section + "/") + r.id + "/";
         add(link, "b", r.title);
         add(
           link,
           "small",
-          (r.section === "reports" ? "Report" : "Statement") + " · " + r.meta,
+          (r.section === "explorer"
+            ? "Dashboard"
+            : r.section === "reports"
+              ? "Report"
+              : "Statement") +
+            " · " +
+            r.meta,
         );
       }
       results.scrollTop = 0;
@@ -546,6 +553,7 @@
       );
       one(".chart-caption h2", root).textContent = v.title;
       one(".chart-caption p", root).textContent = v.scope;
+      one(".takeaway", root).textContent = v.sentence;
       one(".plot-note span", root).textContent = v.note;
       const link = one(".citation", root);
       link.href = v.url;

@@ -2,11 +2,13 @@
 
 [Explore the reports](https://djsho.eu/covid19/) · [Check public statements](https://djsho.eu/covid19/statements/) · [Challenge a finding](https://djsho.eu/covid19/challenge/) · [Read reviewer responses](https://djsho.eu/covid19/review/)
 
-COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and propose corrections. The dashboard includes 12 research reports, 38 chart views and 82 statement checks.
+COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and propose corrections. The dashboard includes 12 research reports, 41 chart views, a mortality explorer and 82 statement checks.
 
 These investigations are selected examples. They cannot establish how common errors are, prove anyone’s intent or replace individual medical advice. They have not undergone full independent peer review. Read the [scientific charter](research/docs/SCIENTIFIC_CHARTER.md) and [assessment guide](research/docs/CLAIMS.md) before interpreting them.
 
 ## Explore the evidence
+
+[Compare all-cause mortality](https://djsho.eu/covid19/mortality/) from injection day or [compare COVID-19 and seasonal flu](https://djsho.eu/covid19/flu/) among emergency patients. The [mortality methods](research/docs/EXPLORER.md) explain the three data sources, separate filter options and follow-up limits. The [flu study notes](research/docs/FLU.md) show how the counts were verified.
 
 Press **/** to search the entire collection. Open a report and choose a measure above its chart. Use the arrow keys to inspect points and the table button to read the values. Download the current view as CSV with its population, time window, source and limitations. The address bar keeps the selected view for sharing.
 
@@ -37,6 +39,7 @@ For a hosted installation serve only the contents of `dist/covid19/` under `/cov
 python3 website/api/test_api.py -v
 npm --prefix research exec -- playwright install chromium
 node website/browser.test.cjs
+node website/explorer.test.cjs
 npm --prefix research test
 npm --prefix research run build
 npm --prefix research run test:e2e

@@ -43,7 +43,7 @@ COLS = [
 ]
 
 
-def prepare(db, file):
+def prepare(db, file, *, last_birth=1940):
     # Load only fields necessary for this analysis, including every dose date.
     def week(field):
         return (
@@ -60,7 +60,7 @@ def prepare(db, file):
         f"""create temp table t as select try_cast(left(RokNarozeni,4) as int) as birth, ID::bigint > 12580942 as high_id, Pohlavi::int as sex, DCCI::int as score, TypTestu as test, bin_Hospitalizace is not null as hosp,
         {week("DatumPozitivity")} as pos, {week("DatumUmrtiLPZ")} as death,
         {week("Umrti")} as covid, {extra} from {read} where
-        try_cast(left(RokNarozeni,4) as int) between 1920 and 1940
+        try_cast(left(RokNarozeni,4) as int) between 1920 and {int(last_birth)}
         and Infekce='1' and Pohlavi in ('1','2') and DatumPozitivity is not null""",
         [str(file)],
     )

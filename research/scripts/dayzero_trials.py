@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/dayzero/trials.json"
 PRIVATE = Path.home() / ".covid-lens-inputs"
 META = ROOT / "data/dossiers"
+DOSSIERS = ROOT / "data/raw/dossiers"
 SOURCES = []
 DAYS = [
     ("Blinded", 0, None),
@@ -46,9 +47,7 @@ def read_source(module, key):
         for x in json.loads((META / (module + ".json")).read_text())["sources"]
         if x["id"] == key
     ]
-    path = (PRIVATE if module == "micro" else ROOT / "data/raw/dossiers") / record[
-        "file"
-    ]
+    path = (PRIVATE if module == "micro" else DOSSIERS) / record["file"]
     if module == "micro":
         require(
             not path.is_symlink()
@@ -168,7 +167,7 @@ def aggregate(p, mode="Main"):
     return rows
 
 
-def pfizer():
+def pfizer(observe=None):
     d = read_source("micro", "pfizer-s6")
     early = read_source("micro", "pfizer-s1")
     cols = [
@@ -177,6 +176,10 @@ def pfizer():
         "RANDFL",
         "VAX101",
         "VAX101DT",
+        "VAX102",
+        "VAX102DT",
+        "VAX10U",
+        "VAX10UDT",
         "DTHDT",
         "BDCSRDT",
         "COMBODFL",
@@ -237,6 +240,8 @@ def pfizer():
         "Review treatment or baseline",
     )
     rows = aggregate(p)
+    if observe is not None:
+        observe("Pfizer", p)
     rows += aggregate(p.assign(vac=actual), "As received")
     rows += aggregate(p.assign(low=noflag), "Trial flags only")
     rows += aggregate(p[p.SAF1FL == "Y"], "SAF1FL")
@@ -261,7 +266,7 @@ def pfizer():
     }
 
 
-def moderna():
+def moderna(observe=None):
     m = read_source("micro", "moderna-adsl")
     d = read_source("micro", "moderna-dm")
     read_source("moderna", "moderna-sap")
@@ -335,6 +340,8 @@ def moderna():
     actual = p.TRT01A.eq("mRNA-1273")
     require(actual.ne(p.vac).sum() == 10, "Check actual treatment assignment")
     rows = aggregate(p)
+    if observe is not None:
+        observe("Moderna", p)
     rows += aggregate(p.assign(vac=actual), "As received")
     rows += aggregate(p.assign(low=flag), "Trial flags only")
     # Outside vaccinations should not contribute placebo person-time after the shot.
