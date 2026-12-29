@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "mi-followup": {
+        "title": "13 heart attacks in detail",
+        "summary": "Moderna dose 2, trial crossover, clinical histories and FDA request 45.",
+        "question": "Can the source verify onset, causality or the response to the FDA?",
+    },
     "heart-attacks": {
         "title": "Heart attacks from day 0",
         "summary": "Trial heart attacks, timing, crossover and two Pfizer case profiles.",

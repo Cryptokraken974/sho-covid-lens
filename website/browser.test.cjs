@@ -300,6 +300,18 @@ async function run() {
     await page.locator("aside a.btn").click();
     await page.waitForURL(/papers\/\?report=public-statements#submit/);
     await testPapers(page);
+    await check("mi-followup/", [320, 375, 700, 931, 1280]);
+    await checkSources("mi-followup");
+    await page.goto(base + "mi-followup/");
+    assert.match(await page.innerText("[data-origin]:visible"), /5 of 9/);
+    await page.locator('.fu button[value="first"]').click();
+    await page.locator('.fu button[value="received"]').click();
+    await page.locator('.fu button[value="pfizer"]').click();
+    await page.reload();
+    assert.match(await page.innerText("[data-origin]:visible"), /2 of 9/);
+    assert.match(await page.innerText("[data-grouping]:visible"), /14,728/);
+    assert.match(await page.innerText("#response"), /19 of 48/);
+    assert.match(await page.innerText(".fu-pop article:visible"), /19,661/);
     await check("heart-attacks/", [320, 375, 700, 931, 1280]);
     await checkSources("heart-attacks");
     await page.goto(base + "heart-attacks/");

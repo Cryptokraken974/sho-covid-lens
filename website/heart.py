@@ -189,12 +189,12 @@ def timing(trials):
     {heading("03 · Dose timing", "What changes if the clock restarts at dose 2?", "Each event is assigned to the latest injection on or before its onset. The first column stops at dose 2. A later injection starts a new day 0. No early days are skipped.")}
     <div class="dz-columns">{cards}</div>
     <div class="dz-selected"><p><b>Two different 28-day questions.</b> Through day 27 from the first dose, Pfizer had 2 vs 3 people with an MI and Moderna had 1 vs 2. Within 28 days of <b>either</b> blinded dose, Pfizer had 3 vs 4 and Moderna had 5 vs 2. The Moderna either-dose count agrees with the {link(MOD + "76", "FDA review, p. 76")}. </p></div>
-    <p class="mi-observation"><b>Moderna, days 7–27 after dose 2.</b> There were 4 reports in 14,727 vaccine recipients vs 0 in 14,635 on placebo. The crude difference was {sub["difference"] * 100000:.1f} per 100,000 (95% CI {sub["difference_low"] * 100000:.1f} to {sub["difference_high"] * 100000:+.1f}). This is an exploratory comparison among second-dose recipients with varying follow-up.</p>
+    <p class="mi-observation"><b>Moderna, days 7–27 after dose 2.</b> Among second-dose recipients there were 4 reports in 14,727 assigned vaccine vs 0 in 14,635 assigned placebo. The crude difference was {sub["difference"] * 100000:.1f} per 100,000 (95% CI {sub["difference_low"] * 100000:.1f} to {sub["difference_high"] * 100000:+.1f}). This is an exploratory comparison among second-dose recipients with varying follow-up.</p>
     <article class="dz-panel ev-spaced"><h3>What happened after unblinding?</h3>
     <p>These are people by <b>original assignment</b>. Everyone who crossed over from placebo to vaccine remains in the second column of each pair. The last column runs through March 13, 2021 for Pfizer and May 4, 2021 for Moderna.</p>
     {grid(["Trial", "Blinded", "After unblinding", "Through release"], cross)}
     <p><b>All nine later cases in the original placebo arms followed active vaccination.</b> These occurred among {trials[0][1]["post_unblinding"]["n_crossover"][1]:,} Pfizer and {trials[1][1]["post_unblinding"]["n_crossover"][1]:,} Moderna placebo recipients who crossed over. Within 28 days of a crossover dose there were {trials[0][1]["post_unblinding"]["within_0_27_of_crossover_dose"][1]} and {trials[1][1]["post_unblinding"]["within_0_27_of_crossover_dose"][1]} cases respectively.</p>
-    <p>After crossover, the original placebo arm no longer serves as an unvaccinated control. Follow-up and timing also differ. Four of the later Moderna placebo-arm reports began after the March 2021 blinded cutoff. The later counts cannot establish a change in risk.</p></article>
+    <p>After crossover, the original placebo arm no longer serves as an unvaccinated control. Follow-up and timing also differ. Four of the later Moderna placebo-arm reports began after the March 2021 blinded cutoff. The later counts cannot establish a change in risk.</p><div class="dz-links"><a href="../mi-followup/">Investigate all 13 cases and FDA request 45 →</a></div></article>
     <div class="dz-callout"><b>A different Pfizer case.</b> An investigator considered an infarction 71 days after dose 2 possibly related. FDA reviewers disagreed because of the interval. This was an open-label event, separate from the next-day case above. {link(PF + "75", "FDA review, p. 75")}</div>
     </section>"""
 
@@ -279,7 +279,7 @@ def page():
     )
     return f"""<div class="wrap dz ma ev mi">
     <div class="dz-head"><div><span>Trial safety · Myocardial infarction</span><h1>{TITLE}</h1></div>
-    <div class="dz-links"><a href="../pfizer-events/">84-event audit</a><a href="heart-attacks.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="ev-print">Print / PDF</button></div></div>
+    <div class="dz-links"><a href="../mi-followup/">13 cases in detail ↗</a><a href="../pfizer-events/">84-event audit</a><a href="heart-attacks.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="ev-print">Print / PDF</button></div></div>
     <p class="dz-lead">The heart attack occurred after Pfizer dose 2. The fall occurred after placebo dose 2. Here’s how those cases fit into the full trial records for heart attacks, also called myocardial infarctions (MI).</p>
     <div role="navigation" aria-label="Heart attack audit" class="ma-nav">{tabs}</div>
     {flow(p, m, a)}{cases(c)}{comparison(trials)}{timing(trials)}{review(p, m)}{astra(a)}

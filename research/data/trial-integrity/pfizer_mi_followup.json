@@ -1,0 +1,119 @@
+{
+  "trial": "C4591001",
+  "groups": {
+    "crossover": {
+      "n": 2,
+      "dose": {
+        "1": 1,
+        "2": 1
+      },
+      "age": {
+        "16–55": 0,
+        ">55": 2
+      },
+      "sex": {
+        "M": 2,
+        "F": 0
+      },
+      "timing": {
+        "0–6": 0,
+        "7–13": 0,
+        "14–27": 2,
+        "28+": 0
+      },
+      "risks": {
+        "hypertension": 1,
+        "diabetes": 1,
+        "dyslipidaemia": 2,
+        "obesity": 1,
+        "coronary_history": 1
+      },
+      "serious": 2,
+      "hospitalized": 2,
+      "fatal": 0,
+      "prior_confirmed_covid": 1,
+      "related": 0,
+      "unrelated": 2,
+      "stated_alternative": 1,
+      "unknown_alternative": 1,
+      "verified_profiles": 2
+    }
+  },
+  "verification": {
+    "sponsor_table_21_n": 19525,
+    "positive_by_blinded_end": 846,
+    "positive_before_crossover": 853,
+    "positive_before_crossover_all_available": 852,
+    "fda_prior_covid_n": 852,
+    "sponsor_table_21_any_sae": 65,
+    "sponsor_table_21_cardiac": 8,
+    "sponsor_table_21_match": true,
+    "onset_clocks": 0
+  },
+  "methods": [
+    "Select post-unblinding infarctions from the S1 phase 2/3 original placebo group through individual study end. Require both a crossover date and a matching administered product. Link raw AE to ADAE and SUPPAE by participant and event sequence.",
+    "Compare each injection with EX and the Pfizer profile, including date and time. Trial injections 3 and 4 are active doses 1 and 2. Subtract the most recent active dose date from the AE onset date. Profiles use day 1 for the injection date. Neither onset has a clock time.",
+    "Verify the adverse event row in each supporting profile using both term columns, start and stop dates, duration and grade. Check relative day, investigator attribution and alternate cause text against the structured records. These documents share a sponsor source.",
+    "Age is at enrollment. Risk flags are overlapping preferred terms in prior or ongoing medical history. Coronary history includes bypass surgery. Later diagnoses and measurements do not supply baseline codes. Each margin stands alone.",
+    "Compare Pfizer table 21 for ages 16+ using SAF1FL, AGEGR1N 2 or 5, TRT01AN 9 and receipt of BNT162b2. Count unique participants with serious events in ADAE at VAXNO 3 or 4 and require the infarction records to match the independent AE search.",
+    "For prior illness use first positive C19ONST with FILOCRFL and ILD1FL from trial injection 1 through BDCSRDT. Also test onset strictly before crossover and the AAI1EFFL all-available subset."
+  ],
+  "findings": [
+    "Both reports involved hospitalization and neither was fatal. Investigators assessed both as unrelated. One alternate-cause entry cites medical history and the other says unknown. An investigator assessment cannot rule out a contribution.",
+    "Pfizer table 21 agrees on both serious infarction terms, 65 people with serious events overall and 8 with serious cardiac disorders. FDA specifically concurs with an investigator assessment in its prior-COVID subgroup. The FDA timing there matches the profile’s inclusive day number. No equivalent individual FDA assessment for the other report was identified.",
+    "The FDA review lists 852 people with prior COVID. Counting before crossover yields 853, or 852 with the all-available efficacy flag. Stopping at the blinded end date yields 846. This numerical match does not establish FDA’s exact selection algorithm. An absent positive endpoint cannot exclude earlier infection.",
+    "These two open-label reports cannot establish an excess without comparable observation. They remain outside the blinded placebo event count."
+  ],
+  "sources": [
+    {
+      "title": "Pfizer C4591001 S1 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "Pfizer C4591001 S1 AE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084028302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADAE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084016302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 SUPPAE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083925102"
+    },
+    {
+      "title": "Pfizer C4591001 S1 MH",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083965902"
+    },
+    {
+      "title": "Pfizer C4591001 S1 EX",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083824302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADC19EF",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084021102"
+    },
+    {
+      "title": "Pfizer clinical safety summary · table 21, p. 253",
+      "url": "https://phmpt.org/wp-content/uploads/2021/12/STN-125742_0_0-Section-2.7.4-summary-clin-safety.pdf#page=253"
+    },
+    {
+      "title": "FDA clinical review · open-label follow-up, pp. 75–76",
+      "url": "https://www.fda.gov/media/152256/download#page=76"
+    },
+    {
+      "title": "Pfizer C4591001 S1 · six-month supporting narratives",
+      "url": "https://icandecide.org/wp-content/uploads/2023/09/125742_S1_M5_5351_c4591001-interim-mth6-narrative-sensitive.pdf"
+    }
+  ],
+  "sha256": {
+    "s1": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "ae": "e9b09fe57aa4a2cfb3abeae3e7e667439b424df77ac58ec6aa67fe0e00bb053d",
+    "adae": "aa76b069734f2fc6ca6bf4d345c187d8360705c9b00abbd28fb679af72c23fb7",
+    "suppae": "f0959d5906fa3074fdc71e38285bf0a633c794614e01bd347efe84f21e0fec2a",
+    "mh": "65c923f80ebd97bbe314fa0bdf89bdb7e8b359114423597a120b93edf55361a5",
+    "ex": "5f12e2e01e667fb5c6266ebc59a0e50c8882c1838ea5833fbaeefd32d993a0aa",
+    "adc19ef": "94b3c8897ac899ff8ab4905d3c323bd5a8991272bd2ffc42b57031a03929db76",
+    "support": "c459a0c728c6a1001c267b45e1332ba899d4733f5aeef7334abec1aa13feabaa"
+  }
+}

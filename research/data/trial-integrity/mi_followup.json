@@ -1,0 +1,789 @@
+{
+  "dose2": {
+    "assigned": {
+      "vaccine": {
+        "0": {
+          "enter": 14727,
+          "people": 0,
+          "person_days": 14727,
+          "followed_through_end": 14727
+        },
+        "1-6": {
+          "enter": 14724,
+          "people": 0,
+          "person_days": 88343,
+          "followed_through_end": 14723
+        },
+        "7-13": {
+          "enter": 14723,
+          "people": 1,
+          "person_days": 103036,
+          "followed_through_end": 14718
+        },
+        "14-20": {
+          "enter": 14717,
+          "people": 2,
+          "person_days": 102978,
+          "followed_through_end": 14711
+        },
+        "21-27": {
+          "enter": 14707,
+          "people": 1,
+          "person_days": 102911,
+          "followed_through_end": 14700
+        },
+        "28-55": {
+          "enter": 14692,
+          "people": 2,
+          "person_days": 409233,
+          "followed_through_end": 14456
+        },
+        "56+": {
+          "enter": 14419,
+          "people": 4,
+          "person_days": 909455
+        },
+        "7-27": {
+          "enter": 14723,
+          "people": 4,
+          "person_days": 308925,
+          "followed_through_end": 14700
+        },
+        "0-27": {
+          "enter": 14727,
+          "people": 4,
+          "person_days": 411995,
+          "followed_through_end": 14700
+        },
+        "all": {
+          "enter": 14727,
+          "people": 10,
+          "person_days": 1730683
+        }
+      },
+      "placebo": {
+        "0": {
+          "enter": 14635,
+          "people": 0,
+          "person_days": 14635,
+          "followed_through_end": 14635
+        },
+        "1-6": {
+          "enter": 14633,
+          "people": 0,
+          "person_days": 87796,
+          "followed_through_end": 14632
+        },
+        "7-13": {
+          "enter": 14631,
+          "people": 0,
+          "person_days": 102385,
+          "followed_through_end": 14623
+        },
+        "14-20": {
+          "enter": 14623,
+          "people": 0,
+          "person_days": 102346,
+          "followed_through_end": 14619
+        },
+        "21-27": {
+          "enter": 14619,
+          "people": 0,
+          "person_days": 102243,
+          "followed_through_end": 14600
+        },
+        "28-55": {
+          "enter": 14595,
+          "people": 3,
+          "person_days": 405957,
+          "followed_through_end": 14316
+        },
+        "56+": {
+          "enter": 14270,
+          "people": 8,
+          "person_days": 863966
+        },
+        "7-27": {
+          "enter": 14631,
+          "people": 0,
+          "person_days": 306974,
+          "followed_through_end": 14600
+        },
+        "0-27": {
+          "enter": 14635,
+          "people": 0,
+          "person_days": 409405,
+          "followed_through_end": 14600
+        },
+        "all": {
+          "enter": 14635,
+          "people": 11,
+          "person_days": 1679328
+        }
+      },
+      "per_100k": [
+        27.161,
+        -3.889,
+        69.823
+      ],
+      "fisher_two_sided": 0.12498
+    },
+    "received": {
+      "vaccine": {
+        "0": {
+          "enter": 14728,
+          "people": 0,
+          "person_days": 14728,
+          "followed_through_end": 14728
+        },
+        "1-6": {
+          "enter": 14725,
+          "people": 0,
+          "person_days": 88349,
+          "followed_through_end": 14724
+        },
+        "7-13": {
+          "enter": 14724,
+          "people": 1,
+          "person_days": 103043,
+          "followed_through_end": 14719
+        },
+        "14-20": {
+          "enter": 14718,
+          "people": 2,
+          "person_days": 102985,
+          "followed_through_end": 14712
+        },
+        "21-27": {
+          "enter": 14708,
+          "people": 1,
+          "person_days": 102918,
+          "followed_through_end": 14701
+        },
+        "28-55": {
+          "enter": 14693,
+          "people": 2,
+          "person_days": 409261,
+          "followed_through_end": 14457
+        },
+        "56+": {
+          "enter": 14420,
+          "people": 4,
+          "person_days": 909455
+        },
+        "7-27": {
+          "enter": 14724,
+          "people": 4,
+          "person_days": 308946,
+          "followed_through_end": 14701
+        },
+        "0-27": {
+          "enter": 14728,
+          "people": 4,
+          "person_days": 412023,
+          "followed_through_end": 14701
+        },
+        "all": {
+          "enter": 14728,
+          "people": 10,
+          "person_days": 1730739
+        }
+      },
+      "placebo": {
+        "0": {
+          "enter": 14634,
+          "people": 0,
+          "person_days": 14634,
+          "followed_through_end": 14634
+        },
+        "1-6": {
+          "enter": 14632,
+          "people": 0,
+          "person_days": 87790,
+          "followed_through_end": 14631
+        },
+        "7-13": {
+          "enter": 14630,
+          "people": 0,
+          "person_days": 102378,
+          "followed_through_end": 14622
+        },
+        "14-20": {
+          "enter": 14622,
+          "people": 0,
+          "person_days": 102339,
+          "followed_through_end": 14618
+        },
+        "21-27": {
+          "enter": 14618,
+          "people": 0,
+          "person_days": 102236,
+          "followed_through_end": 14599
+        },
+        "28-55": {
+          "enter": 14594,
+          "people": 3,
+          "person_days": 405929,
+          "followed_through_end": 14315
+        },
+        "56+": {
+          "enter": 14269,
+          "people": 8,
+          "person_days": 863966
+        },
+        "7-27": {
+          "enter": 14630,
+          "people": 0,
+          "person_days": 306953,
+          "followed_through_end": 14599
+        },
+        "0-27": {
+          "enter": 14634,
+          "people": 0,
+          "person_days": 409377,
+          "followed_through_end": 14599
+        },
+        "all": {
+          "enter": 14634,
+          "people": 11,
+          "person_days": 1679272
+        }
+      },
+      "per_100k": [
+        27.159,
+        -3.892,
+        69.818
+      ],
+      "fisher_two_sided": 0.12498
+    },
+    "selected_days": [
+      12,
+      14,
+      20,
+      24
+    ],
+    "mismatches": [
+      6,
+      7
+    ],
+    "mismatch_cases": 0
+  },
+  "baseline": {
+    "vaccine": {
+      "n": 14727,
+      "18\u201354": 7819,
+      "55\u201364": 3206,
+      "65\u201374": 3056,
+      "75+": 646,
+      "Male": 7667,
+      "Female": 7060,
+      "Prior MI": 178,
+      "Coronary artery disease": 315,
+      "Hypertension": 4350,
+      "High blood lipids": 3617,
+      "Type 2 diabetes": 1255,
+      "Atrial fibrillation": 316,
+      "Stroke": 73,
+      "Heart failure or cardiomyopathy": 16,
+      "Chronic kidney disease": 76,
+      "Coronary bypass": 71,
+      "Peripheral arterial disease": 14,
+      "Previous tobacco use": 72,
+      "Sleep apnoea": 620,
+      "BMI \u226530": 5646
+    },
+    "placebo": {
+      "n": 14635,
+      "18\u201354": 7946,
+      "55\u201364": 3020,
+      "65\u201374": 2948,
+      "75+": 721,
+      "Male": 7756,
+      "Female": 6879,
+      "Prior MI": 169,
+      "Coronary artery disease": 332,
+      "Hypertension": 4389,
+      "High blood lipids": 3759,
+      "Type 2 diabetes": 1262,
+      "Atrial fibrillation": 275,
+      "Stroke": 71,
+      "Heart failure or cardiomyopathy": 23,
+      "Chronic kidney disease": 76,
+      "Coronary bypass": 93,
+      "Peripheral arterial disease": 14,
+      "Previous tobacco use": 75,
+      "Sleep apnoea": 564,
+      "BMI \u226530": 5577
+    },
+    "moderna": {
+      "n": 12649,
+      "18\u201354": 6610,
+      "55\u201364": 2646,
+      "65\u201374": 2713,
+      "75+": 680,
+      "Male": 6663,
+      "Female": 5986,
+      "Prior MI": 158,
+      "Coronary artery disease": 313,
+      "Hypertension": 3930,
+      "High blood lipids": 3389,
+      "Type 2 diabetes": 1155,
+      "Atrial fibrillation": 247,
+      "Stroke": 69,
+      "Heart failure or cardiomyopathy": 22,
+      "Chronic kidney disease": 76,
+      "Coronary bypass": 89,
+      "Peripheral arterial disease": 13,
+      "Previous tobacco use": 71,
+      "Sleep apnoea": 511,
+      "BMI \u226530": 4936
+    },
+    "pfizer": {
+      "n": 19661,
+      "Under 16": 49,
+      "16\u201355": 11405,
+      ">55": 8207,
+      "Male": 9868,
+      "Female": 9793,
+      "hypertension": 4853,
+      "diabetes": 1548,
+      "dyslipidaemia": 3300,
+      "obesity": 1474,
+      "coronary_history": 453
+    }
+  },
+  "moderna": {
+    "elapsed_days": {
+      "dose1": [
+        2
+      ],
+      "dose2": [
+        8,
+        14,
+        38,
+        50,
+        70,
+        71
+      ],
+      "since_first": [
+        2,
+        39,
+        42,
+        65,
+        79,
+        99,
+        99
+      ]
+    },
+    "second_doses": 11733,
+    "unblinded": 14310,
+    "unblinded_past_stop": 2,
+    "active_before_unblinding": 2,
+    "before_days": 39709,
+    "before_people": 2835,
+    "before_cases": 0,
+    "dose1": {
+      "0": {
+        "enter": 12649,
+        "people": 0,
+        "person_days": 12649,
+        "followed_through_end": 12649
+      },
+      "1-6": {
+        "enter": 12648,
+        "people": 1,
+        "person_days": 75884,
+        "followed_through_end": 12648
+      },
+      "7-13": {
+        "enter": 12647,
+        "people": 0,
+        "person_days": 88529,
+        "followed_through_end": 12648
+      },
+      "14-20": {
+        "enter": 12645,
+        "people": 0,
+        "person_days": 88507,
+        "followed_through_end": 12642
+      },
+      "21-27": {
+        "enter": 12638,
+        "people": 0,
+        "person_days": 84321,
+        "followed_through_end": 10416
+      },
+      "28-55": {
+        "enter": 5373,
+        "people": 0,
+        "person_days": 46747,
+        "followed_through_end": 712
+      },
+      "56+": {
+        "enter": 675,
+        "people": 0,
+        "person_days": 8273
+      },
+      "7-27": {
+        "enter": 12647,
+        "people": 0,
+        "person_days": 261357,
+        "followed_through_end": 10416
+      },
+      "0-27": {
+        "enter": 12649,
+        "people": 1,
+        "person_days": 349890,
+        "followed_through_end": 10416
+      },
+      "all": {
+        "enter": 12649,
+        "people": 1,
+        "person_days": 404910
+      }
+    },
+    "dose2": {
+      "0": {
+        "enter": 11732,
+        "people": 0,
+        "person_days": 11732,
+        "followed_through_end": 11732
+      },
+      "1-6": {
+        "enter": 11732,
+        "people": 0,
+        "person_days": 70392,
+        "followed_through_end": 11732
+      },
+      "7-13": {
+        "enter": 11732,
+        "people": 1,
+        "person_days": 82100,
+        "followed_through_end": 11727
+      },
+      "14-20": {
+        "enter": 11725,
+        "people": 1,
+        "person_days": 82062,
+        "followed_through_end": 11724
+      },
+      "21-27": {
+        "enter": 11720,
+        "people": 0,
+        "person_days": 82021,
+        "followed_through_end": 11714
+      },
+      "28-55": {
+        "enter": 11711,
+        "people": 2,
+        "person_days": 319659,
+        "followed_through_end": 10728
+      },
+      "56+": {
+        "enter": 10653,
+        "people": 2,
+        "person_days": 234363
+      },
+      "7-27": {
+        "enter": 11732,
+        "people": 2,
+        "person_days": 246183,
+        "followed_through_end": 11714
+      },
+      "0-27": {
+        "enter": 11732,
+        "people": 2,
+        "person_days": 328307,
+        "followed_through_end": 11714
+      },
+      "all": {
+        "enter": 11732,
+        "people": 6,
+        "person_days": 882329
+      }
+    },
+    "since_first": {
+      "0": {
+        "enter": 12649,
+        "people": 0,
+        "person_days": 12649,
+        "followed_through_end": 12649
+      },
+      "1-6": {
+        "enter": 12648,
+        "people": 1,
+        "person_days": 75884,
+        "followed_through_end": 12648
+      },
+      "7-13": {
+        "enter": 12647,
+        "people": 0,
+        "person_days": 88529,
+        "followed_through_end": 12648
+      },
+      "14-20": {
+        "enter": 12646,
+        "people": 0,
+        "person_days": 88517,
+        "followed_through_end": 12646
+      },
+      "21-27": {
+        "enter": 12645,
+        "people": 0,
+        "person_days": 88508,
+        "followed_through_end": 12643
+      },
+      "28-55": {
+        "enter": 12642,
+        "people": 2,
+        "person_days": 352761,
+        "followed_through_end": 12411
+      },
+      "56+": {
+        "enter": 12374,
+        "people": 4,
+        "person_days": 580391
+      },
+      "7-27": {
+        "enter": 12647,
+        "people": 0,
+        "person_days": 265554,
+        "followed_through_end": 12643
+      },
+      "0-27": {
+        "enter": 12649,
+        "people": 1,
+        "person_days": 354087,
+        "followed_through_end": 12643
+      },
+      "all": {
+        "enter": 12649,
+        "people": 7,
+        "person_days": 1287239
+      }
+    },
+    "checks": {
+      "active_in_blinded_phase": 4,
+      "first_active_at_later_visit": 2,
+      "second_date_without_two_active_records": 22,
+      "active_precedes_unblinding": 2
+    },
+    "any_check": 27,
+    "cases_with_check": 0
+  },
+  "pfizer": {
+    "elapsed_days": {
+      "dose1": [
+        15
+      ],
+      "dose2": [
+        25
+      ],
+      "since_first": [
+        15,
+        46
+      ]
+    },
+    "second_doses": 16005,
+    "unblinded": 21011,
+    "unblinded_past_stop": 0,
+    "active_before_unblinding": 0,
+    "before_days": 157711,
+    "before_people": 18631,
+    "before_cases": 0,
+    "dose1": {
+      "0": {
+        "enter": 19661,
+        "people": 0,
+        "person_days": 19661,
+        "followed_through_end": 19661
+      },
+      "1-6": {
+        "enter": 19462,
+        "people": 0,
+        "person_days": 115032,
+        "followed_through_end": 18728
+      },
+      "7-13": {
+        "enter": 18728,
+        "people": 0,
+        "person_days": 127346,
+        "followed_through_end": 17735
+      },
+      "14-20": {
+        "enter": 17732,
+        "people": 1,
+        "person_days": 111651,
+        "followed_through_end": 11177
+      },
+      "21-27": {
+        "enter": 3199,
+        "people": 0,
+        "person_days": 8096,
+        "followed_through_end": 473
+      },
+      "28-55": {
+        "enter": 386,
+        "people": 0,
+        "person_days": 3356,
+        "followed_through_end": 18
+      },
+      "56+": {
+        "enter": 17,
+        "people": 0,
+        "person_days": 197
+      },
+      "7-27": {
+        "enter": 18728,
+        "people": 1,
+        "person_days": 247093,
+        "followed_through_end": 473
+      },
+      "0-27": {
+        "enter": 19661,
+        "people": 1,
+        "person_days": 381786,
+        "followed_through_end": 473
+      },
+      "all": {
+        "enter": 19661,
+        "people": 1,
+        "person_days": 385339
+      }
+    },
+    "dose2": {
+      "0": {
+        "enter": 16005,
+        "people": 0,
+        "person_days": 16005,
+        "followed_through_end": 16005
+      },
+      "1-6": {
+        "enter": 15997,
+        "people": 0,
+        "person_days": 90931,
+        "followed_through_end": 14547
+      },
+      "7-13": {
+        "enter": 14546,
+        "people": 0,
+        "person_days": 97197,
+        "followed_through_end": 12852
+      },
+      "14-20": {
+        "enter": 12851,
+        "people": 0,
+        "person_days": 82775,
+        "followed_through_end": 10333
+      },
+      "21-27": {
+        "enter": 10333,
+        "people": 1,
+        "person_days": 65195,
+        "followed_through_end": 8058
+      },
+      "28-55": {
+        "enter": 8046,
+        "people": 0,
+        "person_days": 119756,
+        "followed_through_end": 1986
+      },
+      "56+": {
+        "enter": 1986,
+        "people": 0,
+        "person_days": 16430
+      },
+      "7-27": {
+        "enter": 14546,
+        "people": 1,
+        "person_days": 245167,
+        "followed_through_end": 8058
+      },
+      "0-27": {
+        "enter": 16005,
+        "people": 1,
+        "person_days": 352103,
+        "followed_through_end": 8058
+      },
+      "all": {
+        "enter": 16005,
+        "people": 1,
+        "person_days": 488289
+      }
+    },
+    "since_first": {
+      "0": {
+        "enter": 19661,
+        "people": 0,
+        "person_days": 19661,
+        "followed_through_end": 19661
+      },
+      "1-6": {
+        "enter": 19462,
+        "people": 0,
+        "person_days": 115032,
+        "followed_through_end": 18728
+      },
+      "7-13": {
+        "enter": 18728,
+        "people": 0,
+        "person_days": 127352,
+        "followed_through_end": 17737
+      },
+      "14-20": {
+        "enter": 17737,
+        "people": 1,
+        "person_days": 119089,
+        "followed_through_end": 16155
+      },
+      "21-27": {
+        "enter": 16153,
+        "people": 0,
+        "person_days": 107360,
+        "followed_through_end": 14684
+      },
+      "28-55": {
+        "enter": 14682,
+        "people": 1,
+        "person_days": 297456,
+        "followed_through_end": 5355
+      },
+      "56+": {
+        "enter": 5354,
+        "people": 0,
+        "person_days": 87678
+      },
+      "7-27": {
+        "enter": 18728,
+        "people": 1,
+        "person_days": 353801,
+        "followed_through_end": 14684
+      },
+      "0-27": {
+        "enter": 19661,
+        "people": 1,
+        "person_days": 488494,
+        "followed_through_end": 14684
+      },
+      "all": {
+        "enter": 19661,
+        "people": 2,
+        "person_days": 873628
+      }
+    },
+    "safety_16_plus": 19525,
+    "safety_16_plus_cases": 2,
+    "outside_safety": 87,
+    "younger_in_safety": 49
+  },
+  "sources": [
+    {
+      "title": "FDA clinical review \u00b7 Spikevax \u00b7 January 2022",
+      "url": "https://www.fda.gov/media/156342/download"
+    },
+    {
+      "title": "FDA clinical review \u00b7 Comirnaty \u00b7 August 2021",
+      "url": "https://www.fda.gov/media/152256/download"
+    }
+  ]
+}

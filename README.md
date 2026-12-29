@@ -8,6 +8,8 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
+[Investigate 13 heart attacks](https://djsho.eu/covid19/mi-followup/). Compare Moderna dose 2 with placebo, follow Pfizer and Moderna crossover, and reproduce the discrepancy in the response to FDA request 45. [Methods](research/docs/MI_FOLLOWUP.md).
+
 [Compare heart attacks from day 0](https://djsho.eu/covid19/heart-attacks/). Inspect the two hospitalizations, timing after each dose, original assignments, crossover and registry discrepancies. [Reproduction guide](research/docs/HEART_ATTACKS.md).
 
 [Trace Pfizer’s 84 adverse events](https://djsho.eu/covid19/pfizer-events/). Compare symptoms, timing and severity, verify the safety listings and repeat published participant counts with the 84 records removed. [Reproduction guide](research/docs/PFIZER_EVENTS.md).

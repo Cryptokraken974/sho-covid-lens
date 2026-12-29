@@ -1,0 +1,588 @@
+{
+  "trial": "Moderna mRNA-1273-P301 (COVE)",
+  "groups": {
+    "dose2": {
+      "n": 4,
+      "dose": {
+        "1": 0,
+        "2": 4
+      },
+      "injection": {
+        "1": 0,
+        "2": 4,
+        "3": 0,
+        "4": 0
+      },
+      "day_band": {
+        "0–6": 0,
+        "7–13": 1,
+        "14–27": 3,
+        "28–55": 0,
+        "56+": 0
+      },
+      "age_band": {
+        "18–54": 0,
+        "55–64": 2,
+        "65–74": 1,
+        "75+": 1
+      },
+      "sex": {
+        "M": 2,
+        "F": 2
+      },
+      "grade": {
+        "3": 1,
+        "4": 3
+      },
+      "term": {
+        "Acute myocardial infarction": 2,
+        "Myocardial infarction": 2
+      },
+      "related": {
+        "NOT RELATED": 4,
+        "RELATED": 0
+      },
+      "conditions": {
+        "Prior MI": 1,
+        "Coronary artery disease": 2,
+        "Hypertension": 3,
+        "High blood lipids": 3,
+        "Type 2 diabetes": 1,
+        "Atrial fibrillation": 0,
+        "Stroke": 0,
+        "Heart failure or cardiomyopathy": 0,
+        "Chronic kidney disease": 0,
+        "Coronary bypass": 0,
+        "Peripheral arterial disease": 0,
+        "Previous tobacco use": 1,
+        "Sleep apnoea": 0,
+        "BMI ≥30": 3
+      },
+      "serious": 4,
+      "fatal": 0,
+      "hospitalized": 4,
+      "icu": 3,
+      "icu_days_documented": 2,
+      "life_threatening": 2,
+      "screening_risk": 3,
+      "screening_cardiac": 2,
+      "baseline_covid_negative": 4,
+      "prior_27d_events": 2,
+      "prior_27d_serious": 1,
+      "same_day_events": 2,
+      "other_covid_code_nearby": 0,
+      "other_treatment_related": 0,
+      "later_active_doses": 0,
+      "prior_mi_cad_or_bypass": 2,
+      "any_condition": 4,
+      "recovered": 4,
+      "admitted_before_mi": 1,
+      "admitted_same_day": 2,
+      "no_reason_recorded": 4,
+      "narratives": {
+        "matched": 4,
+        "not_related": 4,
+        "explicit_reason": 0,
+        "adjudication": 0,
+        "troponin": 0,
+        "coronary_procedure": 3,
+        "echo": 1,
+        "ecg": 1,
+        "cioms": 4,
+        "cioms_linked": 4,
+        "sender_unrelated": 4,
+        "sender_context": 3,
+        "cioms_troponin": 3,
+        "ecrf": 4,
+        "ecrf_troponin": 1
+      }
+    },
+    "crossover": {
+      "n": 7,
+      "dose": {
+        "1": 1,
+        "2": 6
+      },
+      "injection": {
+        "1": 0,
+        "2": 0,
+        "3": 1,
+        "4": 6
+      },
+      "day_band": {
+        "0–6": 1,
+        "7–13": 1,
+        "14–27": 1,
+        "28–55": 2,
+        "56+": 2
+      },
+      "age_band": {
+        "18–54": 0,
+        "55–64": 2,
+        "65–74": 2,
+        "75+": 3
+      },
+      "sex": {
+        "M": 6,
+        "F": 1
+      },
+      "grade": {
+        "3": 2,
+        "4": 5
+      },
+      "term": {
+        "Acute myocardial infarction": 3,
+        "Myocardial infarction": 4
+      },
+      "related": {
+        "NOT RELATED": 7,
+        "RELATED": 0
+      },
+      "conditions": {
+        "Prior MI": 3,
+        "Coronary artery disease": 2,
+        "Hypertension": 4,
+        "High blood lipids": 6,
+        "Type 2 diabetes": 3,
+        "Atrial fibrillation": 3,
+        "Stroke": 1,
+        "Heart failure or cardiomyopathy": 2,
+        "Chronic kidney disease": 1,
+        "Coronary bypass": 1,
+        "Peripheral arterial disease": 1,
+        "Previous tobacco use": 0,
+        "Sleep apnoea": 2,
+        "BMI ≥30": 3
+      },
+      "serious": 7,
+      "fatal": 0,
+      "hospitalized": 7,
+      "icu": 3,
+      "icu_days_documented": 3,
+      "life_threatening": 3,
+      "screening_risk": 4,
+      "screening_cardiac": 3,
+      "baseline_covid_negative": 7,
+      "prior_27d_events": 3,
+      "prior_27d_serious": 2,
+      "same_day_events": 3,
+      "other_covid_code_nearby": 0,
+      "other_treatment_related": 0,
+      "later_active_doses": 1,
+      "prior_mi_cad_or_bypass": 3,
+      "any_condition": 7,
+      "recovered": 7,
+      "admitted_before_mi": 0,
+      "admitted_same_day": 7,
+      "no_reason_recorded": 7,
+      "narratives": {
+        "matched": 7,
+        "not_related": 7,
+        "explicit_reason": 0,
+        "adjudication": 0,
+        "troponin": 0,
+        "coronary_procedure": 1,
+        "echo": 2,
+        "ecg": 2,
+        "cioms": 7,
+        "cioms_linked": 7,
+        "sender_unrelated": 6,
+        "sender_context": 5,
+        "cioms_troponin": 4,
+        "ecrf": 7,
+        "ecrf_troponin": 3
+      }
+    }
+  },
+  "all": {
+    "n": 11,
+    "dose": {
+      "1": 1,
+      "2": 10
+    },
+    "injection": {
+      "1": 0,
+      "2": 4,
+      "3": 1,
+      "4": 6
+    },
+    "day_band": {
+      "0–6": 1,
+      "7–13": 2,
+      "14–27": 4,
+      "28–55": 2,
+      "56+": 2
+    },
+    "age_band": {
+      "18–54": 0,
+      "55–64": 4,
+      "65–74": 3,
+      "75+": 4
+    },
+    "sex": {
+      "M": 8,
+      "F": 3
+    },
+    "grade": {
+      "3": 3,
+      "4": 8
+    },
+    "term": {
+      "Acute myocardial infarction": 5,
+      "Myocardial infarction": 6
+    },
+    "related": {
+      "NOT RELATED": 11,
+      "RELATED": 0
+    },
+    "conditions": {
+      "Prior MI": 4,
+      "Coronary artery disease": 4,
+      "Hypertension": 7,
+      "High blood lipids": 9,
+      "Type 2 diabetes": 4,
+      "Atrial fibrillation": 3,
+      "Stroke": 1,
+      "Heart failure or cardiomyopathy": 2,
+      "Chronic kidney disease": 1,
+      "Coronary bypass": 1,
+      "Peripheral arterial disease": 1,
+      "Previous tobacco use": 1,
+      "Sleep apnoea": 2,
+      "BMI ≥30": 6
+    },
+    "serious": 11,
+    "fatal": 0,
+    "hospitalized": 11,
+    "icu": 6,
+    "icu_days_documented": 5,
+    "life_threatening": 5,
+    "screening_risk": 7,
+    "screening_cardiac": 5,
+    "baseline_covid_negative": 11,
+    "prior_27d_events": 5,
+    "prior_27d_serious": 3,
+    "same_day_events": 5,
+    "other_covid_code_nearby": 0,
+    "other_treatment_related": 0,
+    "later_active_doses": 1,
+    "prior_mi_cad_or_bypass": 5,
+    "any_condition": 11,
+    "recovered": 11,
+    "admitted_before_mi": 1,
+    "admitted_same_day": 9,
+    "no_reason_recorded": 11
+  },
+  "checks": {
+    "dm_age_sex": 11,
+    "other_age_disagreements": 1,
+    "treatment_completions": 18,
+    "unblinding_records": 22,
+    "ongoing": 11,
+    "injection_rows": 36,
+    "history_rows": 168,
+    "verified_history_rows": 158,
+    "ongoing_history_rows": 98,
+    "onset_with_time": 1,
+    "hospital_records": 11,
+    "icu_records": 6,
+    "suppae_links": 11,
+    "procedure_rows": 48,
+    "undated_procedure_rows": 3,
+    "procedure_rows_days_0_7": 35,
+    "people_with_procedure_days_0_7": 6,
+    "pr_coronary_procedure": 4,
+    "pr_echo": 3,
+    "pr_ecg": 3,
+    "pr_coronary_or_heart_catheterization": 5
+  },
+  "narratives": {
+    "matched": 11,
+    "not_related": 11,
+    "explicit_reason": 0,
+    "adjudication": 0,
+    "troponin": 0,
+    "coronary_procedure": 4,
+    "echo": 3,
+    "ecg": 3,
+    "cioms": 11,
+    "cioms_linked": 11,
+    "sender_unrelated": 10,
+    "sender_context": 8,
+    "cioms_troponin": 7,
+    "ecrf": 11,
+    "ecrf_troponin": 4
+  },
+  "response45": {
+    "rows": [
+      {
+        "term": "Myocardial infarction",
+        "dose1": [
+          1,
+          1
+        ],
+        "dose2": [
+          2,
+          0
+        ]
+      },
+      {
+        "term": "Chest pain",
+        "dose1": [
+          6,
+          3
+        ],
+        "dose2": [
+          4,
+          3
+        ]
+      },
+      {
+        "term": "Chest discomfort",
+        "dose1": [
+          4,
+          4
+        ],
+        "dose2": [
+          8,
+          12
+        ]
+      }
+    ],
+    "in_reply": [
+      11,
+      8
+    ],
+    "after_second": [
+      14,
+      15
+    ],
+    "all": [
+      25,
+      23
+    ],
+    "matched": 19,
+    "summary": "FDA asked for three specific event terms within 28 days of either dose. All 19 response rows match study days 1–28. Another 29 event records fall within 28 days after dose 2. The response does not identify the filter used. Counts refer to records, and one person can contribute more than one."
+  },
+  "methods": [
+    "Count each person once. Select the four blinded vaccine recipients with a coded MI on days 7–27 after dose two and all original placebo recipients with an MI after open-label vaccination in the released records. These windows have different durations.",
+    "Match EC, EX and ADEX by participant, visit, product and timestamp. Count injections through onset, including placebo, and count active doses separately. Day 0 is the latest active injection. Day bands use calendar dates. The one timed onset agrees with the sponsor’s relative day using completed 24-hour intervals plus one. The ten date-only records agree using calendar days plus one.",
+    "Check randomization and unblinding against DS, SUPPDS and ADSL. Treatment completion concerns injections. All eleven remained in follow-up at this data cut. DM and ADSL agree on age and sex. One supplemental derived age differs by one year within the same age band.",
+    "Reconcile MH and ADMH general history. Count coded conditions documented as ongoing at baseline or known to start before the first blinded injection even at the latest possible day of a partial date. Add baseline BMI ≥30 kg/m² from ADSL. Each condition counts distinct people, and categories overlap. Including the ten remaining general history rows with uncertain timing changes none of the category counts. Missing entries cannot establish absence.",
+    "Screening risk flags concern the study’s predefined COVID-19 risk factors. The cardiac flag is for significant cardiac disease. Neither flag is a complete cardiovascular risk assessment.",
+    "Compare AE and ADAE seriousness, investigator attribution, outcome and event dates. Link SUPPAE and HO for hospital and intensive care admissions. The life-threatening seriousness criterion and the severity grade are separate fields. Recovery describes the recorded event outcome and does not establish a lack of lasting effects.",
+    "Check the same dated procedure patterns against the PR procedure file from onset through day 7. Three undated procedures were excluded. None matched the cardiac patterns. A broader search also includes heart catheterization, which alone cannot establish that a coronary intervention took place.",
+    "Count other dated adverse events starting in the prior 27 calendar days separately from same-day events. Search other coded terms for COVID or SARS from day −27 to onset inclusive. A negative baseline result or absent code cannot rule out intervening infection.",
+    "Link the Section 15 narrative by participant and period. Check preferred term, onset date and investigator assessment. Look for an explicit justification separately. Medical history alone cannot tell us why an investigator attributed an event.",
+    "Match the MI reference in each narrative to its CIOMS safety report. Check numbered pages in sequence. Separate sender comments citing background risks from the investigator’s own reasoning. Match electronic forms by participant. Troponin mentions in a report or adverse event form need not refer solely to the index MI and do not establish a diagnostic threshold.",
+    "In Section 15 count coronary procedures or angiography, ECG and cardiac ultrasound only where a dated entry falls on the onset date or the next seven days. A test entry alone does not establish its result. Missing mentions do not exclude tests or review documented elsewhere.",
+    "Compare sponsor reply 45 with blinded adverse events using the three exact requested terms. Match arm, term, most recent dose and onset day with injection as day 1. Preserve repeated events. This narrow comparison excludes the separate acute myocardial infarction term.",
+    "For the three requested terms, compare blinded AE and ADAE fields and independently check the sponsor’s D28FL flag against days 0–27 from the latest dose. Count people once per window and once overall. Repeated events remain in record counts."
+  ],
+  "findings": [
+    "Two placebo injections preceded open-label vaccination in all seven crossover recipients. One MI occurred between active doses one and two. The other six followed the second active dose. Counting all injections would mislabel these as third or fourth vaccine doses.",
+    "All eleven MIs were serious, linked to hospital stays and recorded as recovered or resolved. One admission began before the recorded onset, nine on the same day and one later. Six involved intensive care. No death was attributed to these events.",
+    "Nine people had a documented history of elevated blood lipids, seven had hypertension and four had prior MI. These histories provide clinical context. They cannot establish an individual trigger or rule out a contribution from vaccination.",
+    "The procedure file matches the narrative entries for coronary procedures or angiography, ECG and cardiac ultrasound. A broader search including heart catheterization identifies five people compared with four under the narrower definition. These records come from the same trial.",
+    "Investigators also classified all eleven events as unrelated to non-study treatment. Three people had another serious adverse event start in the preceding 27 days. The sequence alone cannot establish what caused the MI.",
+    "The events are selected for timing and exposure. Their distribution cannot estimate excess risk without comparable denominators, observation time and controls.",
+    "The 11 sponsor narratives confirm that investigators assessed the heart attacks as unrelated. None provided an explicit event-specific rationale or documented independent MI adjudication in the reviewed text. The 11 linked CIOMS safety reports also record the investigators’ assessments. Ten include separate sender comments agreeing with them. Eight cite medical history or background risk in that assessment. This does not establish cause.",
+    "The 19 rows in reply 45 match the three requested terms during the first 28 study days. The same rule after dose two finds 29 additional rows across both groups. The response does not explain the difference. The FDA’s later review reports five versus two heart attacks across the broader definition.",
+    "All 48 records match the sponsor’s 28-day flag, including the 29 after dose two in 13 people per arm. Four second-dose records were assessed as related, all chest pain or discomfort in vaccine recipients. Neither of the two second-dose MI records under the requested term was marked related."
+  ],
+  "sources": [
+    {
+      "title": "COVE trial registry",
+      "url": "https://clinicaltrials.gov/study/NCT04470427"
+    },
+    {
+      "title": "CDC · Heart disease risk factors",
+      "url": "https://www.cdc.gov/heart-disease/risk-factors/"
+    },
+    {
+      "title": "P301 · AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343371932"
+    },
+    {
+      "title": "P301 · ADSL",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732"
+    },
+    {
+      "title": "P301 · DM",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932"
+    },
+    {
+      "title": "P301 · EX",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342601532"
+    },
+    {
+      "title": "P301 · ADAE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343338332"
+    },
+    {
+      "title": "P301 · MH",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343383932"
+    },
+    {
+      "title": "P301 · ADMH",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343388732"
+    },
+    {
+      "title": "P301 · HO",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342591932"
+    },
+    {
+      "title": "P301 · DS",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343347932"
+    },
+    {
+      "title": "P301 · SUPPAE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342551132"
+    },
+    {
+      "title": "P301 · S27_AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343299932"
+    },
+    {
+      "title": "P301 · PR",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343328732"
+    },
+    {
+      "title": "P301 · EC",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342594332"
+    },
+    {
+      "title": "P301 · SUPPDS",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342623132"
+    },
+    {
+      "title": "P301 · SUPPDM",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342577532"
+    },
+    {
+      "title": "P301 · ADEX",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343218332"
+    },
+    {
+      "title": "FDA biologics reading room · SPIKEVAX related records, P301 case forms",
+      "url": "https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/biologics-electronic-reading-room-efoia"
+    },
+    {
+      "title": "P301 appendix 16.3.1 · CIOMS safety reports",
+      "url": "https://drive.google.com/file/d/1-0yulDo0rdUupNjZ4Sz1zDmG8fk263Bs/view"
+    },
+    {
+      "title": "P301 Part A · Section 15, serious event narratives",
+      "url": "https://drive.google.com/file/d/1HxYlwRHJ784CvvV-gYjHfkoYaW9LE1Th/view"
+    },
+    {
+      "title": "P301 addendum 1 · Section 15, open-label narratives",
+      "url": "https://drive.google.com/file/d/1CsGxS50MnhevSjvSET5TQPuVCeWfqhdR/view"
+    },
+    {
+      "title": "FDA request · 13 January 2022",
+      "url": "https://phmpt.org/wp-content/uploads/2025/05/84_BLA-125752-0_01-13-2022_Telecon_Information-Reques.pdf"
+    },
+    {
+      "title": "Moderna response 45 · adverse events after any vaccination",
+      "url": "https://drive.google.com/file/d/1reEXkp1EocY1Wmcm6a-HtOqL4Wtcznua/view"
+    },
+    {
+      "title": "FDA SPIKEVAX review · myocardial infarction, p. 76",
+      "url": "https://www.fda.gov/media/156342/download#page=76"
+    }
+  ],
+  "sha256": {
+    "ae": "e240bd635f082e250dc40f2b3b118936d67fd3e2fb21cdc3ca51d9c512a70d88",
+    "adsl": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "dm": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "ex": "6a10a9e4a2a64cfb44c15326b340942a4b3afcd0b08cdb45d4e3aec27c41f4b5",
+    "adae": "09c71604c710619abf69d250b00871a66efdf447de1d54feb5e6a86cb16e82e4",
+    "mh": "ffb6ada623a0ae13c7353b79e6dec6e4514766a5604f009587ea3d1c6d4f4211",
+    "admh": "0514552e0c80a51054f7526f88b11fc06e9ca5164010c39852e819fb95650db8",
+    "ho": "3832f64bfccff8c8a6d5969c6ee335c986b48832d11d40deed2266e1ea33d3eb",
+    "ds": "1aaec29bcd7be7fc1f1739170b3e1feead3fb0e6c669104ac25e455921b5a3e0",
+    "suppae": "b8cbfe16a1db3b719b137730be7666e9d5e40a233ac60b238fabb8a5c7567c9d",
+    "s27_ae": "3b3e5b92287c1b9a2aa69023210fe5133dc655d4228e02d57c63e1b2a55236a9",
+    "pr": "e6d6f00f407e47b2c95ca74b72585befcb2afa31701723d8390794453997fa12",
+    "ec": "7966482e5d50077279d0a29542cfd02a01380f4a9e03e7b043e09050c1652417",
+    "suppds": "d02787cb4b2800911c29f1bbc5c1b03560e9492e1809878aae34d98724b58a90",
+    "suppdm": "81cf04069d741167a1fac5857e192fa81c8d76641c714380d6a147fc64775700",
+    "adex": "8cf683911675600a7769ead4c763ff59a66568a342f1ef958340ddc925a90f68"
+  },
+  "response45_checks": {
+    "order": [
+      "mRNA-1273",
+      "Placebo"
+    ],
+    "blinded_rows": 95,
+    "d28fl": [
+      25,
+      23
+    ],
+    "unique_people": [
+      24,
+      20
+    ],
+    "dose1": {
+      "events": [
+        11,
+        8
+      ],
+      "people": [
+        11,
+        7
+      ],
+      "day0": [
+        0,
+        0
+      ],
+      "day28_excluded": [
+        0,
+        1
+      ],
+      "serious": [
+        2,
+        2
+      ],
+      "related": [
+        0,
+        1
+      ],
+      "related_mi": [
+        0,
+        0
+      ]
+    },
+    "dose2": {
+      "events": [
+        14,
+        15
+      ],
+      "people": [
+        13,
+        13
+      ],
+      "day0": [
+        2,
+        2
+      ],
+      "day28_excluded": [
+        0,
+        1
+      ],
+      "serious": [
+        2,
+        0
+      ],
+      "related": [
+        4,
+        0
+      ],
+      "related_mi": [
+        0,
+        0
+      ]
+    }
+  }
+}
