@@ -8,6 +8,8 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
+[Audit Pfizer’s missing diaries](https://djsho.eu/covid19/diary-audit/). Follow negative summaries into the analysis datasets, check FDA counts, change denominator rules and explore hospital records. [Reproduction guide](research/docs/DIARY_AUDIT.md).
+
 [Trace missed assessments and deaths](https://djsho.eu/covid19/missing-assessments/). Explore diary gaps, missing samples, cause and timing of death and the limits of comparing three trials. See [methods and reproduction steps](research/docs/MISSING_ASSESSMENTS.md).
 
 [Recalculate trial outcomes from day 0](https://djsho.eu/covid19/trial-day-zero/). Compare all dosed participants, those included and those excluded. Inspect adverse events, deaths, protocol deviations and how observation ended. The [methods and reproduction steps](research/docs/TRIAL_DAY_ZERO.md) distinguish individual record checks from aggregate calculations.

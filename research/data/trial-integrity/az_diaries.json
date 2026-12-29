@@ -1,0 +1,1464 @@
+{
+  "order": [
+    "AZD1222",
+    "Placebo"
+  ],
+  "people": [
+    2037,
+    1013
+  ],
+  "rows": [
+    {
+      "domain": "local",
+      "dose": "first",
+      "analyzed": [
+        1830,
+        920
+      ],
+      "gap": [
+        207,
+        93
+      ],
+      "gap_pct": [
+        10.16,
+        9.18
+      ],
+      "people": [
+        2037,
+        1013
+      ],
+      "events": [
+        1250,
+        173
+      ],
+      "observed_pct": [
+        68.31,
+        18.8
+      ],
+      "lower_pct": [
+        61.36,
+        17.08
+      ],
+      "upper_pct": [
+        71.53,
+        26.26
+      ],
+      "difference_pp": 49.5,
+      "difference_bounds_pp": [
+        35.11,
+        54.45
+      ]
+    },
+    {
+      "domain": "local",
+      "dose": "second",
+      "analyzed": [
+        1829,
+        908
+      ],
+      "gap": [
+        133,
+        60
+      ],
+      "gap_pct": [
+        6.78,
+        6.2
+      ],
+      "people": [
+        1962,
+        968
+      ],
+      "events": [
+        977,
+        120
+      ],
+      "observed_pct": [
+        53.42,
+        13.22
+      ],
+      "lower_pct": [
+        49.8,
+        12.4
+      ],
+      "upper_pct": [
+        56.57,
+        18.6
+      ],
+      "difference_pp": 40.2,
+      "difference_bounds_pp": [
+        31.2,
+        44.18
+      ]
+    },
+    {
+      "domain": "local",
+      "dose": "any",
+      "analyzed": [
+        1944,
+        979
+      ],
+      "gap": [
+        93,
+        34
+      ],
+      "gap_pct": [
+        4.57,
+        3.36
+      ],
+      "people": [
+        2037,
+        1013
+      ],
+      "events": [
+        1440,
+        239
+      ],
+      "observed_pct": [
+        74.07,
+        24.41
+      ],
+      "lower_pct": [
+        70.69,
+        23.59
+      ],
+      "upper_pct": [
+        75.26,
+        26.95
+      ],
+      "difference_pp": 49.66,
+      "difference_bounds_pp": [
+        43.74,
+        51.66
+      ]
+    },
+    {
+      "domain": "systemic",
+      "dose": "first",
+      "analyzed": [
+        1842,
+        924
+      ],
+      "gap": [
+        195,
+        89
+      ],
+      "gap_pct": [
+        9.57,
+        8.79
+      ],
+      "people": [
+        2037,
+        1013
+      ],
+      "events": [
+        1191,
+        415
+      ],
+      "observed_pct": [
+        64.66,
+        44.91
+      ],
+      "lower_pct": [
+        58.47,
+        40.97
+      ],
+      "upper_pct": [
+        68.04,
+        49.75
+      ],
+      "difference_pp": 19.74,
+      "difference_bounds_pp": [
+        8.72,
+        27.07
+      ]
+    },
+    {
+      "domain": "systemic",
+      "dose": "second",
+      "analyzed": [
+        1821,
+        905
+      ],
+      "gap": [
+        141,
+        63
+      ],
+      "gap_pct": [
+        7.19,
+        6.51
+      ],
+      "people": [
+        1962,
+        968
+      ],
+      "events": [
+        862,
+        314
+      ],
+      "observed_pct": [
+        47.34,
+        34.7
+      ],
+      "lower_pct": [
+        43.93,
+        32.44
+      ],
+      "upper_pct": [
+        51.12,
+        38.95
+      ],
+      "difference_pp": 12.64,
+      "difference_bounds_pp": [
+        4.99,
+        18.68
+      ]
+    },
+    {
+      "domain": "systemic",
+      "dose": "any",
+      "analyzed": [
+        1947,
+        980
+      ],
+      "gap": [
+        90,
+        33
+      ],
+      "gap_pct": [
+        4.42,
+        3.26
+      ],
+      "people": [
+        2037,
+        1013
+      ],
+      "events": [
+        1395,
+        519
+      ],
+      "observed_pct": [
+        71.65,
+        52.96
+      ],
+      "lower_pct": [
+        68.48,
+        51.23
+      ],
+      "upper_pct": [
+        72.9,
+        54.49
+      ],
+      "difference_pp": 18.69,
+      "difference_bounds_pp": [
+        13.99,
+        21.67
+      ]
+    }
+  ],
+  "trial": "D8110C00001",
+  "summary": "Using the participants analyzed for each symptom category reproduces all four published any-dose percentages. We found no rule in the cited plan that sets missing diary days to symptom-free. An analyzed participant could still have incomplete entries.",
+  "methods": [
+    "Counts are people with at least one solicited local or systemic reaction in the seven days following a dose. Any dose counts people once per category. Both registries report the same counts and denominators.",
+    "Each observed percentage divides people reporting reactions by people analyzed. The nominal totals come from Figure 2 of the trial publication, assuming the same dose groups as the final registry. Dose two uses 1,962 and 968, excluding 75 and 45 outside that dose group.",
+    "For each category, let the gap equal the nominal group minus the analyzed group. The lower scenario assigns everyone in the gap no reaction. The upper assigns everyone a reaction. The difference range subtracts the opposite placebo extreme. The ranges describe sensitivity to missing data. They do not measure statistical uncertainty.",
+    "The calculation holds analyzed outcomes fixed. It cannot detect unrecorded reactions on partially completed diaries. The public data do not establish why a person was outside an analysis or link individual diary records to admission or death."
+  ],
+  "hospital": {
+    "title": "Myocarditis in England",
+    "window": "Days 1–28 after each dose or positive SARS-CoV-2 test",
+    "outcome": "First hospital admission for myocarditis or death recorded with myocarditis",
+    "unit": "Estimated excess events per million exposed people (95% CI)",
+    "context": "Patone et al. linked vaccination, testing, hospital and death records for 42,842,345 vaccinated people aged 13+ in England from 1 December 2020 through 15 December 2021. The analysis compared each case’s risk periods with their own baseline time, adjusting for calendar week.",
+    "day0": "The authors modeled day 0 separately and omitted its counts from Table 3 because numbers were small. The 1–28 day estimates cannot answer what occurred on injection day.",
+    "missing": "Table 4 gives absolute estimates only for statistically significant increases. A blank means no published excess estimate. Table 3 suppresses counts below five and omits rate ratios for zero or one event.",
+    "limits": [
+      "This composite covers myocarditis only. These records cannot identify reactions, admissions or deaths among trial participants who missed diary entries.",
+      "Product recipients differed in age, timing and other characteristics. These associations do not provide a randomized comparison of products.",
+      "Positive tests before and after vaccination refer to people in the vaccinated cohort. Untested infections are missed. Neither group represents all infections.",
+      "In Table 3, Pfizer counts in women and men sum to 123 and 118 after doses 1 and 2. Overall counts are 124 and 119. The panel retains the published values.",
+      "Table 4 gives an overall Pfizer dose 2 interval of 1–3 per million. The text on p. 750 gives 2–3. This panel uses Table 4."
+    ],
+    "strata": [
+      {
+        "label": "All ages 13+",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 124,
+            "irr": 1.52,
+            "irr_low": 1.24,
+            "irr_high": 1.85,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 119,
+            "irr": 1.57,
+            "irr_low": 1.28,
+            "irr_high": 1.92,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 85,
+            "irr": 1.72,
+            "irr_low": 1.33,
+            "irr_high": 2.22,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": 11,
+            "irr": 1.85,
+            "irr_low": 0.93,
+            "irr_high": 3.66,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": 40,
+            "irr": 11.76,
+            "irr_low": 7.25,
+            "irr_high": 19.08,
+            "estimate": 34,
+            "low": 32,
+            "high": 35
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": 8,
+            "irr": 2.64,
+            "irr_low": 1.25,
+            "irr_high": 5.58,
+            "estimate": 1,
+            "low": 0,
+            "high": 2
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 140,
+            "irr": 1.33,
+            "irr_low": 1.09,
+            "irr_high": 1.62,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 90,
+            "irr": 0.93,
+            "irr_low": 0.74,
+            "irr_high": 1.17,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 114,
+          "irr": 11.14,
+          "irr_low": 8.64,
+          "irr_high": 14.36,
+          "estimate": 35,
+          "low": 34,
+          "high": 36
+        },
+        "after": {
+          "events": 81,
+          "irr": 5.97,
+          "irr_low": 4.54,
+          "irr_high": 7.87,
+          "estimate": 23,
+          "low": 21,
+          "high": 24
+        }
+      },
+      {
+        "label": "Ages 13–39",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 58,
+            "irr": 1.79,
+            "irr_low": 1.33,
+            "irr_high": 2.41,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 70,
+            "irr": 2.59,
+            "irr_low": 1.96,
+            "irr_high": 3.44,
+            "estimate": 5,
+            "low": 4,
+            "high": 5
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 6,
+            "irr": 1.53,
+            "irr_low": 0.64,
+            "irr_high": 3.64,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": 10,
+            "irr": 2.76,
+            "irr_low": 1.32,
+            "irr_high": 5.75,
+            "estimate": 7,
+            "low": 3,
+            "high": 9
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": 39,
+            "irr": 13.97,
+            "irr_low": 8.07,
+            "irr_high": 24.19,
+            "estimate": 43,
+            "low": 41,
+            "high": 44
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 20,
+            "irr": 1.31,
+            "irr_low": 0.79,
+            "irr_high": 2.16,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 23,
+            "irr": 1.69,
+            "irr_low": 1.06,
+            "irr_high": 2.71,
+            "estimate": 4,
+            "low": 0,
+            "high": 6
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 20,
+          "irr": 5.25,
+          "irr_low": 3.11,
+          "irr_high": 8.86,
+          "estimate": 10,
+          "low": 9,
+          "high": 11
+        },
+        "after": {
+          "events": 8,
+          "irr": 1.18,
+          "irr_low": 0.56,
+          "irr_high": 2.48,
+          "estimate": null,
+          "low": null,
+          "high": null
+        }
+      },
+      {
+        "label": "Ages 40+",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 66,
+            "irr": 1.28,
+            "irr_low": 0.97,
+            "irr_high": 1.71,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 49,
+            "irr": 0.85,
+            "irr_low": 0.62,
+            "irr_high": 1.16,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 79,
+            "irr": 1.96,
+            "irr_low": 1.48,
+            "irr_high": 2.59,
+            "estimate": 2,
+            "low": 2,
+            "high": 3
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": 7,
+            "irr": 2.97,
+            "irr_low": 1.32,
+            "irr_high": 6.69,
+            "estimate": 1,
+            "low": 1,
+            "high": 2
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 120,
+            "irr": 1.21,
+            "irr_low": 0.97,
+            "irr_high": 1.51,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 67,
+            "irr": 0.72,
+            "irr_low": 0.55,
+            "irr_high": 0.93,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 94,
+          "irr": 14.87,
+          "irr_low": 10.98,
+          "irr_high": 20.14,
+          "estimate": 63,
+          "low": 62,
+          "high": 64
+        },
+        "after": {
+          "events": 73,
+          "irr": 10.52,
+          "irr_low": 7.61,
+          "irr_high": 14.54,
+          "estimate": 39,
+          "low": 38,
+          "high": 40
+        }
+      },
+      {
+        "label": "Women",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 51,
+            "irr": 1.59,
+            "irr_low": 1.16,
+            "irr_high": 2.2,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 34,
+            "irr": 1.04,
+            "irr_low": 0.72,
+            "irr_high": 1.5,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 39,
+            "irr": 1.55,
+            "irr_low": 1.06,
+            "irr_high": 2.27,
+            "estimate": 1,
+            "low": 0,
+            "high": 2
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": null,
+            "irr": 1.07,
+            "irr_low": 0.23,
+            "irr_high": 4.9,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": null,
+            "irr": 3.95,
+            "irr_low": 1.2,
+            "irr_high": 13.04,
+            "estimate": 7,
+            "low": 2,
+            "high": 9
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": null,
+            "irr": 1.51,
+            "irr_low": 0.35,
+            "irr_high": 6.47,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 57,
+            "irr": 1.32,
+            "irr_low": 0.97,
+            "irr_high": 1.81,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 24,
+            "irr": 0.54,
+            "irr_low": 0.35,
+            "irr_high": 0.83,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 47,
+          "irr": 14.23,
+          "irr_low": 9.34,
+          "irr_high": 21.68,
+          "estimate": 28,
+          "low": 27,
+          "high": 29
+        },
+        "after": {
+          "events": 32,
+          "irr": 6.87,
+          "irr_low": 4.38,
+          "irr_high": 10.78,
+          "estimate": 17,
+          "low": 16,
+          "high": 19
+        }
+      },
+      {
+        "label": "Men",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 72,
+            "irr": 1.47,
+            "irr_low": 1.14,
+            "irr_high": 1.9,
+            "estimate": 3,
+            "low": 1,
+            "high": 4
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 84,
+            "irr": 1.93,
+            "irr_low": 1.51,
+            "irr_high": 2.45,
+            "estimate": 6,
+            "low": 4,
+            "high": 7
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 46,
+            "irr": 1.89,
+            "irr_low": 1.34,
+            "irr_high": 2.67,
+            "estimate": 3,
+            "low": 2,
+            "high": 4
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": 9,
+            "irr": 2.35,
+            "irr_low": 1.09,
+            "irr_high": 5.08,
+            "estimate": 10,
+            "low": 1,
+            "high": 14
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": 36,
+            "irr": 14.98,
+            "irr_low": 8.61,
+            "irr_high": 26.07,
+            "estimate": 73,
+            "low": 70,
+            "high": 76
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": 6,
+            "irr": 3.57,
+            "irr_low": 1.48,
+            "irr_high": 8.64,
+            "estimate": 3,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 83,
+            "irr": 1.33,
+            "irr_low": 1.03,
+            "irr_high": 1.72,
+            "estimate": 2,
+            "low": 0,
+            "high": 4
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 66,
+            "irr": 1.26,
+            "irr_low": 0.96,
+            "irr_high": 1.65,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 67,
+          "irr": 9.71,
+          "irr_low": 7.03,
+          "irr_high": 13.4,
+          "estimate": 50,
+          "low": 48,
+          "high": 51
+        },
+        "after": {
+          "events": 49,
+          "irr": 5.55,
+          "irr_low": 3.91,
+          "irr_high": 7.88,
+          "estimate": 34,
+          "low": 30,
+          "high": 36
+        }
+      },
+      {
+        "label": "Women 13–39",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 14,
+            "irr": 1.65,
+            "irr_low": 0.91,
+            "irr_high": 2.97,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 9,
+            "irr": 1.16,
+            "irr_low": 0.57,
+            "irr_high": 2.34,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": null,
+            "irr": 0.83,
+            "irr_low": 0.19,
+            "irr_high": 3.64,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": null,
+            "irr": 2.68,
+            "irr_low": 0.54,
+            "irr_high": 13.25,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": null,
+            "irr": 4.75,
+            "irr_low": 1.11,
+            "irr_high": 20.4,
+            "estimate": 7,
+            "low": 1,
+            "high": 9
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 7,
+            "irr": 1.2,
+            "irr_low": 0.51,
+            "irr_high": 2.84,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": null,
+            "irr": 0.32,
+            "irr_low": 0.08,
+            "irr_high": 1.37,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 7,
+          "irr": 9.8,
+          "irr_low": 3.7,
+          "irr_high": 25.97,
+          "estimate": 8,
+          "low": 6,
+          "high": 8
+        },
+        "after": {
+          "events": 6,
+          "irr": 3.98,
+          "irr_low": 1.52,
+          "irr_high": 10.42,
+          "estimate": 7,
+          "low": 3,
+          "high": 8
+        }
+      },
+      {
+        "label": "Men 13–39",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 43,
+            "irr": 1.85,
+            "irr_low": 1.3,
+            "irr_high": 2.62,
+            "estimate": 4,
+            "low": 2,
+            "high": 6
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 60,
+            "irr": 3.08,
+            "irr_low": 2.24,
+            "irr_high": 4.24,
+            "estimate": 11,
+            "low": 9,
+            "high": 13
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": null,
+            "irr": 2.28,
+            "irr_low": 0.77,
+            "irr_high": 6.8,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": 8,
+            "irr": 3.06,
+            "irr_low": 1.33,
+            "irr_high": 7.03,
+            "estimate": 14,
+            "low": 5,
+            "high": 17
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": 36,
+            "irr": 16.83,
+            "irr_low": 9.11,
+            "irr_high": 31.11,
+            "estimate": 97,
+            "low": 91,
+            "high": 99
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 13,
+            "irr": 1.34,
+            "irr_low": 0.72,
+            "irr_high": 2.48,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 21,
+            "irr": 2.73,
+            "irr_low": 1.62,
+            "irr_high": 4.6,
+            "estimate": 14,
+            "low": 8,
+            "high": 17
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 13,
+          "irr": 4.35,
+          "irr_low": 2.31,
+          "irr_high": 8.21,
+          "estimate": 16,
+          "low": 12,
+          "high": 18
+        },
+        "after": {
+          "events": null,
+          "irr": 0.39,
+          "irr_low": 0.09,
+          "irr_high": 1.6,
+          "estimate": null,
+          "low": null,
+          "high": null
+        }
+      },
+      {
+        "label": "Women 40+",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 37,
+            "irr": 1.57,
+            "irr_low": 1.05,
+            "irr_high": 2.33,
+            "estimate": 3,
+            "low": 0,
+            "high": 4
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 25,
+            "irr": 0.98,
+            "irr_low": 0.63,
+            "irr_high": 1.52,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 37,
+            "irr": 1.76,
+            "irr_low": 1.17,
+            "irr_high": 2.65,
+            "estimate": 2,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": null,
+            "irr": 2.0,
+            "irr_low": 0.46,
+            "irr_high": 8.72,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 50,
+            "irr": 1.3,
+            "irr_low": 0.92,
+            "irr_high": 1.84,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 22,
+            "irr": 0.55,
+            "irr_low": 0.35,
+            "irr_high": 0.86,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 40,
+          "irr": 17.29,
+          "irr_low": 10.7,
+          "irr_high": 27.96,
+          "estimate": 51,
+          "low": 49,
+          "high": 52
+        },
+        "after": {
+          "events": 26,
+          "irr": 8.65,
+          "irr_low": 5.13,
+          "irr_high": 14.59,
+          "estimate": 26,
+          "low": 24,
+          "high": 27
+        }
+      },
+      {
+        "label": "Men 40+",
+        "rows": [
+          {
+            "product": "Pfizer",
+            "dose": 1,
+            "events": 29,
+            "irr": 1.05,
+            "irr_low": 0.69,
+            "irr_high": 1.59,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 2,
+            "events": 24,
+            "irr": 0.77,
+            "irr_low": 0.49,
+            "irr_high": 1.18,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Pfizer",
+            "dose": 3,
+            "events": 42,
+            "irr": 2.15,
+            "irr_low": 1.46,
+            "irr_high": 3.17,
+            "estimate": 3,
+            "low": 2,
+            "high": 4
+          },
+          {
+            "product": "Moderna",
+            "dose": 1,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 2,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "Moderna",
+            "dose": 3,
+            "events": 5,
+            "irr": 3.76,
+            "irr_low": 1.41,
+            "irr_high": 10.02,
+            "estimate": 3,
+            "low": 1,
+            "high": 3
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 1,
+            "events": 70,
+            "irr": 1.16,
+            "irr_low": 0.87,
+            "irr_high": 1.54,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 2,
+            "events": 45,
+            "irr": 0.85,
+            "irr_low": 0.61,
+            "irr_high": 1.19,
+            "estimate": null,
+            "low": null,
+            "high": null
+          },
+          {
+            "product": "AstraZeneca",
+            "dose": 3,
+            "events": null,
+            "irr": null,
+            "irr_low": null,
+            "irr_high": null,
+            "estimate": null,
+            "low": null,
+            "high": null
+          }
+        ],
+        "before": {
+          "events": 54,
+          "irr": 13.4,
+          "irr_low": 9.04,
+          "irr_high": 19.88,
+          "estimate": 85,
+          "low": 82,
+          "high": 87
+        },
+        "after": {
+          "events": 47,
+          "irr": 11.77,
+          "irr_low": 7.77,
+          "irr_high": 17.85,
+          "estimate": 61,
+          "low": 58,
+          "high": 63
+        }
+      }
+    ],
+    "rows": [
+      {
+        "product": "Pfizer",
+        "dose": 2,
+        "events": 60,
+        "irr": 3.08,
+        "irr_low": 2.24,
+        "irr_high": 4.24,
+        "estimate": 11,
+        "low": 9,
+        "high": 13
+      },
+      {
+        "product": "Moderna",
+        "dose": 2,
+        "events": 36,
+        "irr": 16.83,
+        "irr_low": 9.11,
+        "irr_high": 31.11,
+        "estimate": 97,
+        "low": 91,
+        "high": 99
+      },
+      {
+        "product": "AstraZeneca",
+        "dose": 2,
+        "events": 21,
+        "irr": 2.73,
+        "irr_low": 1.62,
+        "irr_high": 4.6,
+        "estimate": 14,
+        "low": 8,
+        "high": 17
+      }
+    ],
+    "comparator": {
+      "events": 13,
+      "irr": 4.35,
+      "irr_low": 2.31,
+      "irr_high": 8.21,
+      "estimate": 16,
+      "low": 12,
+      "high": 18
+    }
+  },
+  "sources": [
+    {
+      "title": "US registry · outcome 4",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results"
+    },
+    {
+      "title": "EU registry · local and systemic reactions",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005226-28/results"
+    },
+    {
+      "title": "Falsey et al. · reported percentages, p. 7",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/PMC8522798.1.pdf#page=7"
+    },
+    {
+      "title": "Figure 2 · dose group sizes, p. 9",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/PMC8522798.1.pdf#page=9"
+    },
+    {
+      "title": "Protocol §8.3.7 · diary instructions, p. 60",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/Prot_000.pdf#page=60"
+    },
+    {
+      "title": "Analysis plan §18.2 · diary summaries, pp. 72–73",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=72"
+    },
+    {
+      "title": "Patone et al. · Circulation 2022",
+      "url": "https://doi.org/10.1161/CIRCULATIONAHA.122.059970"
+    },
+    {
+      "title": "England · Table 3, pp. 749–750",
+      "url": "https://www.hhspublic.com/pdf/Myocarditis_higherAfterVaccine_1.pdf#page=7"
+    },
+    {
+      "title": "England · Table 4, p. 752",
+      "url": "https://www.hhspublic.com/pdf/Myocarditis_higherAfterVaccine_1.pdf#page=10"
+    }
+  ]
+}

@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "diary-audit": {
+        "title": "When a missing diary says “no”",
+        "summary": "Pfizer diary coding, reaction rates, other trials and hospital data.",
+        "question": "Can this source verify the coding, denominators or hospital outcomes?",
+    },
     "missing-assessments": {
         "title": "Missed assessments and deaths",
         "summary": "Trial diary gaps, missing samples, fatal events and timing.",

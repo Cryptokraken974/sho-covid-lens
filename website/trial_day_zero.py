@@ -367,7 +367,7 @@ def page():
         )
         tabs += f'<a href="?product={b}" data-dz-product="{b}" aria-current="{str(b == "Pfizer").lower()}"><small>{qualifier}</small><strong>{b}</strong></a>'
     return f"""<div class="dz wrap"><div class="dz-head"><div><span>Clinical trials · 29 Dec 2026</span><h1>{TITLE}</h1></div>
-    <div class="dz-links"><a href="../missing-assessments/">Missed assessments &amp; deaths ↗</a><a href="../trial-data/">Trial audit</a><a href="comparisons.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="dz-print">Print / PDF</button></div></div>
+    <div class="dz-links"><a href="../diary-audit/">Diary audit ↗</a><a href="../missing-assessments/">Missed assessments &amp; deaths ↗</a><a href="../trial-data/">Trial audit</a><a href="comparisons.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="dz-print">Print / PDF</button></div></div>
     <p class="dz-lead">What changes when counting starts on injection day? Compare symptomatic illness, adverse events and deaths, then trace exclusions and unblinding.</p>
     <div role="group" aria-label="Select trial" class="dz-tabs">{tabs}</div>
     <noscript>Enable JavaScript to switch cohorts or download all results from the CSV above.</noscript>

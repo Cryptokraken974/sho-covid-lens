@@ -304,7 +304,7 @@ def compare(t, p, a):
     <p>Partial diaries can still qualify. Dose two gaps can include people who never received dose two. The safety population had {pair(a["safety"]["deaths"])} deaths in {pair(a["safety"]["people"])} people across follow-up including unblinding.</p>
     <h3>One incomplete death date</h3>
     <p>{h(a["mortality_figure"]["note"])} {link("https://www.mdpi.com/2076-393X/12/8/883", "Figure 2")}</p></article></div>
-    <div class="dz-callout"><strong>Pfizer diary cross-check.</strong> Of 935 doses missing all ten daily symptom entries for seven days, 686 had all-negative summary entries and 249 were marked incomplete. The temperature entries were also missing. No dated unscheduled symptom or temperature assessment was found that week. In 685 of the 686 negative summaries, investigators later recorded no medication for fever or pain, compared with 3 of 249 incomplete summaries. That answer cannot establish absence of symptoms. The derivation rule remains unresolved.</div></div>"""
+    <div class="dz-callout"><strong>Pfizer diary cross-check.</strong> Of 935 doses missing all ten daily symptom entries for seven days, 686 had all-negative summary entries and 249 were marked incomplete. The temperature entries were also missing. No dated unscheduled symptom or temperature assessment was found that week. In 685 of the 686 negative summaries, investigators later recorded no medication for fever or pain, compared with 3 of 249 incomplete summaries. That answer cannot establish absence of symptoms. The original coding rule remains unresolved. None of the 686 weeks entered FDA Tables 26–29. <a href="../diary-audit/">Check Pfizer’s 686 weeks and recalculate rates ↗</a></div></div>"""
 
 
 def page():
@@ -326,7 +326,7 @@ def page():
     )
     return f"""<div class="wrap dz ma">
     <div class="dz-head"><div><span>Trial audit · 29 Dec 2026</span><h1>{TITLE}</h1></div>
-    <div class="dz-links"><a href="../trial-day-zero/?product=Moderna">Day 0 dashboard</a><button type="button" data-copy>Copy link</button><button type="button" id="ma-print">Print / PDF</button></div></div>
+    <div class="dz-links"><a href="../diary-audit/">Pfizer diary audit ↗</a><a href="../trial-day-zero/?product=Moderna">Day 0 dashboard</a><button type="button" data-copy>Copy link</button><button type="button" id="ma-print">Print / PDF</button></div></div>
     <p class="dz-lead">Moderna’s blinded trial recorded 31 deaths from dose one through each participant’s last blinded day, up to 26 March 2021. Nine people who died had a significant missing assessment flag.</p>
     <div role="navigation" aria-label="Assessment analysis" class="ma-nav">{tabs}</div>
     {headline(d["follow_up"])}{missed(r)}{clinical(d)}{timing_tests(d, r)}{compare(d["follow_up"], p, a)}

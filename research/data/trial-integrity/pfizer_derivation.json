@@ -1,0 +1,409 @@
+{
+  "negative": {
+    "doses": 686,
+    "participants": 649,
+    "outside_age": 54,
+    "outside_hiv": 54,
+    "participant_scope": 578,
+    "arm_dose_scope": 577,
+    "adcevd_rows": 7546,
+    "adcevd_unknown_rows": 7546,
+    "adfacevd_known_doses": 0,
+    "adfacevd_medication_record": 685,
+    "adfacevd_medication_no": 685,
+    "in_fda_tables": 0,
+    "participants_with_other_dose_counted": 511
+  },
+  "not_done": {
+    "doses": 249,
+    "participants": 232,
+    "outside_age": 18,
+    "outside_hiv": 43,
+    "participant_scope": 187,
+    "arm_dose_scope": 187,
+    "adcevd_rows": 0,
+    "adcevd_unknown_rows": 0,
+    "adfacevd_known_doses": 0,
+    "adfacevd_medication_record": 10,
+    "adfacevd_medication_no": 3,
+    "in_fda_tables": 0,
+    "participants_with_other_dose_counted": 153
+  },
+  "reproduction": {
+    "numerators_checked": 96,
+    "numerators_matched": 96,
+    "denominators_checked": 8,
+    "denominators_matched": 8,
+    "rows": [
+      {
+        "age": "16–55",
+        "dose": 1,
+        "arm": "BNT162b2",
+        "published_n": 2899,
+        "min_n": 2899,
+        "max_n": 2899,
+        "published_events": {
+          "REDNESS": 156,
+          "SWELLING": 184,
+          "PAIN AT INJECTION SITE": 2426,
+          "FEVER": 119,
+          "FATIGUE": 1431,
+          "HEADACHE": 1262,
+          "CHILLS": 479,
+          "VOMITING": 34,
+          "DIARRHEA": 309,
+          "MUSCLE PAIN": 664,
+          "JOINT PAIN": 342,
+          "MEDICATIONS": 805
+        },
+        "reconstructed_events": {
+          "REDNESS": 156,
+          "SWELLING": 184,
+          "PAIN AT INJECTION SITE": 2426,
+          "FEVER": 119,
+          "FATIGUE": 1431,
+          "HEADACHE": 1262,
+          "CHILLS": 479,
+          "VOMITING": 34,
+          "DIARRHEA": 309,
+          "MUSCLE PAIN": 664,
+          "JOINT PAIN": 342,
+          "MEDICATIONS": 805
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": "16–55",
+        "dose": 1,
+        "arm": "Placebo",
+        "published_n": 2908,
+        "min_n": 2908,
+        "max_n": 2908,
+        "published_events": {
+          "REDNESS": 28,
+          "SWELLING": 16,
+          "PAIN AT INJECTION SITE": 414,
+          "FEVER": 25,
+          "FATIGUE": 960,
+          "HEADACHE": 975,
+          "CHILLS": 199,
+          "VOMITING": 36,
+          "DIARRHEA": 323,
+          "MUSCLE PAIN": 329,
+          "JOINT PAIN": 168,
+          "MEDICATIONS": 398
+        },
+        "reconstructed_events": {
+          "REDNESS": 28,
+          "SWELLING": 16,
+          "PAIN AT INJECTION SITE": 414,
+          "FEVER": 25,
+          "FATIGUE": 960,
+          "HEADACHE": 975,
+          "CHILLS": 199,
+          "VOMITING": 36,
+          "DIARRHEA": 323,
+          "MUSCLE PAIN": 329,
+          "JOINT PAIN": 168,
+          "MEDICATIONS": 398
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": "16–55",
+        "dose": 2,
+        "arm": "BNT162b2",
+        "published_n": 2682,
+        "min_n": 2682,
+        "max_n": 2682,
+        "published_events": {
+          "REDNESS": 151,
+          "SWELLING": 183,
+          "PAIN AT INJECTION SITE": 2101,
+          "FEVER": 440,
+          "FATIGUE": 1649,
+          "HEADACHE": 1448,
+          "CHILLS": 1015,
+          "VOMITING": 58,
+          "DIARRHEA": 269,
+          "MUSCLE PAIN": 1055,
+          "JOINT PAIN": 638,
+          "MEDICATIONS": 1213
+        },
+        "reconstructed_events": {
+          "REDNESS": 151,
+          "SWELLING": 183,
+          "PAIN AT INJECTION SITE": 2101,
+          "FEVER": 440,
+          "FATIGUE": 1649,
+          "HEADACHE": 1448,
+          "CHILLS": 1015,
+          "VOMITING": 58,
+          "DIARRHEA": 269,
+          "MUSCLE PAIN": 1055,
+          "JOINT PAIN": 638,
+          "MEDICATIONS": 1213
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": "16–55",
+        "dose": 2,
+        "arm": "Placebo",
+        "published_n": 2684,
+        "min_n": 2684,
+        "max_n": 2684,
+        "published_events": {
+          "REDNESS": 18,
+          "SWELLING": 5,
+          "PAIN AT INJECTION SITE": 312,
+          "FEVER": 11,
+          "FATIGUE": 614,
+          "HEADACHE": 652,
+          "CHILLS": 114,
+          "VOMITING": 30,
+          "DIARRHEA": 205,
+          "MUSCLE PAIN": 237,
+          "JOINT PAIN": 147,
+          "MEDICATIONS": 320
+        },
+        "reconstructed_events": {
+          "REDNESS": 18,
+          "SWELLING": 5,
+          "PAIN AT INJECTION SITE": 312,
+          "FEVER": 11,
+          "FATIGUE": 614,
+          "HEADACHE": 652,
+          "CHILLS": 114,
+          "VOMITING": 30,
+          "DIARRHEA": 205,
+          "MUSCLE PAIN": 237,
+          "JOINT PAIN": 147,
+          "MEDICATIONS": 320
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": ">55",
+        "dose": 1,
+        "arm": "BNT162b2",
+        "published_n": 2008,
+        "min_n": 2008,
+        "max_n": 2008,
+        "published_events": {
+          "REDNESS": 106,
+          "SWELLING": 141,
+          "PAIN AT INJECTION SITE": 1408,
+          "FEVER": 26,
+          "FATIGUE": 677,
+          "HEADACHE": 503,
+          "CHILLS": 130,
+          "VOMITING": 10,
+          "DIARRHEA": 168,
+          "MUSCLE PAIN": 274,
+          "JOINT PAIN": 175,
+          "MEDICATIONS": 382
+        },
+        "reconstructed_events": {
+          "REDNESS": 106,
+          "SWELLING": 141,
+          "PAIN AT INJECTION SITE": 1408,
+          "FEVER": 26,
+          "FATIGUE": 677,
+          "HEADACHE": 503,
+          "CHILLS": 130,
+          "VOMITING": 10,
+          "DIARRHEA": 168,
+          "MUSCLE PAIN": 274,
+          "JOINT PAIN": 175,
+          "MEDICATIONS": 382
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": ">55",
+        "dose": 1,
+        "arm": "Placebo",
+        "published_n": 1989,
+        "min_n": 1989,
+        "max_n": 1989,
+        "published_events": {
+          "REDNESS": 20,
+          "SWELLING": 23,
+          "PAIN AT INJECTION SITE": 185,
+          "FEVER": 8,
+          "FATIGUE": 447,
+          "HEADACHE": 363,
+          "CHILLS": 69,
+          "VOMITING": 9,
+          "DIARRHEA": 130,
+          "MUSCLE PAIN": 165,
+          "JOINT PAIN": 124,
+          "MEDICATIONS": 224
+        },
+        "reconstructed_events": {
+          "REDNESS": 20,
+          "SWELLING": 23,
+          "PAIN AT INJECTION SITE": 185,
+          "FEVER": 8,
+          "FATIGUE": 447,
+          "HEADACHE": 363,
+          "CHILLS": 69,
+          "VOMITING": 9,
+          "DIARRHEA": 130,
+          "MUSCLE PAIN": 165,
+          "JOINT PAIN": 124,
+          "MEDICATIONS": 224
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": ">55",
+        "dose": 2,
+        "arm": "BNT162b2",
+        "published_n": 1860,
+        "min_n": 1860,
+        "max_n": 1860,
+        "published_events": {
+          "REDNESS": 133,
+          "SWELLING": 145,
+          "PAIN AT INJECTION SITE": 1230,
+          "FEVER": 219,
+          "FATIGUE": 949,
+          "HEADACHE": 733,
+          "CHILLS": 435,
+          "VOMITING": 13,
+          "DIARRHEA": 152,
+          "MUSCLE PAIN": 537,
+          "JOINT PAIN": 353,
+          "MEDICATIONS": 688
+        },
+        "reconstructed_events": {
+          "REDNESS": 133,
+          "SWELLING": 145,
+          "PAIN AT INJECTION SITE": 1230,
+          "FEVER": 219,
+          "FATIGUE": 949,
+          "HEADACHE": 733,
+          "CHILLS": 435,
+          "VOMITING": 13,
+          "DIARRHEA": 152,
+          "MUSCLE PAIN": 537,
+          "JOINT PAIN": 353,
+          "MEDICATIONS": 688
+        },
+        "numerators_matched": 12
+      },
+      {
+        "age": ">55",
+        "dose": 2,
+        "arm": "Placebo",
+        "published_n": 1833,
+        "min_n": 1833,
+        "max_n": 1833,
+        "published_events": {
+          "REDNESS": 14,
+          "SWELLING": 13,
+          "PAIN AT INJECTION SITE": 143,
+          "FEVER": 4,
+          "FATIGUE": 306,
+          "HEADACHE": 259,
+          "CHILLS": 57,
+          "VOMITING": 5,
+          "DIARRHEA": 102,
+          "MUSCLE PAIN": 99,
+          "JOINT PAIN": 72,
+          "MEDICATIONS": 170
+        },
+        "reconstructed_events": {
+          "REDNESS": 14,
+          "SWELLING": 13,
+          "PAIN AT INJECTION SITE": 143,
+          "FEVER": 4,
+          "FATIGUE": 306,
+          "HEADACHE": 259,
+          "CHILLS": 57,
+          "VOMITING": 5,
+          "DIARRHEA": 102,
+          "MUSCLE PAIN": 99,
+          "JOINT PAIN": 72,
+          "MEDICATIONS": 170
+        },
+        "numerators_matched": 12
+      }
+    ]
+  },
+  "methods": [
+    "C4591001 S1. Rebuild the blinded first-enrollment phase 2/3 weeks in pfizer_assessments.json from FACE and CE. Require explicit missed electronic diary status for all ten core symptoms on each of seven days and match all eleven CE summaries by participant and dose reference date. Counts are doses unless labelled participants.",
+    "Trace each dose through ADCEVD and ADFACEVD by participant and vaccination number. A negative CEOCCUR field can coexist with KNOWVFL=N, which means there is no known value for analysis. A later MEDTFVPN medication response clusters with the negative summaries. It does not answer the symptom questions. The S1 analysis programs do not explain the earlier CE coding decision.",
+    "The medication response alone cannot explain the coding. One all-negative week lacked that response, while three weeks with all summaries marked NOT DONE had it. Pfizer's SDTM definition specifies NOT DONE for an unassessed symptom. The ADCEVD program starts from existing CE entries and filters out those with a populated completion status before merging other findings. The upstream CE assignment remains unresolved.",
+    "The six-month analysis plan excludes entirely missing weeks for that dose. The local and systemic table programs use ADFACEVD. Its SAS specification 5.3 excludes non-participant medication entries as a basis for a known medication value. The later table step assigning severity NONE to some occurrence rows runs only after filtering to known values.",
+    "Independently reconstruct FDA tables 26–29 for age 16 and up. Participant scope requires SAFFL=Y, PHASEN and AGEGR1N other than 1, MULENRFL and HIVFL other than Y. Arm and dose scope also requires actual phase 2/3 BNT162b2 or placebo, CUTUNBFL other than Y and no dose 2 switch between two documented products. Only KNOWVFL=Y qualifies. Count each person once per dose, administered arm, age and outcome, with EVENTFL=Y for the numerator.",
+    "Compare each published age, dose and arm denominator against the range across all twelve outcomes. Compare the three local reactions, eight systemic events and medication use with the printed any-event counts. This checks published counts from released analysis flags, not independent derivation of symptom severity, other endpoints, or effects of incomplete follow-up."
+  ],
+  "sha256": {
+    "s1": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "ce": "b29d01bfdb3cc2bb9dc178b2123beac2b23baea160170e550ee126455ff35171",
+    "adcevd": "c5cdc72e5c59bdb4076b13092c0b683ab438697001f080b4f0fb4a8175a0c42b",
+    "adfacevd": "2eaab05bdbc760aacd21073ca7bedbf8faf0a0174a04e639b2b222376a094d6a",
+    "face": "4d01f2a266279e1cf0f3e8c1d72b19ed4fae010d8b397a472d14162a4410fe8d"
+  },
+  "sources": [
+    {
+      "title": "Pfizer C4591001 S1 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "Pfizer C4591001 S1 CE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083704302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADCEVD",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083833902"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADFACEVD",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083905902"
+    },
+    {
+      "title": "Pfizer C4591001 S1 FACE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083898702"
+    },
+    {
+      "title": "Pfizer S1 SDTM define.xml · COM.CE.VSD.CESTAT",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083603502"
+    },
+    {
+      "title": "FDA clinical review · tables 26–29, pp. 59–62",
+      "url": "https://www.fda.gov/media/152256/download#page=59"
+    },
+    {
+      "title": "Pfizer six-month statistical analysis plan · pp. 47–49",
+      "url": "https://phmpt.org/wp-content/uploads/2022/07/125742_S1_M5_5351_c4591001-interim-mth6-sap.pdf#page=48"
+    },
+    {
+      "title": "Pfizer S1 analysis data reviewer guide · pp. 26, 38",
+      "url": "https://phmpt.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=38"
+    },
+    {
+      "title": "Pfizer S1 ADaM define.xml · known value flags",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083524302"
+    },
+    {
+      "title": "Pfizer S1 ADCEVD SAS · specification 4",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083461902"
+    },
+    {
+      "title": "Pfizer S1 ADFACEVD SAS · specification 5.3",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083730702"
+    },
+    {
+      "title": "Pfizer S1 local reaction SAS · adce-s010-lr-p3-saf",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083421102"
+    },
+    {
+      "title": "Pfizer S1 systemic event SAS · adce-s020-se-p3-saf",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083699502"
+    }
+  ]
+}
