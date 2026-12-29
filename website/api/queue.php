@@ -13,21 +13,30 @@ function selectList($items,array $allowed): array {
     return array_values(array_unique($items));
 }
 
+// Old in-flight and unreviewed records return to manual review. Keep their history.
+function reviewState(string $state): string {
+    return in_array($state,['queued','running','review','failed'],true) ? 'pending' : $state;
+}
+
 function manage(PDO $db,array $p): array {
     $a=$p['action'];
+    if (!in_array($a,['list','save','archive','restore','assess'],true))
+        reject(400,'Unsupported action.');
+    if (array_diff(array_keys($p),['action','id','rev','reports','notes','title','source','confirm']))
+        reject(400,'Unsupported review field.');
     if ($a==='list') {
-        $items=$db->query('SELECT id,title,url,identifier,reason,reports,targets,state,created,updated,notes,result,coverage,rev,public,conflict FROM jobs ORDER BY updated DESC,rowid DESC')->fetchAll();
+        $items=$db->query('SELECT id,title,url,identifier,reason,reports,state,created,updated,notes,result,coverage,rev,public,conflict FROM jobs ORDER BY updated DESC,rowid DESC')->fetchAll();
         $logs=[];
         foreach($db->query('SELECT * FROM history ORDER BY rowid DESC') as $h) $logs[$h['id']][]=$h;
         foreach($items as &$row) {
             $row['reports']=json_decode($row['reports'],true);
-            $row['targets']=json_decode($row['targets'],true);
+            $row['state']=reviewState($row['state']);
             $row['history']=$logs[$row['id']]??[];
             $row['rev']=(int)$row['rev'];
             $row['public']=(bool)$row['public'];
             $row['conflict']=(bool)$row['conflict'];
         }
-        return [200,['items'=>$items,'reports'=>catalogue()['reports'],'heartbeat'=>setting($db,'heartbeat')]];
+        return [200,['items'=>$items,'reports'=>catalogue()['reports']]];
     }
     $id=$p['id']??'';
     if (!is_string($id) || !preg_match('/^[a-f0-9]{32}$/D',$id)) reject(422,'Select a paper.');
@@ -35,18 +44,15 @@ function manage(PDO $db,array $p): array {
         $job=query($db,'SELECT * FROM jobs WHERE id=?',[$id])->fetch();
         if (!$job) reject(404,'Study unavailable.');
         if ((int)$job['rev']!==($p['rev']??null)) reject(409,'This record changed. Refresh before deciding.');
-        $state=$job['state'];
+        $state=reviewState($job['state']);
         $allowed=[
-            'save'=>['pending','review','failed','assessed'],
-            'queue'=>['pending','review','failed','assessed'],
-            'assess'=>['review','failed','assessed'],
-            'archive'=>['pending','queued','review','failed','assessed','running'],
-            'restore'=>['archived'],
-            'cancel'=>['queued','running']
+            'save'=>['pending','assessed'],
+            'assess'=>['pending','assessed'],
+            'archive'=>['pending','assessed'],
+            'restore'=>['archived']
         ];
         if (!isset($allowed[$a]) || !in_array($state,$allowed[$a],true)) reject(409,'Action unavailable for this stage.');
         $reports=selectList($p['reports']??[],array_keys(catalogue()['reports']));
-        $targets=selectList($p['targets']??[],['reports','dashboards','conclusions']);
         $notes=($p['notes']??'')===''?'':clean($p['notes'],'private notes',1,3000);
         $title=clean($p['title']??$job['title'],'title',5,300);
         if (preg_match('~https?://|www\.~i',$title)) reject(422,'Keep links out of the title.');
@@ -54,26 +60,25 @@ function manage(PDO $db,array $p): array {
         [$key,$url,$identifier]=source($p['source']??$job['url']);
         $changed=$url!==$job['url'];
         if ($changed) {
-            if (!in_array($a,['save','queue'],true)) reject(409,'Save the new citation first.');
+            if ($a!=='save') reject(409,'Save the new citation first.');
             if (duplicate($db,$key,$norm,$id)) reject(409,'Already in the library or inbox.');
             query($db,'DELETE FROM aliases WHERE id=?',[$id]);
             query($db,'UPDATE jobs SET conflict=0 WHERE id=?',[$id]);
             query($db,'INSERT INTO aliases VALUES (?,?)',[$key,$id]);
             $state='pending';
         }
-        if ($a==='queue' && !$targets) reject(422,'Select at least one reassessment target.');
         if ($a==='assess' && (!$notes || ($p['confirm']??false)!==true))
             reject(422,'Record the assessment and confirm publication of the citation.');
-        $next=['save'=>$state,'queue'=>'queued','archive'=>'archived','restore'=>'pending','assess'=>'assessed','cancel'=>'pending'][$a];
+        $next=['save'=>$state,'archive'=>'archived','restore'=>'pending','assess'=>'assessed'][$a];
         if ($a==='save' && $state==='assessed' && ($title!==$job['title'] || $reports!==json_decode($job['reports'],true)))
             reject(409,'Use Publish citation to confirm changes to public information.');
         if ($a==='assess' && ($job['conflict'] || duplicate($db,$key,$norm,$id)))
             reject(409,'A matching paper already exists. Archive the duplicate.');
-        $result=$changed||$a==='queue'?'':$job['result'];
-        $coverage=$changed||$a==='queue'?'':$job['coverage'];
-        query($db,"UPDATE jobs SET state=?,title=?,title_key=?,url=?,identifier=?,reports=?,targets=?,notes=?,result=?,coverage=?,
+        $result=$changed?'':$job['result'];
+        $coverage=$changed?'':$job['coverage'];
+        query($db,"UPDATE jobs SET state=?,title=?,title_key=?,url=?,identifier=?,reports=?,notes=?,result=?,coverage=?,
             public=?,lease='',until_at=0,rev=rev+1,updated=? WHERE id=?",[$next,$title,$norm,$url,$identifier,
-            json_encode($reports),json_encode($targets),$notes,$result,$coverage,(int)($next==='assessed'),timeNow(),$id]);
+            json_encode($reports),$notes,$result,$coverage,(int)($next==='assessed'),timeNow(),$id]);
         history($db,$id,$next,$notes);
         return [200,['ok'=>true]];
     });
@@ -102,52 +107,13 @@ if ($cmd==='retire-password') {
     echo '{"ok":true}';
     exit;
 }
+// A legacy scheduled client must never receive work or write late results.
 if ($cmd==='claim') {
-    $result=atomic($db,function()use($db){
-        configure($db,'heartbeat',timeNow());
-        $item=query($db,"SELECT * FROM jobs WHERE state='queued' OR (state='running' AND until_at<?)
-            ORDER BY updated,rowid LIMIT 1",[time()])->fetch();
-        if (!$item) return null;
-        $lease=bin2hex(random_bytes(24));
-        query($db,"UPDATE jobs SET state='running',lease=?,until_at=?,updated=?,rev=rev+1 WHERE id=?",[$lease,time()+600,timeNow(),$item['id']]);
-        history($db,$item['id'],'running');
-        $job=array_intersect_key($item,array_flip(['id','title','identifier','url','reason']));
-        $job['reports']=json_decode($item['reports'],true);
-        $job['targets']=json_decode($item['targets'],true);
-        return ['lease'=>$lease,'job'=>$job];
-    });
-    echo json_encode($result,JSON_THROW_ON_ERROR);
+    echo 'null';
     exit;
 }
 if ($cmd==='finish') {
-    $p=json_decode(stream_get_contents(STDIN,65536),true,8,JSON_THROW_ON_ERROR);
-    $answer=atomic($db,function()use($db,$p){
-        $item=query($db,"SELECT * FROM jobs WHERE id=? AND state='running' AND lease=? AND until_at>?",[$p['id'],$p['lease'],time()])->fetch();
-        if (!$item) return ['ok'=>false];
-        $r=$p['result'];
-        $status=$r['status']??'failed';
-        if (!in_array($status,['review','failed'],true)||!is_string($r['summary'])||strlen($r['summary'])>24000)
-            throw new \RuntimeException('Invalid result.');
-        $summary=$r['summary'];
-        $matches=selectList($r['reports']??[],array_keys(catalogue()['reports']));
-        if ($matches) $summary.="\n\nSuggested reports · ".implode(', ',$matches);
-        $conflict=0;
-        foreach (($r['identifiers']??[]) as $alt) {
-            try { [$alias]=source($alt); } catch(Rejection $ignored) {continue;}
-            if (duplicate($db,$alias,'',$item['id'])) {
-                $conflict=1;
-                $summary="Possible duplicate in the library or inbox. Compare identifiers before deciding.\n".$summary;
-                continue;
-            }
-            query($db,'INSERT OR IGNORE INTO aliases VALUES (?,?)',[$alias,$item['id']]);
-        }
-        query($db,"UPDATE jobs SET state=?,coverage=?,result=?,conflict=?,lease='',until_at=0,updated=?,rev=rev+1 WHERE id=?",
-             [$status,$r['coverage']??'',$summary,$conflict,timeNow(),$item['id']]);
-        history($db,$item['id'],$status,$summary);
-        configure($db,'heartbeat',timeNow());
-        return ['ok'=>true];
-    });
-    echo json_encode($answer,JSON_THROW_ON_ERROR);
+    echo '{"ok":false}';
     exit;
 }
-throw new \RuntimeException('Unsupported queue command.');
+throw new \RuntimeException('Unsupported inbox command.');

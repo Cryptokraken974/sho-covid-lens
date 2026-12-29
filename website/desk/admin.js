@@ -3,27 +3,22 @@
   const $ = (id) => document.getElementById(id);
   const labels = {
     pending: "New",
-    queued: "Queued",
-    running: "Processing",
-    review: "Review results",
-    failed: "Needs attention",
     assessed: "Assessed",
     archived: "Archived",
   };
   const actions = {
     save: "Save privately",
-    queue: "Send to analysis",
     archive: "Archive",
-    cancel: "Cancel job",
     restore: "Restore",
     assess: "Publish citation",
   };
-  const stageGroups = {
-    all: "All papers",
-    pending: "New",
-    active: "In analysis",
-    action: "To review",
-    assessed: "Assessed",
+  const stageGroups = { all: "All papers", ...labels };
+  const historyLabels = {
+    ...labels,
+    queued: "Previously queued",
+    running: "Previous screening",
+    review: "Screening recorded",
+    failed: "Screening incomplete",
   };
   let state,
     chosen = null,
@@ -78,12 +73,7 @@
   }
   const okToLeave = () => !dirty || confirm("Discard unsaved edits?");
   function stageMatch(j, filter) {
-    return (
-      filter === "all" ||
-      filter === j.state ||
-      (filter === "active" && ["queued", "running"].includes(j.state)) ||
-      (filter === "action" && ["review", "failed"].includes(j.state))
-    );
+    return filter === "all" || filter === j.state;
   }
   function showList() {
     const q = $("search").value.toLowerCase().trim();
@@ -186,37 +176,17 @@
     $("reports").open = false;
     checkboxes("reportList", state.reports, j.reports);
     reportCount();
-    checkboxes(
-      "targets",
-      {
-        reports: "Reports",
-        conclusions: "Conclusions",
-        dashboards: "Dashboards",
-      },
-      j.targets,
-    );
-    const archived = j.state === "archived",
-      active = stageMatch(j, "active");
-    $("fields").disabled = archived || active;
+    const archived = j.state === "archived";
+    $("fields").disabled = archived;
     $("buttons").replaceChildren();
     const opts = archived
       ? ["restore"]
-      : active
-        ? ["cancel", "archive"]
-        : [
-            "queue",
-            "save",
-            ...(["review", "failed", "assessed"].includes(j.state) &&
-            !j.conflict
-              ? ["assess"]
-              : []),
-            "archive",
-          ];
+      : ["save", ...(j.conflict ? [] : ["assess"]), "archive"];
     for (const a of opts) {
       const b = create(
         "button",
         actions[a],
-        a === "queue" ? "btn primary" : "btn outline",
+        a === "save" ? "btn primary" : "btn outline",
       );
       b.dataset.action = a;
       b.onclick = () => run(() => change(a));
@@ -224,16 +194,17 @@
     }
     $("hint").textContent = archived
       ? "Hidden from the library. Restore to reconsider this submission."
-      : active
-        ? "Refresh to check progress. Cancelling discards the result. A running check may still finish locally."
-        : j.public
-          ? "This citation is public. Reprocessing or archiving will hide it."
-          : "Only approved citations enter the library. Notes, screening results and submission text stay private. Report changes require a separate release.";
+      : j.public
+        ? "This citation is public. Archive it to hide it from the library."
+        : "Review the source manually. Notes and visitor comments stay private. Publishing a citation leaves the reports unchanged.";
     $("history").replaceChildren(
       ...j.history.map((h) =>
         create(
           "p",
-          fmt(h.at) + " · " + labels[h.state] + (h.note ? "\n" + h.note : ""),
+          fmt(h.at) +
+            " · " +
+            historyLabels[h.state] +
+            (h.note ? "\n" + h.note : ""),
         ),
       ),
     );
@@ -247,7 +218,6 @@
       source: $("source").value.trim(),
       notes: $("notes").value.trim(),
       reports: checked("reportList"),
-      targets: checked("targets"),
     };
     if (action === "assess") {
       if (!body.notes)
@@ -267,13 +237,6 @@
       !confirm("Archive the submission and hide its public citation, if any?")
     )
       return;
-    if (
-      action === "queue" &&
-      !confirm(
-        "Send this reference to the research platform for screening? The current citation will stay private until you publish it.",
-      )
-    )
-      return;
     await request(action, body);
     dirty = false;
     $("stage").value = "all";
@@ -287,19 +250,12 @@
     chosen = state.items.find((i) => i.id === id) || null;
     $("connecting").hidden = true;
     $("desk").hidden = false;
-    $("worker").textContent = state.heartbeat
-      ? (Date.now() - Date.parse(state.heartbeat) < 600000
-          ? "Processor online"
-          : "Processor last seen") +
-        " · " +
-        fmt(state.heartbeat)
-      : "Waiting for the first processor check-in";
     $("loadInfo").textContent = "Updated " + fmt(new Date());
     dirty = false;
     showList();
     showDetail();
   }
-  for (const [key, label] of Object.entries({ ...stageGroups, ...labels }))
+  for (const [key, label] of Object.entries(stageGroups))
     $("stage").add(new Option(label, key));
   $("search").oninput = () => {
     showList();

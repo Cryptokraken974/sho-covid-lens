@@ -1,4 +1,4 @@
-// Exercise a private, disposable queue with a link-only fixture. No external requests.
+// Exercise a private, disposable inbox with a link-only fixture. No external requests.
 const { chromium } = require("../research/node_modules/playwright");
 const fs = require("node:fs"),
   path = require("node:path"),
@@ -14,8 +14,6 @@ const env = {
   ...process.env,
   CVL_API: path.join(root, "covid19/papers.php"),
   CVL_PAPERS_DIR: store,
-  LENS_DATA_DIR: store,
-  CVL_QUEUE_COMMAND: "php website/api/queue.php",
 };
 const http = require("node:http");
 const { createDesk } = require("./desk/server.cjs");
@@ -70,7 +68,7 @@ const proxy = http.createServer((req, res) => {
   );
   req.pipe(forward);
 });
-async function check(path, headers, expected, method = "GET") {
+async function check(path, headers, expected, method = "GET", action = "list") {
   return new Promise((resolve, reject) => {
     const req = http.request(
       {
@@ -94,7 +92,7 @@ async function check(path, headers, expected, method = "GET") {
       },
     );
     req.on("error", reject);
-    req.end(method === "POST" ? JSON.stringify({ action: "list" }) : undefined);
+    req.end(method === "POST" ? JSON.stringify({ action }) : undefined);
   });
 }
 const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
@@ -154,6 +152,16 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
       403,
       "POST",
     );
+    for (const action of [
+      "queue",
+      "requeue",
+      "claim",
+      "finish",
+      "cancel",
+      "run",
+    ]) {
+      await check(prefix + "inbox", owner, 400, "POST", action);
+    }
     // PHP's development server can return the parent index for missing directories.
     assert.equal(fs.existsSync(path.join(root, "covid19/admin")), false);
     const home = await (await fetch(site)).text();
@@ -207,12 +215,27 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
     await p.click("#reports summary");
     await p.check("#reportList [value=flu]");
     await p.click("#reports summary");
-    await p.click("[data-action=queue]");
-    await p.waitForSelector("[data-action=cancel]");
-    execFileSync("python3", ["website/api/worker.py"], { env, timeout: 30000 });
-    await p.click("#refresh");
-    await p.waitForSelector("#analysis");
-    assert.match(await p.innerText("#result"), /Manual source review required/);
+    assert.equal(
+      await p
+        .locator("[data-action=queue], [data-action=cancel], #worker, #targets")
+        .count(),
+      0,
+    );
+    await p.click("[data-action=assess]");
+    assert.match(await p.innerText("#alert"), /private assessment/);
+    await p.fill("#notes", "Private draft");
+    await p.click("[data-action=save]");
+    await p.waitForFunction(() =>
+      document.getElementById("loadInfo").textContent.startsWith("Saved"),
+    );
+    await p.reload();
+    await p.waitForSelector("#record");
+    assert.equal(await p.inputValue("#notes"), "Private draft");
+    assert.equal(await p.locator("#reportList [value=flu]").isChecked(), true);
+    assert.equal(
+      await p.innerText("#status").then((x) => x.toLowerCase()),
+      "new",
+    );
     await shot("review");
     for (const width of [1440, 820, 560, 390, 320]) {
       await p.setViewportSize({ width, height: 890 });
@@ -236,7 +259,7 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
     assert(
       !publicData.includes("PRIVATE editorial") &&
         !publicData.includes("Check the subgroup definitions") &&
-        !publicData.includes("Manual source review required"),
+        !publicData.includes("Private draft"),
     );
     await p.click("[data-action=archive]");
     await p.waitForSelector("[data-action=restore]");
@@ -247,7 +270,7 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
     );
     assert.deepEqual(errors, []);
     console.log(
-      "Public isolation, identity checks, scope, analysis, private notes, publish, archive and widths passed",
+      "Public isolation, identity checks, disabled processing, manual review, private notes, publish, archive and widths passed",
     );
   } finally {
     await browser.close();

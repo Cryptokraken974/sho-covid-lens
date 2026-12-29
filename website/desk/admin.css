@@ -57,13 +57,9 @@ h3 {
 }
 .muted,
 small,
-#worker,
 #empty p {
   color: var(--muted);
   font-size: 14px;
-}
-#worker {
-  max-width: 330px;
 }
 .surface {
   background: #fff;
@@ -101,7 +97,7 @@ textarea {
 }
 #counts {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 10px;
   margin: 16px 0;
 }
@@ -259,7 +255,7 @@ summary {
     max-height: 235px;
   }
   #counts {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 6px;
   }
   #counts button {

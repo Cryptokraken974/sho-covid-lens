@@ -7,15 +7,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { execFile } = require("node:child_process");
 
-const allowed = new Set([
-  "list",
-  "save",
-  "queue",
-  "assess",
-  "archive",
-  "restore",
-  "cancel",
-]);
+const allowed = new Set(["list", "save", "assess", "archive", "restore"]);
 const types = {
   html: "text/html; charset=utf-8",
   js: "text/javascript; charset=utf-8",
@@ -144,7 +136,7 @@ function createDesk(config) {
           } catch {
             fail(
               503,
-              "The private queue is unavailable. Refresh before retrying.",
+              "The private inbox is unavailable. Refresh before retrying.",
             );
           }
         },

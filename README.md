@@ -33,7 +33,7 @@ CVL_PAPERS_DIR="$(mktemp -d)" php -S 127.0.0.1:8080 -t dist
 
 Open [the local website](http://127.0.0.1:8080/covid19/). Use a disposable store when testing. The PHP development server is intended for local use only. The build replaces `dist/covid19/`. It generates statement pages from the curated records, rebuilds the interactive dashboards from source and copies the reviewed PDF snapshots. Regenerate and review the PDFs separately when data change.
 
-For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. The live library and intake API require PHP. The public build contains no admin page or management API. The [paper inbox guide](website/api/README.md) covers the separate identity-protected workspace and research processor. Keep the database, command line tools and development files outside the document root.
+For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. The live library and intake API require PHP. The public build contains no admin page or management API. The [paper inbox guide](website/api/README.md) covers the separate identity-protected workspace for manual review. Keep the database, command line tools and development files outside the document root.
 
 ## Verify the release
 
@@ -56,7 +56,7 @@ The website browser test starts a temporary server and isolated submission datab
 
 The repository includes aggregate outputs and cited summaries of published material. Some full recalculations require independently obtained source data, permissions and additional Python dependencies described in the [analysis guides](research/docs/). Clinical records and working libraries are excluded. A successful build does not independently validate the medical conclusions.
 
-Read [how to contribute](CONTRIBUTING.md) to suggest a study, propose a methodological improvement or report a software issue. New studies can trigger reassessment of reports, conclusions and charts. Changes to the analysis require editorial review and a separate versioned release.
+Read [how to contribute](CONTRIBUTING.md) to suggest a study, propose a methodological improvement or report a software issue. Editors review new studies manually. Neither visitors nor editors can start research jobs from the website. Changes to the analysis require editorial review and a separate versioned release.
 
 ## License
 

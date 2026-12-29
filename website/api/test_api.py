@@ -1,6 +1,6 @@
-"""Loopback integration tests for the paper inbox and private worker.
+"""Loopback integration tests for the public submission form and manual review.
 
-The PHP application and the command-line queue share a disposable SQLite
+The PHP application and the private review CLI share a disposable SQLite
 directory. No request goes to the deployed service or a bibliographic provider.
 """
 
@@ -157,6 +157,7 @@ class Service(unittest.TestCase):
     def listing(self):
         response = self.manage({"action": "list"})
         self.assertNotIn("csrf", response)
+        self.assertNotIn("heartbeat", response)
         self.assertNotIn("lease", response)
         for row in response["items"]:
             self.assertNotIn("lease", row)
@@ -167,17 +168,10 @@ class Service(unittest.TestCase):
             "action": action,
             "id": item["id"],
             "rev": item["rev"],
-            "targets": item["targets"],
             "reports": item["reports"],
             "notes": NOTE,
         }
         return self.manage(payload | changes, code)
-
-    def finish(self, claim, result=ANALYSIS):
-        return self.cli(
-            "finish",
-            {"id": claim["job"]["id"], "lease": claim["lease"], "result": result},
-        )
 
     def assert_private(self, public):
         raw = json.dumps(public)
@@ -306,7 +300,7 @@ class Service(unittest.TestCase):
         self.assertIsNone(self.cli("claim"))
         self.assertEqual(len(self.listing()), 1)
 
-    def test_processing_publication_and_private_history(self):
+    def test_manual_publication_and_private_history(self):
         form = self.form()
         self.wait_for_form()
         self.call(form, 201)
@@ -317,31 +311,21 @@ class Service(unittest.TestCase):
         self.assertEqual(first["identifier"], "10.9876/second")
         self.assertEqual(self.call()["papers"], [INDEXED])
         self.call({"action": "queue", "id": first["id"]}, 404)
-        self.decide(first, "queue", 422, targets=[])
-        self.decide(first, "queue", 422, reports=["unknown"])
-        self.decide(first, "assess", 409, confirm=True)
+        for action in ("queue", "requeue", "cancel", "claim", "finish", "run"):
+            self.decide(first, action, 400)
+        self.decide(first, "save", 400, state="queued")
+        self.decide(first, "save", 400, targets=["dashboards"])
+        self.decide(first, "save", 422, reports=["unknown"])
+        self.decide(first, "assess", 422, confirm=False)
+        self.decide(first, "assess", 422, confirm=True, notes=" ")
         self.decide(first, "save")
-        self.decide(first, "queue", 409)
-        (saved,) = self.listing()
-        self.decide(saved, "queue", targets=["conclusions", "dashboards"])
-        claimed = self.cli("claim")
-        self.assertIsNone(self.cli("claim"))
-        self.assertNotIn("notes", claimed["job"])
-        self.assertEqual(claimed["job"]["reports"], [REPORT])
-        self.assertEqual(claimed["job"]["targets"], ["conclusions", "dashboards"])
-        (running,) = self.listing()
-        self.assertEqual(running["state"], "running")
-        self.decide(running, "save", 409)
-        self.assertFalse(self.finish(claimed | {"lease": "wrong"})["ok"])
-        self.assertTrue(self.finish(claimed)["ok"])
-        self.assertFalse(self.finish(claimed)["ok"])
+        self.decide(first, "save", 409)
         (item,) = self.listing()
-        self.assertEqual(item["state"], "review")
-        self.assertIn(ANALYSIS["summary"], item["result"])
-        self.assertEqual(item["coverage"], "abstract")
+        self.assertEqual(item["state"], "pending")
+        self.assertNotIn("targets", item)
         self.assertEqual(item["notes"], NOTE)
+        self.assertIsNone(self.cli("claim"))
         self.assertEqual(self.call()["papers"], [INDEXED])
-        self.assertEqual(self.check("PMC4567"), {"duplicate": True, "paper": None})
         self.decide(item, "assess", 422)
         self.decide(item, "assess", 422, confirm=True, notes="")
         self.decide(item, "assess", confirm=True)
@@ -351,13 +335,15 @@ class Service(unittest.TestCase):
         self.assertEqual(len(new), 1)
         self.assertEqual(new[0]["stage"], "Assessed")
         self.assertEqual(new[0]["reports"], [REPORT])
-        duplicate = self.check("PMID:87654321")
+        duplicate = self.check(SUBMITTED["source"])
         self.assert_private(duplicate)
         self.assertEqual(duplicate["paper"], new[0])
         (published,) = self.listing()
         self.assertEqual(published["state"], "assessed")
         self.assertTrue(published["public"])
-        self.assertGreaterEqual(len(published["history"]), 6)
+        self.assertEqual(len(published["history"]), 3)
+        self.decide(published, "queue", 400)
+        self.assertIsNone(self.cli("claim"))
         self.decide(published, "save", 409, title="Changed title without approval")
         self.decide(published, "archive")
         self.assertEqual(self.call()["papers"], [INDEXED])
@@ -366,15 +352,16 @@ class Service(unittest.TestCase):
         self.assertEqual(self.listing()[0]["state"], "pending")
         self.assertEqual(self.call()["papers"], [INDEXED])
 
-    def test_worker_resolves_alias_conflict_and_corrected_citation(self):
+    def test_legacy_alias_conflict_and_corrected_citation(self):
         form = self.form()
         self.wait_for_form()
         self.call(form, 201)
         (item,) = self.listing()
-        self.decide(item, "queue")
-        claim = self.cli("claim")
-        result = ANALYSIS | {"identifiers": ["PMC4567", INDEXED["doi"]]}
-        self.assertTrue(self.finish(claim, result)["ok"])
+        # Historical screening records must remain reviewable without starting work.
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("UPDATE jobs SET state='review',conflict=1,result=? WHERE id=?",
+                       (ANALYSIS["summary"], item["id"]))
+            db.execute("INSERT INTO aliases VALUES ('PMC4567', ?)", (item["id"],))
         (review,) = self.listing()
         self.assertTrue(review["conflict"])
         self.assertTrue(self.check("PMC4567")["duplicate"])
@@ -389,37 +376,30 @@ class Service(unittest.TestCase):
         self.assertFalse(self.check(SUBMITTED["source"])["duplicate"])
         self.assertFalse(self.check("PMC4567")["duplicate"])
         self.assertTrue(self.check("PMID:87654321")["duplicate"])
-        self.decide(corrected, "assess", 409, confirm=True)
-        self.assertEqual(self.call()["papers"], [INDEXED])
+        self.decide(corrected, "assess", confirm=True)
+        self.assertEqual(len(self.call()["papers"]), 2)
 
-    def test_worker_expiry_retry_cancel_and_late_results(self):
+    def test_legacy_submissions_cannot_launch_or_receive_work(self):
         form = self.form()
         self.wait_for_form()
         self.call(form, 201)
         (first,) = self.listing()
-        self.decide(first, "queue")
-        original = self.cli("claim")
-        with closing(sqlite3.connect(self.db)) as db, db:
-            db.execute("UPDATE jobs SET until_at=0")
-        self.assertFalse(self.finish(original)["ok"])
-        retry = self.cli("claim")
-        self.assertNotEqual(original["lease"], retry["lease"])
-        self.assertFalse(self.finish(original)["ok"])
-        self.assertTrue(
-            self.finish(retry, {"status": "failed", "summary": "Provider unavailable"})[
-                "ok"
-            ]
-        )
-        (failed,) = self.listing()
-        self.assertEqual(failed["state"], "failed")
-        self.decide(failed, "queue")
-        active = self.cli("claim")
-        (running,) = self.listing()
-        self.decide(running, "cancel")
-        self.assertFalse(self.finish(active)["ok"])
-        (pending,) = self.listing()
-        self.assertEqual(pending["state"], "pending")
-        self.assertIsNone(self.cli("claim"))
+        for stage in ("queued", "running", "failed", "review"):
+            with closing(sqlite3.connect(self.db)) as db, db:
+                db.execute("UPDATE jobs SET state=?, lease='former', until_at=?",
+                           (stage, int(time.time()) + 600))
+            self.assertIsNone(self.cli("claim"))
+            self.assertFalse(self.cli("finish", {
+                "id": first["id"], "lease": "former", "result": ANALYSIS,
+            })["ok"])
+            (item,) = self.listing()
+            self.assertEqual(item["state"], "pending")
+            self.assertFalse(item["result"])
+            self.decide(item, "queue", 400)
+            self.decide(item, "save")
+            with closing(sqlite3.connect(self.db)) as db:
+                self.assertEqual(db.execute("SELECT state,lease,until_at FROM jobs").fetchone(),
+                                 ("pending", "", 0))
         self.assertEqual(self.call()["papers"], [INDEXED])
 
     def test_private_storage_permissions(self):
