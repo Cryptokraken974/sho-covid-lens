@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "synthetic": {
+        "title": "Synthetic data checks",
+        "summary": "Random formulas, seeded sequences and links to published tables.",
+        "question": "Can the reported numbers be traced to an original measurement or a documented transformation?",
+    },
     "fauci": {
         "title": "Anthony Fauci · COVID-19 statements",
         "summary": "Public statements, primary sources and dated evidence.",

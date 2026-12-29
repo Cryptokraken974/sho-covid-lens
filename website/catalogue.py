@@ -391,6 +391,15 @@ def catalogue():
     for filename in ["announcements", "concerns", "early-reports", "statements"]:
         for row in _read(filename):
             library.add(row["url"], row["title"], date=row["date"])
+    for source in _read("synthetic/sources"):
+        library.add(source["url"], source.get("article", source["title"]), report="synthetic",
+                    assessed=source["group"] != "Clinical", doi=source.get("doi",""),
+                    source_type="Dataset" if source["group"] != "Clinical" else "Paper")
+        if "paper" in source:
+            library.add(source["paper"], source["title"] + " · Paper", report="synthetic",
+                        assessed=source["id"] == "misc", source_type="Paper")
+    library.add("https://github.com/dnncha/pubbug/blob/2a920174cba985c53de864f0df99a054b84fbd58/data/workbook-observations.json",
+                "PubBug · Workbook observations", report="synthetic", source_type="Method")
     for key, source in _read("fauci/sources").items():
         library.add(
             source["url"],

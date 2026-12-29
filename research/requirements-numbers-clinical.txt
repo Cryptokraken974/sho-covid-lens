@@ -1,0 +1,6 @@
+-r requirements-numbers.txt
+# Additional readers for the reviewed sponsor files.
+pandas==3.1.2
+pyarrow==27.0.0
+pyreadstat==1.3.9
+jmp-convert==0.1.0

@@ -8,6 +8,8 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
+[Inspect synthetic data checks](https://djsho.eu/covid19/synthetic/) across 38 files. Follow one seeded sequence through the published albumin tables, compare alternative seeds and test how much the result depends on the selected rows. The [offline screening instructions](research/docs/SYNTHETIC.md) explain the checks and limits.
+
 [Review Anthony Fauci’s COVID-19 statements](https://djsho.eu/covid19/fauci/) in a separate collection of 19 checks. Compare each quotation with what was known at the time and what emerged later. [Reproduce the CDC mortality comparison](research/scripts/fauci_mortality.py) using the two archived exports described in the script.
 
 [Compare COVID-19 and seasonal flu](https://djsho.eu/covid19/flu/) per 100,000 estimated infections. Explore hospital admission, intensive care and death by age, sex, medical risk and study period where the data allow. The [methods and source tables](research/docs/RESPIRATORY.md) explain the infection estimates, uncertainty and missing groups.

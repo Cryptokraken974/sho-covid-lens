@@ -14,6 +14,7 @@ from urllib.parse import urlparse
 from catalogue import catalogue
 import papers
 import fauci
+import synthetic
 import mortality
 import respiratory
 from visuals import (
@@ -42,6 +43,8 @@ ASSETS = (
     "mark.svg",
     "main.css",
     "main.js",
+    "synthetic.css",
+    "synthetic.js",
     "fauci.js",
     "fauci.css",
     "fauci-deaths.css",
@@ -179,6 +182,8 @@ def sheet(path, title, description, content, active=""):
         if path.startswith("flu/")
         else ""
     )
+    if path == "synthetic/":
+        flu_css += f'<link rel="stylesheet" href="{BASE}synthetic.css?v={version}"><script defer src="{BASE}synthetic.js?v={version}"></script>'
     if path == "fauci/":
         flu_css += f'<link rel="stylesheet" href="{BASE}fauci.css?v={version}"><link rel="stylesheet" href="{BASE}fauci-deaths.css?v={version}"><script defer src="{BASE}fauci.js?v={version}"></script>'
     if path == "papers/":
@@ -267,7 +272,7 @@ def home():
 <p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks
 <a class="source-jump" href="{BASE}papers/#library">{icon("Papers")} Browse all sources {icon("arrow")}</a></p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
-{spotlight()}{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+<div class="featured-reviews"><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
 <div class="lib-head"><h2>Research library</h2>
 <div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
@@ -455,7 +460,7 @@ def build():
     assert set(modes) == {r["id"] for r in reports}
     assert {r["verdict"] for r in records} == set(labels)
     index = {r["id"]:r["title"] for r in reports}
-    index.update(fauci=fauci.TITLE,flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
+    index.update(synthetic=synthetic.TITLE,fauci=fauci.TITLE,flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
     entries=catalogue()
     if not entries or any(set(p["reports"])-set(index) for p in entries):
         raise ValueError("Check catalogue report links")
@@ -515,7 +520,8 @@ def build():
         }
         for r in records
     ]
-    search_index = fauci.search_entries() + search_index
+    search_index = [dict(section="explorer", id="synthetic", title=synthetic.TITLE,
+                        meta="Numerical forensics", keywords="synthetic fabrication fabricated fraud generated random numbers PRNG Python NumPy PubBug spreadsheet albumin MIS-C seed 42 10.1371/journal.pone.0313843")] + fauci.search_entries() + search_index
     search_index += [
         {
             "section": "explorer",
@@ -605,6 +611,9 @@ def build():
     sheet("fauci/", fauci.TITLE, "Compare 19 checks of Anthony Fauci’s pandemic statements with trial data, public records and later research.",
           fauci.page(len(by_report["fauci"])) + '<div class="wrap">' + source_panel("fauci",by_report["fauci"]) + '</div>', "statements/")
     fauci.export(OUT / "fauci")
+    sheet("synthetic/", synthetic.TITLE, "Check COVID-19 data for random number sequences and follow an albumin finding through the published tables.",
+          synthetic.page() + '<div class="wrap">' + source_panel("synthetic",by_report["synthetic"]) + '</div>')
+    synthetic.export(OUT / "synthetic")
     subprocess.run(
         ["python3", "scripts/claims_archive.py", str(OUT.parent / "tables")],
         cwd=RESEARCH,

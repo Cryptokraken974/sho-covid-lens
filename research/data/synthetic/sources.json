@@ -1,0 +1,360 @@
+[
+  {
+    "id": "misc",
+    "title": "Paediatric MIS-C · Albumin and cardiovascular involvement",
+    "group": "Research",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0313843",
+    "description": "S1 File accompanies a retrospective study of 300 children in Iran. The albumin column supplies the classifications used in Tables 3 and 5.",
+    "sha256": "44b005e7ff8b1a2b15ffb4e02bab668a5d865c71cd098add2d98a52c73bd6749",
+    "format": "xlsx",
+    "doi": "10.1371/journal.pone.0313843",
+    "article": "Evaluation of clinical and laboratory findings in MIS-C patients associated with COVID-19: An experience from the Northwest of Iran",
+    "mirror": "PMC11581280.1"
+  },
+  {
+    "id": "ward-england",
+    "title": "Ward et al. · England, 2024",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11143367.1/41467_2024_47199_MOESM4_ESM.xlsx",
+    "sha256": "53f65569919bd1ca94cac1af25da545d437dc2e2f638afecf2fdc238348fa312",
+    "group": "Research",
+    "description": "The authors report modelled hospitalisation and fatality rates by age, region and date with uncertainty intervals.",
+    "format": "xlsx",
+    "paper": "https://doi.org/10.1038/s41467-024-47199-3"
+  },
+  {
+    "id": "axfors-ifr",
+    "title": "Axfors and Ioannidis · Before vaccination",
+    "url": "https://osf.io/download/fy9hg/",
+    "sha256": "0720687b585b0ce7387c7a9635f42ea12c7d5058ae1ebc9fed6ad4590398959f",
+    "group": "Research",
+    "description": "The workbook combines antibody surveys, deaths and population denominators from multiple countries.",
+    "format": "xlsx"
+  },
+  {
+    "id": "pezzullo-adjustments",
+    "title": "Pezzullo et al. · Pre-vaccine survey adjustments",
+    "url": "https://osf.io/download/646bacb8e2673f26fcee9864/",
+    "sha256": "af979cbdfc7a493be4270c16e9bb4a3b33857049e0db6255dc8ae209f0bb23dd",
+    "group": "Research",
+    "description": "Survey-level records describe sampling methods and adjustments across studies.",
+    "format": "xlsx"
+  },
+  {
+    "id": "pezzullo-tests",
+    "title": "Pezzullo et al. · Pre-vaccine antibody tests",
+    "url": "https://osf.io/download/4vzad/",
+    "sha256": "cd93ccab1ae07a3e1f18ad3c08ebc5ce4c9bed2dce894bc87c46ecf16e0ed551",
+    "group": "Research",
+    "description": "Survey totals for tests and positive results include overlapping age groups.",
+    "format": "csv"
+  },
+  {
+    "id": "pezzullo-population",
+    "title": "Pezzullo et al. · Pre-vaccine population estimates",
+    "url": "https://osf.io/download/sbq5p/",
+    "sha256": "d3161a514b9077e85367a85295084eda139e09671c06b9086c5f0b574d4b9f76",
+    "group": "Research",
+    "description": "Calculated population denominators cover overlapping age bands for the same surveys.",
+    "format": "csv"
+  },
+  {
+    "id": "ons-young",
+    "title": "ONS · Mortality in young people, March 2023",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/riskofdeathfollowingcovid19vaccinationorpositivesarscov2testinyoungpeopleengland/8december2020to25may2022/referencetablesccs.xlsx",
+    "sha256": "ee5ea3103ffc60169f863ae2c43e090483a61b9ccf182cb471a693e5f2f0e64f",
+    "group": "Population",
+    "description": "The tables summarise all-cause and cardiac deaths after vaccination or a positive test in England.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-status-original",
+    "title": "ONS · Vaccination status, 25 August 2023",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsbyvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023/previous/v1/referencetableaug2023.xlsx",
+    "sha256": "ba458e1784e93846644dfb80da046d27622985127e9ec5c44b86f445a10c317a",
+    "group": "Population",
+    "description": "This superseded release reports deaths and age-standardised rates in England from April 2021 to May 2023.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-status-revised",
+    "title": "ONS · Vaccination status, 29 August 2023",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsbyvaccinationstatusengland/deathsoccurringbetween1april2021and31may2023/referencetableaug2023.xlsx",
+    "sha256": "8756f708a76a267bad58fcf4582175d51ff4ae8a44f3a24d5dd767b5647af438",
+    "group": "Population",
+    "description": "These corrected tables cover the same population and dates as the 25 August release.",
+    "format": "xlsx"
+  },
+  {
+    "id": "nhs-hospitals",
+    "title": "NHS England · Hospital deaths, 30 March 2023",
+    "url": "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2023/03/COVID-19-total-announced-deaths-30-March-2023-supplementary-file.xlsx",
+    "sha256": "6a775100103b51e8fcd454bafc76db988989f267ceaf7b37f7fb8321350d203b",
+    "group": "Population",
+    "description": "The weekly hospital totals cover reported deaths to 29 March and exclude deaths outside hospitals.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-due-2021",
+    "title": "ONS · Deaths due to COVID-19, 2021",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020/2021/covid2021reftables1.xlsx",
+    "sha256": "5f3d978986be81249c155bda2cefe1252f03d077e3be293926d7297b4d58f4e8",
+    "group": "Population",
+    "description": "England and Wales registration tables group deaths by characteristics recorded on death certificates.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-age-2023",
+    "title": "ONS · Deaths by age, July 2023 edition",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/singleyearofageandaverageageofdeathofpeoplewhosedeathwasduetoorinvolvedcovid19/july2023/coviddeathsbyagejuly2023.xlsx",
+    "sha256": "71d6f5d4dcf9ff53246978cf17f8bf8c4d7c875f4766884d49e65351294e9947",
+    "group": "Population",
+    "description": "These tables separate deaths due to COVID-19 from those mentioning it and include single-year age breakdowns.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2021",
+    "title": "ONS · Pre-existing conditions, 2021 final",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/2021final/preexistingconditions2021final4.xlsx",
+    "sha256": "d7d246d2e6ba6b2defceafd35b32336816030ee09c91a6884ad6264633d4899d",
+    "group": "Population",
+    "description": "Final tables summarise conditions recorded for deaths due to COVID-19 in England and Wales.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2022-q1",
+    "title": "ONS · Pre-existing conditions, Q1 2022",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter12022/deathsduetocovid19preexisitingconditions.xlsx",
+    "sha256": "142af21bef8f0fdd1becf0370a3fd01c227d667d1b873e36b74edaeafdb8c988",
+    "group": "Population",
+    "description": "Quarterly England and Wales totals reflect what certifiers recorded and may miss other conditions.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2022-q2",
+    "title": "ONS · Pre-existing conditions, Q2 2022",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter22022/deathsduetocovid19preexisitingconditionsq2202222072022161924.xlsx",
+    "sha256": "fa7c763d29d7e8776f4050a9377f3e9b0ebd43630336a4c8076cc20d195effa4",
+    "group": "Population",
+    "description": "Quarterly England and Wales totals reflect what certifiers recorded and may miss other conditions.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2022-q3",
+    "title": "ONS · Pre-existing conditions, Q3 2022",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter32022/duetocovid19preexisitingconditionsq3.xlsx",
+    "sha256": "8be0fa5b63c7328ef4bef436513821f0da8552743e19ba5d6f3422a887174916",
+    "group": "Population",
+    "description": "Quarterly England and Wales totals reflect what certifiers recorded and may miss other conditions.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2022-q4",
+    "title": "ONS · Pre-existing conditions, Q4 2022",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter42022/deathsduetocovid19preexisitingconditionsq42022.xlsx",
+    "sha256": "2dd75fc6910ff12e1c0790c5f5886e5005257353ec51b140e0cbe28f03185ea3",
+    "group": "Population",
+    "description": "Quarterly England and Wales totals reflect what certifiers recorded and may miss other conditions.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2023-q1",
+    "title": "ONS · Pre-existing conditions, Q1 2023",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter12023/deathsduetocovid19preexisitingconditionsq120231.xlsx",
+    "sha256": "634f108ddd57c2e6e64273068157821c8248e663de3862aaffcb51c5f1472167",
+    "group": "Population",
+    "description": "Quarterly England and Wales totals reflect what certifiers recorded and may miss other conditions.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ons-conditions-2023-q2",
+    "title": "ONS · Pre-existing conditions, Q2 2023",
+    "url": "https://www.ons.gov.uk/file?uri=/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/preexistingconditionsofpeoplewhodiedduetocovid19englandandwales/quarter22023/deathsduetocovid19preexisitingconditionsq22023.xlsx",
+    "sha256": "276a2e823edbcab84838b96d984715b25e5f9ac16f8e8b090db528644130a1b5",
+    "group": "Population",
+    "description": "Quarterly England and Wales totals reflect what certifiers recorded and may miss other conditions.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ma-2022-03-11",
+    "title": "Massachusetts · Surveillance, 11 March 2022",
+    "url": "https://www.mass.gov/doc/covid-19-raw-data-march-11-2022/download",
+    "sha256": "7ebbd887732a8594c8b1d4e7a86982d164a5c1433b9f835d770daa88ef9bb68a",
+    "group": "Population",
+    "description": "State surveillance tables include cases and deaths before the change in death reporting.",
+    "format": "xlsx"
+  },
+  {
+    "id": "ma-2022-03-14",
+    "title": "Massachusetts · Surveillance, 14 March 2022",
+    "url": "https://www.mass.gov/doc/covid-19-raw-data-march-14-2022/download",
+    "sha256": "9b4c7a6ab7e9353ad9323a766432db64b3e697845939826a1675cb7062d9878a",
+    "group": "Population",
+    "description": "The state applied a revised death definition to a series overlapping the 11 March release.",
+    "format": "xlsx"
+  },
+  {
+    "id": "destatis-2026",
+    "title": "Destatis · German causes of death, 2026",
+    "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Gesundheit/Todesursachen/Publikationen/Downloads-Todesursachen/statistischer-bericht-monatliche-todesursachenstatistik-5232102.xlsx?__blob=publicationFile&v=46",
+    "sha256": "bf751605016733e74082bb7495540bf6f9696188184d44497212ced38644c216",
+    "group": "Population",
+    "description": "Provisional monthly totals cover selected causes of death and can change with later registrations.",
+    "format": "xlsx"
+  },
+  {
+    "id": "rki-deaths-2023",
+    "title": "RKI · German deaths, 2023 snapshot",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/b9cc47229597a474d6e462ab59181032a19d8dd6/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "8fa11d63d479f583028c3eb23bccb9e5c409e23e509efd9b2be313697caa11fe",
+    "group": "Population",
+    "description": "Weekly and cumulative deaths by age run from 2020 through week 48 of 2023, overlapping the other releases.",
+    "format": "csv"
+  },
+  {
+    "id": "rki-deaths-2024",
+    "title": "RKI · German deaths, 2024 snapshot",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/983ddea42230746469474c2b3c93403cc21e7cda/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "97a673ebc89a2e2e25eab341a0a0b3a05d1efed004f2ce71a01fc0cda29bc4e7",
+    "group": "Population",
+    "description": "Weekly and cumulative deaths by age run from 2020 through week 51 of 2024, overlapping the other releases.",
+    "format": "csv"
+  },
+  {
+    "id": "rki-deaths-2025",
+    "title": "RKI · German deaths, 2025 snapshot",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/825c9937539fcb423c8214c7745a0f3c59a84d80/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "52428e6cc837701256cf1f711b3bb03ce47243e84c2d2a84a6ef19a582fecc90",
+    "group": "Population",
+    "description": "Weekly and cumulative deaths by age run from 2020 through week 52 of 2025, overlapping the other releases.",
+    "format": "csv"
+  },
+  {
+    "id": "rki-deaths-2026",
+    "title": "RKI · German deaths, 2026 snapshot",
+    "url": "https://raw.githubusercontent.com/robert-koch-institut/COVID-19-Todesfaelle_in_Deutschland/c3c5b6d2049626b9d5364aa02f04eb5aeb286146/COVID-19-Todesfaelle_Altersgruppen.csv",
+    "sha256": "e532bfc9e1188fb6aafbb1ad5e8f96a20e0bdabac43c42266cc45aec696ebd82",
+    "group": "Population",
+    "description": "Weekly and cumulative deaths by age run from 2020 through week 50 of 2026, overlapping the other releases.",
+    "format": "csv"
+  },
+  {
+    "title": "Axfors et al. · Hydroxychloroquine trials",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8050319.1/41467_2021_22446_MOESM4_ESM.xlsx",
+    "paper": "https://doi.org/10.1038/s41467-021-22446-z",
+    "description": "Axfors et al. (2021). Trial-level arm sizes and mortality counts repeated across figures of a meta-analysis. The original source workbook predates an author correction.",
+    "license": "CC BY 4.0",
+    "sha256": "7238610e9ca0cc3d470e44bfda32c3e42b47077f928769eb78a59d1a3370a88a",
+    "id": "axfors-hcq",
+    "group": "Research",
+    "format": "xlsx"
+  },
+  {
+    "title": "Stowe et al. · Omicron and Delta hospitalisation",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9523190.2/41467_2022_33378_MOESM2_ESM.xlsx",
+    "paper": "https://doi.org/10.1038/s41467-022-33378-7",
+    "description": "Stowe et al. (2022). Supplementary Table 17. Grouped counts, vaccine effectiveness estimates and confidence intervals by population and outcome.",
+    "license": "CC BY 4.0",
+    "sha256": "a89ec8536cd1176235c1c129d244dd21f7653a46376405b0429a40ba16084a3b",
+    "id": "stowe",
+    "group": "Research",
+    "format": "xlsx"
+  },
+  {
+    "title": "Al-Aly et al. · Long COVID after breakthrough infection",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9307472.1/41591_2022_1840_MOESM3_ESM.xlsx",
+    "paper": "https://doi.org/10.1038/s41591-022-01840-0",
+    "description": "Al-Aly et al. (2022). Supplementary Data 1. Grouped characteristics and standardized mean differences for long COVID comparisons. Many results are text-formatted.",
+    "license": "CC BY 4.0",
+    "sha256": "26ea46f699c9834af9cdb5faf4508bad879a5c1d4aefaf206812cd3055bab90f",
+    "id": "al-aly",
+    "group": "Research",
+    "format": "xlsx"
+  },
+  {
+    "title": "Pongrácz et al. · Antibody response",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13490519.1/41598_2026_64190_MOESM2_ESM.xlsx",
+    "paper": "https://doi.org/10.1038/s41598-026-64190-8",
+    "description": "Pongrácz et al. (2026). Supplementary Material 2. Table S1 contains group summaries of antibody responses by prior immune status and follow-up.",
+    "license": "CC BY 4.0",
+    "sha256": "8f80216dc41b9c1b857c45b29b47e4a684bc740e405666a04558a3405c1bca27",
+    "id": "pongracz",
+    "group": "Research",
+    "format": "xlsx"
+  },
+  {
+    "title": "Bellusci et al. · Antibody measurements",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9358642.2/41467_2022_32298_MOESM4_ESM.xlsx",
+    "paper": "https://doi.org/10.1038/s41467-022-32298-w",
+    "description": "Bellusci et al. (2022). Source data for figures 1–3. Anonymous antibody measurements grouped by vaccine dose, time point and variant. Several figure panels may reuse the same measurements.",
+    "license": "CC BY 4.0",
+    "sha256": "b032d149a1955dea91c934e25894c7b1d32237fec592591778fb3bd7bede26a9",
+    "id": "bellusci",
+    "group": "Research",
+    "format": "xlsx"
+  },
+  {
+    "title": "Chalkias et al. · Moderna booster summaries",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC10447540.1/41467_2023_38892_MOESM3_ESM.xlsx",
+    "paper": "https://doi.org/10.1038/s41467-023-38892-w",
+    "description": "Chalkias et al. (2023). Source data for figures 1 and S5–S7. Antibody response summaries from a bivalent and original Moderna booster comparison. Many columns contain only a few values.",
+    "license": "CC BY 4.0",
+    "sha256": "474c1562d09d9c15a0ecce674494331f15fdd1af9cadc8d78933462c87d4307f",
+    "id": "chalkias",
+    "group": "Research",
+    "format": "xlsx"
+  },
+  {
+    "id": "moderna-adeff",
+    "title": "Moderna · P301 · S3 efficacy events (ADEFF)",
+    "group": "Clinical",
+    "sha256": "116f2a83db5f73c2eb6f2c81f982fb0b27bf4bce09d8604924e17457b2125d61",
+    "description": "Recorded age in file order. Other variables, identifiers and assignment codes were excluded.",
+    "url": "https://clinicaltrials.gov/study/NCT04470427",
+    "format": "xpt"
+  },
+  {
+    "id": "moderna-dm",
+    "title": "Moderna · P301 · S3 demographics and disposition (DM)",
+    "group": "Clinical",
+    "sha256": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "description": "Recorded age in file order. Other variables, identifiers and assignment codes were excluded.",
+    "url": "https://clinicaltrials.gov/study/NCT04470427",
+    "format": "xpt"
+  },
+  {
+    "id": "pfizer-s1",
+    "title": "Pfizer · C4591001 · S1 subject-level analysis (ADSL)",
+    "group": "Clinical",
+    "sha256": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "description": "Recorded age in file order. Other variables, identifiers and assignment codes were excluded.",
+    "url": "https://clinicaltrials.gov/study/NCT04368728",
+    "format": "xpt"
+  },
+  {
+    "id": "pfizer-s6",
+    "title": "Pfizer · C4591001 · S6 subject-level analysis (ADSL)",
+    "group": "Clinical",
+    "sha256": "8af0e015af9c70353853576a589211c6215566b263639ba7ca6a4fefe9f355cb",
+    "description": "Recorded age in file order. Other variables, identifiers and assignment codes were excluded.",
+    "url": "https://clinicaltrials.gov/study/NCT04368728",
+    "format": "xpt"
+  },
+  {
+    "id": "moderna-adsl",
+    "title": "Moderna · P301 · S3 subject data (ADSL, archived JMP only)",
+    "group": "Clinical",
+    "sha256": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "description": "Baseline height, weight and derived BMI in file order. No allocation numbers or identifiers.",
+    "url": "https://clinicaltrials.gov/study/NCT04470427",
+    "format": "jmp"
+  },
+  {
+    "id": "ihu",
+    "title": "Fournier et al. · Marseille cohort",
+    "group": "Clinical",
+    "sha256": "748269ffdaada48c2fd70d132b5a5402e97b36f341de4b05283948de16b597e2",
+    "description": "Recorded age in file order. Other variables, identifiers and assignment codes were excluded.",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8803903/",
+    "format": "xlsx"
+  }
+]

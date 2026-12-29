@@ -20,7 +20,7 @@ class CatalogueTest(unittest.TestCase):
         self.assertGreaterEqual(len(self.rows), 400)
         reports = json.loads((mod.HERE / "reports.json").read_text(encoding="utf-8"))
         self.assertEqual(
-            {r["id"] for r in reports} | {"flu", "mortality", "fauci"},
+            {r["id"] for r in reports} | {"flu", "mortality", "fauci", "synthetic"},
             {tag for row in self.rows for tag in row["reports"]},
         )
         self.assertEqual({r["stage"] for r in self.rows}, {"Assessed", "Cited"})

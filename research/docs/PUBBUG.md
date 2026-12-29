@@ -1,5 +1,7 @@
 # PubBug numerical replay
 
+The separate [random number screen](SYNTHETIC.md) uses a newer pin for the statistical reference sequences. The arithmetic calculator below remains unchanged.
+
 COVID Lens supplies explicit numbers and printed precision to the [PubBug proof calculator](https://github.com/dnncha/pubbug/blob/bcc1caa090725979751f8b8b1f119720918ccbdb/src/lib/proof.ts). Lens owns source selection, extraction and interpretation. The replay can check the arithmetic for the supplied numbers. Two calculators can agree while using the wrong population or an incorrectly extracted value.
 
 ## Try a replay
