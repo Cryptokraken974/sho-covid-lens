@@ -300,6 +300,14 @@ async function run() {
     await page.locator("aside a.btn").click();
     await page.waitForURL(/papers\/\?report=public-statements#submit/);
     await testPapers(page);
+    await check("missing-assessments/", [320, 375, 700, 931, 1280]);
+    await checkSources("missing-assessments");
+    await page.goto(base + "missing-assessments/");
+    await page.selectOption('[name="clock"]', "since_second");
+    await page.selectOption('[name="delay"]', "28");
+    await page.reload();
+    assert.match(await page.innerText('#clinical [data-choice]:visible'), /Eight received/);
+    assert.match(await page.innerText('#timing [data-choice]:visible'), /7 \/ 190,795/);
     await check("trial-day-zero/", [320, 375, 700, 931, 1280]);
     await checkSources("trial-day-zero");
     await page.goto(base + "trial-day-zero/");

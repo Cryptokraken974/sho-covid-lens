@@ -1,0 +1,278 @@
+{
+  "order": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "scope": "P301 S3. Randomized, dosed participants. Deaths from the first dose through the recorded blinded period end or 26 March 2021, whichever comes first. The subgroup uses significant Part A missing endpoint assessment flags. Counts by code overlap.",
+  "people": [
+    1921,
+    2174
+  ],
+  "deaths": [
+    8,
+    1
+  ],
+  "flags": 5215,
+  "flags_in_deaths": 12,
+  "people_by_flag_count": {
+    "1": 7,
+    "2": 1,
+    "3": 1
+  },
+  "codes": {
+    "P07.01": {
+      "label": "Blood sample missed",
+      "flags": 252,
+      "people": [
+        99,
+        125
+      ],
+      "flags_in_deaths": 1,
+      "deaths": 1
+    },
+    "P07.02": {
+      "label": "Insufficient serum volume",
+      "flags": 3,
+      "people": [
+        0,
+        3
+      ],
+      "flags_in_deaths": 0,
+      "deaths": 0
+    },
+    "P07.03": {
+      "label": "At least two consecutive diary days missed",
+      "flags": 2487,
+      "people": [
+        1040,
+        1194
+      ],
+      "flags_in_deaths": 6,
+      "deaths": 5
+    },
+    "P07.04": {
+      "label": "Entire post-dose diary missed",
+      "flags": 238,
+      "people": [
+        117,
+        120
+      ],
+      "flags_in_deaths": 0,
+      "deaths": 0
+    },
+    "P07.05": {
+      "label": "Samples missed during 28-day follow-up of suspected COVID-19",
+      "flags": 16,
+      "people": [
+        8,
+        8
+      ],
+      "flags_in_deaths": 1,
+      "deaths": 1
+    },
+    "P07.06": {
+      "label": "Nasopharyngeal swab missed",
+      "flags": 134,
+      "people": [
+        61,
+        71
+      ],
+      "flags_in_deaths": 1,
+      "deaths": 1
+    },
+    "P07.07": {
+      "label": "Saliva collection missed",
+      "flags": 290,
+      "people": [
+        48,
+        150
+      ],
+      "flags_in_deaths": 1,
+      "deaths": 1
+    },
+    "P07.08": {
+      "label": "Saliva missed after confirmed infection",
+      "flags": 53,
+      "people": [
+        4,
+        43
+      ],
+      "flags_in_deaths": 0,
+      "deaths": 0
+    },
+    "P07.09": {
+      "label": "Sample date or time missing",
+      "flags": 29,
+      "people": [
+        11,
+        16
+      ],
+      "flags_in_deaths": 0,
+      "deaths": 0
+    },
+    "P07.10": {
+      "label": "30-minute diary incomplete",
+      "flags": 1711,
+      "people": [
+        821,
+        790
+      ],
+      "flags_in_deaths": 2,
+      "deaths": 2
+    },
+    "P08.13": {
+      "label": "Missed tests during follow-up of suspected COVID-19",
+      "flags": 2,
+      "people": [
+        2,
+        0
+      ],
+      "flags_in_deaths": 0,
+      "deaths": 0
+    }
+  },
+  "review": {
+    "timing": {
+      "method": "Use the date prefixed to each SUPPDV decision rationale. Count each person once if any qualifying review meets the cutoff. The stricter window retains survivors and requires review before death for those who died. These dates reflect review, not first knowledge. Participants had unequal time to accumulate a review.",
+      "dated_flags": 5215,
+      "undated_flags": 0,
+      "undated_people": [
+        0,
+        0
+      ],
+      "review_before_deviation": 5,
+      "by_blind_end": {
+        "people": [
+          1390,
+          1424
+        ],
+        "deaths": [
+          6,
+          0
+        ]
+      },
+      "also_before_death": {
+        "people": [
+          1390,
+          1424
+        ],
+        "deaths": [
+          6,
+          0
+        ]
+      },
+      "also_after_or_on_deviation_and_dose": {
+        "people": [
+          1389,
+          1420
+        ],
+        "deaths": [
+          6,
+          0
+        ]
+      }
+    },
+    "dv_matches": 5215,
+    "suppdv_matches": 5215,
+    "minor_include_all": 5215,
+    "duplicates_person_code_day": 0,
+    "dated_before_death": 12,
+    "severity_agreements": 12,
+    "decision_dates_after_death": 5,
+    "decision_dates_after_cutoff": 4,
+    "per_protocol": 8,
+    "excluded_missing_dose_two": 1,
+    "why": "All 12 decision notes record agreement between PPD and Moderna. None explains why an assessment was missed. The dates in these notes refer to review, not necessarily when staff first knew of a gap.",
+    "classification": "The significance field says SIGNIFICANT. The separate severity instruction says to retain the record in all analyses as a minor deviation. Other eligibility criteria still apply."
+  },
+  "diary": {
+    "flags": 8,
+    "people": 7,
+    "daily_by_dose": [
+      3,
+      3
+    ],
+    "expected_home_days": 42,
+    "source_confirmed_home_days": 18,
+    "source_clinic_items_not_done": 17,
+    "source_method": "Cross-check each absent home day against ten symptom entries in FACE and the temperature in VS, all explicitly marked NOT DONE. Check those same eleven items for each 30-minute flag. FACE does not provide an omission reason field.",
+    "empty_home_days": 18,
+    "confirmed_consecutive_gaps": 6,
+    "clinic_flags": 2,
+    "clinic_no_reaction_entries": 1,
+    "clinic_partial_reaction_entries": 1,
+    "post_dose_vital_sets": 2,
+    "clinic_temperature_present": 1,
+    "method": "The protocol describes a supervised 30-minute diary check followed by seven home entries starting on the dosing day. Use the dose in P07.03 and match P07.10 to the dose date. Count participant-reported symptoms and temperature in ADAR. Exclude investigator records and medication use.",
+    "limit": "A diary gap does not establish that observation was skipped. Vital signs include blood pressure, pulse, respiration and temperature. A post-dose label alone cannot establish the exact duration of observation."
+  },
+  "samples": {
+    "flags": 4,
+    "people": 3,
+    "same_day_result": 4,
+    "same_day_result_and_not_done": 1,
+    "undated_saliva_not_done": 16,
+    "undated_saliva_negative_reason": 8,
+    "method": "Match on person and deviation date, using serum for a blood flag, swabbed material for suspected illness or a swab flag, and saliva for a saliva flag. Count nonblank SARS-CoV-2 results in IS or MB.",
+    "limit": "A result can come from a different specimen or visit. One swab date also has a separate not-done record. Undated saliva records give some reasons for noncollection, but cannot be tied to a specific deviation."
+  },
+  "interpretation": "These are gaps in solicited reaction diaries and specimen collection. The nine deaths themselves have recorded dates. The subgroup is defined after randomization. Its arm split alone cannot establish cause, intent or a treatment effect.",
+  "sources": [
+    {
+      "title": "Moderna P301 protocol, amendment 10, p. 96. Later description of the Part A diary schedule",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/Prot_000.pdf#page=96"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · ADSL",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · DM",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · DV",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342565532"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · ADDV",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342599132"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · SUPPDV",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342620732"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · IS",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342630332"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · MB",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342572732"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · VS",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342498332"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · ADAR",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342493532"
+    },
+    {
+      "title": "FDA release · Moderna P301 S3 · FACE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342503132"
+    }
+  ],
+  "sha256": {
+    "adsl": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "dm": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "dv": "dd3c168811a64a1c16dacb67d130b7a6594e8e93739a8d01ba39104a69f79843",
+    "addv": "864d7f15827538ad58442f804a7922f8fac23399f4cb1611ef83db735720f3ae",
+    "suppdv": "19c53724c705a8aefc018df544ea549899d06123bbc4d4b32b563c4bfa9fd5d8",
+    "is": "2278ce343eb9093b5503a62fd5b01819d3821dadee6cadab6230ca08fa963a5f",
+    "mb": "46e468b9bed54e9f0564c731793cc504f28a21ed67c7d29853f753028dd689ce",
+    "vs": "f01680fe3867289a1611299c9024e41c327a5f4ba9fc76eaab1af28536711976",
+    "adar": "f43d04b93ce171fd9194c0146efba0fab40529fae17bbb8bc8b0a35830b6192f",
+    "face": "78b3253eebd219ebfb64bf37e69dc035c3f6e3853bcc9c88d09c44dfdcaaa459"
+  }
+}

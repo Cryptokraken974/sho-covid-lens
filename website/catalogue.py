@@ -402,6 +402,9 @@ def catalogue():
     for brand in ("pfizer", "moderna", "az"):
         for doc in _read(f"trial-integrity/{brand}_day0")["sources"]:
             library.add(doc["url"], doc["title"], report="trial-day-zero", assessed=True)
+    for item in ("moderna_assessments", "assessment_reasons", "pfizer_assessments", "az_assessments"):
+        for doc in _read(f"trial-integrity/{item}")["sources"]:
+            library.add(doc["url"], doc["title"], report="missing-assessments", assessed=True)
     for source in _read("synthetic/sources"):
         library.add(source["url"], source.get("article", source["title"]), report="synthetic",
                     assessed=source["group"] != "Clinical", doi=source.get("doi",""),

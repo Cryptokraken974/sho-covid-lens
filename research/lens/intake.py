@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "missing-assessments": {
+        "title": "Missed assessments and deaths",
+        "summary": "Trial diary gaps, missing samples, fatal events and timing.",
+        "question": "Can the source verify a missing assessment, its cause or the sequence of events?",
+    },
     "trial-day-zero": {
         "title": "Vaccine trials from day 0",
         "summary": "First-dose events, exclusions, deviations, censoring and unblinding.",

@@ -1,0 +1,267 @@
+{
+  "trial": "D8110C00001",
+  "order": [
+    "AZD1222",
+    "Placebo"
+  ],
+  "status": "Not estimable",
+  "summary": "The public tables do not link deaths to missed assessments. Neither the number of deaths after a missed assessment nor their causes, timing, ages, sex or medical histories can be recovered from these totals.",
+  "deaths_after_missed_assessment": null,
+  "safety": {
+    "people": [
+      21587,
+      10793
+    ],
+    "deaths": [
+      62,
+      33
+    ],
+    "serious_ae_people": [
+      1039,
+      467
+    ]
+  },
+  "safety_scope": "Deaths cover the full safety population by treatment received, from first injection through the two-year study including unblinded follow-up. The registry labels adverse events as blinded only.",
+  "diary": {
+    "people": [
+      2037,
+      1013
+    ],
+    "rows": [
+      {
+        "domain": "local",
+        "dose": "first",
+        "analyzed": [
+          1830,
+          920
+        ],
+        "gap": [
+          207,
+          93
+        ],
+        "gap_pct": [
+          10.16,
+          9.18
+        ]
+      },
+      {
+        "domain": "local",
+        "dose": "second",
+        "analyzed": [
+          1829,
+          908
+        ],
+        "gap": [
+          208,
+          105
+        ],
+        "gap_pct": [
+          10.21,
+          10.37
+        ]
+      },
+      {
+        "domain": "local",
+        "dose": "any",
+        "analyzed": [
+          1944,
+          979
+        ],
+        "gap": [
+          93,
+          34
+        ],
+        "gap_pct": [
+          4.57,
+          3.36
+        ]
+      },
+      {
+        "domain": "systemic",
+        "dose": "first",
+        "analyzed": [
+          1842,
+          924
+        ],
+        "gap": [
+          195,
+          89
+        ],
+        "gap_pct": [
+          9.57,
+          8.79
+        ]
+      },
+      {
+        "domain": "systemic",
+        "dose": "second",
+        "analyzed": [
+          1821,
+          905
+        ],
+        "gap": [
+          216,
+          108
+        ],
+        "gap_pct": [
+          10.6,
+          10.66
+        ]
+      },
+      {
+        "domain": "systemic",
+        "dose": "any",
+        "analyzed": [
+          1947,
+          980
+        ],
+        "gap": [
+          90,
+          33
+        ],
+        "gap_pct": [
+          4.42,
+          3.26
+        ]
+      }
+    ],
+    "definition": "Participants in the reaction diary substudy minus those analyzed for that symptom category and dose. Percentages use the whole substudy arm. Local and systemic gaps can overlap.",
+    "limits": "The gaps do not count missed diary days or documented deviations. A participant with partial entries could still be analyzed. A second-dose gap can include someone who never received dose two. Individual reasons are unavailable."
+  },
+  "mortality_figure": {
+    "all_cause_start": [
+      20689,
+      10353
+    ],
+    "covid_start": [
+      20690,
+      10353
+    ],
+    "scope": "Figure 2, baseline seronegative participants by assignment, censored at outside vaccination. The starting counts were read from the plotted risk tables.",
+    "note": "One AZD1222 participant had an incomplete death date and was excluded from the all-cause mortality analysis. Table S1 instead censored a partial death date at 21 March 2023 for safety follow-up. The documents do not establish a missed diary or an omission from safety counts."
+  },
+  "japan": {
+    "people": [
+      192,
+      64
+    ],
+    "deaths": [
+      0,
+      0
+    ],
+    "serious_ae_people": [
+      3,
+      3
+    ],
+    "local_first": [
+      192,
+      64
+    ],
+    "systemic_first": [
+      192,
+      64
+    ]
+  },
+  "registry": [
+    {
+      "id": "NCT04516746",
+      "trial": "D8110C00001",
+      "results": true,
+      "sha256": "dc867f67db9a2cdbb153e1cd282d4b56987c29dc8c320092d869e1e341f0619b"
+    },
+    {
+      "id": "NCT04568031",
+      "trial": "D8111C00002",
+      "results": true,
+      "sha256": "f645eb5fdfb75f9b850ac9937bb73e4ffbbb71f90dd426ad3fa8397dc6fa1aae"
+    },
+    {
+      "id": "NCT05057897",
+      "trial": "D8111C00010",
+      "results": true,
+      "sha256": "5c1b7e42664d0b7013bff5137abe81147e422fe22e01ba5442dc51a5405e6455"
+    },
+    {
+      "id": "NCT04973449",
+      "trial": "D7220C00001",
+      "results": true,
+      "sha256": "5c66d005378d1a171a75d384ff4136410947126004ad912eff5d8bc70a398949"
+    },
+    {
+      "id": "NCT04324606",
+      "trial": "COV001",
+      "results": false,
+      "sha256": "6172b264565fd3c36bf028cc9b1cb0f8bd3223c099d7efa191c5389dbc3831a9"
+    },
+    {
+      "id": "NCT04400838",
+      "trial": "COV002",
+      "results": false,
+      "sha256": "47dc9f844f483b0917e4099f0d64dd6e437cf635637cbe6495b187a812242910"
+    },
+    {
+      "id": "NCT04536051",
+      "trial": "COV003",
+      "results": false,
+      "sha256": "87fa87b889606b7233f392f85f35c9201d45e6bf6e273aa6751665f768c4c6a6"
+    },
+    {
+      "id": "NCT04444674",
+      "trial": "COV005",
+      "results": false,
+      "sha256": "7ae2dec6da358cf65faf3783d62ec59b95dc3bbb9fa8a9d2b68770fe85d79c3d"
+    },
+    {
+      "id": "NCT04816019",
+      "trial": "COV008",
+      "results": false,
+      "sha256": "1e6aa2b48ef654cd6f97a4816d9ef06ab587b62cd6efb85bffa5f0741dc0f411"
+    },
+    {
+      "id": "NCT04540393",
+      "trial": "D8111C00001",
+      "results": false,
+      "sha256": "512290f3e85eed27998fc44f222c1f37973263bb268092b093d05eec597b01db"
+    }
+  ],
+  "methods": [
+    "The substudy was scheduled to record local and systemic symptoms for days 1–7 after each dose on days 2–8. The analysis plan calls for censoring at unblinding or outside vaccination during this window. It does not assign individual reasons for denominator gaps.",
+    "Section 9.2 refers to a separate deviation plan and excludes non-important deviations from planned summaries and listings. A planned listing does not establish that it was released.",
+    "Ten ClinicalTrials.gov records were screened. Four had posted results. Japan reported no deaths. The other two studies involved vaccinated cohorts or mixed regimens. None supplied the necessary linkage. Missing registry results do not imply missing publications.",
+    "A matching check needs dated diary entries, required visits, specimen collection, deviation reasons, doses, unblinding and deaths linked by participant. The US trial registry describes controlled access by approved request."
+  ],
+  "sources": [
+    {
+      "title": "D8110C00001 · outcome 4, adverse events and data sharing",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results"
+    },
+    {
+      "title": "EU results · local and systemic reactions by dose",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005226-28/results"
+    },
+    {
+      "title": "Analysis plan · p. 17, censoring",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=17"
+    },
+    {
+      "title": "Analysis plan · p. 42, deviation reporting",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=42"
+    },
+    {
+      "title": "Analysis plan · pp. 72–73, diary schedule",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=72"
+    },
+    {
+      "title": "Two-year follow-up · Figure 2, pp. 9–10",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf#page=9"
+    },
+    {
+      "title": "Supplement · Table S1, p. 5 (ZIP)",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip"
+    },
+    {
+      "title": "Japan · outcomes 2–3 and adverse events",
+      "url": "https://clinicaltrials.gov/study/NCT04568031?tab=results"
+    }
+  ]
+}

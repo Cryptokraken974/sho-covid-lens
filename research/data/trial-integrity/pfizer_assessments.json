@@ -1,0 +1,951 @@
+{
+  "order": [
+    "BNT162b2",
+    "Placebo"
+  ],
+  "people": [
+    23161,
+    23159
+  ],
+  "deaths": [
+    16,
+    15
+  ],
+  "person_days": [
+    3154828,
+    3107128
+  ],
+  "direct": {
+    "people": [
+      1124,
+      1211
+    ],
+    "deaths": [
+      3,
+      1
+    ],
+    "others": [
+      22037,
+      21948
+    ],
+    "other_deaths": [
+      13,
+      14
+    ],
+    "same_day": [
+      0,
+      1
+    ],
+    "earlier": [
+      3,
+      0
+    ],
+    "earlier_28d": [
+      3,
+      0
+    ],
+    "time": {
+      "1": {
+        "after_days": [
+          121447,
+          122012
+        ],
+        "after_deaths": [
+          3,
+          0
+        ],
+        "remaining_days": [
+          3033381,
+          2985116
+        ],
+        "remaining_deaths": [
+          13,
+          15
+        ]
+      },
+      "7": {
+        "after_days": [
+          114776,
+          114800
+        ],
+        "after_deaths": [
+          3,
+          0
+        ],
+        "remaining_days": [
+          3040052,
+          2992328
+        ],
+        "remaining_deaths": [
+          13,
+          15
+        ]
+      },
+      "28": {
+        "after_days": [
+          92014,
+          90488
+        ],
+        "after_deaths": [
+          3,
+          0
+        ],
+        "remaining_days": [
+          3062814,
+          3016640
+        ],
+        "remaining_deaths": [
+          13,
+          15
+        ]
+      }
+    }
+  },
+  "including_illness_visit": {
+    "people": [
+      1737,
+      1703
+    ],
+    "deaths": [
+      4,
+      2
+    ],
+    "others": [
+      21424,
+      21456
+    ],
+    "other_deaths": [
+      12,
+      13
+    ],
+    "same_day": [
+      0,
+      1
+    ],
+    "earlier": [
+      4,
+      1
+    ],
+    "earlier_28d": [
+      4,
+      1
+    ],
+    "time": {
+      "1": {
+        "after_days": [
+          192308,
+          176704
+        ],
+        "after_deaths": [
+          4,
+          1
+        ],
+        "remaining_days": [
+          2962520,
+          2930424
+        ],
+        "remaining_deaths": [
+          12,
+          14
+        ]
+      },
+      "7": {
+        "after_days": [
+          181966,
+          166553
+        ],
+        "after_deaths": [
+          4,
+          1
+        ],
+        "remaining_days": [
+          2972862,
+          2940575
+        ],
+        "remaining_deaths": [
+          12,
+          14
+        ]
+      },
+      "28": {
+        "after_days": [
+          146471,
+          132152
+        ],
+        "after_deaths": [
+          4,
+          1
+        ],
+        "remaining_days": [
+          3008357,
+          2974976
+        ],
+        "remaining_deaths": [
+          12,
+          14
+        ]
+      }
+    }
+  },
+  "by_type": {
+    "diary": {
+      "people": [
+        527,
+        543
+      ],
+      "deaths": [
+        3,
+        0
+      ],
+      "others": [
+        22634,
+        22616
+      ],
+      "other_deaths": [
+        13,
+        15
+      ],
+      "same_day": [
+        0,
+        0
+      ],
+      "earlier": [
+        3,
+        0
+      ],
+      "earlier_28d": [
+        3,
+        0
+      ]
+    },
+    "acute": {
+      "people": [
+        77,
+        64
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "others": [
+        23084,
+        23095
+      ],
+      "other_deaths": [
+        16,
+        15
+      ],
+      "same_day": [
+        0,
+        0
+      ],
+      "earlier": [
+        0,
+        0
+      ],
+      "earlier_28d": [
+        0,
+        0
+      ]
+    },
+    "swab": {
+      "people": [
+        470,
+        542
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "others": [
+        22691,
+        22617
+      ],
+      "other_deaths": [
+        16,
+        14
+      ],
+      "same_day": [
+        0,
+        1
+      ],
+      "earlier": [
+        0,
+        0
+      ],
+      "earlier_28d": [
+        0,
+        0
+      ]
+    },
+    "serology": {
+      "people": [
+        73,
+        104
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "others": [
+        23088,
+        23055
+      ],
+      "other_deaths": [
+        16,
+        15
+      ],
+      "same_day": [
+        0,
+        0
+      ],
+      "earlier": [
+        0,
+        0
+      ],
+      "earlier_28d": [
+        0,
+        0
+      ]
+    },
+    "illness_visit": {
+      "people": [
+        712,
+        598
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "others": [
+        22449,
+        22561
+      ],
+      "other_deaths": [
+        15,
+        14
+      ],
+      "same_day": [
+        0,
+        0
+      ],
+      "earlier": [
+        1,
+        1
+      ],
+      "earlier_28d": [
+        1,
+        1
+      ]
+    }
+  },
+  "diary": {
+    "people": [
+      6171,
+      6167
+    ],
+    "deaths": [
+      8,
+      3
+    ],
+    "status_days": 171331,
+    "post_blind_days_omitted": 7,
+    "doses": 24481,
+    "complete_seven_day_status": 24467,
+    "thresholds": {
+      "dv": {
+        "people": [
+          448,
+          461
+        ],
+        "deaths": [
+          3,
+          0
+        ],
+        "others": [
+          5723,
+          5706
+        ],
+        "other_deaths": [
+          5,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          3,
+          0
+        ],
+        "earlier_28d": [
+          3,
+          0
+        ]
+      },
+      "1": {
+        "people": [
+          3578,
+          3791
+        ],
+        "deaths": [
+          7,
+          0
+        ],
+        "others": [
+          2593,
+          2376
+        ],
+        "other_deaths": [
+          1,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          7,
+          0
+        ],
+        "earlier_28d": [
+          7,
+          0
+        ]
+      },
+      "2": {
+        "people": [
+          1795,
+          2044
+        ],
+        "deaths": [
+          5,
+          0
+        ],
+        "others": [
+          4376,
+          4123
+        ],
+        "other_deaths": [
+          3,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          5,
+          0
+        ],
+        "earlier_28d": [
+          5,
+          0
+        ],
+        "time": {
+          "1": {
+            "after_days": [
+              208823,
+              229455
+            ],
+            "after_deaths": [
+              5,
+              0
+            ],
+            "remaining_days": [
+              631012,
+              593213
+            ],
+            "remaining_deaths": [
+              3,
+              3
+            ]
+          },
+          "7": {
+            "after_days": [
+              198055,
+              217197
+            ],
+            "after_deaths": [
+              5,
+              0
+            ],
+            "remaining_days": [
+              641780,
+              605471
+            ],
+            "remaining_deaths": [
+              3,
+              3
+            ]
+          },
+          "28": {
+            "after_days": [
+              160513,
+              174512
+            ],
+            "after_deaths": [
+              5,
+              0
+            ],
+            "remaining_days": [
+              679322,
+              648156
+            ],
+            "remaining_deaths": [
+              3,
+              3
+            ]
+          }
+        }
+      },
+      "3": {
+        "people": [
+          1038,
+          1176
+        ],
+        "deaths": [
+          4,
+          0
+        ],
+        "others": [
+          5133,
+          4991
+        ],
+        "other_deaths": [
+          4,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          4,
+          0
+        ],
+        "earlier_28d": [
+          4,
+          0
+        ]
+      },
+      "7": {
+        "people": [
+          431,
+          439
+        ],
+        "deaths": [
+          3,
+          0
+        ],
+        "others": [
+          5740,
+          5728
+        ],
+        "other_deaths": [
+          5,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          3,
+          0
+        ],
+        "earlier_28d": [
+          3,
+          0
+        ],
+        "time": {
+          "1": {
+            "after_days": [
+              49012,
+              48037
+            ],
+            "after_deaths": [
+              3,
+              0
+            ],
+            "remaining_days": [
+              790823,
+              774631
+            ],
+            "remaining_deaths": [
+              5,
+              3
+            ]
+          },
+          "7": {
+            "after_days": [
+              46429,
+              45403
+            ],
+            "after_deaths": [
+              3,
+              0
+            ],
+            "remaining_days": [
+              793406,
+              777265
+            ],
+            "remaining_deaths": [
+              5,
+              3
+            ]
+          },
+          "28": {
+            "after_days": [
+              37468,
+              36276
+            ],
+            "after_deaths": [
+              3,
+              0
+            ],
+            "remaining_days": [
+              802367,
+              786392
+            ],
+            "remaining_deaths": [
+              5,
+              3
+            ]
+          }
+        }
+      },
+      "consecutive_2": {
+        "people": [
+          1293,
+          1485
+        ],
+        "deaths": [
+          4,
+          0
+        ],
+        "others": [
+          4878,
+          4682
+        ],
+        "other_deaths": [
+          4,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          4,
+          0
+        ],
+        "earlier_28d": [
+          4,
+          0
+        ],
+        "time": {
+          "1": {
+            "after_days": [
+              151193,
+              165121
+            ],
+            "after_deaths": [
+              4,
+              0
+            ],
+            "remaining_days": [
+              688642,
+              657547
+            ],
+            "remaining_deaths": [
+              4,
+              3
+            ]
+          },
+          "7": {
+            "after_days": [
+              143437,
+              156222
+            ],
+            "after_deaths": [
+              4,
+              0
+            ],
+            "remaining_days": [
+              696398,
+              666446
+            ],
+            "remaining_deaths": [
+              4,
+              3
+            ]
+          },
+          "28": {
+            "after_days": [
+              116430,
+              125271
+            ],
+            "after_deaths": [
+              4,
+              0
+            ],
+            "remaining_days": [
+              723405,
+              697397
+            ],
+            "remaining_deaths": [
+              4,
+              3
+            ]
+          }
+        }
+      },
+      "combined": {
+        "people": [
+          1424,
+          1610
+        ],
+        "deaths": [
+          4,
+          1
+        ],
+        "others": [
+          4747,
+          4557
+        ],
+        "other_deaths": [
+          4,
+          2
+        ],
+        "same_day": [
+          0,
+          1
+        ],
+        "earlier": [
+          4,
+          0
+        ],
+        "earlier_28d": [
+          4,
+          0
+        ],
+        "time": {
+          "1": {
+            "after_days": [
+              163941,
+              176417
+            ],
+            "after_deaths": [
+              4,
+              0
+            ],
+            "remaining_days": [
+              675894,
+              646251
+            ],
+            "remaining_deaths": [
+              4,
+              3
+            ]
+          },
+          "7": {
+            "after_days": [
+              155406,
+              166791
+            ],
+            "after_deaths": [
+              4,
+              0
+            ],
+            "remaining_days": [
+              684429,
+              655877
+            ],
+            "remaining_deaths": [
+              4,
+              3
+            ]
+          },
+          "28": {
+            "after_days": [
+              125792,
+              133436
+            ],
+            "after_deaths": [
+              4,
+              0
+            ],
+            "remaining_days": [
+              714043,
+              689232
+            ],
+            "remaining_deaths": [
+              4,
+              3
+            ]
+          }
+        }
+      }
+    },
+    "consecutive_2_by_dose": {
+      "1": {
+        "people": [
+          487,
+          481
+        ],
+        "deaths": [
+          2,
+          0
+        ],
+        "others": [
+          5684,
+          5686
+        ],
+        "other_deaths": [
+          6,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          2,
+          0
+        ],
+        "earlier_28d": [
+          2,
+          0
+        ]
+      },
+      "2": {
+        "people": [
+          1060,
+          1249
+        ],
+        "deaths": [
+          4,
+          0
+        ],
+        "others": [
+          5030,
+          4804
+        ],
+        "other_deaths": [
+          4,
+          3
+        ],
+        "same_day": [
+          0,
+          0
+        ],
+        "earlier": [
+          4,
+          0
+        ],
+        "earlier_28d": [
+          4,
+          0
+        ]
+      }
+    },
+    "person_days": [
+      839835,
+      822668
+    ],
+    "summary_sources": {
+      "seven_temperatures_missing": 935,
+      "unplanned_symptom_in_week": 0,
+      "unplanned_temperature_in_week": 0,
+      "ce_negative_with_later_medication_no": 685,
+      "ce_negative_with_medication_no_by_blind_end": 678,
+      "ce_not_done_with_later_medication_no": 3,
+      "ce_not_done_with_medication_no_by_blind_end": 3,
+      "documentation": "Pfizer's S1 define.xml assigns NOT DONE for an unassessed symptom. The reviewer guide allows eligible unplanned assessments but excludes those without diary data. It lists the two last-day symptom questions on form p. 102 as not submitted. No rule converting a missing week to 11 negative summaries was verified.",
+      "interpretation": "For each dose with seven missed days, check planned temperature status in VS and dated unscheduled FACE and VS entries on dose days 0–6. Separately link later investigator responses of no to the fever/pain medication question (FACE MEDTFVPN) by participant and dose reference. These responses cluster with negative summaries but cannot establish absence of symptoms. Later documentation can extend past blinding and does not change the mortality analysis."
+    },
+    "crosscheck": {
+      "dv_rows": 1298,
+      "dv_distinct_dates": 1270,
+      "seven_missed_days": 935,
+      "seven_by_arm": [
+        461,
+        474
+      ],
+      "seven_ce_negative_by_arm": [
+        344,
+        342
+      ],
+      "seven_with_all_ce_negative": 686,
+      "seven_with_all_ce_not_done": 249,
+      "dv_outside_diary_subset": 226,
+      "both": 857,
+      "dv_only": 413,
+      "daily_only": 78,
+      "both_with_ce_not_done": 231,
+      "both_with_all_ce_negative": 626,
+      "decedents_with_both": 3,
+      "decedents_with_both_and_all_ce_negative": 2
+    }
+  },
+  "methods": [
+    "C4591001 S1, phase 2/3 first enrollment (RAND1FL=Y) with a first injection date. Planned arm TRT01P. Count all deaths from VAX101DT through BDCSRDT inclusive. No delay after dose 1 or exclusion for efficacy eligibility.",
+    "Direct includes six exact DVTERM values for a wholly missed vaccination diary, missed acute reaction assessment, two uncollected nasal swab terms and two uncollected serology terms. The broader sensitivity adds the required potential COVID-19 illness visit missed. See TERMS in the script. All seven terms are classified Non-Important in DV. No specific saliva or partial diary omission code was identified. Pfizer has no matching Moderna severity filter here.",
+    "Count once per person per definition, using earliest in-window DVSTDTC. Types overlap. Same-day order is unknown. Dates can reference dose day rather than detection. The other group has no matching record and can include people never scheduled for an assessment.",
+    "Time split at 1, 7 or 28 days after the earliest qualifying date. All prior days, including the qualifying date, and all never-flagged time remain in the comparison. Death ends observation. These are descriptive checks of timing and opportunity, subject to illness, selection and differential follow-up.",
+    "Diary analysis uses REACTOFL=Y only. In FACE, use planned REACTOGENICITY OCCUR records for the ten core symptoms excluding hospitalization prompts. Count a missed day only when every one has FASTAT=NOT DONE with reason that the participant did not complete the electronic diary. This does not explain why. Omit dates after BDCSRDT. Thresholds count distinct FATPTNUM values within a dose, dated on the last required missing day. The consecutive variant requires adjacent days.",
+    "For an analogue to P07.03 use two consecutive missing diary days in one dose, and to P07.04 use seven. Per-dose denominators require a dated daily status for that dose. Combined replaces the diary deviation in direct with the two-consecutive-day rule, restricting to monitored people. Acute assessment is only a proxy for P07.10, swabs for P07.06 and serology for P07.01. No direct analogue for saliva, timing metadata, low volume or the 28-day sampling series.",
+    "Crosscheck counts distinct participant and reference date pairs, linking DVSTDTC to FARFTDTC and CERFTDTC. Compare seven explicit missed days with diary deviations, then inspect all 11 CE summaries for those with both. An all-negative CE summary can coexist with missing daily electronic entries. Verify derivation rules and alternative collection sources before interpreting this as clinical absence or an error. Dates can differ. The protocol link is a later edition for context only.",
+    "Post-assignment groups differ across trials. Sparse deaths and exploratory definitions cannot establish a treatment effect, missing death assessments, deliberate omission or fraud."
+  ],
+  "sha256": {
+    "s1": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "dv": "7d8b1494c281afb37fa06ca16b467eb25b2a28c8304cd07e339912e062feef50",
+    "ce": "b29d01bfdb3cc2bb9dc178b2123beac2b23baea160170e550ee126455ff35171",
+    "face": "4d01f2a266279e1cf0f3e8c1d72b19ed4fae010d8b397a472d14162a4410fe8d",
+    "vs": "f36ba29296c52b598cacf1f9e3b039f0b4b5db7595c341d586392694c4fdbeff"
+  },
+  "sources": [
+    {
+      "title": "Pfizer C4591001 S1 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "Pfizer C4591001 S1 DV",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083665902"
+    },
+    {
+      "title": "Pfizer C4591001 S1 CE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083704302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 FACE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083898702"
+    },
+    {
+      "title": "FDA clinical review · solicited reactions, pp. 59–60",
+      "url": "https://www.fda.gov/media/152256/download#page=59"
+    },
+    {
+      "title": "C4591001 later protocol · diary procedures, pp. 113–114",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/28/NCT04368728/Prot_000.pdf#page=113"
+    },
+    {
+      "title": "Pfizer C4591001 S1 VS · diary temperatures",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084011502"
+    },
+    {
+      "title": "Pfizer C4591001 S1 define.xml · COM.CE.VSD.CESTAT and CEREASND",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083603502"
+    },
+    {
+      "title": "Pfizer S1 clinical study data reviewer guide · pp. 19, 21, 26, 29",
+      "url": "https://phmpt.org/wp-content/uploads/2022/05/125742_S1_M5_c4591001-S-csdrg.pdf#page=21"
+    },
+    {
+      "title": "Pfizer S1 annotated case report form · last diary day, p. 102",
+      "url": "https://phmpt.org/wp-content/uploads/2022/05/125742_S1_M5_c4591001-S-acrf.pdf#page=102"
+    }
+  ]
+}

@@ -61,9 +61,14 @@ def require(ok, message):
         raise ValueError(message)
 
 
-def load(root, key, fields=None):
-    filename, _, digest = INPUTS[key]
-    options = (root, root / "trial-integrity-20261229", root / "moderna-day0")
+def load(root, key, fields=None, *, inputs=INPUTS):
+    filename, _, digest = inputs[key]
+    options = (
+        root,
+        root / "trial-integrity-20261229",
+        root / "moderna-day0",
+        root / "moderna-assessments",
+    )
     path = next(
         (
             base / (filename + ext)

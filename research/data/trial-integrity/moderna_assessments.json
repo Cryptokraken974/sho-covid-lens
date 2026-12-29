@@ -1,0 +1,919 @@
+{
+  "order": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "follow_up": {
+    "consecutive": {
+      "n": [
+        1040,
+        1194
+      ],
+      "deaths": [
+        4,
+        1
+      ],
+      "days": [
+        149792,
+        169173
+      ]
+    },
+    "within_28_latest": [
+      2,
+      2
+    ],
+    "ever": {
+      "n": [
+        1921,
+        2174
+      ],
+      "deaths": [
+        8,
+        1
+      ],
+      "days": [
+        283948,
+        314087
+      ]
+    },
+    "never": {
+      "n": [
+        13259,
+        12992
+      ],
+      "deaths": [
+        8,
+        14
+      ],
+      "days": [
+        1925716,
+        1851606
+      ]
+    },
+    "all": {
+      "n": [
+        15180,
+        15166
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "days": [
+        2209664,
+        2165693
+      ]
+    },
+    "prior_to_dose": [
+      66,
+      83
+    ],
+    "after_stop": [
+      3,
+      17
+    ],
+    "in_window": {
+      "n": [
+        1874,
+        2103
+      ],
+      "deaths": [
+        8,
+        1
+      ],
+      "days": [
+        277913,
+        304232
+      ]
+    },
+    "per_protocol": {
+      "n": [
+        1724,
+        1954
+      ],
+      "deaths": [
+        7,
+        1
+      ],
+      "days": [
+        260742,
+        286838
+      ]
+    },
+    "time": {
+      "1": {
+        "after": {
+          "n": [
+            1914,
+            2143
+          ],
+          "deaths": [
+            8,
+            1
+          ],
+          "days": [
+            241787,
+            252601
+          ]
+        },
+        "other": {
+          "n": [
+            15114,
+            15083
+          ],
+          "deaths": [
+            8,
+            14
+          ],
+          "days": [
+            1967877,
+            1913092
+          ]
+        }
+      },
+      "7": {
+        "after": {
+          "n": [
+            1904,
+            2132
+          ],
+          "deaths": [
+            8,
+            1
+          ],
+          "days": [
+            230367,
+            239835
+          ]
+        },
+        "other": {
+          "n": [
+            15175,
+            15160
+          ],
+          "deaths": [
+            8,
+            14
+          ],
+          "days": [
+            1979297,
+            1925858
+          ]
+        }
+      },
+      "14": {
+        "after": {
+          "n": [
+            1892,
+            2116
+          ],
+          "deaths": [
+            8,
+            1
+          ],
+          "days": [
+            217099,
+            224989
+          ]
+        },
+        "other": {
+          "n": [
+            15177,
+            15162
+          ],
+          "deaths": [
+            8,
+            14
+          ],
+          "days": [
+            1992565,
+            1940704
+          ]
+        }
+      },
+      "28": {
+        "after": {
+          "n": [
+            1867,
+            2071
+          ],
+          "deaths": [
+            7,
+            1
+          ],
+          "days": [
+            190795,
+            195599
+          ]
+        },
+        "other": {
+          "n": [
+            15178,
+            15164
+          ],
+          "deaths": [
+            9,
+            14
+          ],
+          "days": [
+            2018869,
+            1970094
+          ]
+        }
+      },
+      "56": {
+        "after": {
+          "n": [
+            1784,
+            1907
+          ],
+          "deaths": [
+            5,
+            0
+          ],
+          "days": [
+            139494,
+            139656
+          ]
+        },
+        "other": {
+          "n": [
+            15180,
+            15166
+          ],
+          "deaths": [
+            11,
+            15
+          ],
+          "days": [
+            2070170,
+            2026037
+          ]
+        }
+      }
+    },
+    "landmarks": {
+      "0": {
+        "prior": {
+          "n": [
+            66,
+            83
+          ],
+          "deaths": [
+            0,
+            0
+          ],
+          "days": [
+            9272,
+            11914
+          ]
+        },
+        "other": {
+          "n": [
+            15114,
+            15083
+          ],
+          "deaths": [
+            16,
+            15
+          ],
+          "days": [
+            2200392,
+            2153779
+          ]
+        }
+      },
+      "1": {
+        "prior": {
+          "n": [
+            687,
+            700
+          ],
+          "deaths": [
+            3,
+            0
+          ],
+          "days": [
+            100084,
+            100894
+          ]
+        },
+        "other": {
+          "n": [
+            14491,
+            14463
+          ],
+          "deaths": [
+            13,
+            15
+          ],
+          "days": [
+            2094400,
+            2049633
+          ]
+        }
+      },
+      "7": {
+        "prior": {
+          "n": [
+            823,
+            853
+          ],
+          "deaths": [
+            3,
+            0
+          ],
+          "days": [
+            114270,
+            116593
+          ]
+        },
+        "other": {
+          "n": [
+            14350,
+            14308
+          ],
+          "deaths": [
+            13,
+            14
+          ],
+          "days": [
+            1989150,
+            1942958
+          ]
+        }
+      },
+      "14": {
+        "prior": {
+          "n": [
+            851,
+            868
+          ],
+          "deaths": [
+            3,
+            0
+          ],
+          "days": [
+            112846,
+            113107
+          ]
+        },
+        "other": {
+          "n": [
+            14314,
+            14284
+          ],
+          "deaths": [
+            13,
+            13
+          ],
+          "days": [
+            1884387,
+            1840344
+          ]
+        }
+      },
+      "28": {
+        "prior": {
+          "n": [
+            1003,
+            1025
+          ],
+          "deaths": [
+            3,
+            0
+          ],
+          "days": [
+            120295,
+            119617
+          ]
+        },
+        "other": {
+          "n": [
+            14112,
+            14080
+          ],
+          "deaths": [
+            11,
+            13
+          ],
+          "days": [
+            1664900,
+            1621943
+          ]
+        }
+      },
+      "42": {
+        "prior": {
+          "n": [
+            1738,
+            1835
+          ],
+          "deaths": [
+            5,
+            1
+          ],
+          "days": [
+            187740,
+            190304
+          ]
+        },
+        "other": {
+          "n": [
+            13312,
+            13179
+          ],
+          "deaths": [
+            8,
+            11
+          ],
+          "days": [
+            1386332,
+            1340505
+          ]
+        }
+      },
+      "56": {
+        "prior": {
+          "n": [
+            1758,
+            1855
+          ],
+          "deaths": [
+            6,
+            1
+          ],
+          "days": [
+            165961,
+            167998
+          ]
+        },
+        "other": {
+          "n": [
+            13257,
+            13106
+          ],
+          "deaths": [
+            7,
+            11
+          ],
+          "days": [
+            1197657,
+            1152920
+          ]
+        }
+      },
+      "84": {
+        "prior": {
+          "n": [
+            1742,
+            1878
+          ],
+          "deaths": [
+            5,
+            0
+          ],
+          "days": [
+            120815,
+            122310
+          ]
+        },
+        "other": {
+          "n": [
+            12969,
+            12738
+          ],
+          "deaths": [
+            6,
+            10
+          ],
+          "days": [
+            825225,
+            782656
+          ]
+        }
+      }
+    },
+    "known_deaths": {
+      "before_disclosure": {
+        "all": [
+          16,
+          16
+        ],
+        "ever": [
+          8,
+          1
+        ]
+      },
+      "through_cutoff": {
+        "all": [
+          21,
+          19
+        ],
+        "ever": [
+          9,
+          3
+        ]
+      },
+      "all_dates": {
+        "all": [
+          24,
+          20
+        ],
+        "ever": [
+          11,
+          3
+        ]
+      }
+    }
+  },
+  "profiles": {
+    "age": {
+      "18–64": {
+        "deaths": 3,
+        "people": 3087,
+        "at_entry": [
+          1452,
+          1635
+        ],
+        "other_deaths": 15,
+        "other_people": 19739
+      },
+      "65–74": {
+        "deaths": 4,
+        "people": 790,
+        "at_entry": [
+          376,
+          414
+        ],
+        "other_deaths": 4,
+        "other_people": 5332
+      },
+      "75+": {
+        "deaths": 2,
+        "people": 218,
+        "at_entry": [
+          93,
+          125
+        ],
+        "other_deaths": 3,
+        "other_people": 1180
+      }
+    },
+    "sex": {
+      "Men": {
+        "deaths": 8,
+        "people": 2325,
+        "at_entry": [
+          1087,
+          1238
+        ],
+        "other_deaths": 20,
+        "other_people": 13649
+      },
+      "Women": {
+        "deaths": 1,
+        "people": 1770,
+        "at_entry": [
+          834,
+          936
+        ],
+        "other_deaths": 2,
+        "other_people": 12602
+      }
+    },
+    "screen": {
+      "At least one risk flag": {
+        "deaths": 5,
+        "people": 1094,
+        "at_entry": [
+          522,
+          572
+        ],
+        "other_deaths": 9,
+        "other_people": 5811
+      },
+      "No trial risk flag": {
+        "deaths": 4,
+        "people": 3001,
+        "at_entry": [
+          1399,
+          1602
+        ],
+        "other_deaths": 13,
+        "other_people": 20440
+      }
+    },
+    "risk": {
+      "Diabetes": {
+        "deaths": 3,
+        "people": 464,
+        "at_entry": [
+          242,
+          222
+        ],
+        "other_deaths": 6,
+        "other_people": 2453
+      },
+      "Significant cardiac disease": {
+        "deaths": 2,
+        "people": 250,
+        "at_entry": [
+          117,
+          133
+        ],
+        "other_deaths": 2,
+        "other_people": 1254
+      },
+      "Chronic lung disease": {
+        "deaths": 1,
+        "people": 237,
+        "at_entry": [
+          107,
+          130
+        ],
+        "other_deaths": 0,
+        "other_people": 1224
+      },
+      "Severe obesity": {
+        "deaths": 0,
+        "people": 317,
+        "at_entry": [
+          150,
+          167
+        ],
+        "other_deaths": 5,
+        "other_people": 1811
+      },
+      "Liver disease or HIV": {
+        "deaths": 1,
+        "people": 72,
+        "at_entry": [
+          41,
+          31
+        ],
+        "other_deaths": 0,
+        "other_people": 304
+      }
+    },
+    "history": {
+      "Any ongoing history": {
+        "deaths": 8,
+        "people": 3489,
+        "at_entry": [
+          1628,
+          1861
+        ],
+        "other_deaths": 20,
+        "other_people": 23301
+      },
+      "Ongoing history without trial risk flag": {
+        "deaths": 3,
+        "people": 2408,
+        "at_entry": [
+          1114,
+          1294
+        ],
+        "other_deaths": 12,
+        "other_people": 17528
+      },
+      "Hypertension": {
+        "deaths": 4,
+        "people": 1224,
+        "at_entry": [
+          576,
+          648
+        ],
+        "other_deaths": 12,
+        "other_people": 7650
+      },
+      "Chronic obstructive pulmonary disease": {
+        "deaths": 3,
+        "people": 104,
+        "at_entry": [
+          42,
+          62
+        ],
+        "other_deaths": 1,
+        "other_people": 421
+      },
+      "Depression": {
+        "deaths": 3,
+        "people": 600,
+        "at_entry": [
+          286,
+          314
+        ],
+        "other_deaths": 3,
+        "other_people": 3185
+      },
+      "Coronary artery disease": {
+        "deaths": 2,
+        "people": 98,
+        "at_entry": [
+          49,
+          49
+        ],
+        "other_deaths": 2,
+        "other_people": 524
+      },
+      "Hypercholesterolaemia": {
+        "deaths": 2,
+        "people": 429,
+        "at_entry": [
+          212,
+          217
+        ],
+        "other_deaths": 1,
+        "other_people": 2466
+      },
+      "Type 2 diabetes mellitus": {
+        "deaths": 2,
+        "people": 404,
+        "at_entry": [
+          207,
+          197
+        ],
+        "other_deaths": 4,
+        "other_people": 2157
+      },
+      "Anxiety": {
+        "deaths": 2,
+        "people": 505,
+        "at_entry": [
+          263,
+          242
+        ],
+        "other_deaths": 4,
+        "other_people": 3234
+      }
+    },
+    "causes": {
+      "Acute respiratory failure + Gastrointestinal haemorrhage + Multiple organ dysfunction syndrome": 1,
+      "COVID-19": 1,
+      "Cardiac arrest": 1,
+      "Cardiac failure congestive": 1,
+      "Coronary artery disease + Diabetic complication": 1,
+      "Death": 2,
+      "Myocardial infarction": 2
+    },
+    "review_causes": {
+      "Acute respiratory failure + Gastrointestinal haemorrhage + Multiple organ dysfunction syndrome": 1,
+      "COVID-19": 1,
+      "Cardiac arrest": 1,
+      "Cardiac failure congestive": 1,
+      "Coronary artery disease + Diabetic complication": 1,
+      "Death": 1,
+      "Myocardial infarction": 2,
+      "Toxicity to various agents": 1
+    },
+    "since_first": {
+      "Day 0": 0,
+      "1–6": 0,
+      "7–13": 0,
+      "14–27": 0,
+      "28–55": 0,
+      "56–89": 4,
+      "90–119": 2,
+      "120+": 3
+    },
+    "since_latest": {
+      "Day 0": 0,
+      "1–6": 0,
+      "7–13": 0,
+      "14–27": 0,
+      "28–55": 3,
+      "56–89": 3,
+      "90–119": 1,
+      "120+": 2
+    },
+    "since_second": {
+      "Day 0": 0,
+      "1–6": 0,
+      "7–13": 0,
+      "14–27": 0,
+      "28–55": 3,
+      "56–89": 3,
+      "90–119": 1,
+      "120+": 1
+    },
+    "since_flag": {
+      "Day 0": 0,
+      "1–6": 0,
+      "7–13": 0,
+      "14–27": 1,
+      "28–55": 3,
+      "56–89": 2,
+      "90–119": 1,
+      "120+": 2
+    },
+    "to_fatal_onset": {
+      "Day 0": 0,
+      "1–6": 0,
+      "7–13": 1,
+      "14–27": 0,
+      "28–55": 4,
+      "56–89": 1,
+      "90–119": 2,
+      "120+": 1
+    },
+    "first_flag": {
+      "Day 0": 3,
+      "1–6": 0,
+      "7–13": 0,
+      "14–27": 0,
+      "28–55": 4,
+      "56–89": 1,
+      "90–119": 1,
+      "120+": 0
+    }
+  },
+  "checks": {
+    "n": 9,
+    "sites": 8,
+    "review_matches": 31,
+    "pending_autopsy_in_ae": 2,
+    "review_update": "One pending cause appears as head injury in FDA Table 37 and was revised to toxicity to various agents after database lock. One remains unknown.",
+    "all_fatal_rows": 34,
+    "fatal_rows": 12,
+    "autopsy": {
+      "UNK": 4,
+      "N": 3,
+      "Y": 2
+    },
+    "hospital_record": 3,
+    "hospital_overlap": 0,
+    "serious_overlap": 0,
+    "prior_to_first_serious": 8,
+    "prior_to_fatal_onset": 9,
+    "prior_to_death_28d": 8,
+    "history_rows": 176395
+  },
+  "sources": [
+    {
+      "title": "SPIKEVAX clinical review · Deaths, Table 37 and footnotes",
+      "url": "https://www.fda.gov/media/156342/download#page=79"
+    },
+    {
+      "title": "P301 · Statistical analysis plan, Part A",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf#page=32"
+    },
+    {
+      "title": "On the Need for Landmark Analysis or Time-dependent Covariates",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175158/"
+    },
+    {
+      "title": "P301 S3 · ADSL",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732"
+    },
+    {
+      "title": "P301 S3 · DM",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932"
+    },
+    {
+      "title": "P301 S3 · AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343371932"
+    },
+    {
+      "title": "P301 S3 · EX",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342601532"
+    },
+    {
+      "title": "P301 S3 · ADDV",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342599132"
+    },
+    {
+      "title": "P301 S3 · ADAE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343338332"
+    },
+    {
+      "title": "P301 S3 · MH",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343383932"
+    },
+    {
+      "title": "P301 S3 · ADMH",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343388732"
+    },
+    {
+      "title": "P301 S3 · DD",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343379132"
+    },
+    {
+      "title": "P301 S3 · HO",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342591932"
+    }
+  ],
+  "sha256": {
+    "review": "01a8c920d541bb11f7ac7f7ce432d0522e4639266b3bcbe2b8f3f17b82404202",
+    "adsl": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "dm": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "ae": "e240bd635f082e250dc40f2b3b118936d67fd3e2fb21cdc3ca51d9c512a70d88",
+    "ex": "6a10a9e4a2a64cfb44c15326b340942a4b3afcd0b08cdb45d4e3aec27c41f4b5",
+    "addv": "864d7f15827538ad58442f804a7922f8fac23399f4cb1611ef83db735720f3ae",
+    "adae": "09c71604c710619abf69d250b00871a66efdf447de1d54feb5e6a86cb16e82e4",
+    "mh": "ffb6ada623a0ae13c7353b79e6dec6e4514766a5604f009587ea3d1c6d4f4211",
+    "admh": "0514552e0c80a51054f7526f88b11fc06e9ca5164010c39852e819fb95650db8",
+    "dd": "c2151a533340d92b5aec43acd468648f3690cba65131a64dd08bc9b67b48ffe7",
+    "ho": "3832f64bfccff8c8a6d5969c6ee335c986b48832d11d40deed2266e1ea33d3eb"
+  }
+}
