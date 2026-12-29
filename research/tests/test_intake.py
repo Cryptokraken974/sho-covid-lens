@@ -160,11 +160,12 @@ class IntakeTests(unittest.TestCase):
             "trial-day-zero",
             "missing-assessments",
             "diary-audit",
+            "pfizer-events",
         ]
         result = intake.process(dict(JOB, reports=selected))
         self.assertEqual(result["reports"], selected)
         text = result["summary"]
-        for route in ["mortality", "flu", "fauci", "synthetic", "trial-data", "trial-day-zero", "missing-assessments", "diary-audit", "reports/day-zero-mortality"]:
+        for route in ["mortality", "flu", "fauci", "synthetic", "trial-data", "trial-day-zero", "missing-assessments", "diary-audit", "pfizer-events", "reports/day-zero-mortality"]:
             self.assertIn(f"/covid19/{route}/", text)
         self.assertIn("per 100,000 infections", text)
         self.assertNotIn("/covid19/reports/fauci/", text)

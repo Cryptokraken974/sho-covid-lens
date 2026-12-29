@@ -190,7 +190,7 @@ def log_section(p):
         )
     }
     <div class="dz-columns"><article class="dz-panel"><h3>Inside the 686 negative weeks</h3>
-    <p>Days 0–6 included <b>84 adverse-event entries across 38 weeks</b>. Here each week counts once per row.</p>
+    <p>Days 0–6 included <b>84 adverse-event entries across 38 weeks</b>. Here each week counts once per row. <a href="../pfizer-events/">See symptoms, timing and official safety counts ↗</a></p>
     {
         grid(
             ["Weeks with an event", *ARMS],
@@ -332,7 +332,7 @@ def page():
     ).replace("<", "\\u003c")
     return f"""<div class="wrap dz ma dy">
     <div class="dz-head"><div><span>Pfizer C4591001 · Seven-day safety audit</span><h1>{TITLE}</h1></div>
-    <div class="dz-links"><a href="../missing-assessments/">Deaths audit</a><a href="diaries.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="dy-print">Print / PDF</button></div></div>
+    <div class="dz-links"><a href="../pfizer-events/">Trace 84 events ↗</a><a href="../missing-assessments/">Deaths audit</a><a href="diaries.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="dy-print">Print / PDF</button></div></div>
     <p class="dz-lead">We traced Pfizer’s 686 negative summaries from the daily symptom records to the FDA’s published tables. One week means the seven days starting on the date of one injection.</p>
     <div role="navigation" aria-label="Diary analysis" class="ma-nav">{tabs}</div>
     {overview(p, f)}{cohort(p)}{log_section(p)}{trials(m, a)}{hospitals(p, a)}

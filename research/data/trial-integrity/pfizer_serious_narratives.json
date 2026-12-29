@@ -1,0 +1,29 @@
+{
+  "listing": {
+    "matched": 84,
+    "serious": 2,
+    "nonserious": 82,
+    "s1": 64,
+    "s211": 20,
+    "ambiguous": 0,
+    "method": "Compare each event with the six-month adverse event listing for ages 16 and up in S1 Appendix 16.2.7.4.1 or ages 12\u201315 in the later S211 Appendix 16.2.7.2.1. Require one matching participant, onset date, seriousness flag and combined preferred term and investigator text. Compare letters and digits after reconstructing the wrapped term column.",
+    "sha256": {
+      "s1": "ef65b488c7417fe17945e34f6865ac7498ff7e959ec58a3effb4a7f070973128",
+      "s211": "cf23ae7c742deb7a2d91af66a83b8673ccb1d20cd225f667e03c4e662fe8b8f9"
+    }
+  },
+  "target_rows": 2,
+  "ae_adae_matches": 2,
+  "unique_support_matches": 2,
+  "preferred_term_matches": 1,
+  "multiple_support_matches": 0,
+  "nonserious_rows": 82,
+  "nonserious_ae_adae_matches": 82,
+  "nonserious_with_subject_page": 5,
+  "nonserious_matches": 4,
+  "nonserious_multiple_matches": 0,
+  "support_sha256": "c459a0c728c6a1001c267b45e1332ba899d4733f5aeef7334abec1aa13feabaa",
+  "method": "Rebuild blinded seven-day windows with all daily symptom and temperature entries missed but negative weekly summaries. Select separate AE onsets on dose day through day six, then match the analysis file by participant, event sequence, onset, category, verbatim term, preferred term and seriousness.",
+  "support_method": "Search only pages with the matching participant token. Require the exact verbatim term and onset date within 50 characters by start position after case and whitespace normalization. For serious events require an SAE marker within a 240-character span of the same two starts. Count only unique matching pages. Check for the preferred term separately on those pages.",
+  "limits": "The supporting document contains selected sponsor reports. A match corroborates documentation, without adjudicating diagnosis, causality or the contents of a missing diary. A failed text match cannot establish omission from other reports."
+}

@@ -8,6 +8,8 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
+[Trace Pfizer’s 84 adverse events](https://djsho.eu/covid19/pfizer-events/). Compare symptoms, timing and severity, verify the safety listings and repeat published participant counts with the 84 records removed. [Reproduction guide](research/docs/PFIZER_EVENTS.md).
+
 [Audit Pfizer’s missing diaries](https://djsho.eu/covid19/diary-audit/). Follow negative summaries into the analysis datasets, check FDA counts, change denominator rules and explore hospital records. [Reproduction guide](research/docs/DIARY_AUDIT.md).
 
 [Trace missed assessments and deaths](https://djsho.eu/covid19/missing-assessments/). Explore diary gaps, missing samples, cause and timing of death and the limits of comparing three trials. See [methods and reproduction steps](research/docs/MISSING_ASSESSMENTS.md).

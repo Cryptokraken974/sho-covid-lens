@@ -300,6 +300,21 @@ async function run() {
     await page.locator("aside a.btn").click();
     await page.waitForURL(/papers\/\?report=public-statements#submit/);
     await testPapers(page);
+    await check("pfizer-events/", [320, 375, 700, 931, 1280]);
+    await checkSources("pfizer-events");
+    await page.goto(base + "pfizer-events/");
+    for (const value of ["hours", "people", "grades", "blind"]) {
+      await page.locator('.ev button[value="' + value + '"]').click();
+    }
+    await page.reload();
+    assert.match(await page.innerText("[data-time]:visible"), /53 of 57/);
+    assert.match(await page.innerText("[data-unit]:visible"), /27 \/ 328/);
+    assert.match(await page.innerText("[data-symptoms]:visible"), /Moderate/);
+    assert.match(await page.innerText("[data-period]:visible"), /29 fewer/);
+    await page.locator("#ev-filter").fill("fall");
+    assert.equal(await page.locator("[data-term]:visible").count(), 1);
+    await page.locator(".ev .dz-head a").first().click();
+    await page.waitForURL(/diary-audit\/$/);
     await check("diary-audit/", [320, 375, 700, 931, 1280]);
     await checkSources("diary-audit");
     await page.goto(base + "diary-audit/");

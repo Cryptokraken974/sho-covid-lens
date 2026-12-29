@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "pfizer-events": {
+        "title": "Pfizer’s 84 adverse events",
+        "summary": "Pfizer safety records during missing diary weeks, symptoms, timing and published counts.",
+        "question": "Can this source verify the event listings or the counts in a safety report?",
+    },
     "diary-audit": {
         "title": "When a missing diary says “no”",
         "summary": "Pfizer diary coding, reaction rates, other trials and hospital data.",

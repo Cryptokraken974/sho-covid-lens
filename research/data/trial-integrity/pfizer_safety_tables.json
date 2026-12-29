@@ -1,0 +1,865 @@
+{
+  "order": [
+    "BNT162b2",
+    "Placebo"
+  ],
+  "checks": {
+    "csr": {
+      "checked": 195,
+      "matched": 195
+    },
+    "fda": {
+      "checked": 72,
+      "matched": 72
+    }
+  },
+  "age_12_15_outside_16plus": [
+    1131,
+    1129
+  ],
+  "hiv_positive_outside_16plus_analysis": [
+    100,
+    100
+  ],
+  "windows": {
+    "month1": {
+      "all": {
+        "age": "all",
+        "csr_table": "29",
+        "n": [
+          21926,
+          21921
+        ],
+        "event_records": [
+          16961,
+          5014
+        ],
+        "any": [
+          6617,
+          3048
+        ],
+        "related": [
+          5241,
+          1311
+        ],
+        "severe": [
+          262,
+          150
+        ],
+        "grade4": [
+          21,
+          26
+        ],
+        "serious": [
+          127,
+          116
+        ],
+        "serious_related": [
+          3,
+          0
+        ],
+        "serious_severe": [
+          71,
+          66
+        ],
+        "serious_grade4": [
+          21,
+          26
+        ],
+        "withdrawal": [
+          32,
+          36
+        ],
+        "withdrawal_related": [
+          13,
+          11
+        ],
+        "withdrawal_severe": [
+          10,
+          10
+        ],
+        "withdrawal_grade4": [
+          3,
+          7
+        ],
+        "fatal": [
+          3,
+          5
+        ],
+        "nonserious": [
+          6557,
+          2996
+        ],
+        "grade_3_or_4": [
+          278,
+          167
+        ],
+        "serious_or_severe": [
+          313,
+          193
+        ],
+        "day_zero": [
+          1684,
+          441
+        ],
+        "partial_onset_records": [
+          31,
+          60
+        ],
+        "csr_comparison": {
+          "checked": 26,
+          "matched": 26,
+          "differences": []
+        },
+        "fda_comparison": {
+          "checked": 12,
+          "matched": 12,
+          "differences": []
+        }
+      },
+      "16–55": {
+        "age": "16–55",
+        "csr_table": "14.82",
+        "n": [
+          12995,
+          13026
+        ],
+        "event_records": [
+          11295,
+          3076
+        ],
+        "any": [
+          4233,
+          1871
+        ],
+        "related": [
+          3480,
+          882
+        ],
+        "severe": [
+          154,
+          74
+        ],
+        "grade4": [
+          8,
+          11
+        ],
+        "serious": [
+          52,
+          49
+        ],
+        "serious_related": [
+          2,
+          0
+        ],
+        "serious_severe": [
+          27,
+          31
+        ],
+        "serious_grade4": [
+          8,
+          11
+        ],
+        "withdrawal": [
+          19,
+          20
+        ],
+        "withdrawal_related": [
+          9,
+          7
+        ],
+        "withdrawal_severe": [
+          5,
+          4
+        ],
+        "withdrawal_grade4": [
+          0,
+          3
+        ],
+        "fatal": [
+          0,
+          2
+        ],
+        "nonserious": [
+          4207,
+          1855
+        ],
+        "grade_3_or_4": [
+          162,
+          80
+        ],
+        "serious_or_severe": [
+          179,
+          87
+        ],
+        "day_zero": [
+          1111,
+          316
+        ],
+        "partial_onset_records": [
+          19,
+          28
+        ],
+        "csr_comparison": {
+          "checked": 26,
+          "matched": 26,
+          "differences": []
+        },
+        "fda_comparison": {
+          "checked": 12,
+          "matched": 12,
+          "differences": []
+        }
+      },
+      ">55": {
+        "age": ">55",
+        "csr_table": "14.83",
+        "n": [
+          8931,
+          8895
+        ],
+        "event_records": [
+          5666,
+          1938
+        ],
+        "any": [
+          2384,
+          1177
+        ],
+        "related": [
+          1761,
+          429
+        ],
+        "severe": [
+          108,
+          76
+        ],
+        "grade4": [
+          13,
+          15
+        ],
+        "serious": [
+          75,
+          67
+        ],
+        "serious_related": [
+          1,
+          0
+        ],
+        "serious_severe": [
+          44,
+          35
+        ],
+        "serious_grade4": [
+          13,
+          15
+        ],
+        "withdrawal": [
+          13,
+          16
+        ],
+        "withdrawal_related": [
+          4,
+          4
+        ],
+        "withdrawal_severe": [
+          5,
+          6
+        ],
+        "withdrawal_grade4": [
+          3,
+          4
+        ],
+        "fatal": [
+          3,
+          3
+        ],
+        "nonserious": [
+          2350,
+          1141
+        ],
+        "grade_3_or_4": [
+          116,
+          87
+        ],
+        "serious_or_severe": [
+          134,
+          106
+        ],
+        "day_zero": [
+          573,
+          125
+        ],
+        "partial_onset_records": [
+          12,
+          32
+        ],
+        "csr_comparison": {
+          "checked": 26,
+          "matched": 26,
+          "differences": []
+        },
+        "fda_comparison": {
+          "checked": 12,
+          "matched": 12,
+          "differences": []
+        }
+      }
+    },
+    "blind": {
+      "all": {
+        "age": "all",
+        "csr_table": "31",
+        "n": [
+          21926,
+          21921
+        ],
+        "event_records": [
+          17709,
+          5975
+        ],
+        "any": [
+          6947,
+          3568
+        ],
+        "related": [
+          5246,
+          1313
+        ],
+        "severe": [
+          356,
+          256
+        ],
+        "grade4": [
+          48,
+          54
+        ],
+        "serious": [
+          268,
+          268
+        ],
+        "serious_related": [
+          4,
+          1
+        ],
+        "serious_severe": [
+          148,
+          156
+        ],
+        "serious_grade4": [
+          48,
+          54
+        ],
+        "withdrawal": [
+          45,
+          51
+        ],
+        "withdrawal_related": [
+          13,
+          12
+        ],
+        "withdrawal_severe": [
+          10,
+          12
+        ],
+        "withdrawal_grade4": [
+          15,
+          16
+        ],
+        "fatal": [
+          15,
+          14
+        ],
+        "nonserious": [
+          6818,
+          3433
+        ],
+        "grade_3_or_4": [
+          393,
+          295
+        ],
+        "serious_or_severe": [
+          468,
+          358
+        ],
+        "day_zero": [
+          1684,
+          441
+        ],
+        "partial_onset_records": [
+          75,
+          95
+        ],
+        "csr_comparison": {
+          "checked": 26,
+          "matched": 26,
+          "differences": []
+        },
+        "fda_comparison": {
+          "checked": 12,
+          "matched": 12,
+          "differences": []
+        }
+      },
+      "16–55": {
+        "age": "16–55",
+        "csr_table": "14.106",
+        "n": [
+          12995,
+          13026
+        ],
+        "event_records": [
+          11657,
+          3546
+        ],
+        "any": [
+          4396,
+          2136
+        ],
+        "related": [
+          3484,
+          884
+        ],
+        "severe": [
+          193,
+          124
+        ],
+        "grade4": [
+          13,
+          20
+        ],
+        "serious": [
+          103,
+          117
+        ],
+        "serious_related": [
+          3,
+          1
+        ],
+        "serious_severe": [
+          56,
+          75
+        ],
+        "serious_grade4": [
+          13,
+          20
+        ],
+        "withdrawal": [
+          22,
+          28
+        ],
+        "withdrawal_related": [
+          9,
+          8
+        ],
+        "withdrawal_severe": [
+          5,
+          6
+        ],
+        "withdrawal_grade4": [
+          3,
+          5
+        ],
+        "fatal": [
+          3,
+          4
+        ],
+        "nonserious": [
+          4347,
+          2086
+        ],
+        "grade_3_or_4": [
+          204,
+          136
+        ],
+        "serious_or_severe": [
+          239,
+          161
+        ],
+        "day_zero": [
+          1111,
+          316
+        ],
+        "partial_onset_records": [
+          40,
+          47
+        ],
+        "csr_comparison": {
+          "checked": 26,
+          "matched": 26,
+          "differences": []
+        },
+        "fda_comparison": {
+          "checked": 12,
+          "matched": 12,
+          "differences": []
+        }
+      },
+      ">55": {
+        "age": ">55",
+        "csr_table": "14.107",
+        "n": [
+          8931,
+          8895
+        ],
+        "event_records": [
+          6052,
+          2429
+        ],
+        "any": [
+          2551,
+          1432
+        ],
+        "related": [
+          1762,
+          429
+        ],
+        "severe": [
+          163,
+          132
+        ],
+        "grade4": [
+          35,
+          34
+        ],
+        "serious": [
+          165,
+          151
+        ],
+        "serious_related": [
+          1,
+          0
+        ],
+        "serious_severe": [
+          92,
+          81
+        ],
+        "serious_grade4": [
+          35,
+          34
+        ],
+        "withdrawal": [
+          23,
+          23
+        ],
+        "withdrawal_related": [
+          4,
+          4
+        ],
+        "withdrawal_severe": [
+          5,
+          6
+        ],
+        "withdrawal_grade4": [
+          12,
+          11
+        ],
+        "fatal": [
+          12,
+          10
+        ],
+        "nonserious": [
+          2471,
+          1347
+        ],
+        "grade_3_or_4": [
+          189,
+          159
+        ],
+        "serious_or_severe": [
+          229,
+          197
+        ],
+        "day_zero": [
+          573,
+          125
+        ],
+        "partial_onset_records": [
+          35,
+          48
+        ],
+        "csr_comparison": {
+          "checked": 26,
+          "matched": 26,
+          "differences": []
+        },
+        "fda_comparison": {
+          "checked": 12,
+          "matched": 12,
+          "differences": []
+        }
+      }
+    },
+    "six_months": {
+      "all": {
+        "age": "all",
+        "csr_table": "33",
+        "n": [
+          12006
+        ],
+        "event_records": [
+          8385
+        ],
+        "any": [
+          3454
+        ],
+        "related": [
+          2245
+        ],
+        "severe": [
+          248
+        ],
+        "grade4": [
+          23
+        ],
+        "serious": [
+          190
+        ],
+        "serious_related": [
+          2
+        ],
+        "serious_severe": [
+          116
+        ],
+        "serious_grade4": [
+          23
+        ],
+        "withdrawal": [
+          1
+        ],
+        "withdrawal_related": [
+          0
+        ],
+        "withdrawal_severe": [
+          0
+        ],
+        "withdrawal_grade4": [
+          0
+        ],
+        "fatal": [
+          0
+        ],
+        "nonserious": [
+          3362
+        ],
+        "grade_3_or_4": [
+          264
+        ],
+        "serious_or_severe": [
+          315
+        ],
+        "day_zero": [
+          665
+        ],
+        "partial_onset_records": [
+          66
+        ],
+        "csr_comparison": {
+          "checked": 13,
+          "matched": 13,
+          "differences": []
+        }
+      },
+      "16–55": {
+        "age": "16–55",
+        "csr_table": "14.144",
+        "n": [
+          6666
+        ],
+        "event_records": [
+          4965
+        ],
+        "any": [
+          2013
+        ],
+        "related": [
+          1386
+        ],
+        "severe": [
+          121
+        ],
+        "grade4": [
+          9
+        ],
+        "serious": [
+          73
+        ],
+        "serious_related": [
+          2
+        ],
+        "serious_severe": [
+          42
+        ],
+        "serious_grade4": [
+          9
+        ],
+        "withdrawal": [
+          0
+        ],
+        "withdrawal_related": [
+          0
+        ],
+        "withdrawal_severe": [
+          0
+        ],
+        "withdrawal_grade4": [
+          0
+        ],
+        "fatal": [
+          0
+        ],
+        "nonserious": [
+          1974
+        ],
+        "grade_3_or_4": [
+          129
+        ],
+        "serious_or_severe": [
+          150
+        ],
+        "day_zero": [
+          392
+        ],
+        "partial_onset_records": [
+          29
+        ],
+        "csr_comparison": {
+          "checked": 13,
+          "matched": 13,
+          "differences": []
+        }
+      },
+      ">55": {
+        "age": ">55",
+        "csr_table": "14.145",
+        "n": [
+          5340
+        ],
+        "event_records": [
+          3420
+        ],
+        "any": [
+          1441
+        ],
+        "related": [
+          859
+        ],
+        "severe": [
+          127
+        ],
+        "grade4": [
+          14
+        ],
+        "serious": [
+          117
+        ],
+        "serious_related": [
+          0
+        ],
+        "serious_severe": [
+          74
+        ],
+        "serious_grade4": [
+          14
+        ],
+        "withdrawal": [
+          1
+        ],
+        "withdrawal_related": [
+          0
+        ],
+        "withdrawal_severe": [
+          0
+        ],
+        "withdrawal_grade4": [
+          0
+        ],
+        "fatal": [
+          0
+        ],
+        "nonserious": [
+          1388
+        ],
+        "grade_3_or_4": [
+          135
+        ],
+        "serious_or_severe": [
+          165
+        ],
+        "day_zero": [
+          273
+        ],
+        "partial_onset_records": [
+          37
+        ],
+        "csr_comparison": {
+          "checked": 13,
+          "matched": 13,
+          "differences": []
+        }
+      }
+    }
+  },
+  "methods": [
+    "C4591001 S1. Age 16+ safety population, assigned to the administered group by TRT01AN 8 or 9. Use SAFFL=Y, PHASEN other than 1, AGEGR1N 2 or 5, MULENRFL and HIVFL other than Y. The 12–15 group and participants flagged HIV positive are outside these tables. Their absence here says nothing about whether they had adverse events.",
+    "Use ADAE records with AECAT=ADVERSE EVENT and an analysis start date (ASTDT). Pfizer derives vaccination phases from dates and available times. Day zero is the first injection date and eligible same-day events are retained. The sponsor's analysis date can be imputed for incomplete source dates. Partial onset counts refer to nonblank ASTDTF. Day zero is based on ASTDT and can include imputed onset dates.",
+    "Month 1 uses vaccination phases 1 or 2 through V01DT, before unblinding. V01DT uses the protocol visit with fallback dates such as dose 2 plus 35 days or dose 1 plus 58 days, capped at the day before unblinding. Blinded follow-up uses PHASEN 2, 3 or 4, VPHASEN above zero and VAX101DT through BDCSRDT inclusive.",
+    "The six-month table includes only the vaccine arm. It uses DS3KFL=Y for recipients of two planned BNT162b2 doses with at least 168 days of follow-up after dose 2. Include VPHASEN above zero through V02OBDT regardless of unblinding. This selected group cannot measure mortality from first injection in the original cohort.",
+    "Each count is a distinct participant unless labelled records. Serious means AESER=Y and severe means grade 3 (ATOXGRN=3). Grade 4 is life-threatening. Related uses the recorded AREL assessment. Withdrawal uses drug withdrawn or AESUBJDC=Y. Fatal uses AEOUT=FATAL in the event window, distinct from all deaths dated in that interval. Subrows such as serious and severe require both properties on the same event. Categories overlap.",
+    "Check FDA clinical review table 25 directly against the two blinded windows. Recheck the six-month clinical study report (CSR) counts for all three windows by age and overall. The FDA check repeats the same six denominators across both windows. The CSR check uses participant counts, including the numerators in incidence-rate tables, and excludes rates and percentages. These source comparisons overlap."
+  ],
+  "sha256": {
+    "adae": "aa76b069734f2fc6ca6bf4d345c187d8360705c9b00abbd28fb679af72c23fb7",
+    "adsl": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6"
+  },
+  "sources": [
+    {
+      "title": "Pfizer C4591001 S1 ADAE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084016302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "FDA clinical review · table 25, p. 57",
+      "url": "https://www.fda.gov/media/152256/download#page=57"
+    },
+    {
+      "title": "Pfizer S1 six-month CSR · tables 29, 31, 33, pp. 141, 184, 193",
+      "url": "https://phmpt.org/wp-content/uploads/2023/04/125742_S1_M5_5351_c4591001-interim-mth6-report-body.pdf#page=141"
+    },
+    {
+      "title": "Pfizer S1 age tables · 14.82–83, 14.106–107, 14.144–145",
+      "url": "https://phmpt.org/wp-content/uploads/2023/04/125742_S1_M5_5351_c4591001-interim-mth6-report-body.pdf#page=599"
+    },
+    {
+      "title": "Pfizer clinical safety summary · pp. 76, 116 and 170",
+      "url": "https://phmpt.org/wp-content/uploads/2021/12/STN-125742_0_0-Section-2.7.4-summary-clin-safety.pdf#page=76"
+    },
+    {
+      "title": "Pfizer S1 analysis reviewer guide · tables 6, 7 and 9",
+      "url": "https://phmpt.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=38"
+    },
+    {
+      "title": "S1 ADaM define.xml · V01DT, BDCSRDT, V02OBDT and DS3KFL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083524302"
+    },
+    {
+      "title": "S1 ADAE derivation SAS · analysis date, grading and vaccination phase",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083435502"
+    },
+    {
+      "title": "S1 SAS · adae-s091-all-pd2-p3-saf1, through month 1",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083505102"
+    },
+    {
+      "title": "S1 SAS · adae-s092-all-unb-p3-saf, blinded observation",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083433102"
+    },
+    {
+      "title": "S1 SAS · adae-s091-all-pd2-p3-saf2, six-month subset",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083430702"
+    }
+  ]
+}

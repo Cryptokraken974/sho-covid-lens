@@ -1,0 +1,1486 @@
+{
+  "order": [
+    "BNT162b2",
+    "Placebo"
+  ],
+  "linked": 84,
+  "matched_fields": [
+    "AEDECOD",
+    "AECAT",
+    "AESER",
+    "AEREL",
+    "AEOUT",
+    "AETOXGR",
+    "AESTDTC",
+    "AEENDTC"
+  ],
+  "breakdowns": {
+    "total": {
+      "label": "All",
+      "events": [
+        65,
+        19
+      ],
+      "people": [
+        27,
+        11
+      ],
+      "weeks": [
+        344,
+        342
+      ],
+      "eligible": [
+        328,
+        321
+      ]
+    },
+    "dose": [
+      {
+        "label": "Dose 1",
+        "events": [
+          3,
+          3
+        ],
+        "people": [
+          3,
+          1
+        ],
+        "weeks": [
+          51,
+          52
+        ],
+        "eligible": [
+          51,
+          52
+        ]
+      },
+      {
+        "label": "Dose 2",
+        "events": [
+          62,
+          16
+        ],
+        "people": [
+          24,
+          10
+        ],
+        "weeks": [
+          293,
+          290
+        ],
+        "eligible": [
+          293,
+          290
+        ]
+      }
+    ],
+    "age": [
+      {
+        "label": "12–15",
+        "events": [
+          17,
+          3
+        ],
+        "people": [
+          4,
+          1
+        ],
+        "weeks": [
+          24,
+          30
+        ],
+        "eligible": [
+          24,
+          30
+        ]
+      },
+      {
+        "label": "16–39",
+        "events": [
+          17,
+          0
+        ],
+        "people": [
+          8,
+          0
+        ],
+        "weeks": [
+          83,
+          75
+        ],
+        "eligible": [
+          80,
+          72
+        ]
+      },
+      {
+        "label": "40–55",
+        "events": [
+          17,
+          5
+        ],
+        "people": [
+          8,
+          3
+        ],
+        "weeks": [
+          77,
+          88
+        ],
+        "eligible": [
+          74,
+          82
+        ]
+      },
+      {
+        "label": "56–64",
+        "events": [
+          8,
+          5
+        ],
+        "people": [
+          3,
+          3
+        ],
+        "weeks": [
+          64,
+          65
+        ],
+        "eligible": [
+          62,
+          62
+        ]
+      },
+      {
+        "label": "65+",
+        "events": [
+          6,
+          6
+        ],
+        "people": [
+          4,
+          4
+        ],
+        "weeks": [
+          96,
+          84
+        ],
+        "eligible": [
+          88,
+          75
+        ]
+      }
+    ],
+    "sex": [
+      {
+        "label": "Female",
+        "events": [
+          28,
+          14
+        ],
+        "people": [
+          11,
+          8
+        ],
+        "weeks": [
+          153,
+          151
+        ],
+        "eligible": [
+          147,
+          143
+        ]
+      },
+      {
+        "label": "Male",
+        "events": [
+          37,
+          5
+        ],
+        "people": [
+          16,
+          3
+        ],
+        "weeks": [
+          191,
+          191
+        ],
+        "eligible": [
+          181,
+          178
+        ]
+      }
+    ],
+    "day": [
+      {
+        "label": "Day 0",
+        "events": [
+          34,
+          5
+        ],
+        "people": [
+          15,
+          3
+        ]
+      },
+      {
+        "label": "Day 1",
+        "events": [
+          27,
+          6
+        ],
+        "people": [
+          11,
+          3
+        ]
+      },
+      {
+        "label": "Day 2",
+        "events": [
+          2,
+          0
+        ],
+        "people": [
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Day 3",
+        "events": [
+          0,
+          3
+        ],
+        "people": [
+          0,
+          2
+        ]
+      },
+      {
+        "label": "Day 4",
+        "events": [
+          0,
+          3
+        ],
+        "people": [
+          0,
+          2
+        ]
+      },
+      {
+        "label": "Day 5",
+        "events": [
+          1,
+          2
+        ],
+        "people": [
+          1,
+          1
+        ]
+      },
+      {
+        "label": "Day 6",
+        "events": [
+          1,
+          0
+        ],
+        "people": [
+          1,
+          0
+        ]
+      }
+    ],
+    "hours": [
+      {
+        "label": "≤30 min",
+        "events": [
+          0,
+          4
+        ],
+        "people": [
+          0,
+          2
+        ]
+      },
+      {
+        "label": ">30 min–2 h",
+        "events": [
+          2,
+          0
+        ],
+        "people": [
+          1,
+          0
+        ]
+      },
+      {
+        "label": ">2–6 h",
+        "events": [
+          9,
+          0
+        ],
+        "people": [
+          6,
+          0
+        ]
+      },
+      {
+        "label": ">6–24 h",
+        "events": [
+          32,
+          6
+        ],
+        "people": [
+          15,
+          3
+        ]
+      },
+      {
+        "label": ">24–48 h",
+        "events": [
+          3,
+          0
+        ],
+        "people": [
+          2,
+          0
+        ]
+      },
+      {
+        "label": ">48 h",
+        "events": [
+          1,
+          0
+        ],
+        "people": [
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Time unknown",
+        "events": [
+          18,
+          9
+        ],
+        "people": [
+          8,
+          6
+        ]
+      }
+    ],
+    "grade": [
+      {
+        "label": "Mild",
+        "events": [
+          39,
+          16
+        ],
+        "people": [
+          23,
+          9
+        ],
+        "highest": [
+          16,
+          9
+        ]
+      },
+      {
+        "label": "Moderate",
+        "events": [
+          22,
+          2
+        ],
+        "people": [
+          9,
+          1
+        ],
+        "highest": [
+          7,
+          1
+        ]
+      },
+      {
+        "label": "Severe",
+        "events": [
+          4,
+          1
+        ],
+        "people": [
+          4,
+          1
+        ],
+        "highest": [
+          4,
+          1
+        ]
+      },
+      {
+        "label": "Grade 4+",
+        "events": [
+          0,
+          0
+        ],
+        "people": [
+          0,
+          0
+        ],
+        "highest": [
+          0,
+          0
+        ]
+      }
+    ],
+    "terms": [
+      {
+        "label": "Fatigue",
+        "count": 14,
+        "diary": true,
+        "events": [
+          11,
+          3
+        ],
+        "people": [
+          11,
+          3
+        ],
+        "grades": [
+          7,
+          5,
+          2
+        ]
+      },
+      {
+        "label": "Injection site pain",
+        "count": 14,
+        "diary": true,
+        "events": [
+          12,
+          2
+        ],
+        "people": [
+          12,
+          2
+        ],
+        "grades": [
+          10,
+          4,
+          0
+        ]
+      },
+      {
+        "label": "Headache",
+        "count": 11,
+        "diary": true,
+        "events": [
+          9,
+          2
+        ],
+        "people": [
+          9,
+          2
+        ],
+        "grades": [
+          8,
+          3,
+          0
+        ]
+      },
+      {
+        "label": "Myalgia",
+        "count": 9,
+        "diary": true,
+        "events": [
+          9,
+          0
+        ],
+        "people": [
+          9,
+          0
+        ],
+        "grades": [
+          5,
+          4,
+          0
+        ]
+      },
+      {
+        "label": "Pyrexia",
+        "count": 6,
+        "diary": true,
+        "events": [
+          6,
+          0
+        ],
+        "people": [
+          6,
+          0
+        ],
+        "grades": [
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "label": "Chills",
+        "count": 4,
+        "diary": true,
+        "events": [
+          3,
+          1
+        ],
+        "people": [
+          3,
+          1
+        ],
+        "grades": [
+          3,
+          1,
+          0
+        ]
+      },
+      {
+        "label": "Nausea",
+        "count": 3,
+        "diary": false,
+        "events": [
+          2,
+          1
+        ],
+        "people": [
+          2,
+          1
+        ],
+        "grades": [
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "label": "Body temperature increased",
+        "count": 2,
+        "diary": false
+      },
+      {
+        "label": "Diarrhoea",
+        "count": 2,
+        "diary": true
+      },
+      {
+        "label": "Injection site swelling",
+        "count": 2,
+        "diary": true
+      },
+      {
+        "label": "Pain in extremity",
+        "count": 2,
+        "diary": false
+      },
+      {
+        "label": "Acute myocardial infarction",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Alopecia",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Arthralgia",
+        "count": 1,
+        "diary": true
+      },
+      {
+        "label": "Disorientation",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Fall",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Injection site injury",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Joint dislocation",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Lymphadenopathy",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Mouth ulceration",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Paraesthesia",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Rhinorrhoea",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Skin laceration",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Stomatitis",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Urinary tract infection",
+        "count": 1,
+        "diary": false
+      },
+      {
+        "label": "Vomiting",
+        "count": 1,
+        "diary": true
+      }
+    ],
+    "serious": {
+      "label": "serious",
+      "events": [
+        1,
+        1
+      ],
+      "people": [
+        1,
+        1
+      ]
+    },
+    "hospital": {
+      "label": "hospital",
+      "events": [
+        1,
+        1
+      ],
+      "people": [
+        1,
+        1
+      ]
+    },
+    "related": {
+      "label": "related",
+      "events": [
+        62,
+        11
+      ],
+      "people": [
+        24,
+        6
+      ]
+    },
+    "resolved": {
+      "label": "resolved",
+      "events": [
+        64,
+        18
+      ],
+      "people": [
+        26,
+        10
+      ]
+    },
+    "diary_terms": {
+      "label": "diary_terms",
+      "events": [
+        55,
+        9
+      ],
+      "people": [
+        23,
+        6
+      ]
+    },
+    "unknown_day0": {
+      "label": "unknown_day0",
+      "events": [
+        3,
+        1
+      ],
+      "people": [
+        2,
+        1
+      ]
+    },
+    "first_two_days": {
+      "label": "first_two_days",
+      "events": [
+        61,
+        11
+      ],
+      "people": [
+        24,
+        6
+      ]
+    },
+    "timed": {
+      "label": "timed",
+      "events": [
+        47,
+        10
+      ],
+      "people": [
+        20,
+        5
+      ]
+    },
+    "within_24h": {
+      "label": "within_24h",
+      "events": [
+        43,
+        10
+      ],
+      "people": [
+        17,
+        5
+      ]
+    },
+    "serious_severe": 1,
+    "outcomes": {
+      "RECOVERED/RESOLVED": 82,
+      "NOT RECOVERED/NOT RESOLVED": 1,
+      "RECOVERING/RESOLVING": 1
+    },
+    "median_minutes": 591,
+    "multiplicity": {
+      "1": 15,
+      "2": 12,
+      "3": 6,
+      "4": 1,
+      "5": 2,
+      "6": 1,
+      "7": 1
+    }
+  },
+  "reports": {
+    "groups": {
+      "main": {
+        "n": [
+          21926,
+          21921
+        ],
+        "events": 60,
+        "people": 30,
+        "month1": {
+          "reported": [
+            6617,
+            3048
+          ],
+          "observed": [
+            6617,
+            3048
+          ],
+          "without": [
+            6599,
+            3041
+          ],
+          "change": [
+            18,
+            7
+          ]
+        },
+        "blind": {
+          "reported": [
+            6947,
+            3568
+          ],
+          "observed": [
+            6947,
+            3568
+          ],
+          "without": [
+            6930,
+            3562
+          ],
+          "change": [
+            17,
+            6
+          ]
+        }
+      },
+      "youth": {
+        "n": [
+          1131,
+          1129
+        ],
+        "events": 20,
+        "people": 5,
+        "month1": {
+          "reported": [
+            68,
+            67
+          ],
+          "observed": [
+            68,
+            67
+          ],
+          "without": [
+            65,
+            66
+          ],
+          "change": [
+            3,
+            1
+          ]
+        },
+        "blind": {
+          "reported": [
+            72,
+            71
+          ],
+          "observed": [
+            72,
+            71
+          ],
+          "without": [
+            69,
+            70
+          ],
+          "change": [
+            3,
+            1
+          ]
+        }
+      },
+      "subgroup": {
+        "n": [
+          100,
+          100
+        ],
+        "events": 4,
+        "people": 3,
+        "month1": {
+          "reported": [
+            26,
+            13
+          ],
+          "observed": [
+            26,
+            13
+          ],
+          "without": [
+            24,
+            12
+          ],
+          "change": [
+            2,
+            1
+          ]
+        },
+        "blind": {
+          "reported": [
+            29,
+            15
+          ],
+          "observed": [
+            29,
+            15
+          ],
+          "without": [
+            27,
+            15
+          ],
+          "change": [
+            2,
+            0
+          ]
+        }
+      }
+    },
+    "common": {
+      "Diarrhoea": {
+        "any": {
+          "reported": [
+            248,
+            188
+          ],
+          "observed": [
+            248,
+            188
+          ],
+          "without": [
+            248,
+            187
+          ],
+          "change": [
+            0,
+            1
+          ]
+        },
+        "severe": {
+          "reported": [
+            4,
+            5
+          ],
+          "observed": [
+            4,
+            5
+          ],
+          "without": [
+            4,
+            5
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 1
+      },
+      "Nausea": {
+        "any": {
+          "reported": [
+            274,
+            87
+          ],
+          "observed": [
+            274,
+            87
+          ],
+          "without": [
+            273,
+            86
+          ],
+          "change": [
+            1,
+            1
+          ]
+        },
+        "severe": {
+          "reported": [
+            1,
+            2
+          ],
+          "observed": [
+            1,
+            2
+          ],
+          "without": [
+            1,
+            2
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 2
+      },
+      "Chills": {
+        "any": {
+          "reported": [
+            1365,
+            120
+          ],
+          "observed": [
+            1365,
+            120
+          ],
+          "without": [
+            1362,
+            120
+          ],
+          "change": [
+            3,
+            0
+          ]
+        },
+        "severe": {
+          "reported": [
+            18,
+            0
+          ],
+          "observed": [
+            18,
+            0
+          ],
+          "without": [
+            18,
+            0
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 3
+      },
+      "Fatigue": {
+        "any": {
+          "reported": [
+            1463,
+            379
+          ],
+          "observed": [
+            1463,
+            379
+          ],
+          "without": [
+            1456,
+            377
+          ],
+          "change": [
+            7,
+            2
+          ]
+        },
+        "severe": {
+          "reported": [
+            24,
+            2
+          ],
+          "observed": [
+            24,
+            2
+          ],
+          "without": [
+            22,
+            2
+          ],
+          "change": [
+            2,
+            0
+          ]
+        },
+        "target": 9
+      },
+      "Injection site pain": {
+        "any": {
+          "reported": [
+            2915,
+            397
+          ],
+          "observed": [
+            2915,
+            397
+          ],
+          "without": [
+            2909,
+            397
+          ],
+          "change": [
+            6,
+            0
+          ]
+        },
+        "severe": {
+          "reported": [
+            19,
+            0
+          ],
+          "observed": [
+            19,
+            0
+          ],
+          "without": [
+            19,
+            0
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 7
+      },
+      "Pain": {
+        "any": {
+          "reported": [
+            628,
+            61
+          ],
+          "observed": [
+            628,
+            61
+          ],
+          "without": [
+            628,
+            61
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "severe": {
+          "reported": [
+            9,
+            0
+          ],
+          "observed": [
+            9,
+            0
+          ],
+          "without": [
+            9,
+            0
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 0
+      },
+      "Pyrexia": {
+        "any": {
+          "reported": [
+            1517,
+            77
+          ],
+          "observed": [
+            1517,
+            77
+          ],
+          "without": [
+            1512,
+            77
+          ],
+          "change": [
+            5,
+            0
+          ]
+        },
+        "severe": {
+          "reported": [
+            38,
+            1
+          ],
+          "observed": [
+            38,
+            1
+          ],
+          "without": [
+            38,
+            1
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 5
+      },
+      "Arthralgia": {
+        "any": {
+          "reported": [
+            268,
+            102
+          ],
+          "observed": [
+            268,
+            102
+          ],
+          "without": [
+            267,
+            102
+          ],
+          "change": [
+            1,
+            0
+          ]
+        },
+        "severe": {
+          "reported": [
+            4,
+            6
+          ],
+          "observed": [
+            4,
+            6
+          ],
+          "without": [
+            4,
+            6
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 1
+      },
+      "Myalgia": {
+        "any": {
+          "reported": [
+            1239,
+            168
+          ],
+          "observed": [
+            1239,
+            168
+          ],
+          "without": [
+            1231,
+            168
+          ],
+          "change": [
+            8,
+            0
+          ]
+        },
+        "severe": {
+          "reported": [
+            21,
+            3
+          ],
+          "observed": [
+            21,
+            3
+          ],
+          "without": [
+            21,
+            3
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 8
+      },
+      "Headache": {
+        "any": {
+          "reported": [
+            1339,
+            424
+          ],
+          "observed": [
+            1339,
+            424
+          ],
+          "without": [
+            1333,
+            422
+          ],
+          "change": [
+            6,
+            2
+          ]
+        },
+        "severe": {
+          "reported": [
+            25,
+            10
+          ],
+          "observed": [
+            25,
+            10
+          ],
+          "without": [
+            25,
+            10
+          ],
+          "change": [
+            0,
+            0
+          ]
+        },
+        "target": 9
+      }
+    },
+    "serious": {
+      "month1": {
+        "reported": [
+          127,
+          116
+        ],
+        "observed": [
+          127,
+          116
+        ],
+        "without": [
+          126,
+          115
+        ],
+        "change": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ],
+        "Acute myocardial infarction": {
+          "observed": [
+            3,
+            1
+          ],
+          "reported": [
+            3,
+            1
+          ]
+        },
+        "Fall": {
+          "observed": [
+            0,
+            1
+          ],
+          "reported": [
+            0,
+            1
+          ]
+        }
+      },
+      "blind": {
+        "reported": [
+          268,
+          268
+        ],
+        "observed": [
+          268,
+          268
+        ],
+        "without": [
+          267,
+          267
+        ],
+        "change": [
+          1,
+          1
+        ],
+        "target": [
+          1,
+          1
+        ],
+        "Acute myocardial infarction": {
+          "observed": [
+            6,
+            3
+          ],
+          "reported": [
+            6,
+            3
+          ]
+        },
+        "Fall": {
+          "observed": [
+            0,
+            1
+          ],
+          "reported": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "immediate": [
+      {
+        "dose": 1,
+        "n": [
+          21926,
+          21921
+        ],
+        "reported": [
+          105,
+          81
+        ],
+        "observed": [
+          105,
+          81
+        ],
+        "without": [
+          105,
+          81
+        ],
+        "change": [
+          0,
+          0
+        ]
+      },
+      {
+        "dose": 2,
+        "n": [
+          21571,
+          21549
+        ],
+        "reported": [
+          71,
+          54
+        ],
+        "observed": [
+          71,
+          54
+        ],
+        "without": [
+          71,
+          53
+        ],
+        "change": [
+          0,
+          1
+        ]
+      }
+    ],
+    "youth_with_any_serious": 0
+  },
+  "sha256": {
+    "ae": "e9b09fe57aa4a2cfb3abeae3e7e667439b424df77ac58ec6aa67fe0e00bb053d",
+    "adae": "aa76b069734f2fc6ca6bf4d345c187d8360705c9b00abbd28fb679af72c23fb7",
+    "s1": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "ce": "b29d01bfdb3cc2bb9dc178b2123beac2b23baea160170e550ee126455ff35171",
+    "face": "4d01f2a266279e1cf0f3e8c1d72b19ed4fae010d8b397a472d14162a4410fe8d",
+    "vs": "f36ba29296c52b598cacf1f9e3b039f0b4b5db7595c341d586392694c4fdbeff"
+  },
+  "sources": [
+    {
+      "title": "FDA · August 2021 clinical review, Tables 24–25",
+      "url": "https://www.fda.gov/media/152256/download#page=57"
+    },
+    {
+      "title": "FDA · common unsolicited terms, Table 30",
+      "url": "https://www.fda.gov/media/152256/download#page=63"
+    },
+    {
+      "title": "FDA · stable HIV subgroup, Table 41",
+      "url": "https://www.fda.gov/media/152256/download#page=91"
+    },
+    {
+      "title": "Pfizer · summary of clinical safety §2.7.4.2.4.2.1.1.1",
+      "url": "https://phmpt.org/wp-content/uploads/2021/12/STN-125742_0_0-Section-2.7.4-summary-clin-safety.pdf#page=76"
+    },
+    {
+      "title": "FDA · ages 12–15, Table 15",
+      "url": "https://www.fda.gov/media/149528/download#page=24"
+    },
+    {
+      "title": "EMA · ages 12–15, Tables 24–25",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf#page=41"
+    },
+    {
+      "title": "Pfizer · analysis data reviewer’s guide, safety intervals",
+      "url": "https://icandecide.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=84"
+    },
+    {
+      "title": "Pfizer · six-month clinical study report, Table 39",
+      "url": "https://icandecide.org/wp-content/uploads/2023/04/125742_S1_M5_5351_c4591001-interim-mth6-report-body-1.pdf#page=248"
+    },
+    {
+      "title": "Pfizer · six-month clinical study report, Table 14.166",
+      "url": "https://icandecide.org/wp-content/uploads/2023/04/125742_S1_M5_5351_c4591001-interim-mth6-report-body-1.pdf#page=1412"
+    },
+    {
+      "title": "Pfizer · six-month analysis plan §6.1.1",
+      "url": "https://phmpt.org/wp-content/uploads/2022/07/125742_S1_M5_5351_c4591001-interim-mth6-sap.pdf#page=48"
+    }
+  ]
+}

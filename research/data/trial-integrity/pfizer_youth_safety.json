@@ -1,0 +1,535 @@
+{
+  "order": [
+    "BNT162b2",
+    "Placebo"
+  ],
+  "trial": "C4591001",
+  "age": "12–15 years",
+  "cutoff": "2021-03-13",
+  "people": [
+    1131,
+    1129
+  ],
+  "dose2": [
+    1124,
+    1117
+  ],
+  "deaths": [
+    0,
+    0
+  ],
+  "rows": [
+    {
+      "label": "Within 30 minutes · dose 1",
+      "reported": [
+        0,
+        4
+      ],
+      "people": [
+        0,
+        4
+      ],
+      "events": [
+        0,
+        6
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "FDA Table 15"
+    },
+    {
+      "label": "Within 30 minutes · dose 2",
+      "reported": [
+        2,
+        3
+      ],
+      "people": [
+        2,
+        3
+      ],
+      "events": [
+        2,
+        5
+      ],
+      "denominator": [
+        1124,
+        1117
+      ],
+      "source": "FDA Table 15"
+    },
+    {
+      "label": "Non-serious AE · month 1",
+      "reported": [
+        64,
+        66
+      ],
+      "people": [
+        66,
+        66
+      ],
+      "events": [
+        107,
+        83
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "FDA Table 15"
+    },
+    {
+      "label": "Any AE · month 1",
+      "reported": [
+        68,
+        67
+      ],
+      "people": [
+        68,
+        67
+      ],
+      "events": [
+        112,
+        85
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 24"
+    },
+    {
+      "label": "Serious AE · month 1",
+      "reported": [
+        4,
+        1
+      ],
+      "people": [
+        4,
+        1
+      ],
+      "events": [
+        5,
+        2
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 24"
+    },
+    {
+      "label": "Severe · grade 3 · month 1",
+      "reported": [
+        7,
+        2
+      ],
+      "people": [
+        7,
+        2
+      ],
+      "events": [
+        8,
+        3
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 24"
+    },
+    {
+      "label": "Life-threatening · grade 4 · month 1",
+      "reported": [
+        1,
+        1
+      ],
+      "people": [
+        1,
+        1
+      ],
+      "events": [
+        1,
+        2
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 24"
+    },
+    {
+      "label": "Assessed as related · month 1",
+      "reported": [
+        33,
+        21
+      ],
+      "people": [
+        33,
+        21
+      ],
+      "events": [
+        57,
+        28
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 24"
+    },
+    {
+      "label": "Vaccination withdrawn · month 1",
+      "reported": [
+        2,
+        0
+      ],
+      "people": [
+        2,
+        0
+      ],
+      "events": [
+        3,
+        0
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 24"
+    },
+    {
+      "label": "Any AE · blinded",
+      "reported": [
+        72,
+        71
+      ],
+      "people": [
+        72,
+        71
+      ],
+      "events": [
+        118,
+        89
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 25"
+    },
+    {
+      "label": "Serious AE · blinded",
+      "reported": [
+        5,
+        2
+      ],
+      "people": [
+        5,
+        2
+      ],
+      "events": [
+        8,
+        3
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 25"
+    },
+    {
+      "label": "Severe · grade 3 · blinded",
+      "reported": [
+        9,
+        3
+      ],
+      "people": [
+        9,
+        3
+      ],
+      "events": [
+        11,
+        4
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 25"
+    },
+    {
+      "label": "Life-threatening · grade 4 · blinded",
+      "reported": [
+        1,
+        1
+      ],
+      "people": [
+        1,
+        1
+      ],
+      "events": [
+        1,
+        2
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 25"
+    },
+    {
+      "label": "Assessed as related · blinded",
+      "reported": [
+        33,
+        21
+      ],
+      "people": [
+        33,
+        21
+      ],
+      "events": [
+        57,
+        28
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 25"
+    },
+    {
+      "label": "Vaccination withdrawn · blinded",
+      "reported": [
+        2,
+        0
+      ],
+      "people": [
+        2,
+        0
+      ],
+      "events": [
+        3,
+        0
+      ],
+      "denominator": [
+        1131,
+        1129
+      ],
+      "source": "EMA Table 25"
+    }
+  ],
+  "month": {
+    "any": [
+      68,
+      67
+    ],
+    "serious": [
+      4,
+      1
+    ],
+    "nonserious": [
+      66,
+      66
+    ],
+    "both": [
+      2,
+      0
+    ],
+    "nonserious_only": [
+      64,
+      66
+    ],
+    "hospital": [
+      4,
+      1
+    ],
+    "serious_events": [
+      5,
+      2
+    ],
+    "hospital_events": [
+      5,
+      1
+    ],
+    "serious_onsets": [
+      4,
+      1
+    ]
+  },
+  "blinded": {
+    "any": [
+      72,
+      71
+    ],
+    "serious": [
+      5,
+      2
+    ],
+    "nonserious": [
+      69,
+      69
+    ],
+    "both": [
+      2,
+      0
+    ],
+    "nonserious_only": [
+      67,
+      69
+    ],
+    "hospital": [
+      5,
+      2
+    ],
+    "serious_events": [
+      8,
+      3
+    ],
+    "hospital_events": [
+      8,
+      2
+    ],
+    "serious_onsets": [
+      6,
+      2
+    ]
+  },
+  "later": {
+    "any": [
+      5,
+      4
+    ],
+    "serious": [
+      2,
+      1
+    ],
+    "nonserious": [
+      3,
+      3
+    ],
+    "both": [
+      0,
+      0
+    ],
+    "nonserious_only": [
+      3,
+      3
+    ],
+    "hospital": [
+      2,
+      1
+    ],
+    "serious_events": [
+      3,
+      1
+    ],
+    "hospital_events": [
+      3,
+      1
+    ],
+    "serious_onsets": [
+      2,
+      1
+    ]
+  },
+  "crossover": {
+    "unblinded": [
+      46,
+      63
+    ],
+    "dose3": [
+      0,
+      49
+    ],
+    "dose4": [
+      0,
+      19
+    ],
+    "post_crossover_serious": [
+      0,
+      0
+    ],
+    "older_term_day_matches": 2,
+    "older_elapsed_matches": 0,
+    "summary": "EMA pp. 59–60 describe two serious events after adolescents turned 16 and switched from placebo to vaccine. None appear in the S1 crossover records for those initially aged 12–15. Two grade 4 events among participants initially aged 16–17 match both descriptions by term and timing if the injection counts as day 1. Neither matches using elapsed days. EMA p. 56 and the sponsor report p. 128 also place the reaction in the older group. This cannot establish identity.",
+    "scope": "FDA p. 11 describes 23 placebo recipients electing unblinding upon turning 16. S1 records 63 with an unblinding date and 49 who crossed over, including 19 who received both open-label doses. EMA p. 36 also reports 49 and 19. An unblinding date alone gives no reason. The difference from 23 remains unresolved."
+  },
+  "summary": "The May 2021 FDA review and the S1 guide use the same 13 March 2021 cutoff. The serious-event participant counts match in both windows. The FDA non-serious count differs by two vaccine recipients when anyone with a non-serious record is counted.",
+  "findings": [
+    "At month 1, 66 vaccine recipients and 66 placebo recipients had a non-serious event. Two vaccine recipients also had a serious event. Counting only those without a serious event gives 64 and 66, matching FDA Table 15. The table does not specify that exclusion.",
+    "FDA p. 30 describes five serious events in five people. Seven S1 records collapse to five distinct person-onset dates. EMA p. 58 describes concurrent events. Later follow-up adds four records on three person-onset dates in three people, including one previously counted.",
+    "Immediate participant counts match FDA Table 15. Placebo has six and five immediate records after doses 1 and 2. FDA p. 25 describes five and four events. The reason remains unclear.",
+    "EMA Table 25 gives 72/1,131 (6.4%) and 71/1,129 (6.3%) with any adverse event. Page 51 reverses the percentages. EMA p. 59 and the sponsor report p. 121 print 0.02% for two placebo recipients with serious events. The fraction is 0.18%, shown as 0.2% in both tables."
+  ],
+  "methods": [
+    "Use the S1 safety population, AGEGR1 12–15 Years and SAFFL Y. Count by actual treatment TRT01A, which agrees with assignment here. Use those receiving dose 2 for its immediate denominator. Separate solicited diary symptoms are outside this comparison.",
+    "Use ADAE category ADVERSE EVENT and the S1 guide p. 84. VPHASEN 1 or 2 covers dose 1 through the one-month assessment after dose 2. AEIMMFL identifies immediate events. Add phases 3 and 99 for blinded follow-up. All included onset dates fall from the first injection through BDCSRDT.",
+    "The month window ends at V01DT. Page 69 uses visit 3 blood collection or the visit date, then dose 2 plus 35 days or dose 1 plus 58 days as fallbacks. Unblinding truncates the window at the day before. It is not a fixed 30-day rule.",
+    "Count people once per category and event records by distinct participant and AESEQ. AESER Y means serious and AESHOSP Y indicates hospitalization or prolonged hospitalization. Records and onset dates cannot count distinct admissions. Grade, treatment relatedness and seriousness are separate classifications.",
+    "The same cutoff does not establish identical database snapshots. Comparisons use the S1 submission and published aggregate tables. We did not independently verify a separate adolescent EUA dataset."
+  ],
+  "sources": [
+    {
+      "title": "FDA May 2021 review · unblinding and cutoff, pp. 11–12",
+      "url": "https://www.fda.gov/media/149528/download#page=11"
+    },
+    {
+      "title": "FDA Table 15 · safety, pp. 24–25",
+      "url": "https://www.fda.gov/media/149528/download#page=24"
+    },
+    {
+      "title": "FDA · serious event descriptions, pp. 30–31",
+      "url": "https://www.fda.gov/media/149528/download#page=30"
+    },
+    {
+      "title": "EMA · crossover, p. 36",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf#page=36"
+    },
+    {
+      "title": "EMA Tables 24–25 · safety, pp. 41–42",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf#page=41"
+    },
+    {
+      "title": "EMA · percentages, p. 51",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf#page=51"
+    },
+    {
+      "title": "EMA · crossover age group, p. 56",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf#page=56"
+    },
+    {
+      "title": "EMA · serious events, pp. 58–60",
+      "url": "https://www.ema.europa.eu/en/documents/variation-report/comirnaty-h-c-5735-ii-0030-epar-assessment-report-variation_en.pdf#page=58"
+    },
+    {
+      "title": "Pfizer adolescent report · serious events and Table 31, pp. 121–122",
+      "url": "https://phmpt.org/wp-content/uploads/2024/01/125742-45_S211_M5_c4591001-interim-ado-report-body.pdf#page=121"
+    },
+    {
+      "title": "Pfizer adolescent report · crossover age group, p. 128",
+      "url": "https://phmpt.org/wp-content/uploads/2024/01/125742-45_S211_M5_c4591001-interim-ado-report-body.pdf#page=128"
+    },
+    {
+      "title": "Pfizer S1 analysis guide · cutoff, p. 8",
+      "url": "https://icandecide.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=8"
+    },
+    {
+      "title": "Pfizer S1 analysis guide · visit timing, p. 69",
+      "url": "https://icandecide.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=69"
+    },
+    {
+      "title": "Pfizer S1 analysis guide · reporting windows, p. 84",
+      "url": "https://icandecide.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=84"
+    },
+    {
+      "title": "FDA release · S1 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "FDA release · S1 ADAE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084016302"
+    }
+  ]
+}
