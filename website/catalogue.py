@@ -52,6 +52,11 @@ METHODS = [
     ("FLU_SEASONS.md", "https://pmc.ncbi.nlm.nih.gov/articles/PMC9693626/", False),
     ("FLU_SEASONS.md", "https://academic.oup.com/jid/article/219/3/347/5054657", False),
 ]
+# These two FDA listings are public documentation PDFs, with no row data.
+PUBLIC_GUIDES = {
+    "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342435932",
+    "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342433532",
+}
 # Link to a descriptive landing page instead of any subject-level download.
 SKIP = {
     "fdahhs.ent.box.com",
@@ -87,7 +92,7 @@ def _clean(url):
         pass
     else:
         return ""
-    if s.hostname in SKIP or (
+    if (s.hostname in SKIP and link not in PUBLIC_GUIDES) or (
         s.hostname == "drelef.org" and not s.path.endswith("index.html")
     ):
         return ""

@@ -7983,6 +7983,114 @@
     "reference": "2197972449135"
   },
   {
+    "id": "pfizer-fda-2199083905902",
+    "brand": "Pfizer",
+    "trial": "C4591001",
+    "release": "16+ BLA · S1",
+    "domain": "ADFACEVD",
+    "area": "Adverse events",
+    "title": "C4591001 · Pfizer 16+ BLA · ADFACEVD",
+    "format": "xpt",
+    "sha256": "2eaab05bdbc760aacd21073ca7bedbf8faf0a0174a04e639b2b222376a094d6a",
+    "bytes": 4137923280,
+    "report": {
+      "rows": 2258681,
+      "fields": {
+        "AVAL": 164891,
+        "ADY": 2180657
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 69,
+      "values": 2345548,
+      "short": 0,
+      "repetitive": 20,
+      "prefixes": 49,
+      "windows": 2215820,
+      "checks": 22335959520,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2021-5683-0066701 to -0123167_125742_S1_M5_c4591001-A-D-adfacevd.xpt",
+    "reference": "2199083905902"
+  },
+  {
+    "id": "pfizer-fda-2199083903502",
+    "brand": "Pfizer",
+    "trial": "C4591001",
+    "release": "16+ BLA · S1",
+    "domain": "ADFACEVD",
+    "area": "Adverse events",
+    "title": "C4591001 · Pfizer 16+ BLA · ADFACEVD",
+    "format": "xpt",
+    "sha256": "cd592dfb3cafcfe61351c40df880b00a867650849f0a553286e83599fb4f9957",
+    "bytes": 4239951840,
+    "report": {
+      "rows": 2261297,
+      "fields": {
+        "AVAL": 166214,
+        "ADY": 2183060
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 69,
+      "values": 2349274,
+      "short": 0,
+      "repetitive": 20,
+      "prefixes": 49,
+      "windows": 2217372,
+      "checks": 22351603680,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2021-5683-0225598 to -0282129_125742_S1_M5_c4591001-A-Supp-D-adfacevd.xpt",
+    "reference": "2199083903502"
+  },
+  {
+    "id": "pfizer-fda-2197972045935",
+    "brand": "Pfizer",
+    "trial": "C4591001",
+    "release": "12–15 BLA · S211",
+    "domain": "FACE",
+    "area": "Adverse events",
+    "title": "C4591001 · Pfizer 12–15 BLA · FACE · month 6",
+    "format": "xpt",
+    "sha256": "fcc937f6b1a12ad0744b63a2b4b0f868d0247490ac7d0b24aa22b89701348088",
+    "bytes": 264707840,
+    "report": {
+      "rows": 375997,
+      "fields": {
+        "FASTRESN": 1099
+      },
+      "groups": [
+        "FATESTCD",
+        "FASTRESU"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 3,
+      "values": 1099,
+      "short": 2,
+      "repetitive": 0,
+      "prefixes": 1,
+      "windows": 1064,
+      "checks": 10735200,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-5812-0010641-0020039_125742-45_S211_M5_c4591001-S_6mth-D_face.xpt",
+    "reference": "2197972045935"
+  },
+  {
     "id": "moderna-p301-s5-suppdd",
     "brand": "Moderna",
     "trial": "P301",
@@ -11460,5 +11568,293 @@
     },
     "member": "FDA-CBER-2022-1614-4712296 - 4757590_27073_S5_M5_mrna-1273-p301_A_adar1.xpt",
     "reference": "2570264142826"
+  },
+  {
+    "id": "moderna-p301-s3-adar1",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "BLA · S3",
+    "domain": "ADAR1",
+    "area": "Adverse events",
+    "title": "P301 · S3 · Solicited reactions, dataset 1 (ADAR1)",
+    "format": "xpt",
+    "sha256": "fc56acb63687a9beca22f49ca6f983be2f613d2edc37e956d4a13013eaa4ad5c",
+    "bytes": 2582355760,
+    "report": {
+      "rows": 1819829,
+      "fields": {
+        "AVAL": 907964,
+        "ADY": 1819822
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 6,
+      "values": 2727786,
+      "short": 0,
+      "repetitive": 2,
+      "prefixes": 4,
+      "windows": 1847651,
+      "checks": 18624362400,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-1796059-1841553_125752_S3_M5_mrna-1273-p301_A_D_adar1.xpt",
+    "reference": "2204342519932"
+  },
+  {
+    "id": "moderna-p301-s3-face",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "BLA · S3",
+    "domain": "FACE",
+    "area": "Adverse events",
+    "title": "P301 · S3 · Findings about clinical events (FACE)",
+    "format": "xpt",
+    "sha256": "78b3253eebd219ebfb64bf37e69dc035c3f6e3853bcc9c88d09c44dfdcaaa459",
+    "bytes": 2953075200,
+    "report": {
+      "rows": 4833176,
+      "fields": {
+        "FASTRESN": 30307
+      },
+      "groups": [
+        "FATESTCD",
+        "FASTRESU"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 1,
+      "values": 30307,
+      "short": 0,
+      "repetitive": 0,
+      "prefixes": 1,
+      "windows": 30244,
+      "checks": 304869600,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-1236424-1357252_125752_S3_M5_mrna-1273-p301_S_face.xpt",
+    "reference": "2204342503132"
+  },
+  {
+    "id": "moderna-p301-s3-adar",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "BLA · S3",
+    "domain": "ADAR",
+    "area": "Adverse events",
+    "title": "P301 · S3 · Solicited reactions (ADAR)",
+    "format": "xpt",
+    "sha256": "f43d04b93ce171fd9194c0146efba0fab40529fae17bbb8bc8b0a35830b6192f",
+    "bytes": 7184351600,
+    "report": {
+      "rows": 5062955,
+      "fields": {
+        "AVAL": 1356818,
+        "ADY": 5062936
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 17,
+      "values": 6419754,
+      "short": 0,
+      "repetitive": 2,
+      "prefixes": 15,
+      "windows": 5537540,
+      "checks": 55818554400,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-1036150-1162722_125752_S3_M5_mrna-1273-p301_A_D_adar.xpt",
+    "reference": "2204342493532"
+  },
+  {
+    "id": "moderna-p301-s80-adar2",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "EUA · S80",
+    "domain": "ADAR2",
+    "area": "Adverse events",
+    "title": "P301 · S80 · Solicited reactions, dataset 2 (ADAR2)",
+    "format": "xpt",
+    "sha256": "3a6aff640b1faae8c1a3e4cd99e96f123b3a64b725581050943e9b27cc9c0423",
+    "bytes": 3467904320,
+    "report": {
+      "rows": 3085312,
+      "fields": {
+        "AVAL": 436469,
+        "ADY": 3085305
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 8,
+      "values": 3521774,
+      "short": 0,
+      "repetitive": 0,
+      "prefixes": 8,
+      "windows": 3518314,
+      "checks": 35464685760,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-4810354 - 4887485_19745-83_S80_M5_mrna-1273-p301_A_.xpt",
+    "reference": "2570264171524"
+  },
+  {
+    "id": "moderna-p301-s5-adar2",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "EUA · S5",
+    "domain": "ADAR2",
+    "area": "Adverse events",
+    "title": "P301 · S5 · Solicited reactions, dataset 2 (ADAR2)",
+    "format": "xpt",
+    "sha256": "646632e80be6c70a1041cc52db0943349d1dd90f0faf9ef5dbbb8526cb43bd97",
+    "bytes": 3581417280,
+    "report": {
+      "rows": 3163784,
+      "fields": {
+        "AVAL": 447436,
+        "ADY": 3163772
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 8,
+      "values": 3611208,
+      "short": 0,
+      "repetitive": 0,
+      "prefixes": 8,
+      "windows": 3608354,
+      "checks": 36372288960,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-4899972 - 4979065_27073_S5_M5_mrna-1273-p301_A_adar2.xpt",
+    "reference": "2570263775549"
+  },
+  {
+    "id": "moderna-p301-s5-adar",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "EUA · S5",
+    "domain": "ADAR",
+    "area": "Adverse events",
+    "title": "P301 · S5 · Solicited reactions (ADAR)",
+    "format": "xpt",
+    "sha256": "c319f6d23b9411f8e5e0012009a4775797cc907b6408d4236c0ba9b796453f47",
+    "bytes": 5632413360,
+    "report": {
+      "rows": 4975618,
+      "fields": {
+        "AVAL": 1352517,
+        "ADY": 4975599
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 14,
+      "values": 6328116,
+      "short": 0,
+      "repetitive": 2,
+      "prefixes": 12,
+      "windows": 5450495,
+      "checks": 54941110560,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-5114709-5239098_27073_S5_M5_mrna-1273-p301_A_adar.xpt",
+    "reference": "2570269245532"
+  },
+  {
+    "id": "moderna-p301-s3-adar2",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "BLA · S3",
+    "domain": "ADAR2",
+    "area": "Adverse events",
+    "title": "P301 · S3 · Solicited reactions, dataset 2 (ADAR2)",
+    "format": "xpt",
+    "sha256": "6814c536b849d9aaafbcd15a87d1edfaf89cb6341478df5a850e7afd6d65e155",
+    "bytes": 4602014240,
+    "report": {
+      "rows": 3243126,
+      "fields": {
+        "AVAL": 448854,
+        "ADY": 3243114
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 11,
+      "values": 3691968,
+      "short": 0,
+      "repetitive": 0,
+      "prefixes": 11,
+      "windows": 3689889,
+      "checks": 37194192000,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-1411137-1492214_125752_S3_M5_mrna-1273-p301_A_D_adar2.xpt",
+    "reference": "2204342505532"
+  },
+  {
+    "id": "moderna-p301-s80-adar",
+    "brand": "Moderna",
+    "trial": "P301",
+    "release": "EUA · S80",
+    "domain": "ADAR",
+    "area": "Adverse events",
+    "title": "P301 · S80 · Solicited reactions (ADAR)",
+    "format": "xpt",
+    "sha256": "8d5212bbfd6d095724d57e7ebefe99f011c0d564ed9543904164c0081ded5d8d",
+    "bytes": 5453948240,
+    "report": {
+      "rows": 4852255,
+      "fields": {
+        "AVAL": 1319174,
+        "ADY": 4852241
+      },
+      "groups": [
+        "PARAMCD"
+      ],
+      "qualified_removed": 0,
+      "formulas": null,
+      "random_formulas": null,
+      "columns": 14,
+      "values": 6171415,
+      "short": 0,
+      "repetitive": 2,
+      "prefixes": 12,
+      "windows": 5314327,
+      "checks": 53568537120,
+      "flags": 0,
+      "families": {}
+    },
+    "member": "FDA-CBER-2022-1614-4993403-5114708_19745-83_S80_M5_mrna-1273-p301_A_ad.xpt",
+    "reference": "2570263946164"
   }
 ]

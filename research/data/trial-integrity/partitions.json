@@ -1,0 +1,81 @@
+{
+  "study": "mRNA-1273 P301",
+  "source": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342435932",
+  "source_location": "S3 Analysis Data Reviewer’s Guide §4.1, p. 15",
+  "source_sha256": "a243f55a29b0ceca283fe79ef0df8444ad199096036d000e6060e832cf4684ed",
+  "method": "For each release separately, retain the original fixed-width ADAR observation bytes and order. Select PARCAT1 = LOCAL for ADAR1 or SYSTEMIC for ADAR2. Prefix with the corresponding split file’s original XPT header and apply XPT trailing space padding. Compare the resulting SHA-256 digest with the complete separately released split file.",
+  "result": "All six split file digests match. The published split is documented and expected. Counts below include repeated file rows and numeric observations. They cannot be treated as independent measurements.",
+  "repeated_file_rows": 14890828,
+  "repeated_numeric_observations": 18919285,
+  "releases": {
+    "S80": [
+      {
+        "id": "moderna-p301-s80-adar",
+        "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570263946164",
+        "sha256": "8d5212bbfd6d095724d57e7ebefe99f011c0d564ed9543904164c0081ded5d8d",
+        "rows": 4852255,
+        "values": 6171415
+      },
+      {
+        "id": "moderna-p301-s80-adar1",
+        "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570264183524",
+        "sha256": "7bc2cd8f0c0c98f09b96b25855ffe50e7a601e8e42294eb49587ab335df38b95",
+        "rows": 1766943,
+        "values": 2649641
+      },
+      {
+        "id": "moderna-p301-s80-adar2",
+        "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570264171524",
+        "sha256": "3a6aff640b1faae8c1a3e4cd99e96f123b3a64b725581050943e9b27cc9c0423",
+        "rows": 3085312,
+        "values": 3521774
+      }
+    ],
+    "S5": [
+      {
+        "id": "moderna-p301-s5-adar",
+        "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570269245532",
+        "sha256": "c319f6d23b9411f8e5e0012009a4775797cc907b6408d4236c0ba9b796453f47",
+        "rows": 4975618,
+        "values": 6328116
+      },
+      {
+        "id": "moderna-p301-s5-adar1",
+        "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570264142826",
+        "sha256": "9d0f0d633bee8f8a354e08e9051960b41416272654e9786d8ade120af7df531f",
+        "rows": 1811834,
+        "values": 2716908
+      },
+      {
+        "id": "moderna-p301-s5-adar2",
+        "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570263775549",
+        "sha256": "646632e80be6c70a1041cc52db0943349d1dd90f0faf9ef5dbbb8526cb43bd97",
+        "rows": 3163784,
+        "values": 3611208
+      }
+    ],
+    "S3": [
+      {
+        "id": "moderna-p301-s3-adar",
+        "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342493532",
+        "sha256": "f43d04b93ce171fd9194c0146efba0fab40529fae17bbb8bc8b0a35830b6192f",
+        "rows": 5062955,
+        "values": 6419754
+      },
+      {
+        "id": "moderna-p301-s3-adar1",
+        "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342519932",
+        "sha256": "fc56acb63687a9beca22f49ca6f983be2f613d2edc37e956d4a13013eaa4ad5c",
+        "rows": 1819829,
+        "values": 2727786
+      },
+      {
+        "id": "moderna-p301-s3-adar2",
+        "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342505532",
+        "sha256": "6814c536b849d9aaafbcd15a87d1edfaf89cb6341478df5a850e7afd6d65e155",
+        "rows": 3243126,
+        "values": 3691968
+      }
+    ]
+  }
+}

@@ -101,7 +101,7 @@ def safety(brand):
     n, m, delta = (data[key] for key in ["reported", "matched", "source_only"])
     s = data["serious_events"]
     a = (
-        "All 2,192 were coded as reactogenicity, such as a local or systemic reaction. Their seriousness fields were blank."
+        "All 2,192 were solicited reactions. The reviewer guide specifies a separate analysis for this entire category. Seriousness was blank in these rows."
         if brand == "Pfizer"
         else "1,428 were coded as reactions and 31 as other adverse events. Seriousness was blank for 23 and marked no for 1,436."
     )
@@ -113,8 +113,8 @@ def safety(brand):
     return f"""<article class="sn-card"><span class="sn-label">02 / Adverse events</span><h2>{delta:,} rows outside the analysis table</h2>
     <div class="sn-pair">{bar("Events linked", m, n)}{bar("Marked serious and linked", s, s, "blue")}</div>
     <p>The bars compare source rows with rows in the adverse-event analysis file. All {s:,} events marked serious linked. None of the {delta:,} unlinked rows was marked fatal.</p>
-    <p>{a} Separate diary tables and analysis rules can explain differences. A blank is unknown.</p>{version}
-    <p class="sn-links"><a href="#files" data-area="Adverse events">Inspect files ↓</a> <a href="outcomes.json">Linkage results ↗</a></p></article>"""
+    <p>{a} A blank is unknown.</p>{version}
+    <p class="sn-links"><a href="#files" data-area="Adverse events">Inspect files ↓</a> {ref("pf-guide", "Guide §5.2.3") if brand == "Pfizer" else '<a href="#reactions">Trace 1,428 reactions ↓</a>'} <a href="outcomes.json">Linkage results ↗</a></p></article>"""
 
 
 def deaths(brand):
@@ -201,7 +201,7 @@ def findings(i, brand):
     )
     return f'''<section data-findings="{brand}"><div class="td-title"><h2>{brand}</h2><span>{TRIALS[i]}</span></div>
     <p>{sub}</p><div class="sn-grid">{lab(brand)}{content}</div>
-    <p class="sn-links">{sum(d["report"]["values"] for d in parts):,} numeric entries across releases · {sum(d["report"]["windows"] for d in parts):,} windows <a href="#files" data-area="">All {brand} files ↓</a></p></section>'''
+    <p class="sn-links">{sum(d["report"]["values"] for d in parts):,} numeric entries across releases · {sum(d["report"]["windows"] for d in parts):,} windows <a href="#files" data-area="">All {brand} files ↓</a></p>{reaction_panel() if brand == "Moderna" else ""}</section>'''
 
 
 def index_rows():
@@ -357,7 +357,7 @@ def page():
     {"".join(findings(i, b) for i, b in enumerate(BRANDS))}</div>
     {inventory()}
     <section class="sn-card" id="limits"><span class="sn-label">Scope &amp; missing evidence</span><h2>How much could we verify?</h2>
-    <p>We indexed 516 Pfizer and 364 Moderna file listings across FDA submissions. {pending} remain unreviewed, including supporting datasets and supplementary fields. The file inventory identifies incomplete downloads and unverified archive entries. We did not audit every case form, diary or protocol deviation.</p>
+    <p>We indexed 516 Pfizer and 364 Moderna file listings across FDA submissions. {pending} remain unreviewed, including supporting datasets and supplementary fields. Two Moderna clinical event files (S5 and S80 FACE) were listed but could not be retrieved. We did not audit every case form, diary or protocol deviation.</p>
     <p>The AstraZeneca sources include selected figure measurements, derived results and group summaries. We found no unrestricted full trial files linking safety, efficacy and deaths. The registry also gives conflicting time windows for severe illness in outcome 10.</p>
     <p>After removing four unrelated matches, the intervention search retained {len(REGISTRY)} registrations. {sum(d["results"] for d in REGISTRY)} have posted results and {sum(d["plan"] == "YES" for d in REGISTRY)} list plans to share individual data. These are search leads, including other sponsors, product combinations and comparators. A sharing plan does not guarantee access.</p>
     <p class="sn-links"><a href="registry.csv" download>Trial search ↓</a> {ref("fda", "FDA index")} {ref("az-share", "Oxford policy")} {ref("az-request", "AstraZeneca policy")}</p>
@@ -401,7 +401,15 @@ def export(dest):
             for d in REGISTRY
         ],
     )
-    for key in ["files", "outcomes", "moderna", "censoring", "az"]:
+    for key in [
+        "files",
+        "outcomes",
+        "moderna",
+        "censoring",
+        "az",
+        "reactions",
+        "partitions",
+    ]:
         filename = key + ".json"
         (dest / filename).write_bytes((ROOT / filename).read_bytes())
 
@@ -424,5 +432,32 @@ def summary():
     <p>Each cell shows files with an eligible sequence out of all reviewed files. Select a count to see the file list. A dash means no file was available for that screen.</p>
     <table><thead><tr><th>File group</th><th>Pfizer</th><th>Moderna</th><th>AstraZeneca</th></tr></thead><tbody>{rows}</tbody></table>
     <p>Clinical event and hospitalization records are grouped with adverse events. The deaths group includes disposition, timing and collection records. The one AstraZeneca efficacy workbook contains selected case and timing data only.</p>
-    <p><b>What to check next</b> · Trace the unmatched adverse events to diaries, case forms and analysis rules. Reconcile AstraZeneca’s reporting windows against individual records if access is granted.</p>
+    <p><b>What to check next</b> · Verify the remaining unmatched reactions against original diaries and case forms. Reconcile AstraZeneca’s reporting windows against individual records if access is granted.</p>
     <p class="sn-links td-pdf"><a href="https://djsho.eu/covid19/trial-data/">Open the searchable file inventory and source links ↗</a></p></section>"""
+
+
+def reaction_panel():
+    data = read("reactions")
+    primary = data["primary"]
+    expanded = data["expanded_mapping"]
+    n = data["reaction_rows"]
+    if (
+        data["removal_flag_key_disagreements"]
+        or data["unlinked"] != OUT["moderna"]["source_only"]
+    ):
+        raise ValueError("Check removal flags against the separate reaction tables")
+    return f"""<article class="sn-card" id="reactions">
+    <span class="sn-label">Moderna · P301 S3 · Separate reaction records</span>
+    <h2>Where did the 1,428 reactions go?</h2>
+    <p>The reviewer guide documents all 1,459 unlinked rows. The supplement flags exactly {n:,} reactions from {data["people"]:,} participants for removal from the main adverse-event analysis. We checked the two separate reaction tables.</p>
+    <div class="td-figures"><div><strong>{data["medically_attended"]}</strong><span>Received medical attention</span></div>
+    <div><strong>{data["grade_3"]}</strong><span>Grade 3 reactions</span></div><div><strong>{data["grade_4"]}</strong><span>Grade 4 reactions</span></div>
+    <div><strong>{data["marked_serious"]}</strong><span>Marked serious</span></div></div>
+    <p>These counts overlap. Both grade 4 reactions involved the same participant. Both were medically attended and both appear with the same worst grade in the seven-day analysis. Intensity and regulatory seriousness are separate classifications. All 1,428 were recorded as resolved.</p>
+    <div class="sn-pair">{bar("Same participant, symptom, dates and grade", primary["same_grade"], n)}
+    {bar("Without reusing a matching symptom-day", primary["same_grade_without_day_reuse"], n, "blue")}
+    {bar("With four additional symptom mappings", expanded["same_grade"], n)}</div>
+    <p>The bars show possible matches, allowing a reaction day anywhere within the reported episode. The first mapping leaves {primary["no_same_grade_candidate"]} unresolved. Grouping migraine with headache and adding three vaccination-site synonyms reduces that to {expanded["no_same_grade_candidate"]}. The test cannot establish which episodes were counted in published tables.</p>
+    <p><b>What about the other 31?</b> In 23 rows the terms, dates and seriousness are blank. Eight lack a recorded exposure date and actual treatment arm and have no corresponding subject analysis record. These data cannot establish that those eight events followed a dose.</p>
+    <p><b>Repeated rows</b> · Splitting the full reaction files for S80, S5 and S3 by local and systemic symptoms reproduced all six separate files byte for byte. The split follows the guide (§4.1). It repeats {read("partitions")["repeated_numeric_observations"]:,} numeric entries without adding independent observations.</p>
+    <p class="sn-links">{ref("m-guide", "Reviewer guide")} {ref("m-3", "Plan pp. 63–64")} {ref("m-1", "FDA review")} <a href="reactions.json">Counts ↗</a> <a href="partitions.json">Split checks ↗</a></p></article>"""

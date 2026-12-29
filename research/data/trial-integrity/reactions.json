@@ -1,0 +1,43 @@
+{
+  "source": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342435932",
+  "unlinked": 1459,
+  "flagged_reactions": 1428,
+  "removal_flag_key_disagreements": 0,
+  "reaction_rows": 1428,
+  "people": 1011,
+  "medically_attended": 116,
+  "marked_serious": 0,
+  "resolved": 1428,
+  "grade_3": 48,
+  "grade_4": 2,
+  "grade_4_people": 1,
+  "grade_4_medically_attended": 2,
+  "other_rows": 31,
+  "other_blank_term_dates_and_seriousness": 23,
+  "other_no_exposure_date_or_arm_and_absent_from_adsl": 8,
+  "primary": {
+    "no_term_mapping": 14,
+    "positive_in_interval": 1414,
+    "same_grade": 1410,
+    "no_same_grade_candidate": 18,
+    "same_grade_without_day_reuse": 1409,
+    "same_grade_in_adar": 1409,
+    "same_grade_in_adarp7d": 938,
+    "grade_3_same_grade": 46,
+    "grade_4_same_grade": 2,
+    "grade_4_worst_in_adar": 2
+  },
+  "expanded_mapping": {
+    "no_term_mapping": 9,
+    "positive_in_interval": 1419,
+    "same_grade": 1415,
+    "no_same_grade_candidate": 13,
+    "same_grade_without_day_reuse": 1414,
+    "same_grade_in_adar": 1414,
+    "same_grade_in_adarp7d": 938,
+    "grade_3_same_grade": 48,
+    "grade_4_same_grade": 2,
+    "grade_4_worst_in_adar": 2
+  },
+  "limits": "The linkage compares symptoms, dates, grades and participants. It cannot prove the identity of an episode or inclusion in a particular published analysis. Severity and regulatory seriousness are separate fields."
+}

@@ -4194,9 +4194,9 @@
     "member": "FDA-CBER-2022-5812-0010641-0020039_125742-45_S211_M5_c4591001-S_6mth-D_face.xpt",
     "format": "xpt",
     "bytes": 264707840,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "FDA listing without a matching public archive member"
+    "state": "Reviewed",
+    "id": "pfizer-fda-2197972045935",
+    "reason": ""
   },
   {
     "brand": "Pfizer",
@@ -5494,9 +5494,9 @@
     "member": "FDA-CBER-2021-5683-0066701 to -0123167_125742_S1_M5_c4591001-A-D-adfacevd.xpt",
     "format": "xpt",
     "bytes": 4137923280,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Complete verified file unavailable for this release"
+    "state": "Reviewed",
+    "id": "pfizer-fda-2199083905902",
+    "reason": ""
   },
   {
     "brand": "Pfizer",
@@ -5507,9 +5507,9 @@
     "member": "FDA-CBER-2021-5683-0225598 to -0282129_125742_S1_M5_c4591001-A-Supp-D-adfacevd.xpt",
     "format": "xpt",
     "bytes": 4239951840,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Complete verified file unavailable for this release"
+    "state": "Reviewed",
+    "id": "pfizer-fda-2199083903502",
+    "reason": ""
   },
   {
     "brand": "Pfizer",
@@ -9719,9 +9719,9 @@
     "member": "FDA-CBER-2022-1614-1796059-1841553_125752_S3_M5_mrna-1273-p301_A_D_adar1.xpt",
     "format": "xpt",
     "bytes": 2582355760,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s3-adar1",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -9771,9 +9771,9 @@
     "member": "FDA-CBER-2022-1614-1411137-1492214_125752_S3_M5_mrna-1273-p301_A_D_adar2.xpt",
     "format": "xpt",
     "bytes": 4602014240,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s3-adar2",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -9784,9 +9784,9 @@
     "member": "FDA-CBER-2022-1614-1236424-1357252_125752_S3_M5_mrna-1273-p301_S_face.xpt",
     "format": "xpt",
     "bytes": 2953075200,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s3-face",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -9810,9 +9810,9 @@
     "member": "FDA-CBER-2022-1614-1036150-1162722_125752_S3_M5_mrna-1273-p301_A_D_adar.xpt",
     "format": "xpt",
     "bytes": 7184351600,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s3-adar",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -10122,9 +10122,9 @@
     "member": "FDA-CBER-2022-1614-4993403-5114708_19745-83_S80_M5_mrna-1273-p301_A_ad.xpt",
     "format": "xpt",
     "bytes": 5453948240,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s80-adar",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -10150,7 +10150,7 @@
     "bytes": 3075336560,
     "state": "Unreviewed",
     "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "reason": "FDA listing without a matching public archive member in the 13 Moderna emergency use releases reviewed"
   },
   {
     "brand": "Moderna",
@@ -10213,9 +10213,9 @@
     "member": "FDA-CBER-2022-1614-4899972 - 4979065_27073_S5_M5_mrna-1273-p301_A_adar2.xpt",
     "format": "xpt",
     "bytes": 3581417280,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s5-adar2",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -10343,9 +10343,9 @@
     "member": "FDA-CBER-2022-1614-5114709-5239098_27073_S5_M5_mrna-1273-p301_A_adar.xpt",
     "format": "xpt",
     "bytes": 5632413360,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s5-adar",
+    "reason": ""
   },
   {
     "brand": "Moderna",
@@ -10410,7 +10410,7 @@
     "bytes": 3001219600,
     "state": "Unreviewed",
     "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "reason": "FDA listing without a matching public archive member in the 13 Moderna emergency use releases reviewed"
   },
   {
     "brand": "Moderna",
@@ -10551,9 +10551,9 @@
     "member": "FDA-CBER-2022-1614-4810354 - 4887485_19745-83_S80_M5_mrna-1273-p301_A_.xpt",
     "format": "xpt",
     "bytes": 3467904320,
-    "state": "Unreviewed",
-    "id": "",
-    "reason": "Additional diary release deferred pending download and verification"
+    "state": "Reviewed",
+    "id": "moderna-p301-s80-adar2",
+    "reason": ""
   },
   {
     "brand": "Moderna",

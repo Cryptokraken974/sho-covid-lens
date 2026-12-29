@@ -134,5 +134,13 @@
   "az-us-sap": {
     "title": "AZD1222 · US statistical analysis plan",
     "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf"
+  },
+  "m-guide": {
+    "title": "Moderna P301 · Analysis Data Reviewer’s Guide · S3",
+    "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342435932"
+  },
+  "pf-guide": {
+    "title": "Pfizer C4591001 · Analysis Data Reviewer’s Guide · S1",
+    "url": "https://phmpt.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf#page=24"
   }
 }

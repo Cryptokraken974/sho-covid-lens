@@ -96,6 +96,35 @@ class PublicReports(unittest.TestCase):
             self.assertEqual(result["discordant_memberships"], [0, 0])
         self.assertEqual(proxy["COVIDSVA"]["discordant_memberships"], [0, 2])
 
+    def test_unlinked_event_accounting(self):
+        reactions = public("reactions")
+        self.assertEqual(reactions["removal_flag_key_disagreements"], 0)
+        self.assertEqual(reactions["flagged_reactions"], reactions["reaction_rows"])
+        self.assertEqual(
+            reactions["unlinked"], public("outcomes")["moderna"]["source_only"]
+        )
+        self.assertEqual(
+            reactions["reaction_rows"] + reactions["other_rows"], reactions["unlinked"]
+        )
+        self.assertEqual(
+            reactions["other_blank_term_dates_and_seriousness"]
+            + reactions["other_no_exposure_date_or_arm_and_absent_from_adsl"],
+            reactions["other_rows"],
+        )
+        self.assertEqual(
+            reactions["grade_4"], reactions["primary"]["grade_4_worst_in_adar"]
+        )
+        self.assertLessEqual(
+            reactions["primary"]["same_grade"],
+            reactions["expanded_mapping"]["same_grade"],
+        )
+        for m in [reactions["primary"], reactions["expanded_mapping"]]:
+            self.assertLessEqual(m["same_grade_without_day_reuse"], m["same_grade"])
+            self.assertEqual(
+                m["same_grade"] + m["no_same_grade_candidate"],
+                reactions["reaction_rows"],
+            )
+
     def test_event_and_death_reconciliation(self):
         for brand, result in public("outcomes").items():
             with self.subTest(brand=brand):
@@ -155,6 +184,73 @@ class TrialControls(unittest.TestCase):
         self.assertEqual(
             version_check(data, newer)["same_after_partial_date_normalization"], 0
         )
+
+    def test_reaction_partitions_validate_row_order(self):
+        import hashlib
+        import struct
+
+        from scripts.moderna_partitions import verify
+
+        stem = "moderna-p301-s3-adar"
+        header = bytearray(b" " * 480)
+        for pos, mark in [
+            (0, b"HEADER RECORD*******NAMESTR"),
+            (400, b"HEADER RECORD*******OBS"),
+        ]:
+            header[pos : pos + len(mark)] = mark
+        struct.pack_into(">HHHH8s", header, 80, 2, 0, 8, 1, b"PARCAT1 ")
+        struct.pack_into(">HHHH8s", header, 220, 2, 0, 4, 2, b"OTHER   ")
+        a, b, c = b"LOCAL   ABCD", b"SYSTEMICABCD", b"LOCAL   EFGH"
+        with TemporaryDirectory() as tmp:
+            entries = {}
+
+            def put(suffix, rows):
+                key = stem + suffix
+                data = bytes(header) + b"".join(rows)
+                data += b" " * ((-len(data)) % 80)
+                p = Path(tmp) / (key + ".xpt")
+                p.write_bytes(data)
+                p.chmod(0o600)
+                entries[key] = {
+                    "sha256": hashlib.sha256(data).hexdigest(),
+                    "report": {"rows": len(rows)},
+                }
+
+            put("", [a, b, c])
+            put("1", [a, c])
+            put("2", [b])
+            self.assertEqual(verify(Path(tmp), "S3", entries)["rows"], 3)
+            put("1", [c, a])
+            with self.assertRaisesRegex(ValueError, "Split digest mismatch"):
+                verify(Path(tmp), "S3", entries)
+
+    def test_repeated_reaction_rows_are_not_independent_evidence(self):
+        from scripts.moderna_reactions import TERMS, match
+
+        records = pd.DataFrame(
+            {
+                "USUBJID": ["s", "s", "other"],
+                "AESEQ": [1, 2, 3],
+                "start": [1, 1, 1],
+                "end": [2, 2, 2],
+                "grade": [3, 3, 3],
+                "AEDECOD": ["Headache"] * 3,
+            }
+        )
+        measurements = pd.DataFrame(
+            {
+                "USUBJID": ["s"] * 4,
+                "ADT": [0, 1, 1, 2],
+                "PARAMCD": ["HEADACHE"] * 4,
+                "ATOXGRN": [3, 3, 3, 2],
+                "ANL01FL": ["Y"] * 4,
+                "table": ["ADAR", "ADAR", "ADARP7D", "ADAR"],
+            }
+        )
+        result = match(records, measurements, TERMS)
+        self.assertEqual(result["same_grade"], 2)
+        self.assertEqual(result["same_grade_without_day_reuse"], 1)
+        self.assertEqual(result["no_same_grade_candidate"], 1)
 
     def test_same_day_is_zero_and_incomplete_dates_are_missing(self):
         data = pd.DataFrame(

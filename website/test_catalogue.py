@@ -112,6 +112,18 @@ class CatalogueTest(unittest.TestCase):
         self.assertEqual(records["district"]["kind"], "Journal notice")
         self.assertEqual(records["rates"]["kind"], "Dataset")
 
+    def test_trial_sources_link_both_reviewer_guides_without_subject_data(self):
+        cited = {
+            ref
+            for row in self.rows if "trial-data" in row["reports"]
+            for ref in (row["url"], *row["aliases"])
+        }
+        self.assertEqual({url for url in cited if "fdahhs.ent.box.com" in url}, mod.PUBLIC_GUIDES)
+        for key in ["m-guide", "pf-guide", "m-def"]:
+            guide = mod._read("trial-integrity/sources")[key]
+            self.assertIn(mod._clean(guide["url"]), cited)
+        self.assertEqual(mod._clean(next(iter(mod.PUBLIC_GUIDES))+"1"), "")
+
     def test_excludes_nonpublic_or_unsafe_links(self):
         for value in [
             None,

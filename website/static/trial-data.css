@@ -354,3 +354,35 @@
     display: none;
   }
 }
+
+.td #reactions {
+  margin-top: 22px;
+}
+.td #reactions .td-figures {
+  justify-content: space-between;
+}
+.td #reactions .sn-pair {
+  max-width: 760px;
+}
+@media print {
+  .td #reactions {
+    break-before: page;
+    padding: 20px;
+    margin-top: 0;
+  }
+  .td #reactions .td-figures {
+    margin: 16px 0;
+    padding: 14px;
+  }
+  .td #reactions p {
+    font-size: 10pt;
+    line-height: 1.55;
+    margin-top: 10px;
+  }
+  .td #reactions .sn-bar {
+    height: 10px;
+  }
+  .td #reactions .sn-links {
+    font-size: 9pt;
+  }
+}

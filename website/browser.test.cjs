@@ -305,6 +305,10 @@ async function run() {
     await page.locator('[data-product="Moderna"]').click();
     await page.reload();
     assert.match(await page.innerText("[data-findings]:visible"), /799 symptomatic/);
+    await page.click('[data-findings]:visible a[href="#reactions"]');
+    assert.match(await page.innerText("#reactions"), /1,410 \/ 1,428/);
+    assert.match(await page.innerText("#reactions"), /same participant/);
+    assert.match(await page.innerText("#reactions"), /18,919,285 numeric entries/);
     await page.locator('[data-findings]:visible [data-area="Labs"]').click();
     assert.equal(await page.inputValue("#td-brand"), "Moderna");
     await page.fill("#td-find", "moderna-p301-s3-lb");
