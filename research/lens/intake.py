@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "trial-data": {
+        "title": "Vaccine trial data audit",
+        "summary": "Pfizer, Moderna and AstraZeneca clinical files and outcome reconciliation.",
+        "question": "Can the new data verify the reported events, testing rules or measurements?",
+    },
     "synthetic": {
         "title": "Synthetic data checks",
         "summary": "Random formulas, seeded sequences and links to published tables.",

@@ -1,0 +1,121 @@
+{
+  "trial": "mRNA-1273-P301 S3, blinded Part A",
+  "arms": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "per_protocol_subjects": [
+    14287,
+    14164
+  ],
+  "endpoints": {
+    "COVIDA": {
+      "adttea_code": "TTCVDC1",
+      "before_window": [
+        57,
+        770
+      ],
+      "from_day_14_after_dose_2": [
+        56,
+        745
+      ],
+      "through_earliest_cutoff": [
+        56,
+        745
+      ],
+      "after_prior_asymptomatic_proxy": [
+        55,
+        744
+      ],
+      "proxy_discordant_memberships": [
+        0,
+        0
+      ],
+      "after_scheduled_test_rules": [
+        55,
+        744
+      ],
+      "adttea": [
+        55,
+        744
+      ],
+      "discordant_memberships": [
+        0,
+        0
+      ],
+      "discordant_member_date_pairs": [
+        0,
+        0
+      ]
+    },
+    "COVIDSVA": {
+      "adttea_code": "TCVDSVC1",
+      "before_window": [
+        2,
+        108
+      ],
+      "from_day_14_after_dose_2": [
+        2,
+        107
+      ],
+      "through_earliest_cutoff": [
+        2,
+        107
+      ],
+      "after_prior_asymptomatic_proxy": [
+        2,
+        106
+      ],
+      "proxy_discordant_memberships": [
+        0,
+        2
+      ],
+      "after_scheduled_test_rules": [
+        2,
+        106
+      ],
+      "adttea": [
+        2,
+        106
+      ],
+      "discordant_memberships": [
+        0,
+        0
+      ],
+      "discordant_member_date_pairs": [
+        0,
+        0
+      ]
+    }
+  },
+  "rule": "For per-protocol adjudicated cases, count events from 14 days after dose 2 through the earliest of death, study end or efficacy cutoff. Censor for earlier positive Elecsys tests at days 29, 57 or 209, or earlier positive PCR at day 29 unless the SAP-derived COVIDS record has PCRD29FL=Y.",
+  "comparison": "The proxy removes events after an earlier ASYMPINA. The scheduled-test rule uses dated IS and MB measurements. Discordance counts the symmetric difference with the ADTTEA event set per arm.",
+  "limits": "This reproduces event selection and dates from the released files. It does not independently adjudicate illness, verify non-event censor dates, estimate hazard ratios or evaluate safety. The efficacy time window does not remove any early safety outcomes.",
+  "sources": {
+    "Moderna Additional ADaM Variables definition, 4 May 2021, pp. 19–20, ADTTEA.CNSR": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342433532",
+    "P301 Part A plan, pp. 40–41, Table 2": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf",
+    "FDA review, Tables 15 and 20": "https://www.fda.gov/media/156342/download"
+  },
+  "files": {
+    "ADEFF": {
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342603932",
+      "sha256": "116f2a83db5f73c2eb6f2c81f982fb0b27bf4bce09d8604924e17457b2125d61"
+    },
+    "ADTTEA": {
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342515132",
+      "sha256": "3d38419f96b3fbd2ed001f3e5dfac42b967fb5cc4488ac8ba8a82349154fd6d3"
+    },
+    "IS": {
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342630332",
+      "sha256": "2278ce343eb9093b5503a62fd5b01819d3821dadee6cadab6230ca08fa963a5f"
+    },
+    "MB": {
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342572732",
+      "sha256": "46e468b9bed54e9f0564c731793cc504f28a21ed67c7d29853f753028dd689ce"
+    },
+    "ADSL": {
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732",
+      "sha256": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef"
+    }
+  }
+}

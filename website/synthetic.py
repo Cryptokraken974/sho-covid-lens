@@ -182,7 +182,7 @@ def page():
         raise ValueError("Review updated results before publishing")
     return f"""<div class="wrap sn">
 <div class="sn-top"><div><p class="sn-label">Data integrity · 29 Dec 2026</p><h1>{TITLE}</h1></div>
-<div class="sn-links"><a href="#coverage">File coverage</a><a href="#method">Method</a><button type="button" data-copy>Copy link</button><button type="button" id="sn-print">Print / PDF</button></div></div>
+<div class="sn-links"><a href="/covid19/trial-data/">Vaccine trial audit →</a><a href="#coverage">File coverage</a><a href="#method">Method</a><button type="button" data-copy>Copy link</button><button type="button" id="sn-print">Print / PDF</button></div></div>
 <div class="sn-counts"><a href="#coverage"><b>{len(SOURCES)}</b> source files</a><a href="#coverage"><b>{total("columns"):,}</b> numeric columns</a><a href="#method"><b>{total("random_formulas")}</b> random formulas found</a><a href="#finding"><b>1</b> sequence to review</a></div>
 <section class="sn-hero" id="finding"><div><span class="sn-label">PLOS ONE · 2024 · Origin unresolved</span>
 <h2>Published albumin values match a random sequence</h2>

@@ -69,7 +69,7 @@
   }
 
   function reportPath(id) {
-    const path = ["flu", "mortality", "fauci", "synthetic"].includes(id)
+    const path = ["flu", "mortality", "fauci", "synthetic", "trial-data"].includes(id)
       ? id
       : "reports/" + encodeURIComponent(id);
     return root + path + "/";

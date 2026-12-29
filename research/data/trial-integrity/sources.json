@@ -1,0 +1,138 @@
+{
+  "fda": {
+    "title": "FDA CBER · Biologics electronic reading room",
+    "url": "https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/biologics-electronic-reading-room-efoia"
+  },
+  "pf-review": {
+    "title": "FDA clinical review · C4591001",
+    "url": "https://www.fda.gov/media/152256/download"
+  },
+  "pf-plan": {
+    "title": "Pfizer · Statistical analysis plan",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/28/NCT04368728/SAP_001.pdf"
+  },
+  "pf-release": {
+    "title": "Pfizer and BioNTech · April 2021 efficacy announcement",
+    "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-confirm-high-efficacy-and-no-serious"
+  },
+  "pf-trial": {
+    "title": "BNT162b2 · C4591001",
+    "url": "https://clinicaltrials.gov/study/NCT04368728"
+  },
+  "m-trial": {
+    "title": "mRNA-1273 · P301",
+    "url": "https://clinicaltrials.gov/study/NCT04470427"
+  },
+  "m-def": {
+    "title": "Moderna · Additional ADaM variables, S3",
+    "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342433532"
+  },
+  "az-request": {
+    "title": "AstraZeneca · Data request procedure",
+    "url": "https://vivli.org/ourmember/astrazeneca/"
+  },
+  "az-share": {
+    "title": "Oxford · Pooled trial report and data sharing",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7723445/"
+  },
+  "az-paper": {
+    "title": "AZD1222 · Two-year follow-up",
+    "url": "https://www.mdpi.com/2076-393X/12/8/883"
+  },
+  "az-blood": {
+    "title": "Drury et al. · COV001 / COV002 lab results and case timing",
+    "url": "https://doi.org/10.1038/s41467-024-47463-6"
+  },
+  "az-immune": {
+    "title": "Swanson et al. · COV001 / COV002 cellular responses",
+    "url": "https://doi.org/10.1126/scitranslmed.abj7211"
+  },
+  "az-cases": {
+    "title": "Kaplonek et al. · COV005 case-control study",
+    "url": "https://doi.org/10.1038/s41590-023-01513-1"
+  },
+  "az-boost": {
+    "title": "Belij-Rammerstorfer et al. · Oxford trial summaries",
+    "url": "https://doi.org/10.1016/j.ebiom.2025.105847"
+  },
+  "az-mucosal": {
+    "title": "Aksyuk et al. · AZD1222 mucosal antibodies",
+    "url": "https://doi.org/10.1016/j.xcrm.2022.100882"
+  },
+  "m-0": {
+    "title": "Moderna · FDA interim and primary EUA",
+    "url": "https://www.fda.gov/media/144673/download"
+  },
+  "m-1": {
+    "title": "Moderna · FDA final blinded analysis, Tables 15 and 20",
+    "url": "https://www.fda.gov/media/156342/download"
+  },
+  "m-2": {
+    "title": "Moderna · FDA regulatory summary, Table 7",
+    "url": "https://www.fda.gov/media/155931/download#page=19"
+  },
+  "m-3": {
+    "title": "Moderna · P301 Part A plan, pp. 40-41",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf"
+  },
+  "NCT04516746": {
+    "title": "D8110C00001 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results"
+  },
+  "NCT04568031": {
+    "title": "D8111C00002 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04568031?tab=results"
+  },
+  "NCT05057897": {
+    "title": "D8111C00010 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT05057897?tab=results"
+  },
+  "NCT04973449": {
+    "title": "D7220C00001 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04973449?tab=results"
+  },
+  "NCT04324606": {
+    "title": "COV001 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04324606"
+  },
+  "NCT04400838": {
+    "title": "COV002 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04400838"
+  },
+  "NCT04536051": {
+    "title": "COV003 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04536051"
+  },
+  "NCT04444674": {
+    "title": "COV005 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04444674"
+  },
+  "NCT04816019": {
+    "title": "COV008 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04816019"
+  },
+  "NCT04540393": {
+    "title": "D8111C00001 · Trial registry",
+    "url": "https://clinicaltrials.gov/study/NCT04540393"
+  },
+  "az-supplement": {
+    "title": "AZD1222 · Efficacy supplement",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf"
+  },
+  "az-six-months": {
+    "title": "AZD1222 · Six-month study",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf"
+  },
+  "az-followup": {
+    "title": "AZD1222 · Two-year study",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf"
+  },
+  "az-extra": {
+    "title": "AZD1222 · Two-year study supplement",
+    "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip"
+  },
+  "az-us-sap": {
+    "title": "AZD1222 · US statistical analysis plan",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf"
+  }
+}

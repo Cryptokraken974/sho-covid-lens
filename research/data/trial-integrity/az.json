@@ -1,0 +1,536 @@
+{
+  "scope": "Selected ClinicalTrials.gov records, aggregate counts only. No subject-level data or random sequence test.",
+  "methods": "Check affected counts against denominators, event counts against affected people and each term denominator against its safety arm. Multiple terms can affect one person. Missing mortality withdrawals are unknown. Event totals are sums across listed terms. Cohorts are not pooled.",
+  "studies": [
+    {
+      "nct": "NCT04516746",
+      "study": "D8110C00001",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04516746",
+      "sha256": "dc867f67db9a2cdbb153e1cd282d4b56987c29dc8c320092d869e1e341f0619b",
+      "updated": "2024-02-05",
+      "status": "COMPLETED",
+      "enrollment": 32450,
+      "enrollment_type": "ACTUAL",
+      "results": true,
+      "arms": [
+        {
+          "arm": "AZD1222",
+          "deaths": 62,
+          "death_n": 21587,
+          "sae_people": 1039,
+          "sae_n": 21587,
+          "sae_events": 1492,
+          "sae_term_people_sum": 1412,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Placebo",
+          "deaths": 33,
+          "death_n": 10793,
+          "sae_people": 467,
+          "sae_n": 10793,
+          "sae_events": 629,
+          "sae_term_people_sum": 593,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        }
+      ],
+      "sae_terms": 732,
+      "context": "Safety by treatment received. Deaths include unblinded follow-up. Outside vaccination, censoring and unequal follow-up limit comparison.",
+      "flow_start": [
+        21634,
+        10816
+      ],
+      "flow_death_exits": [
+        62,
+        32
+      ],
+      "time_frame": "For SAEs: From first dose of study intervention up to 2 years of follow-up post first dose, a maximum of approximately 760 days. For non-serious AEs: From first dose of study intervention up to 28 days post each dose, a maximum of approximately 57 days."
+    },
+    {
+      "nct": "NCT04568031",
+      "study": "D8111C00002",
+      "url": "https://clinicaltrials.gov/study/NCT04568031?tab=results",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04568031",
+      "sha256": "f645eb5fdfb75f9b850ac9937bb73e4ffbbb71f90dd426ad3fa8397dc6fa1aae",
+      "updated": "2024-03-01",
+      "status": "COMPLETED",
+      "enrollment": 256,
+      "enrollment_type": "ACTUAL",
+      "results": true,
+      "arms": [
+        {
+          "arm": "Cohorts C + D: AZD1222",
+          "deaths": 0,
+          "death_n": 192,
+          "sae_people": 3,
+          "sae_n": 192,
+          "sae_events": 6,
+          "sae_term_people_sum": 5,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Cohorts C + D: Placebo",
+          "deaths": 0,
+          "death_n": 64,
+          "sae_people": 3,
+          "sae_n": 64,
+          "sae_events": 3,
+          "sae_term_people_sum": 3,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        }
+      ],
+      "sae_terms": 8,
+      "context": "Japanese cohorts C and D are pooled by treatment for safety. Zero deaths in this small study cannot establish zero risk.",
+      "flow_start": [
+        96,
+        32,
+        96,
+        32
+      ],
+      "flow_death_exits": null,
+      "time_frame": "AEs are reported from first administration of study vaccination up to final DCO of 17 January 2022, up to a maximum of 365 days",
+      "lab_change": {
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "n": [
+          96,
+          32,
+          96,
+          32
+        ],
+        "note": "Clinically significant changes in lab parameters through 28 days after each dose. Not raw values."
+      }
+    },
+    {
+      "nct": "NCT05057897",
+      "study": "D8111C00010",
+      "url": "https://clinicaltrials.gov/study/NCT05057897?tab=results",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT05057897",
+      "sha256": "5c1b7e42664d0b7013bff5137abe81147e422fe22e01ba5442dc51a5405e6455",
+      "updated": "2025-01-27",
+      "status": "TERMINATED",
+      "enrollment": 34,
+      "enrollment_type": "ACTUAL",
+      "results": true,
+      "arms": [
+        {
+          "arm": "Immunocompromised Cohort",
+          "deaths": 1,
+          "death_n": 11,
+          "sae_people": 1,
+          "sae_n": 11,
+          "sae_events": 1,
+          "sae_term_people_sum": 1,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Immunocompetent Cohort",
+          "deaths": 0,
+          "death_n": 23,
+          "sae_people": 4,
+          "sae_n": 23,
+          "sae_events": 4,
+          "sae_term_people_sum": 4,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        }
+      ],
+      "sae_terms": 2,
+      "context": "Both cohorts received AZD1222. No placebo group. Trial terminated.",
+      "flow_start": [
+        11,
+        23
+      ],
+      "flow_death_exits": [
+        1,
+        0
+      ],
+      "time_frame": "Adverse events are reported from start of treatment administration (Day 1) up to end of study (approximately 15 months)"
+    },
+    {
+      "nct": "NCT04973449",
+      "study": "D7220C00001",
+      "url": "https://clinicaltrials.gov/study/NCT04973449?tab=results",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04973449",
+      "sha256": "5c66d005378d1a171a75d384ff4136410947126004ad912eff5d8bc70a398949",
+      "updated": "2024-09-19",
+      "status": "COMPLETED",
+      "enrollment": 2843,
+      "enrollment_type": "ACTUAL",
+      "results": true,
+      "arms": [
+        {
+          "arm": "Primary Vaccination Cohort:- AZD1222 (4)",
+          "deaths": 1,
+          "death_n": 409,
+          "sae_people": 3,
+          "sae_n": 409,
+          "sae_events": 3,
+          "sae_term_people_sum": 3,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Primary Vaccination Cohort:- AZD2816 (4)",
+          "deaths": 0,
+          "death_n": 413,
+          "sae_people": 3,
+          "sae_n": 413,
+          "sae_events": 5,
+          "sae_term_people_sum": 5,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Primary Vaccination Cohort:- AZD1222 + AZD2816 (4)",
+          "deaths": 0,
+          "death_n": 411,
+          "sae_people": 5,
+          "sae_n": 411,
+          "sae_events": 5,
+          "sae_term_people_sum": 5,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Primary Vaccination Cohort:- AZD2816 (12)",
+          "deaths": 0,
+          "death_n": 208,
+          "sae_people": 2,
+          "sae_n": 208,
+          "sae_events": 2,
+          "sae_term_people_sum": 2,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Booster Cohort:- AZD1222:AZD1222",
+          "deaths": 0,
+          "death_n": 373,
+          "sae_people": 6,
+          "sae_n": 373,
+          "sae_events": 7,
+          "sae_term_people_sum": 7,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Booster Cohort:- AZD1222:AZD2816",
+          "deaths": 1,
+          "death_n": 375,
+          "sae_people": 8,
+          "sae_n": 375,
+          "sae_events": 8,
+          "sae_term_people_sum": 8,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Booster Cohort:- mRNA:AZD1222",
+          "deaths": 0,
+          "death_n": 322,
+          "sae_people": 3,
+          "sae_n": 322,
+          "sae_events": 3,
+          "sae_term_people_sum": 3,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        },
+        {
+          "arm": "Booster Cohort:- mRNA:AZD2816",
+          "deaths": 0,
+          "death_n": 323,
+          "sae_people": 5,
+          "sae_n": 323,
+          "sae_events": 7,
+          "sae_term_people_sum": 6,
+          "term_issues": 0,
+          "bounds_ok": true,
+          "same_n": true
+        }
+      ],
+      "sae_terms": 37,
+      "context": "Mixed products, priming and boosters. Nine randomized participants were untreated. Safety uses actual treatment. Do not pool arms.",
+      "flow_start": [
+        409,
+        413,
+        411,
+        208,
+        373,
+        377,
+        322,
+        321
+      ],
+      "flow_death_exits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "time_frame": "During the 6 months follow-up period after vaccination (vaccines administered on Days 1 and 29 or Day 85 [only for primary vaccination cohorts])"
+    },
+    {
+      "nct": "NCT04324606",
+      "study": "COV001",
+      "url": "https://clinicaltrials.gov/study/NCT04324606",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04324606",
+      "sha256": "6172b264565fd3c36bf028cc9b1cb0f8bd3223c099d7efa191c5389dbc3831a9",
+      "updated": "2025-09-03",
+      "status": "COMPLETED",
+      "enrollment": 1077,
+      "enrollment_type": "ACTUAL",
+      "results": false
+    },
+    {
+      "nct": "NCT04400838",
+      "study": "COV002",
+      "url": "https://clinicaltrials.gov/study/NCT04400838",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04400838",
+      "sha256": "47dc9f844f483b0917e4099f0d64dd6e437cf635637cbe6495b187a812242910",
+      "updated": "2025-09-03",
+      "status": "COMPLETED",
+      "enrollment": 10811,
+      "enrollment_type": "ACTUAL",
+      "results": false
+    },
+    {
+      "nct": "NCT04536051",
+      "study": "COV003",
+      "url": "https://clinicaltrials.gov/study/NCT04536051",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04536051",
+      "sha256": "87fa87b889606b7233f392f85f35c9201d45e6bf6e273aa6751665f768c4c6a6",
+      "updated": "2020-11-27",
+      "status": "UNKNOWN",
+      "enrollment": 10300,
+      "enrollment_type": "ESTIMATED",
+      "results": false
+    },
+    {
+      "nct": "NCT04444674",
+      "study": "COV005",
+      "url": "https://clinicaltrials.gov/study/NCT04444674",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04444674",
+      "sha256": "7ae2dec6da358cf65faf3783d62ec59b95dc3bbb9fa8a9d2b68770fe85d79c3d",
+      "updated": "2020-11-27",
+      "status": "UNKNOWN",
+      "enrollment": 2130,
+      "enrollment_type": "ACTUAL",
+      "results": false
+    },
+    {
+      "nct": "NCT04816019",
+      "study": "COV008",
+      "url": "https://clinicaltrials.gov/study/NCT04816019",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04816019",
+      "sha256": "1e6aa2b48ef654cd6f97a4816d9ef06ab587b62cd6efb85bffa5f0741dc0f411",
+      "updated": "2022-10-24",
+      "status": "COMPLETED",
+      "enrollment": 42,
+      "enrollment_type": "ACTUAL",
+      "results": false
+    },
+    {
+      "nct": "NCT04540393",
+      "study": "D8111C00001",
+      "url": "https://clinicaltrials.gov/study/NCT04540393",
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04540393",
+      "sha256": "512290f3e85eed27998fc44f222c1f37973263bb268092b093d05eec597b01db",
+      "updated": "2021-10-01",
+      "status": "WITHDRAWN",
+      "enrollment": 0,
+      "enrollment_type": "ACTUAL",
+      "results": false
+    }
+  ],
+  "us": {
+    "order": [
+      "AZD1222",
+      "Placebo"
+    ],
+    "first_dose_assigned": [
+      21583,
+      10797
+    ],
+    "prior_to_external_vaccine_sae": [
+      621,
+      136
+    ],
+    "efficacy": [
+      {
+        "measure": 1,
+        "label": "Symptomatic, primary",
+        "cases": [
+          73,
+          130
+        ],
+        "n": [
+          17662,
+          8550
+        ],
+        "registry_ve_pct": 73.98,
+        "crude_relative_reduction_pct": 72.816
+      },
+      {
+        "measure": 6,
+        "label": "Symptomatic, CDC",
+        "cases": [
+          95,
+          145
+        ],
+        "n": [
+          17662,
+          8550
+        ],
+        "registry_ve_pct": 69.65,
+        "crude_relative_reduction_pct": 68.284
+      },
+      {
+        "measure": 7,
+        "label": "Symptomatic, Oxford",
+        "cases": [
+          86,
+          136
+        ],
+        "n": [
+          17662,
+          8550
+        ],
+        "registry_ve_pct": 70.7,
+        "crude_relative_reduction_pct": 69.388
+      },
+      {
+        "measure": 8,
+        "label": "Symptomatic, prior infection definition unclear",
+        "cases": [
+          76,
+          135
+        ],
+        "n": [
+          18563,
+          9031
+        ],
+        "registry_ve_pct": 73.68,
+        "crude_relative_reduction_pct": 72.612
+      },
+      {
+        "measure": 9,
+        "label": "Severe or critical, after dose 2",
+        "cases": [
+          0,
+          8
+        ],
+        "n": [
+          17662,
+          8550
+        ],
+        "registry_ve_pct": 100.0,
+        "crude_relative_reduction_pct": 100.0
+      },
+      {
+        "measure": 10,
+        "label": "Severe or critical, window unclear",
+        "cases": [
+          5,
+          16
+        ],
+        "n": [
+          20589,
+          10300
+        ],
+        "registry_ve_pct": 84.97,
+        "crude_relative_reduction_pct": 84.367
+      },
+      {
+        "measure": 11,
+        "label": "Emergency visits",
+        "cases": [
+          1,
+          9
+        ],
+        "n": [
+          17662,
+          8550
+        ],
+        "registry_ve_pct": 94.8,
+        "crude_relative_reduction_pct": 94.621
+      },
+      {
+        "measure": 18,
+        "label": "Symptomatic, after dose 1",
+        "cases": [
+          287,
+          303
+        ],
+        "n": [
+          20589,
+          10300
+        ],
+        "registry_ve_pct": 54.47,
+        "crude_relative_reduction_pct": 52.615
+      }
+    ],
+    "notes": [
+      "The first-dose counts shift by +4 and −4 in the safety set. Four placebo-assigned participants received AZD1222 (six-month paper p. 4).",
+      "Death withdrawals are 62 and 32. The two-year paper p. 5 describes one fatal adverse-event withdrawal in placebo, consistent with the safety count of 33.",
+      "The registry describes adverse events as double-blind only, yet SAE participant and event totals equal the overall two-year figures in Table 1 and Table S3. Outcome 3 matches the narrower pre-external-vaccine column. Verify reporting windows.",
+      "NEJM appendix printed p. 21 (PDF p. 22) uses 20,302 and 9,997 after dose one. They equal the non-case counts. Table S6 printed p. 37 (PDF p. 38) and registry measure 18 use 20,589 and 10,300. The printed placebo 2.9% agrees with 303/10,300, not 303/9,997 (3.0%). This does not establish participant removal.",
+      "Measure 10 labels severe cases after dose one, consistent with SAP PDF p. 55. Its time frame starts 15 days after dose two. Do not treat this as a verified day-one comparison.",
+      "Measure 8 says regardless of prior infection but the population text specifies seronegative at baseline. Clarify who was included.",
+      "Measure 18 starts on dose-one day. Measure 1 starts 15 days after dose two. Both censor at discontinuation, unblinding, external vaccination or 5 March 2021. Efficacy from crude counts differs from the reported rate model."
+    ]
+  },
+  "references": [
+    {
+      "file": "az-supplement.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf",
+      "sha256": "87f2b6ddff5612150e49b384dda42642da1daae0b01dac5d7f51ad55f2ccb65b"
+    },
+    {
+      "file": "az-six-months.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf",
+      "sha256": "0efe5e9fecca2f22cebc483ba88f7a37404bbdb51dc0e6be9f51b07220b7066b"
+    },
+    {
+      "file": "az-followup.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf",
+      "sha256": "dbf4db803b087fa66b264d97f71ee3f851dc7cc647027fb4a62dc1c3e6e5625b"
+    },
+    {
+      "file": "az-extra.zip",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip",
+      "sha256": "d0a623df0e99d3a26f0f2850a020d07837fd6c31a99235e63b95cee91879034d"
+    },
+    {
+      "file": "az-us-sap.pdf",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf",
+      "sha256": "af2374b6153a2027965cb11a2f0a48c6b24bdc66034db2230df4d56641fd0544"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "pfizer": {
+    "reported": 39501,
+    "people": 15974,
+    "analysis": 37309,
+    "matched": 37309,
+    "analysis_only": 0,
+    "source_only": 2192,
+    "solicited": 2192,
+    "other": 0,
+    "missing_seriousness": 2192,
+    "flagged_serious": 0,
+    "flagged_fatal": 0,
+    "serious_events": 844,
+    "fatal_outcomes": 48,
+    "linked_death_events": 51,
+    "disagreements": {
+      "AESER": 0,
+      "AESDTH": 0,
+      "AEOUT": 0,
+      "AEDECOD": 0
+    },
+    "supplement": {
+      "events": {
+        "reported": 39527,
+        "people": 15974,
+        "analysis": 37309,
+        "matched": 37309,
+        "analysis_only": 0,
+        "source_only": 2218,
+        "solicited": 2218,
+        "other": 0,
+        "missing_seriousness": 2218,
+        "flagged_serious": 0,
+        "flagged_fatal": 0,
+        "serious_events": 844,
+        "fatal_outcomes": 48,
+        "linked_death_events": 51,
+        "disagreements": {
+          "AESER": 0,
+          "AESDTH": 0,
+          "AEOUT": 0,
+          "AEDECOD": 0
+        }
+      },
+      "added_people": 0,
+      "same_clinical_fields_and_dates": 39495,
+      "main_only_reactions": 6,
+      "supplement_only_reactions": 32
+    },
+    "deaths": 38,
+    "sources": {
+      "demographics": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "detail": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "disposition": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "fatal_outcome": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "death_flag": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "analysis_flag": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "analysis_fatal": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      },
+      "later_subject_file": {
+        "people": 38,
+        "absent": 0,
+        "extra": 0
+      }
+    },
+    "details": 48,
+    "collection_later": 23,
+    "collection_earlier": 0,
+    "collection_unknown": 0,
+    "date_mismatch": 0,
+    "efficacy": {
+      "eligible": [
+        77,
+        853
+      ],
+      "restricted": [
+        77,
+        850
+      ]
+    }
+  },
+  "moderna": {
+    "reported": 39215,
+    "people": 14933,
+    "analysis": 37756,
+    "matched": 37756,
+    "analysis_only": 0,
+    "source_only": 1459,
+    "solicited": 1428,
+    "other": 31,
+    "missing_seriousness": 23,
+    "flagged_serious": 0,
+    "flagged_fatal": 0,
+    "serious_events": 1220,
+    "fatal_outcomes": 51,
+    "linked_death_events": 51,
+    "disagreements": {
+      "AESER": 0,
+      "AESDTH": 0,
+      "AEOUT": 0,
+      "AEDECOD": 0
+    },
+    "versions": {
+      "s3": 39215,
+      "s27": 39215,
+      "same_key": 39215,
+      "same_key_fatal_flag_differences": 44,
+      "same_clinical_fields": 39215,
+      "same_after_partial_date_normalization": 39215,
+      "same_plus_dates": 39150
+    },
+    "deaths": 44,
+    "sources": {
+      "demographics": {
+        "people": 44,
+        "absent": 0,
+        "extra": 0
+      },
+      "detail": {
+        "people": 44,
+        "absent": 0,
+        "extra": 0
+      },
+      "disposition": {
+        "people": 42,
+        "absent": 2,
+        "extra": 0
+      },
+      "fatal_outcome": {
+        "people": 44,
+        "absent": 0,
+        "extra": 0
+      },
+      "death_flag": {
+        "people": 44,
+        "absent": 0,
+        "extra": 0
+      },
+      "analysis_flag": {
+        "people": 44,
+        "absent": 0,
+        "extra": 0
+      },
+      "analysis_fatal": {
+        "people": 44,
+        "absent": 0,
+        "extra": 0
+      }
+    },
+    "details": 86,
+    "collection_later": 0,
+    "collection_earlier": 0,
+    "collection_unknown": 0,
+    "date_mismatch": 0
+  }
+}

@@ -391,6 +391,9 @@ def catalogue():
     for filename in ["announcements", "concerns", "early-reports", "statements"]:
         for row in _read(filename):
             library.add(row["url"], row["title"], date=row["date"])
+    for key, source in _read("trial-integrity/sources").items():
+        library.add(source["url"], source["title"], report="trial-data",
+                    assessed=key not in {"az-request", "az-share"})
     for source in _read("synthetic/sources"):
         library.add(source["url"], source.get("article", source["title"]), report="synthetic",
                     assessed=source["group"] != "Clinical", doi=source.get("doi",""),

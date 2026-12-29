@@ -1,0 +1,2924 @@
+[
+  {
+    "id": "NCT04283461",
+    "name": "Safety and Immunogenicity Study of 2019-nCoV Vaccine (mRNA-1273) for Prophylaxis of SARS-CoV-2 Infection (COVID-19)",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04324606",
+    "name": "A Study of a Candidate COVID-19 Vaccine (COV001)",
+    "sponsor": "University of Oxford",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04368728",
+    "name": "Study to Describe the Safety, Tolerability, Immunogenicity, and Efficacy of RNA Vaccine Candidates Against COVID-19 in Healthy Individuals",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04380701",
+    "name": "A Trial Investigating the Safety and Effects of Four BNT162 Vaccines Against COVID-19 in Healthy and Immunocompromised Adults",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04400838",
+    "name": "Investigating a Vaccine Against COVID-19",
+    "sponsor": "University of Oxford",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04405076",
+    "name": "Dose-Confirmation Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1273 COVID-19 Vaccine in Adults Aged 18 Years and Older",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04444674",
+    "name": "COVID-19 Vaccine (ChAdOx1 nCoV-19) Trial in South African Adults With and Without HIV-infection",
+    "sponsor": "University of Oxford",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04470427",
+    "name": "A Study to Evaluate Efficacy, Safety, and Immunogenicity of mRNA-1273 Vaccine in Adults Aged 18 Years and Older to Prevent COVID-19",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04516746",
+    "name": "Phase III Double-blind, Placebo-controlled Study of AZD1222 for the Prevention of COVID-19 in Adults",
+    "sponsor": "AstraZeneca",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04523571",
+    "name": "Safety and Immunogenicity of SARS-CoV-2 mRNA Vaccine (BNT162b1) in Chinese Healthy Subjects",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04536051",
+    "name": "A Study of a Candidate COVID-19 Vaccine (COV003)",
+    "sponsor": "University of Oxford",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04537949",
+    "name": "A Trial Investigating the Safety and Effects of One BNT162 Vaccine Against COVID-19 in Healthy Adults",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04540393",
+    "name": "AZD1222 Vaccine for the Prevention of COVID-19",
+    "sponsor": "AstraZeneca",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04568031",
+    "name": "Study of AZD1222 for the Prevention of COVID-19 in Japan",
+    "sponsor": "AstraZeneca",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04569383",
+    "name": "Safety and Immunogenicity of the Candidate Vaccine MVA-SARS-2-S and a Booster Vaccination With a Licensed Vaccine Against COVID-19",
+    "sponsor": "Universitätsklinikum Hamburg-Eppendorf",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04588480",
+    "name": "Study to Evaluate the Safety, Tolerability, and Immunogenicity of an RNA Vaccine Candidate Against COVID-19 in Healthy Japanese Adults",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04649021",
+    "name": "Safety and Immunogenicity of SARS-CoV-2 mRNA Vaccine (BNT162b2) in Chinese Healthy Population",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04649151",
+    "name": "A Study to Evaluate the Safety, Reactogenicity, and Effectiveness of mRNA-1273 Vaccine in Adolescents 12 to <18 Years Old to Prevent COVID-19",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04677660",
+    "name": "A Study of TAK-919 in Healthy Japanese Adults (COVID-19)",
+    "sponsor": "Takeda",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04684446",
+    "name": "Study in Adults of AZD1222 and rAd26-S Administered as Heterologous Prime-Boost Regimen for the Prevention of COVID-19",
+    "sponsor": "R-Pharm",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04686773",
+    "name": "Open-label, Non-randomized, Non-comparative, Phase II Study of Safety and Immunogenicity of Combination of AZD1222 and rAd26-S for COVID-19 Prevention",
+    "sponsor": "R-Pharm",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04713553",
+    "name": "A Phase 3 Study to Evaluate the Safety, Tolerability, and Immunogenicity of Multiple Production Lots and Dose Levels of BNT162b2 RNA-Based COVID-19 Vaccines Against COVID-19 in Healthy Participants",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04715438",
+    "name": "Vaccination Against COVID-19 in Cancer",
+    "sponsor": "University Medical Center Groningen",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04730895",
+    "name": "Investigating the Role of 13cis Retinoic Acid in the Treatment of COVID-19 and Enhancement of Its Spike Protein Based Vaccine Efficacy and Safety.",
+    "sponsor": "Kafrelsheikh University",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04742842",
+    "name": "The Safety and Immunogenicity of a DNA-based Vaccine (COVIGEN) in Healthy Volunteers",
+    "sponsor": "University of Sydney",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04748471",
+    "name": "Immunogenecity and Safety of VaccinemRNA-1273 in Elderly Volunteers (Over 65 y) Compared to Younger Ones (18-45y)",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04754594",
+    "name": "To Evaluate the Safety, Tolerability, and Immunogenicity of BNT162b2 Against COVID-19 in Healthy Pregnant Women 18 Years of Age and Older",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04760132",
+    "name": "National Cohort Study of Effectiveness and Safety of SARS-CoV-2/COVID-19 Vaccines (ENFORCE)",
+    "sponsor": "Jens D Lundgren, MD",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04760730",
+    "name": "Safety and Immunogenicity Study in Adults of AZD1222 and rAd26-S Administered as Heterologous Prime Boost Regimen for the Prevention of Coronavirus Disease 2019 (COVID-19)",
+    "sponsor": "R-Pharm",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04761822",
+    "name": "COVID19 SARS Vaccinations: Systemic Allergic Reactions to SARS-CoV-2 Vaccinations",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04775069",
+    "name": "Antibody Response to COVID-19 Vaccines in Liver Disease Patients",
+    "sponsor": "Humanity & Health Medical Group Limited",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04780659",
+    "name": "COVID-19 Vaccination of Immunodeficient Persons (COVAXID)",
+    "sponsor": "Karolinska University Hospital",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04785144",
+    "name": "Safety and Immunogenicity Study of a SARS-CoV-2 (COVID-19) Variant Vaccine (mRNA-1273.351) in Naïve and Previously Vaccinated Adults",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04792567",
+    "name": "Exploring the Immune Response to SARS-CoV-2 modRNA Vaccines in Patients With Secondary Progressive Multiple Sclerosis (AMA-VACC)",
+    "sponsor": "Novartis Pharmaceuticals",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04794946",
+    "name": "Safety and Efficacy of a Non-replicating ChAdOx1 Vector Vaccine AZD1222 (COVISHIELD), for Prevention of COVID-19 in Patients With Liver Cirrhosis",
+    "sponsor": "Institute of Liver and Biliary Sciences, India",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04796896",
+    "name": "A Study to Evaluate Safety and Effectiveness of mRNA-1273 COVID-19 Vaccine in Healthy Children Between 6 Months of Age and Less Than 12 Years of Age",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04800133",
+    "name": "Covid-19 Vaccination in Adolescents and Children",
+    "sponsor": "The University of Hong Kong",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04805125",
+    "name": "Immunocompromised Swiss Cohorts Based Trial Platform",
+    "sponsor": "University Hospital, Basel, Switzerland",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04806113",
+    "name": "COVID-19 Vaccine in Immunosuppressed Adults With Autoimmune Diseases",
+    "sponsor": "McGill University Health Centre/Research Institute of the McGill University Health Centre",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04811664",
+    "name": "A Study of SARS CoV-2 Infection and Potential Transmission in Individuals Immunized With Moderna COVID-19 Vaccine",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04813796",
+    "name": "A Study to Evaluate Safety, Reactogenicity, and Immunogenicity of mRNA-1283 and mRNA-1273 Vaccines in Healthy Adults Between 18 Years and 55 Years of Age to Prevent COVID-19",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04816019",
+    "name": "A Study of Intranasal ChAdOx1 nCOV-19",
+    "sponsor": "University of Oxford",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04816643",
+    "name": "Study to Evaluate the Safety, Tolerability, and Immunogenicity of an RNA Vaccine Candidate Against COVID-19 in Healthy Children",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04816669",
+    "name": "A Study to Evaluate Safety, Tolerability, & Immunogenicity of Multiple Formulations of BNT162b2 Against COVID-19 in Healthy Adults",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04818736",
+    "name": "COVID-19 Vaccine For Indirect Protection",
+    "sponsor": "McMaster University",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04824638",
+    "name": "BNT162b2 Vaccination With 2 Doses in COVID-19 Negative Volunteers and With a Single Dose in COVID-19 Positive Volunteers",
+    "sponsor": "ANRS, Emerging Infectious Diseases",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04847050",
+    "name": "A Trial of the Safety and Immunogenicity of the COVID-19 Vaccine (mRNA-1273) in Participants With Hematologic Malignancies and Various Regimens of Immunosuppression, and in Participants With Solid Tumors on PD1/PDL1 Inhibitor Therapy",
+    "sponsor": "National Cancer Institute (NCI)",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04852861",
+    "name": "COVID-19: Safety and Immunogenicity of a Reduced Dose of the BioNTech/Pfizer BNT162b2 Vaccine",
+    "sponsor": "Sciensano",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04852978",
+    "name": "COVID-19 Study to Assess Immunogenicity, Safety, and Tolerability of Moderna mRNA-1273 Vaccine Administered With Casirivimab+Imdevimab in Healthy Adult Volunteers",
+    "sponsor": "Regeneron Pharmaceuticals",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04860297",
+    "name": "A Study to Evaluate Safety and Immunogenicity of mRNA-1273 Vaccine to Prevent COVID-19 in Adult Organ Transplant Recipients and in Healthy Adult Participants",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04862806",
+    "name": "Safety, Efficacy of BNT162b2 mRNA Vaccine in CLL",
+    "sponsor": "Bnai Zion Medical Center",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04864561",
+    "name": "COV-COMPARE Immunogenicity of Vaccine VLA2001 Compared to AZD1222",
+    "sponsor": "Valneva Austria GmbH",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04885764",
+    "name": "Profiling Antibody Status and Vaccine Effectiveness in Post Vaccination With SARS CoV2 in Ain Shams University",
+    "sponsor": "Ain Shams University",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04885907",
+    "name": "Third Dose of Moderna COVID-19 Vaccine in Transplant Recipients",
+    "sponsor": "University Health Network, Toronto",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04887948",
+    "name": "Safety and Immunogenicity Study of 20vPnC When Coadministered With a Booster Dose of BNT162b2",
+    "sponsor": "Pfizer",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04889209",
+    "name": "Delayed Heterologous SARS-CoV-2 Vaccine Dosing (Boost) After Receipt of EUA Vaccines",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04894435",
+    "name": "Mix and Match of the COVID-19 Vaccine for Safety and Immunogenicity",
+    "sponsor": "Canadian Immunization Research Network",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04895982",
+    "name": "Study to Evaluate Safety, Tolerability & Immunogenicity of BNT162b2 in Immunocompromised Participants ≥2 Years",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04900467",
+    "name": "Compare Immunological Efficacy of a Vaccine Regimen Combining Two Covid19 mRNA Vaccines (Pfizer-BioNTech and Moderna) With That of a Homologous Vaccination of Each Covid19 mRNA Vaccine",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04907331",
+    "name": "Heterologous SARS-CoV-2 Vaccination With ChAdOx-1 and BNT162b2",
+    "sponsor": "Medical University Innsbruck",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04914832",
+    "name": "Effectiveness of Covid-19 Vaccination in Eswatini Against SARS-CoV-2 Associated Hospitalization and Death",
+    "sponsor": "Shabir Madhi",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04927065",
+    "name": "A Study to Evaluate the Immunogenicity and Safety of mRNA Vaccine Boosters for SARS-CoV-2 (COVID-19) Variants",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04930770",
+    "name": "Study About the Response to the Administration of a Third Dose of mRNA-1273 Vaccine (COVID-19 Vaccine Moderna) in Renal Transplants With Immunological Failure Initial to Vaccination",
+    "sponsor": "Maria Joyera Rodríguez",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04949490",
+    "name": "A Trial Investigating the Safety and Effects of One or Two Additional Doses of Comirnaty or One Dose of BNT162b2s01 in BNT162-01 or BNT162-04 Trial Subjects",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04951323",
+    "name": "Impact of the Immune System on Response to Anti-Coronavirus Disease 19 (COVID-19) Vaccine in Allogeneic Stem Cell Recipients (Covid Vaccin Allo)",
+    "sponsor": "University of Liege",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "TERMINATED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04952402",
+    "name": "SARS-CoV-2 Immune Responses After COVID-19 Therapy and Subsequent Vaccine",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04952766",
+    "name": "Study Evaluating SARS-CoV-2 (COVID-19) Humoral Response After BNT162b2 Vaccine in Immunocompromised Adults Compared to Healthy Adults",
+    "sponsor": "Centre Hospitalier Régional d'Orléans",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04954287",
+    "name": "Phase 1 Study of Intranasal PIV5 COVID-19 Vaccine Expressing SARS-CoV-2 Spike Protein in Healthy Adults and Adolescents",
+    "sponsor": "CyanVac LLC",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04955626",
+    "name": "To Evaluate the Safety, Tolerability, Efficacy and Immunogenicity of BNT162b2 Boosting Strategies Against COVID-19 in Participants ≥12 Years of Age.",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04961229",
+    "name": "Booster Dose of COVID-19 Vaccine for Kidney Transplant Recipients Without Adequate Humoral Response",
+    "sponsor": "dafna yahav",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04961502",
+    "name": "Humoral and Cellular Responses to Vaccination Against Coronavirus Disease 2019 (COVID-19) in the Very Elderly Living in Geriatric Institutions",
+    "sponsor": "Gérond'if",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04962906",
+    "name": "Study to Evaluate the Immunogenicity and Safety of Heterologous SARS-CoV-2 Vaccine Schemes",
+    "sponsor": "Ministerio de Salud de Ciudad Autónoma de Buenos Aires",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04969250",
+    "name": "Vaccination for Recovered Inpatients With COVID-19 (VATICO)",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04969263",
+    "name": "COVID-19 Protection After Transplant Pilot Study",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04969276",
+    "name": "Study of a Quadrivalent High-Dose Influenza Vaccine and a Moderna COVID-19 Vaccine Administered Either Concomitantly or Singly in Participants 65 Years of Age and Older Previously Vaccinated With a 2-dose Schedule of Moderna COVID-19 Vaccine",
+    "sponsor": "Sanofi Pasteur, a Sanofi Company",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04969601",
+    "name": "Anti-Covid-19 Vaccine in Children With Acute Leukemia and Their Siblings",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT04973449",
+    "name": "Phase II/III Study of AZD2816, for the Prevention of COVID-19 in Adults",
+    "sponsor": "AstraZeneca",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT04977479",
+    "name": "The Safety of Administering a Second Dose of a COVID-19 mRNA Vaccine in Individuals Who Experienced a Systemic Allergic Reaction to an Initial Dose",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT04978038",
+    "name": "Fourth Dose of mRNA COVID-19 Vaccine in Residents of LTCFs",
+    "sponsor": "Mark Loeb",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04983537",
+    "name": "Study to Evaluate the Immunogenicity and Safety of Heterologous SARS-CoV-2 Vaccine Schemes in an Elderly Population",
+    "sponsor": "Ministerio de Salud de Ciudad Autónoma de Buenos Aires",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04988048",
+    "name": "Collaborative Study to Evaluate Heterologous Vaccination Against Covid-19 in Argentina",
+    "sponsor": "Ministry of Public Health, Argentina",
+    "brands": [
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04992182",
+    "name": "Reactogenicity, Safety, and Immunogenicity of Covid-19 Vaccine Booster",
+    "sponsor": "Universidad del Desarrollo",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT04999111",
+    "name": "A Study of Ad26.COV2.S Administered as Booster Vaccination in Adults Who Have Previously Received Primary Vaccination With Ad26.COV2.S or BNT162b2",
+    "sponsor": "Janssen Vaccines & Prevention B.V.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05000216",
+    "name": "COVID-19 Booster Vaccine in Autoimmune Disease Non-Responders",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05004181",
+    "name": "Safety and Immunogenicity of RNA-based Vaccines Against SARS-CoV-2 Variants in Healthy Participants",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05007275",
+    "name": "A Study to Determine Safety and Immunogenicity of the Candidate COVID-19 Vaccine AZD1222 Delivered by Aerosol in Healthy Adult Volunteers",
+    "sponsor": "Imperial College London",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05007951",
+    "name": "Immunogenicity and Safety Study of SK SARS-CoV-2 Recombinant Nanoparticle Vaccine (GBP510) Adjuvanted With AS03 (COVID-19)",
+    "sponsor": "SK Bioscience Co., Ltd.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05011526",
+    "name": "A Study to Evaluate Immunogenicity and Safety of MVC-COV1901 Compared With AZD1222 Against COVID-19 in Adults",
+    "sponsor": "Medigen Vaccine Biologics Corp.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05012943",
+    "name": "The ARCT-154 Self-Amplifying RNA Vaccine Efficacy Study (ARCT-154-01)",
+    "sponsor": "Vinbiocare Biotechnology Joint Stock Company",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05016622",
+    "name": "Booster Dose Trial",
+    "sponsor": "Montefiore Medical Center",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05022329",
+    "name": "COVID-19 Vaccine Boosters in Patients With CKD",
+    "sponsor": "Sunnybrook Health Sciences Centre",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05027672",
+    "name": "Strategies for Combining the First Component of Sputnik V With Other Adenoviral or mRNA-based Vaccines.",
+    "sponsor": "Ministerio de Salud de Ciudad Autónoma de Buenos Aires",
+    "brands": [
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05028257",
+    "name": "Allergy and COVID-19 Vaccines",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05028361",
+    "name": "Simultaneous mRNA COVID-19 and IIV4 Vaccination Study",
+    "sponsor": "Duke University",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05028374",
+    "name": "COVID-19 VAX Booster Dosing in Patients With Hematologic Malignancies",
+    "sponsor": "Barbara Ann Karmanos Cancer Institute",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05029245",
+    "name": "IntraDermal Versus Intramuscular Comirnaty® Efficacy Study",
+    "sponsor": "Department of Medical Services Ministry of Public Health of Thailand",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05030974",
+    "name": "RECOVAC Repeated Vaccination Study",
+    "sponsor": "University Medical Center Groningen",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05047640",
+    "name": "COVID-19 3rd Dose Vaccine in Transplant Patients",
+    "sponsor": "Giselle Guerra",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05047718",
+    "name": "Factors Influencing the COVID-19 Vaccine Immune Response According to Age and Presence or Not of a Past History of COVID-19",
+    "sponsor": "Centre Hospitalier Universitaire de Saint Etienne",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05047770",
+    "name": "A Study on the Immune Response and Safety of the Shingles Vaccine and the Influenza Vaccine When Either is Given to Healthy Adults at the Same Time or Following a COVID-19 Booster Vaccine",
+    "sponsor": "GlaxoSmithKline",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05048940",
+    "name": "Efficacy, Safety, and Immunogenicity of Vaccine Reimmunization With a Third Homologous Versus Heterologous Dose Against COVID-19 in Patients Undergoing Solid Organ Transplantation.",
+    "sponsor": "Instituto de Investigación Marqués de Valdecilla",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05049226",
+    "name": "Third Dose Vaccination With AstraZeneca or Pfizer COVID-19 Vaccine Among Adults Received Sinovac COVID-19 Vaccine",
+    "sponsor": "Mahidol University",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05054621",
+    "name": "Immunogenicity of COVID-19 Vaccine on Heterologous Schedule",
+    "sponsor": "Chang Gung Memorial Hospital",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05057169",
+    "name": "Randomized Trial of COVID-19 Booster Vaccinations (Cobovax Study)",
+    "sponsor": "The University of Hong Kong",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05057182",
+    "name": "Third Dose of mRNA Vaccination to Boost COVID-19 Immunity (mBoost Study)",
+    "sponsor": "The University of Hong Kong",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05057897",
+    "name": "A Study of AZD1222, a Vaccine for the Prevention of COVID-19 in Immunocompromised Adults",
+    "sponsor": "AstraZeneca",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05059106",
+    "name": "EFFECTIVENESS, SAFETY AND IMMUNOGENICITY OF THE HALF DOSE OF THE VACCINE ChadOx1 nCoV-19 (AZD1222) for COVID-19",
+    "sponsor": "Federal University of Espirito Santo",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05069636",
+    "name": "Lymphatic Osteopathic Manipulative Medicine to Enhance Coronavirus (COVID-19) Vaccination Efficacy",
+    "sponsor": "Rowan University",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05074368",
+    "name": "Efficacy and Safety of Heterologous and Homologous COVID-19 Vaccination",
+    "sponsor": "National Taiwan University Hospital",
+    "brands": [
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05075538",
+    "name": "COVID-19: Immune Response in Patients With Cancer Undergoing mRNA Vaccination Against SARS-CoV-2",
+    "sponsor": "Jules Bordet Institute",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05077254",
+    "name": "COVID Protection After Transplant-Immunosuppression Reduction",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05079633",
+    "name": "A Heterologous Prime-boost Study to Evaluate Immunogenicity and Safety of mRNA-1273 With MVC-COV1901 in Adults",
+    "sponsor": "National Taiwan University Hospital",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05081271",
+    "name": "COVID-19 Booster Vaccination in Persons With Multiple Sclerosis",
+    "sponsor": "Griffin Hospital",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05084989",
+    "name": "Safety, and Immunogenicity Study of the Recombinant Two-component COVID-19 Vaccine (CHO Cell)",
+    "sponsor": "Jiangsu Rec-Biotechnology Co., Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05087368",
+    "name": "Immunogenicity and Safety of Heterologous and Homologous Boosting With ChAdOx1-S and CoronaVac or a Formulation of SCB-2019 (COVID-19)",
+    "sponsor": "D'Or Institute for Research and Education",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05097053",
+    "name": "A Heterologous 3rd COVID-19 Vaccine of MVC-COV1901 to Evaluate Immunogenicity and Safety in Adults With ChAdOx1-nCov-19",
+    "sponsor": "Taoyuan General Hospital",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05119855",
+    "name": "Safety and Immunogenicity of 9-valent Human Papillomavirus (9vHPV) Vaccine Coadministered With Messenger Ribonucleic Acid (mRNA)-1273 Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) (COVID-19) Vaccine (V503-076)",
+    "sponsor": "Merck Sharp & Dohme LLC",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05124171",
+    "name": "Immunogenicity and Reactogenicity Following a Booster Dose of COVID-19 mRNA Vaccine (Pfizer-BioNtech) and Two Adjuvanted Sub-unit Vaccines (SP/GSK) Administered in Adults Who Received 2 Doses of Pfizer-BioNTech mRNA Vaccine as a Primary Vaccination",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05124483",
+    "name": "Anti-COVID19 VaccinaTion AKS-452 BOOSTER (ACT-BOOSTER Study)",
+    "sponsor": "University Medical Center Groningen",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05132855",
+    "name": "The Immune Response of Heterologous Boost Third Dose of mRNA and Protein COVID-19 Vaccine",
+    "sponsor": "Chang Gung Memorial Hospital",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05133609",
+    "name": "COVID-19 VACCINE SAFETY AND EFFECTIVENESS",
+    "sponsor": "Federal University of Espirito Santo",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05137236",
+    "name": "A Study to Evaluate the Immunogenicity and Safety of mRNA-1283 COVID-19 Vaccine Boosters",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05142319",
+    "name": "Efficacy of Different COVID-19 Vaccine Combinations in Inducing Long-term Humoral Immunity [PRIBIVAC]",
+    "sponsor": "Tan Tock Seng Hospital",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05148845",
+    "name": "Sisonke 2 - A COVID-19 Vaccine Boost Open Label Study.",
+    "sponsor": "Wits Health Consortium (Pty) Ltd",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05148962",
+    "name": "Study of GRT-R910 COVID-19 Boost Vaccine in Healthy Volunteers",
+    "sponsor": "Gritstone bio, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05150496",
+    "name": "Immunogenicity and Safety Study of the 3rd Booster Dose Using the High or Medium Dose of Inactivated (CoronaVac®) Vaccine in Healthy Adults in Turkey",
+    "sponsor": "Sinovac Research and Development Co., Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "SUSPENDED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05157230",
+    "name": "Evaluation of Deltoid Exercises on Injection Site Pain After (BNT162b2) COVID - 19 Vaccination",
+    "sponsor": "Bursa Yuksek Ihtisas Training and Research Hospital",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05158140",
+    "name": "Safety, Tolerability, and Immunogenicity of V110 or V114 Co-administered With a Booster Dose of mRNA-1273 in Healthy Adults (V110-911)",
+    "sponsor": "Merck Sharp & Dohme LLC",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05160766",
+    "name": "Assessing Immune Response of Different COVID-19 Vaccines in Older Adults",
+    "sponsor": "Oliver Cornely, MD",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05168709",
+    "name": "Investigating COVID-19 Vaccine Immunity in Children in the Melbourne Infant Study of BCG for Allergy and Infection Reduction",
+    "sponsor": "Murdoch Childrens Research Institute",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05168813",
+    "name": "Efficacy Study of COVID-19 mRNA Vaccine in Regions With SARS-CoV-2 Variants of Concern",
+    "sponsor": "COVID-19 Prevention Network",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05175742",
+    "name": "PTX-COVID19-B, an mRNA Humoral Vaccine, Intended for Prevention of COVID-19 in a General Population. This Study is Designed to Demonstrate the Safety, Tolerability, and Immunogenicity of PTX-COVID19-B in Comparison to the Pfizer-BioNTech COVID-19 Vaccine.",
+    "sponsor": "Providence Therapeutics Holdings Inc.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05175950",
+    "name": "Safety, Reactogenicity, and Immunogenicity Study of Heterologous Booster Vaccination of a SARS-CoV-2 Recombinant Protein Nanoparticle Vaccine (GBP510)",
+    "sponsor": "Korea University Guro Hospital",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05188677",
+    "name": "Immunogenicity and Safety Study of SCB-2019 Vaccine as a Booster to COVID-19 Vaccine in Adults",
+    "sponsor": "Clover Biopharmaceuticals AUS Pty",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05197153",
+    "name": "A Study to Evaluate the Safety and Immunogenicity of Booster With AZD1222, mRNA-1273, or MVC-COV1901 Against COVID-19",
+    "sponsor": "Medigen Vaccine Biologics Corp.",
+    "brands": [
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05198596",
+    "name": "A Study to Evaluate Immunogenicity and Safety of MVC-COV1901 Compared With AZD1222 in Adults Aged 18 Years and Above",
+    "sponsor": "Medigen Vaccine Biologics Corp.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05200741",
+    "name": "To Evaluate Safety & Immunogenicity of DelNS1-2019-nCoV-RBD-OPT1 for COVID-19 in Healthy Adults Received 2 Doses of BNT162b2",
+    "sponsor": "The University of Hong Kong",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05205746",
+    "name": "Phase II Study of AVX/COVID-12 Vaccine in Subjects With Prior SARS-CoV-2 Immunity Evidence",
+    "sponsor": "Laboratorio Avi-Mex, S.A. de C.V.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05212610",
+    "name": "Assessing Safety of Coronavirus Infection (COVID-19) Messenger RNA (mRNA) Vaccine Administration in the Setting of a Previous Adverse Reaction",
+    "sponsor": "University of Michigan",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05225285",
+    "name": "Efficacy, Immunogenicity and Safety of Inactivated Vaccine (Coronavac) Against SARS-COV2 in Children and Adolescents",
+    "sponsor": "Federal University of Espirito Santo",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05228730",
+    "name": "Evaluation of Full Versus Fractional Doses of COVID-19 Vaccines Given as a Booster in Adults in Australia - Mongolia, Indonesia, Australia Coronavirus (MIACoV).",
+    "sponsor": "Murdoch Childrens Research Institute",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05230953",
+    "name": "Fourth COVID-19 Vaccine Dose- mRNA1273",
+    "sponsor": "Sheba Medical Center",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05231005",
+    "name": "Fourth BNT162b2 COVID-19 Vaccine Dose",
+    "sponsor": "Sheba Medical Center",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05236491",
+    "name": "COvid-19 Vaccine Booster in Immunocompromised Rheumatic Diseases",
+    "sponsor": "Paul R Fortin",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05238441",
+    "name": "A Phase II Clinical Trial to Evaluate the Immunogenicity and Safety of SCTV01E in Population Aged ≥18 Years Previously Fully Vaccinated With mRNA COVID-19 Vaccine",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05238454",
+    "name": "A Phase II Clinical Trial to Evaluate the Immunogenicity and Safety of SCTV01C in Population Aged ≥18 Years and Previously Fully Vaccinated With COVID-19 Vaccine",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05239806",
+    "name": "A Phase II Clinical Trial to Evaluate the Immunogenicity and Safety of SCTV01C and SCTV01E in Population Aged ≥12 Years Previously Fully Vaccinated With Inactivated COVID-19 Vaccine",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05239975",
+    "name": "A Study of the Immunogenicity and Safety of SCTV01C in Population Aged ≥12 Years and Previously Vaccinated With Inactivated COVID-19 Vaccine",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05249829",
+    "name": "A Study to Evaluate the Immunogenicity and Safety of Omicron Variant Vaccines in Comparison With mRNA-1273 Booster Vaccine for COVID-19",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05265065",
+    "name": "Evaluation of Full Versus Fractional Dose of COVID-19 Vaccine Given as a Booster for the Prevention of COVID-19 in Adults in Mongolia.",
+    "sponsor": "Murdoch Childrens Research Institute",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05272605",
+    "name": "Safety and Immune Response of Adjuvanted SARS-CoV-2 (COVID-19) Beta Variant RBD Recombinant Protein (DoCo-Pro-RBD-1 + MF59®) and mRNA (MIPSCo-mRNA-RBD-1) Vaccines in Healthy Adults",
+    "sponsor": "University of Melbourne",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05279365",
+    "name": "PROSPECTIVE OPEN LABEL CLINICAL TRIAL TO ADMINISTER A BOOSTER DOSE OF PFIZER/BIONTECH OR MODERNA COVID-19 VACCINE IN HIGH-RISK INDIVIDUALS",
+    "sponsor": "DHR Health Institute for Research and Development",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05280158",
+    "name": "High-Dose Moderna mRNA-1273 Booster Study for Lung Transplant Recipients",
+    "sponsor": "University of California, Los Angeles",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05289037",
+    "name": "COVID-19 Variant Immunologic Landscape Trial (COVAIL Trial)",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05289206",
+    "name": "Immune Response of an Interchangeable Booster Vaccine Against COVID-19 Among Individuals With Risk Factors for Severity",
+    "sponsor": "Fundação de Medicina Tropical Dr. Heitor Vieira Dourado",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05293665",
+    "name": "Platform Trial to Compare Homologous Boost of Authorized COVID-19 Vaccines and Heterologous Boost With UB-612 Vaccine",
+    "sponsor": "Vaxxinity, Inc.",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05295290",
+    "name": "A Study to Learn About The COVID-19 (Study) Vaccine (Called COMIRNATY) in People That Are Less Than 21 Years Old.",
+    "sponsor": "Pfizer",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05305573",
+    "name": "Assessing the Immunogenicity and Safety of a HIPRA's Candidate Booster Vaccination in Adults Fully Vaccinated With Adenovirus Vaccine Against COVID-19.",
+    "sponsor": "Hipra Scientific, S.L.U",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05310084",
+    "name": "Safety and Immunogenicity of BNT162b2 Coadministered With SIIV in Adults 18 Through 64 Years of Age",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05315362",
+    "name": "Establishing Immunogenicity and Safety of Needle-free Intradermal Delivery of mRNA COVID-19 Vaccine",
+    "sponsor": "Leiden University Medical Center",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05323461",
+    "name": "A Study to Evaluate the Immunogenicity and Safety of Two Recombinant Protein COVID-19 Vaccines in Population Aged ≥18 Years as Booster Vaccines",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05324319",
+    "name": "Homologous vs Heterologous Third Vaccination in Kidney Transplant Recipients Kidney Transplant Recipients",
+    "sponsor": "Medical University of Vienna",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05329051",
+    "name": "A Study to Evaluate the Immunogenicity and Safety of a Recombinant Protein COVID-19 Vaccine in Population Aged ≥18 Years",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05329064",
+    "name": "Determining Reactogenicity and Immunogenicity of Delayed COVID-19 Vaccine Schedule in Children",
+    "sponsor": "KK Women's and Children's Hospital",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05329220",
+    "name": "ABNCoV2 Vaccine in Adult Subjects Previously Vaccinated for SARS-CoV-2",
+    "sponsor": "Bavarian Nordic",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05343871",
+    "name": "Immunogenicity and Safety of Fractional Booster Dose of COVID-19 Vaccines Available for Use in Pakistan/Brazil: A Phase 4 Dose-optimizing Trial",
+    "sponsor": "Albert B. Sabin Vaccine Institute",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05345873",
+    "name": "A Study to Evaluate the Immunogenicity and Safety of a Recombinant Protein COVID-19 Vaccine as a Booster Dose in Population Aged 12-17 Years",
+    "sponsor": "Sinocelltech Ltd.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05354024",
+    "name": "Phase II/III Randomized Clinical Trial of Booster Dose of COVID-19 (Recombinant, Inactivated) Vaccine",
+    "sponsor": "Butantan Institute",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05375838",
+    "name": "A Safety, Reactogenicity, and Immunogenicity Study of mRNA-1073 (COVID-19/Influenza) Vaccine in Adults 18 to 75 Years Old",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05378191",
+    "name": "Vaccination With COMIRNATY in Subjects With a VAXZEVRIA First Dose",
+    "sponsor": "Instituto de Investigación Hospital Universitario La Paz",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05383560",
+    "name": "Safety and Immunogenicity of Omicron Variant-Matched Vaccine Booster in Adults",
+    "sponsor": "Sheba Medical Center",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05387317",
+    "name": "Evaluation of COVID-19 Vaccines Given as a Booster in Healthy Adults in Indonesia (MIACoV Indonesia)",
+    "sponsor": "Murdoch Childrens Research Institute",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05394012",
+    "name": "A Phase 1a Trial to Evaluate the Safety and Immunogenicity of a SARS-CoV-2 mRNA Chimera Vaccine Against COVID-19",
+    "sponsor": "Walvax Biotechnology Co., Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05396573",
+    "name": "A Phase 1b Trial to Evaluate the Safety and Immunogenicity of a SARS-CoV-2 mRNA Chimera Vaccine Against COVID-19",
+    "sponsor": "Walvax Biotechnology Co., Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05397223",
+    "name": "A Study of Modified mRNA Vaccines in Healthy Adults",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05405283",
+    "name": "Randomized, Single-blinded, Multicenter Trial Comparing the Immune Response to a 2nd Booster Dose of COVID-19 mRNA Vaccine (Pfizer-BioNTech) or Sanofi /GSK B.1.351 Adjuvanted Vaccine in Adults",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05406908",
+    "name": "Intradermal Tozinameran for Patients With Immune-mediated Dermatologic Diseases",
+    "sponsor": "Mahidol University",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05420077",
+    "name": "Safety and Immunogenicity of RVM-V001 in Healthy Individuals Previously Vaccinated With BNT162b2 and mRNA-1273",
+    "sponsor": "RVAC Medicines (US), Inc.",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05426343",
+    "name": "A Study to Evaluate Immunogenicity and Safety of MVC-COV1901 Vaccine Compared With AZD1222",
+    "sponsor": "Medigen Vaccine Biologics Corp.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05436834",
+    "name": "A Study to Evaluate the Safety and Immunogenicity of the mRNA COVID-19 Vaccines in Healthy Children Between 6 Months to Less Than 6 Years of Age",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05442684",
+    "name": "A Study to Evaluate the Safety and Immunogenicity of Ad5-vector Based Vaccine Against Coronavirus Variants in Adults (≥18 Years) Immunized With 2 Doses of mRNA Vaccines Plus One Dose of Booster AZD1222 Vaccine",
+    "sponsor": "CanSino Biologics Inc.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05465863",
+    "name": "Humoral and Cellular İmmune Response to SARS-CoV-2 mRNA BNT162b2 Vaccine in Children With Chronic Kidney Diseases",
+    "sponsor": "Istanbul University - Cerrahpasa",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05465902",
+    "name": "Safety and Immunogenicity of Recombinant COVID-19 Variant Vaccine (Sf9 Cell) as a Booster",
+    "sponsor": "WestVac Biopharma Co., Ltd.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05470803",
+    "name": "An Observer-blind, Cohort Randomized, Exploratory Phase 3 Study to Evaluate the Safety and Immunogenicity of Recombinant Covid-19 Vaccine, mRNA Covid-19 Vaccine and Recombinant SARS-CoV-2 Trimeric S-protein Subunit Vaccine as 4th Dose in Individuals Primed/ Boosted With Various Regimens",
+    "sponsor": "D'Or Institute for Research and Education",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05472038",
+    "name": "A Study to Learn About New COVID-19 RNA Vaccine Candidates in COVID-19 Vaccine-Experienced Healthy Individuals",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05490108",
+    "name": "Evaluation of Safety and Immunogenicity of the Recombinant ZR202-CoV and ZR202a-CoV Vaccines in Adults.",
+    "sponsor": "Shanghai Zerun Biotechnology Co.,Ltd",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05501522",
+    "name": "Immunogenicity and Safety Study of Heterologous Booster Vaccination of a SARS-CoV-2 Recombinant Protein Nanoparticle Vaccine(GBP510) Adjuvanted with AS03 in Adults Aged 18 Years and Older",
+    "sponsor": "SK Bioscience Co., Ltd.",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05515042",
+    "name": "Phase 2a Trial to Evaluate Safety and Immunogenicity of COVID-19 Vaccine Strategies in HIV-infected/Uninfected Adults.",
+    "sponsor": "The Aurum Institute NPC",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05517642",
+    "name": "IH Convidecia as Second Booster Dose Against Breakthrough Infections",
+    "sponsor": "CanSino Biologics Inc.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05518487",
+    "name": "COVID Protection After Transplant - Sanofi GSK (CPAT-SG) Study",
+    "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05525208",
+    "name": "Booster Study of COVID-19 Protein Subunit Recombinant Vaccine",
+    "sponsor": "PT Bio Farma",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05534035",
+    "name": "Booster Superiority Study of PTX-COVID19-B Compared to Vaxzevria® in Adults Aged 18 Years and Older",
+    "sponsor": "Everest Medicines (Singapore) Pte. Ltd.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05534048",
+    "name": "Booster Study of PTX-COVID19-B in Adults Aged 18 Years and Older",
+    "sponsor": "Everest Medicines (Singapore) Pte. Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05541861",
+    "name": "Safety and Effects of an Investigational COVID-19 Vaccine as Booster in Healthy People",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05542693",
+    "name": "Safety and Immunogenicity of the RNA MCTI CIMATEC HDT Vaccine",
+    "sponsor": "Azidus Brasil",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05543356",
+    "name": "COVID-19 Fourth Dose Study in Australia",
+    "sponsor": "Murdoch Childrens Research Institute",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05543616",
+    "name": "A Study to Learn About Variant-Adapted COVID-19 RNA Vaccine Candidate(s) in Healthy Children",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05556720",
+    "name": "Bringing Optimised COVID-19 Vaccine Schedules To ImmunoCompromised Populations (BOOST-IC): an Adaptive Randomised Controlled Clinical Trial",
+    "sponsor": "Monash University",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05567471",
+    "name": "Phase 3 Study to Evaluate Immunogenicity and Safety of BBV154 Booster Dose",
+    "sponsor": "Bharat Biotech International Limited",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05572879",
+    "name": "A Phase III Study of COVID-19 Vaccine EuCorVac-19 in Healthy Adults",
+    "sponsor": "EuBiologics Co.,Ltd",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05584202",
+    "name": "Study to Evaluate the Safety, Reactogenicity, and Effectiveness of mRNA-1273.214 SARS-CoV-2 (COVID-19) Vaccine in Infants",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "TERMINATED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05596734",
+    "name": "A Study to Evaluate the Safety, Tolerability, and Immunogenicity of Combined Modified RNA Vaccine Candidates Against COVID-19 and Influenza",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05602961",
+    "name": "A Phase I/II Study of GLB-COV2-043 as a COVID-19 Vaccine Booster",
+    "sponsor": "GreenLight Biosciences, Inc.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05603052",
+    "name": "A Phase III of COVID-19 Vaccine EuCorVac-19 in Healthy Adults Aged 18 Years and Older",
+    "sponsor": "EuBiologics Co.,Ltd",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05605470",
+    "name": "Immunogenicity and Safety of ChulaCov19 BNA159 and ChulaCov19 BNA159.2 Vaccines as a Booster Dose in Adults",
+    "sponsor": "Technovalia, Pty Ltd",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05630352",
+    "name": "A Study to Learn About Bivalent COVID-19 RNA Vaccine Candidate(s) in Healthy Infants and Children",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "WITHDRAWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05658523",
+    "name": "COVID-19 Booster Study in Healthy Adults in Australia",
+    "sponsor": "Murdoch Childrens Research Institute",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05668065",
+    "name": "Immunogenicity of Heterologous Versus Homologous Prime Boost Schedule With mRNA and Inactivated COVID-19 Vaccines",
+    "sponsor": "Institut Pasteur de Tunis",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05686161",
+    "name": "mRNA Booster Vaccine(SW-BIC-213) Compared With Pfizer andSinopharm Against Emerging VOCs",
+    "sponsor": "Stemirna Therapeutics",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05710783",
+    "name": "Phase II/III Study of the AVX/COVID-12 Vaccine Against COVID-19 Applied as a Booster.",
+    "sponsor": "Laboratorio Avi-Mex, S.A. de C.V.",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05715944",
+    "name": "Incidence of COVID-19 Following Vaccination in Botswana Against SARS CoV 2",
+    "sponsor": "Botswana Harvard AIDS Institute Partnership",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05736913",
+    "name": "Intradermal COVID-19 Vaccination in the Immunocompromised",
+    "sponsor": "The University of Hong Kong",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05749926",
+    "name": "Immunogenicity and Reactogenicity of the Beta-variant Recombinant Protein Booster Vaccine (VidPrevtyn Beta, Sanofi) Compared to a Bivalent mRNA Vaccine (Comirnaty Original/Omicron BA.4-5, BioNTech-Pfizer) in Adults Previously Vaccinated With at Least 3 Doses of COVID-19 mRNA Vaccine",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05788185",
+    "name": "Safety & Immunogenicity of RVM-V001/RVM-V002 or RVMV001+RVMV002 (Co Administered as Separate Injections) in Healthy Individuals",
+    "sponsor": "RVAC Medicines (US), Inc.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "TERMINATED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05815498",
+    "name": "A Study of mRNA-1283 Injection Compared With mRNA-1273 Injection in Participants ≥12 Years of Age to Prevent COVID-19",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05886777",
+    "name": "A Study to Learn About Two or More Vaccines That Are Put Together as One Shot Against Infectious Lung Illnesses, Including COVID-19 and Respiratory Syncytial Virus (RSV).",
+    "sponsor": "Pfizer",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT05904054",
+    "name": "Immunogenicity and Safety Study of SARS-CoV-2 DNA Vaccine (ICCOV)",
+    "sponsor": "Immuno Cure 3 Limited",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05924685",
+    "name": "PREPARE-iVAC Trial",
+    "sponsor": "University Medical Center Groningen",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05930730",
+    "name": "Immunogenicity and Safety of Comvigen (Bivalent) Vaccine",
+    "sponsor": "Chulalongkorn University",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05940194",
+    "name": "NDV-HXP-S Vaccine Clinical Trial (COVIVAC)",
+    "sponsor": "Institute of Vaccines and Medical Biologicals, Vietnam",
+    "brands": [
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT05951920",
+    "name": "Lymph Node Aspiration to Decipher the Immune Response of Beta-variant Recombinant Protein Booster Vaccine (VidPrevtyn Beta, Sanofi) Compared to a Bivalent mRNA Vaccine (Comirnaty Original/Omicron BA.4-5, BioNTech-Pfizer) in Adults Previously Vaccinated With at Least 3 Doses of COVID-19 mRNA Vaccine.",
+    "sponsor": "Assistance Publique - Hôpitaux de Paris",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05970887",
+    "name": "Immunogenicity and Safety of Concomitant Administration of Bivalent COVID-19 Vaccines With Influenza Vaccines",
+    "sponsor": "Catholic Kwandong University",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05977127",
+    "name": "Intradermal Administration of a COVID-19 mRNA Vaccine in Elderly",
+    "sponsor": "Radboud University Medical Center",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "TERMINATED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT05993325",
+    "name": "Immunogenicity and Safety of AdCLD-CoV19-1 OMI As a Booster: a COVID-19 Preventive Vaccine in Healthy Volunteers",
+    "sponsor": "Cellid Co., Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT05997290",
+    "name": "A Study to Learn About New COVD-19 RNA Vaccine Candidates for New Variants in Healthy Individuals",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT06038617",
+    "name": "Safety of Simultaneous mRNA COVID-19 Vaccine With Other Childhood Vaccines in Young Children",
+    "sponsor": "Duke University",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT06181292",
+    "name": "Safety and Immunogenicity of a Booster Vaccination With an Adapted Vaccine",
+    "sponsor": "Hipra Scientific, S.L.U",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT06189040",
+    "name": "Immunogenicity After COVID-19 Vaccines in Adapted Schedules",
+    "sponsor": "Universiteit Antwerpen",
+    "brands": [
+      "Pfizer",
+      "Moderna",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT06237049",
+    "name": "A Study to Learn About a Combined COVID-19 and Influenza Shot in Healthy Adults",
+    "sponsor": "Pfizer",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT06354998",
+    "name": "A Study of an Investigational mRNA-1273.815 COVID-19 Vaccine in Previously Vaccinated Adults",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT06441955",
+    "name": "Covid-19 Long Haul Preventative and Health Promotion Care Clinical Trial Acceleration Program.",
+    "sponsor": "Well- Konnect Healthcare Services and Research Firm",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT06452654",
+    "name": "Anti-viral Action Against Type 1 Diabetes Autoimmunity",
+    "sponsor": "Technical University of Munich",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT06585241",
+    "name": "A Study to Investigate the Immunogenicity and Safety of mRNA COVID-19 Variant-containing Vaccine Formulations",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT06587503",
+    "name": "Safety and Immunogenicity of rVSVΔG-ZEBOV-GP Vaccination When Dosed Concurrently With mRNA COVID-19 Vaccine Booster Doses",
+    "sponsor": "University of Birmingham",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "UNKNOWN",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT06672055",
+    "name": "A Study to Evaluate VXA-CoV2-3.3 COVID-19 Vaccine Against Currently Approved/Authorized mRNA COVID-19 Injectable Booster Vaccine in Adults Previously Immunized Against COVID-19 Infection",
+    "sponsor": "Vaxart",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT06694389",
+    "name": "Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 Vaccine (SARS-CoV-2 [COVID-19] and Influenza) in Adults ≥50 Years of Age",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT06742281",
+    "name": "A Phase 2b, Randomized, Double-blind, Active-controlled Study of Single Dose CVXGA Intranasal COVID-19 Vaccine in Adults",
+    "sponsor": "CyanVac LLC",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT06821126",
+    "name": "Study Comparing Safety and Immunogenicity of Intranasal COVID-19 Vaccine and mRNA Booster in Healthy Adults",
+    "sponsor": "ANRS, Emerging Infectious Diseases",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT06831786",
+    "name": "Immunogenicity of COVID-19 Vaccine Co-administration With Influenza Vaccine in Healthy Volunteers",
+    "sponsor": "Prince of Songkla University",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT06864143",
+    "name": "A Study to Investigate the Immunogenicity, Reactogenicity, and Safety of mRNA-1083 (Influenza and COVID-19) Vaccine in Adults ≥18 to <65 Years of Age",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": true,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT06919796",
+    "name": "mRNA Covid-19 Vaccine Immune Response Comparisons Using Different Delivery Routes",
+    "sponsor": "PharmaJet, Inc.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "NOT_YET_RECRUITING",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07069309",
+    "name": "A Study to Learn About COVID-19 RNA-Based Variant-Adapted Vaccine Candidate(s) Against SARS-CoV-2 in Participants Ages 12 Through 64 Years Considered at Higher Risk of Severe COVID-19, and Participants Ages ≥65 Years",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07134725",
+    "name": "Safety and Immunogenicity of a Chimeric Recombinant Covid19 Vaccine SpiN-Tec MCTI UFMG",
+    "sponsor": "Federal University of Minas Gerais",
+    "brands": [
+      "Pfizer",
+      "AstraZeneca"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "UNDECIDED"
+  },
+  {
+    "id": "NCT07222384",
+    "name": "A Study to Learn About BNT162b2 (LP.8.1)-Adapted Vaccine Against SARS-CoV-2 in Children 5 Through 11 Years of Age That Are Considered at Higher Risk of Severe COVID-19",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07266558",
+    "name": "A Study to Evaluate the Efficacy and Safety of mRNA-1283 and mRNA-1273 in Participants 50 to 64 Years of Age Without High-Risk Conditions for Severe Coronavirus Disease 2019 (COVID-19)",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07279766",
+    "name": "Effectiveness of mRNA-1273 Variant-Containing Vaccine Formulation Against Severe Outcomes in Adults Aged 50-64 Years Without Risk Factors for Severe COVID-19",
+    "sponsor": "Tor Biering-Sørensen",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT07280858",
+    "name": "A Phase I/II, Dose-finding Study to Assess the Safety, Reactogenicity, and Immunogenicity of a Broadly Protective Sarbecovirus Vaccine (GBP511) in Healthy Adults.",
+    "sponsor": "SK Bioscience Co., Ltd.",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07300839",
+    "name": "A Study to Learn About a COVID-19 Vaccine in Healthy Adults 50 Through 64 Years of Age",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07390968",
+    "name": "Self-Amplifying mRNA COVID-19 Vaccine (LUNAR-COV19) Versus Comirnaty Vaccine in Adult Hematopoietic Cell Transplant Patients",
+    "sponsor": "Fred Hutchinson Cancer Center",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "NOT_YET_RECRUITING",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07408297",
+    "name": "Evaluating Safety and Immune Response of Janssen, Moderna, Pfizer/BNT, and Novavax COVID-19 Vaccines for Same and Mixed Boosters in Adolescents and Adults Aged 12-64 With and Without HIV in Kenya, DRC, and Rwanda",
+    "sponsor": "Victoria Biomedical Research Institute",
+    "brands": [
+      "Pfizer",
+      "Moderna"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT07605520",
+    "name": "An Experimental Medicine Multicenter Trial to Evaluate the Safety and Immunogenicity of Experimental Versus Authorized SARS-CoV-2 Vaccine Candidates as a Booster Dose in Healthy Participants Previously Vaccinated With Authorized mRNA SARS-CoV-2 Vaccines.",
+    "sponsor": "ANRS, Emerging Infectious Diseases",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07730450",
+    "name": "A Study to Learn About a COVID-19 Vaccine in Healthy Adults 18 Through 64 Years of Age",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "COMPLETED",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07790523",
+    "name": "Effectiveness of An Influenza/COVID-19 Vaccine (mCombriax [mRNA-1083]) in Adults ≥ 65 Years",
+    "sponsor": "Tor Biering-Sørensen",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "YES"
+  },
+  {
+    "id": "NCT07798648",
+    "name": "A Study of COVID-19 Vaccine(s) in Children and Adults",
+    "sponsor": "BioNTech SE",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07808697",
+    "name": "A Study to Evaluate the Safety, Reactogenicity, and Immunogenicity of mRNA-1283 in Participants ≥6 Months to <12 Years of Age",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07863635",
+    "name": "A Study to Investigate the Immunogenicity and Safety of mRNA COVID-19 Variant-containing Formulations",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "ACTIVE_NOT_RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07936188",
+    "name": "Phase 2 Study of GC4006A in Healthy Adults",
+    "sponsor": "GC Biopharma Corp",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "ENROLLING_BY_INVITATION",
+    "results": false,
+    "plan": "NO"
+  },
+  {
+    "id": "NCT07951970",
+    "name": "A Study to Investigate Immunogenicity and Safety of mRNA-1273.262 in Individuals ≥6 Months to <12 Years With Risk Factors for Severe COVID-19",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07973667",
+    "name": "Study of Safety and Immunogenicity of mRNA-1273 Variant Formulation in Infants 12 Weeks to <6 Months Old",
+    "sponsor": "ModernaTX, Inc.",
+    "brands": [
+      "Moderna"
+    ],
+    "status": "NOT_YET_RECRUITING",
+    "results": false,
+    "plan": "UNSPECIFIED"
+  },
+  {
+    "id": "NCT07988500",
+    "name": "VITAL-1: Vaccine-augmented ChemoImmunoTherapy in ResectAble Lung Cancer",
+    "sponsor": "VA Office of Research and Development",
+    "brands": [
+      "Pfizer"
+    ],
+    "status": "NOT_YET_RECRUITING",
+    "results": false,
+    "plan": "NO"
+  }
+]

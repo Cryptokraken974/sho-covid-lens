@@ -1,0 +1,164 @@
+{
+  "arms": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "sources": {
+    "FDA interim and primary EUA": "https://www.fda.gov/media/144673/download",
+    "FDA final blinded analysis, Tables 15 and 20": "https://www.fda.gov/media/156342/download",
+    "FDA regulatory summary, Table 7": "https://www.fda.gov/media/155931/download#page=19",
+    "P301 Part A plan, pp. 40-41": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf"
+  },
+  "endpoint_codes": {
+    "COVIDA": "Adjudicated COVID-19",
+    "COVIDSVA": "Adjudicated severe COVID-19"
+  },
+  "rule": "ANL01FL=Y and PPROTFL=Y. S3 also requires APERIOD=1. Use ADT minus DOSE2DT of at least 14 days. The last column also excludes events strictly after an earlier ASYMPINA in that release and period.",
+  "limit": "Earlier ASYMPINA is a proxy for censoring. Agreement does not reconstruct all scheduled testing dates, censoring, denominators, event adjudication, adjusted hazard ratios or safety outcomes.",
+  "release_counts": {
+    "S80": {
+      "COVIDA": {
+        "before_window": [
+          5,
+          92
+        ],
+        "from_day_14_after_dose_2": [
+          5,
+          90
+        ],
+        "after_prior_asymptomatic_proxy": [
+          5,
+          90
+        ],
+        "adttea_code": "TTCVD1",
+        "adttea": [
+          5,
+          90
+        ],
+        "discordant_memberships": [
+          0,
+          0
+        ]
+      },
+      "COVIDSVA": {
+        "before_window": [
+          0,
+          11
+        ],
+        "from_day_14_after_dose_2": [
+          0,
+          11
+        ],
+        "after_prior_asymptomatic_proxy": [
+          0,
+          11
+        ],
+        "adttea_code": "TTCVDSE1",
+        "adttea": [
+          0,
+          11
+        ],
+        "discordant_memberships": [
+          0,
+          0
+        ]
+      }
+    },
+    "S5": {
+      "COVIDA": {
+        "before_window": [
+          11,
+          185
+        ],
+        "from_day_14_after_dose_2": [
+          11,
+          185
+        ],
+        "after_prior_asymptomatic_proxy": [
+          11,
+          185
+        ],
+        "adttea_code": "TTCVD1",
+        "adttea": [
+          11,
+          185
+        ],
+        "discordant_memberships": [
+          0,
+          0
+        ]
+      },
+      "COVIDSVA": {
+        "before_window": [
+          0,
+          30
+        ],
+        "from_day_14_after_dose_2": [
+          0,
+          30
+        ],
+        "after_prior_asymptomatic_proxy": [
+          0,
+          30
+        ],
+        "adttea_code": "TTCVDSE1",
+        "adttea": [
+          0,
+          30
+        ],
+        "discordant_memberships": [
+          0,
+          0
+        ]
+      }
+    },
+    "S3": {
+      "COVIDA": {
+        "before_window": [
+          57,
+          770
+        ],
+        "from_day_14_after_dose_2": [
+          56,
+          745
+        ],
+        "after_prior_asymptomatic_proxy": [
+          55,
+          744
+        ],
+        "adttea_code": "TTCVDC1",
+        "adttea": [
+          55,
+          744
+        ],
+        "discordant_memberships": [
+          0,
+          0
+        ]
+      },
+      "COVIDSVA": {
+        "before_window": [
+          2,
+          108
+        ],
+        "from_day_14_after_dose_2": [
+          2,
+          107
+        ],
+        "after_prior_asymptomatic_proxy": [
+          2,
+          106
+        ],
+        "adttea_code": "TCVDSVC1",
+        "adttea": [
+          2,
+          106
+        ],
+        "discordant_memberships": [
+          0,
+          2
+        ]
+      }
+    }
+  }
+}
