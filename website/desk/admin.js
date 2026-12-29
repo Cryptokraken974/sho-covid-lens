@@ -44,30 +44,23 @@
     $("alert").hidden = !text;
     $("alert").textContent = text;
   }
-  function loggedOut() {
-    state = null;
-    chosen = null;
-    dirty = false;
-    $("desk").hidden = $("logout").hidden = true;
-    $("login").hidden = false;
-    $("login").reset();
-    $("rotate").reset();
-    $("items").replaceChildren();
-    $("record").hidden = true;
-    for (const id of ["paperTitle", "reason", "url", "result", "history"])
-      $(id).replaceChildren();
-    for (const id of ["source", "title", "notes"]) $(id).value = "";
-    $("url").removeAttribute("href");
-  }
   async function request(action, extra = {}) {
-    const res = await fetch("../papers.php", {
+    const res = await fetch("/inbox", {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "X-Inbox-Request": "1" },
+      credentials: "omit",
+      redirect: "error",
       cache: "no-store",
-      body: JSON.stringify({ action, csrf: state?.csrf, ...extra }),
+      body: JSON.stringify({ action, ...extra }),
     });
+    if (res.status === 403 || res.status === 401) {
+      $("desk").hidden = true;
+      $("connecting").hidden = false;
+      $("connecting").textContent =
+        "Reconnect with the authorized account and reload.";
+      throw new Error("Identity could not be verified.");
+    }
     const body = await res.json();
-    if (res.status === 401) loggedOut();
     if (!res.ok) throw new Error(body.error || "Request failed.");
     return body;
   }
@@ -292,8 +285,8 @@
     const id = chosen?.id;
     state = await request("list");
     chosen = state.items.find((i) => i.id === id) || null;
-    $("login").hidden = true;
-    $("desk").hidden = $("logout").hidden = false;
+    $("connecting").hidden = true;
+    $("desk").hidden = false;
     $("worker").textContent = state.heartbeat
       ? (Date.now() - Date.parse(state.heartbeat) < 600000
           ? "Processor online"
@@ -324,37 +317,6 @@
     dirty = true;
     reportCount();
   };
-  $("login").onsubmit = (e) => {
-    e.preventDefault();
-    run(async () => {
-      const password = $("password").value;
-      $("login").reset();
-      await request("login", { password });
-      await refresh();
-    });
-  };
-  $("logout").onclick = () =>
-    run(async () => {
-      if (okToLeave()) {
-        await request("logout");
-        loggedOut();
-        location.reload();
-      }
-    });
-  $("rotate").onsubmit = (e) => {
-    e.preventDefault();
-    run(async () => {
-      if (!okToLeave()) return;
-      if ($("new").value !== $("repeat").value)
-        throw new Error("The new passwords differ.");
-      await request("rotate", {
-        current: $("old").value,
-        password: $("new").value,
-      });
-      loggedOut();
-      notice("Password updated. Sign in again.");
-    });
-  };
   window.addEventListener("beforeunload", (e) => {
     if (dirty) {
       e.preventDefault();
@@ -367,8 +329,9 @@
   run(async () => {
     try {
       await refresh();
-    } catch (e) {
-      if (!e.message.includes("Sign in to manage")) throw e;
+    } finally {
+      if ($("desk").hidden)
+        $("connecting").textContent = "Reload to reconnect to the inbox.";
     }
   });
 })();

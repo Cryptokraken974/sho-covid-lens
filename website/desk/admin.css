@@ -58,7 +58,6 @@ h3 {
 .muted,
 small,
 #worker,
-#login p,
 #empty p {
   color: var(--muted);
   font-size: 14px;
@@ -73,17 +72,9 @@ small,
   box-shadow: var(--s);
   min-width: 0;
 }
-#login {
-  width: min(450px, 100%);
-  margin: 7vh auto;
-  padding: clamp(20px, 4vw, 38px);
-}
-#login p {
-  margin: 12px 0 30px;
-}
-#login .btn {
-  width: 100%;
-  margin-top: 20px;
+#connecting {
+  padding: 20px;
+  color: var(--muted);
 }
 label,
 legend {
@@ -253,12 +244,6 @@ summary {
   white-space: pre-line;
   padding: 14px 0;
   border-bottom: 1px solid var(--stroke);
-}
-.account {
-  padding: 15px 20px;
-}
-.account form {
-  max-width: 400px;
 }
 .inbox p {
   padding: 20px;

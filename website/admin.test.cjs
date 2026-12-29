@@ -17,8 +17,86 @@ const env = {
   LENS_DATA_DIR: store,
   CVL_QUEUE_COMMAND: "php website/api/queue.php",
 };
-const pw = randomBytes(24).toString("hex");
-execFileSync("php", ["website/api/queue.php", "init"], { env, input: pw });
+const http = require("node:http");
+const { createDesk } = require("./desk/server.cjs");
+const cfg = {
+  host: "private.example.org",
+  identityHeader: "X-Verified-User",
+  owner: "owner@example.org",
+  route: randomBytes(32).toString("hex"),
+  publicDir: path.join(root, "covid19"),
+  command: [
+    execFileSync("which", ["php"], { encoding: "utf8" }).trim(),
+    path.resolve(__dirname, "api/queue.php"),
+    "manage",
+  ],
+};
+process.env.CVL_API = env.CVL_API;
+process.env.CVL_PAPERS_DIR = env.CVL_PAPERS_DIR;
+const desk = createDesk(cfg);
+const verified = {
+  Host: cfg.host,
+  "X-Forwarded-Proto": "https",
+  [cfg.identityHeader]: cfg.owner,
+};
+function listen(server) {
+  return new Promise((resolve) =>
+    server.listen(0, "127.0.0.1", () =>
+      resolve("http://127.0.0.1:" + server.address().port),
+    ),
+  );
+}
+let privateSite;
+const proxy = http.createServer((req, res) => {
+  const headers = {
+    ...req.headers,
+    host: cfg.host,
+    "x-forwarded-proto": "https",
+    "x-verified-user": cfg.owner,
+  };
+  if (headers.origin === privateSite) headers.origin = "https://" + cfg.host;
+  const forward = http.request(
+    {
+      hostname: "127.0.0.1",
+      port: desk.address().port,
+      method: req.method,
+      path: "/" + cfg.route + req.url,
+      headers,
+    },
+    (response) => {
+      res.writeHead(response.statusCode, response.headers);
+      response.pipe(res);
+    },
+  );
+  req.pipe(forward);
+});
+async function check(path, headers, expected, method = "GET") {
+  return new Promise((resolve, reject) => {
+    const req = http.request(
+      {
+        hostname: "127.0.0.1",
+        port: desk.address().port,
+        path,
+        method,
+        headers,
+      },
+      (res) => {
+        res.resume();
+        try {
+          assert.equal(res.statusCode, expected);
+          assert.equal(res.headers["cache-control"], "no-store");
+          assert.equal(res.headers["set-cookie"], undefined);
+          assert.equal(res.headers["access-control-allow-origin"], undefined);
+          resolve();
+        } catch (e) {
+          reject(e);
+        }
+      },
+    );
+    req.on("error", reject);
+    req.end(method === "POST" ? JSON.stringify({ action: "list" }) : undefined);
+  });
+}
 const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
   env,
   stdio: "ignore",
@@ -28,12 +106,75 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
     executablePath: process.env.LENS_CHROME,
   });
   try {
+    await listen(desk);
+    privateSite = await listen(proxy);
+    const prefix = "/" + cfg.route + "/";
+    const owner = {
+      ...verified,
+      "Content-Type": "application/json",
+      "X-Inbox-Request": "1",
+      Origin: "https://" + cfg.host,
+    };
+    await check("/", verified, 403);
+    await check(prefix, { Host: cfg.host, "X-Forwarded-Proto": "https" }, 403);
+    await check(prefix, { ...verified, Host: "other.example.org" }, 403);
+    await check(
+      prefix,
+      { ...verified, [cfg.identityHeader]: "guest@example.org" },
+      403,
+    );
+    await check(
+      prefix,
+      { ...verified, [cfg.identityHeader]: [cfg.owner, cfg.owner] },
+      403,
+    );
+    await check(prefix, { ...verified, "X-Forwarded-Proto": "http" }, 403);
+    await check(prefix + "server.cjs", verified, 404);
+    await check(
+      prefix + "inbox",
+      { ...owner, Origin: "https://other.example.org" },
+      403,
+      "POST",
+    );
+    await check(
+      prefix + "inbox",
+      { ...owner, [cfg.identityHeader]: "unknown" },
+      403,
+      "POST",
+    );
+    await check(
+      prefix + "inbox",
+      { ...owner, "Sec-Fetch-Site": "cross-site" },
+      403,
+      "POST",
+    );
+    await check(
+      prefix + "inbox",
+      { ...owner, "X-Inbox-Request": "" },
+      403,
+      "POST",
+    );
+    // PHP's development server can return the parent index for missing directories.
+    assert.equal(fs.existsSync(path.join(root, "covid19/admin")), false);
+    const home = await (await fetch(site)).text();
+    for (const name of [
+      "admin/",
+      "admin/index.php",
+      "admin.css",
+      "admin.js",
+      "queue.php",
+    ]) {
+      assert.equal(fs.existsSync(path.join(root, "covid19", name)), false);
+      const response = await fetch(site + name);
+      assert(response.status === 404 || (await response.text()) === home, name);
+    }
     const p = await browser.newPage({ viewport: { width: 1366, height: 940 } });
     p.setDefaultTimeout(5500);
     const errors = [];
     p.on("pageerror", (err) => errors.push(err.message));
     p.on("request", (r) => {
-      if (!r.url().startsWith(site)) errors.push("Unexpected request");
+      if (!r.url().startsWith(site) && !r.url().startsWith(privateSite + "/"))
+        errors.push("Unexpected request");
     });
     p.on("dialog", (d) => d.accept());
     const shot = async (n) => {
@@ -55,11 +196,8 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
     await p.check("#paper-consent");
     await p.click("#paper-send");
     await p.getByText("Paper submitted", { exact: true }).waitFor();
-    await p.goto(site + "admin/");
-    await p.waitForLoadState("networkidle");
-    await shot("signin");
-    await p.fill("#password", pw);
-    await p.click("#login button");
+    await p.goto(privateSite + "/");
+    assert.equal(await p.locator("input[type=password]").count(), 0);
     await p.waitForSelector("#record");
     await shot("inbox");
     assert.equal(
@@ -107,21 +245,21 @@ const php = spawn("php", ["-S", "127.0.0.1:" + port, "-t", root], {
         "Follow-up after vaccination and prior infection",
       ),
     );
-    await p.click("#logout");
-    await p.waitForSelector("#login");
     assert.deepEqual(errors, []);
     console.log(
-      "Admin sign-in, scope, analysis, private notes, publish, archive, logout and widths passed",
+      "Public isolation, identity checks, scope, analysis, private notes, publish, archive and widths passed",
     );
   } finally {
     await browser.close();
   }
 })()
   .catch((err) => {
-    console.error(err.message);
+    console.error(err.stack);
     process.exitCode = 1;
   })
   .finally(() => {
     php.kill();
+    proxy.close();
+    desk.close();
     fs.rmSync(store, { recursive: true, force: true });
   });

@@ -184,7 +184,8 @@ def comparison(base, git, version, trail, studies):
     data_link = git + "/blob/main/research/docs/RESPIRATORY.md"
     return f"""<div class="wrap compare" id="infection-risk" data-version="{version}">{trail}
     <div class="headrow flex between"><div><h1>COVID-19 vs seasonal flu</h1>
-    <p>Estimated outcomes per 100,000 infections, including infections missed by testing.</p></div>
+    <p>Estimated outcomes per 100,000 infections, including infections missed by testing.
+    <a class="source-jump" href="{base}papers/?report=flu#library">{icon("Papers")} Browse sources {icon("arrow")}</a></p></div>
     {modes(base)}</div>
     <div id="rp-loading" role="status">Loading infection estimates…</div>
     <noscript>Enable JavaScript for filters or download the table below.</noscript>

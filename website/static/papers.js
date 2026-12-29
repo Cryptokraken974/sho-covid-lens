@@ -6,6 +6,7 @@
   const get = (name) => document.getElementById("paper-" + name);
   const search = get("search");
   const kind = get("kind");
+  const year = get("year");
   const reportFilter = get("filter-report");
   const sort = get("sort");
   const form = get("form");
@@ -13,9 +14,8 @@
   const title = get("title");
   const report = get("report");
   const send = get("send");
-  const requestedReport = new URLSearchParams(location.search).get("report") || "";
   const pageSize = 10;
-  const stages = ["All", "Cited", "Assessed", "In review"];
+  const stages = ["All", "Cited", "Assessed"];
   const clean = (s) =>
     String(s ?? "")
       .normalize("NFKD")
@@ -33,6 +33,7 @@
   let checked = null;
   let busy = false;
   let loaded = 0;
+  let ready = false;
 
   function add(host, tag, text, cls = "") {
     const node = document.createElement(tag);
@@ -57,14 +58,19 @@
     return null;
   }
 
-  function sourceLink(host, paper) {
-    const link = publicUrl(paper.url);
-    if (!link) return add(host, "span", paper.title);
-    const a = add(host, "a", paper.title);
+  function external(host, text, url) {
+    const link = publicUrl(url);
+    if (!link) return add(host, "span", text);
+    const a = add(host, "a", text);
     a.href = link.href;
     a.target = "_blank";
     a.rel = "noopener noreferrer nofollow";
     return a;
+  }
+
+  function reportPath(id) {
+    const path = id === "flu" || id === "mortality" ? id : "reports/" + encodeURIComponent(id);
+    return root + path + "/";
   }
 
   function renderPaper(host, paper) {
@@ -80,33 +86,82 @@
       "paper-badges",
     );
     add(badges, "span", paper.stage);
-    sourceLink(add(content, "h3"), paper);
-    const identifiers = [
-      paper.doi && "DOI " + paper.doi,
-      paper.pmid && "PMID " + paper.pmid,
-      paper.pmcid,
-      paper.trial,
-    ].filter(Boolean);
-    const publisher = publicUrl(paper.url)?.hostname.replace(/^www\./, "");
-    if (identifiers.length || publisher)
-      add(content, "p", identifiers.join(" · ") || publisher, "paper-reference");
+    external(add(content, "h3"), paper.title, paper.url);
+    const refs = add(content, "p", "", "paper-reference");
+    if (paper.doi) external(refs, "DOI " + paper.doi, "https://doi.org/" + paper.doi);
+    if (paper.pmid)
+      external(refs, "PMID " + paper.pmid, "https://pubmed.ncbi.nlm.nih.gov/" + paper.pmid + "/");
+    if (paper.pmcid)
+      external(
+        refs,
+        "Full text · " + paper.pmcid,
+        "https://pmc.ncbi.nlm.nih.gov/articles/" + paper.pmcid + "/",
+      );
+    if (paper.trial) external(refs, paper.trial, "https://clinicaltrials.gov/study/" + paper.trial);
+    if (!refs.childElementCount)
+      refs.textContent = publicUrl(paper.url)?.hostname.replace(/^www\./, "") || "";
     const links = (paper.reports || []).filter((id) => reports.has(id));
     if (links.length) {
       const list = add(content, "div", "", "paper-links");
+      add(list, "span", "Related");
       for (const id of links) {
-        const path = id === "flu" || id === "mortality" ? id : "reports/" + encodeURIComponent(id);
-        const a = add(list, "a", reports.get(id) + " →");
-        a.href = root + path + "/";
+        const a = add(list, "a", reports.get(id) + "\u00a0→");
+        a.href = reportPath(id);
       }
     }
   }
 
+  // Only public library controls belong in the address, never the submission form.
+  function viewUrl() {
+    const url = new URL(root + "papers/", location.origin);
+    for (const [key, val] of [
+      ["report", reportFilter.value],
+      ["q", search.value.trim()],
+      ["kind", kind.value],
+      ["year", year.value],
+      ["stage", stage === "All" ? "" : stage],
+      ["sort", sort.value === "recent" ? "" : sort.value],
+      ["page", page > 1 ? page : ""],
+    ])
+      if (val) url.searchParams.set(key, val);
+    url.hash = "library";
+    return url.href;
+  }
+
+  function readView() {
+    const params = new URLSearchParams(location.search);
+    for (const [key, control] of [
+      ["report", reportFilter],
+      ["kind", kind],
+      ["year", year],
+      ["sort", sort],
+    ]) {
+      control.value = params.get(key) || "";
+      if (control.selectedIndex < 0) control.selectedIndex = 0;
+    }
+    search.value = (params.get("q") || "").slice(0, search.maxLength);
+    stage = stages.find((s) => s.toLowerCase() === params.get("stage")?.toLowerCase()) || "All";
+    const requestedPage = Number(params.get("page"));
+    page = Number.isSafeInteger(requestedPage) ? requestedPage : 1;
+    renderLibrary();
+  }
+
   function renderLibrary() {
+    const scope = reportFilter.value;
+    const related = get("related");
+    related.hidden = !scope;
+    if (scope) {
+      related.textContent = "Open " + reports.get(scope) + "\u00a0→";
+      related.href = reportPath(scope);
+    }
+    get("all").setAttribute("aria-pressed", String(!scope));
+    if (!checked && !busy && !source.value) report.value = scope;
     const terms = clean(search.value).split(" ").filter(Boolean);
     const candidates = papers.filter(
       ({ paper, index }) =>
+        (!scope || paper.reports.includes(scope)) &&
         (!kind.value || paper.kind === kind.value) &&
-        (!reportFilter.value || paper.reports.includes(reportFilter.value)) &&
+        (!year.value || (paper.year || "unknown") === year.value) &&
         terms.every((term) => index.includes(term)),
     );
     for (const button of get("stages").children) {
@@ -141,14 +196,28 @@
         items.length.toLocaleString("en") +
         (items.length === 1 ? " source" : " sources")
       : "No matching sources";
-    get("reset").hidden = !search.value && !kind.value && !reportFilter.value && stage === "All";
+    get("reset").hidden =
+      !search.value && !kind.value && !year.value && stage === "All" && sort.value === "recent";
+    get("view-url").value = viewUrl();
+    get("copy").hidden = false;
     const results = get("results");
     results.replaceChildren();
     for (const { paper } of items.slice(start, end)) renderPaper(results, paper);
     if (!items.length) {
       const empty = add(results, "div", "", "paper-empty");
       add(empty, "h3", "Can’t find a paper?");
-      add(empty, "p", "Try its identifier or clear the filters to search all sources.");
+      add(
+        empty,
+        "p",
+        scope
+          ? "Try the same search across all reports."
+          : "Try an identifier or clear your filters.",
+      );
+      if (scope) {
+        const button = add(empty, "button", "Search all sources", "btn outline");
+        button.type = "button";
+        button.onclick = () => get("all").click();
+      }
       if (nonce) {
         const button = add(empty, "button", "Check a new paper", "btn outline");
         button.type = "button";
@@ -158,7 +227,9 @@
             !checked &&
             !source.value &&
             get("answer").hidden &&
-            /^(?:https:\/\/|doi:|10\.\d{4,9}\/|pmid:|pmc\d|nct\d|\d{5,9}$)/i.test(search.value.trim())
+            /^(?:https:\/\/|doi:|10\.\d{4,9}\/|pmid:|pmc\d|nct\d|\d{5,9}$)/i.test(
+              search.value.trim(),
+            )
           )
             source.value = search.value.trim().slice(0, 1024);
           const target = document.getElementById("submit");
@@ -168,33 +239,61 @@
       }
     }
     get("paging").hidden = pages <= 1;
-    get("page").textContent = page + " of " + pages;
+    const chooser = get("page");
+    if (chooser.options.length !== pages) {
+      chooser.replaceChildren();
+      for (let i = 1; i <= pages; ++i) chooser.add(new Option(i + " of " + pages, i));
+    }
+    chooser.value = page;
     get("previous").disabled = page <= 1;
     get("next").disabled = page >= pages;
   }
 
-  function filter() {
-    page = 1;
+  function updateView(nextPage) {
+    page = nextPage;
     renderLibrary();
+    history.replaceState(null, "", get("view-url").value);
   }
 
-  function turn(delta) {
-    page += delta;
-    renderLibrary();
+  function filter() {
+    updateView(1);
+  }
+
+  function turn(nextPage) {
+    updateView(nextPage);
     get("count").focus({ preventScroll: true });
     get("count").scrollIntoView({ block: "start" });
   }
 
-  get("previous").onclick = () => turn(-1);
-  get("next").onclick = () => turn(1);
+  get("previous").onclick = () => turn(page - 1);
+  get("next").onclick = () => turn(page + 1);
+  get("page").onchange = () => turn(Number(get("page").value));
+  get("all").onclick = () => {
+    reportFilter.value = "";
+    filter();
+    search.focus();
+  };
   get("reset").onclick = () => {
-    search.value = kind.value = reportFilter.value = "";
+    search.value = kind.value = year.value = "";
+    sort.value = "recent";
     stage = "All";
     filter();
     search.focus();
   };
   search.oninput = filter;
-  for (const item of [kind, reportFilter, sort]) item.onchange = filter;
+  for (const item of [kind, year, reportFilter, sort]) item.onchange = filter;
+  window.addEventListener("popstate", () => {
+    if (ready) readView();
+  });
+  // Keep the selected report and any unfinished submission when jumping from the header.
+  document
+    .querySelector('header a[href$="/papers/#submit"]')
+    ?.addEventListener("click", (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+      event.preventDefault();
+      location.hash = "submit";
+      document.getElementById("submit").scrollIntoView();
+    });
 
   for (const value of stages) {
     const button = add(get("stages"), "button", value + " ");
@@ -211,7 +310,8 @@
     const original = select.value;
     select.replaceChildren(select.options[0]);
     for (const [value, text] of choices) select.add(new Option(text, value));
-    if (Array.from(select.options).some((option) => option.value === original)) select.value = original;
+    if (Array.from(select.options).some((option) => option.value === original))
+      select.value = original;
   }
 
   function showCatalogue(payload) {
@@ -224,24 +324,19 @@
           paper.title,
           paper.year,
           paper.kind,
+          paper.stage,
           paper.url,
-          paper.doi,
+          paper.doi && "DOI " + paper.doi,
           paper.pmid && "PMID " + paper.pmid,
           paper.pmcid,
           paper.trial,
           ...(paper.aliases || []),
-          ...paper.reports.map((id) => reports.get(id)),
         ]
           .filter(Boolean)
           .join(" "),
       ),
     }));
-    for (const button of get("stages").children) {
-      button.hidden =
-        button.dataset.stage === "In review" &&
-        !papers.some(({ paper }) => paper.stage === "In review");
-      if (button.hidden && stage === button.dataset.stage) stage = "All";
-    }
+    get("total").textContent = papers.length.toLocaleString("en");
     const kinds = [...new Set(papers.map(({ paper }) => paper.kind).filter(Boolean))].sort(
       byName.compare,
     );
@@ -250,10 +345,24 @@
       kinds.map((k) => [k, k]),
     );
     const allReports = [...reports.entries()].sort((a, b) => byName.compare(a[1], b[1]));
-    options(reportFilter, allReports);
+    const years = [...new Set(papers.map(({ paper }) => paper.year || "unknown"))].sort(
+      (a, b) => (Number(b) || 0) - (Number(a) || 0),
+    );
+    options(
+      year,
+      years.map((y) => [y, y === "unknown" ? "Undated" : y]),
+    );
+    options(
+      reportFilter,
+      allReports.map(([id, name]) => [
+        id,
+        name + " · " + papers.filter(({ paper }) => paper.reports.includes(id)).length,
+      ]),
+    );
     options(report, allReports);
-    if (reports.has(requestedReport)) report.value = requestedReport;
-    renderLibrary();
+    ready = true;
+    readView();
+    if (location.hash === "#submit") document.getElementById("submit").scrollIntoView();
   }
 
   async function load() {
@@ -267,11 +376,12 @@
       if (!response.ok) throw new Error();
       const payload = await response.json();
       if (!payload?.nonce) throw new Error();
-      showCatalogue(payload);
       nonce = payload.nonce;
+      showCatalogue(payload);
       loaded = performance.now();
       get("fields").disabled = false;
     } catch {
+      nonce = "";
       try {
         const response = await fetch(root + "catalogue.json", { cache: "no-store" });
         if (!response.ok) throw new Error();
@@ -329,7 +439,7 @@
   };
   get("another").onclick = () => {
     form.reset();
-    if (reports.has(requestedReport)) report.value = requestedReport;
+    report.value = reportFilter.value;
     setStep(null);
     form.hidden = false;
     get("answer").hidden = true;
@@ -340,12 +450,14 @@
     const key = clean(title.value);
     const match =
       key.length >= 5 &&
-      papers.find(({ paper }) => clean(paper.title).replaceAll(" ", "") === key.replaceAll(" ", ""));
+      papers.find(
+        ({ paper }) => clean(paper.title).replaceAll(" ", "") === key.replaceAll(" ", ""),
+      );
     similar.replaceChildren();
     similar.hidden = !match;
     if (match) {
       add(similar, "strong", "A source has this title. Check that yours is different.");
-      sourceLink(similar, match.paper);
+      external(similar, match.paper.title, match.paper.url);
     }
   };
 

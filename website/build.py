@@ -43,8 +43,6 @@ ASSETS = (
     "main.js",
     "papers.js",
     "papers.css",
-    "admin.js",
-    "admin.css",
     "explore.css",
     "explore.js",
     "mortality.js",
@@ -256,7 +254,8 @@ def home():
     )
     headline = f"""<section class="wrap overview">
 <div class="headrow flex between"><div><h1>COVID-19 evidence</h1>
-<p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks</p></div>
+<p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks
+<a class="source-jump" href="{BASE}papers/#library">{icon("Papers")} Browse all sources {icon("arrow")}</a></p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
 {mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
@@ -286,7 +285,8 @@ def statements():
     summary = "Compare 82 statements from 11 countries and European Union institutions."
     content = f"""<div class="wrap library index">
 <div class="headrow flex between"><div><h1>Public statements</h1><p>Selected statements · 11 countries + EU institutions</p></div>
-<div class="flex index-actions"><a href="{BASE}method/#ratings">Assessment guide</a>
+<div class="flex index-actions"><a href="{BASE}papers/?report=public-statements#library">{icon("Papers")} Sources</a>
+<a href="{BASE}method/#ratings">Assessment guide</a>
 <a href="{BASE}reports/public-statements/">Report {icon("link")}</a><a href="{BASE}statements.csv" download>{icon("download")} CSV</a></div></div>
 <div class="explore-claims">
 <section class="viz summary-viz"><div class="flex between"><h2>Assessment</h2><span class="count-note">Full sample</span></div><p class="read-guide">Each segment counts statements with the same assessment.</p>{ring(records, BASE, False)}</section>
@@ -301,11 +301,46 @@ def statements():
 def paper_tools(report_id):
     return f"""<div class="quick-tools">
 {button(BASE + "papers/?report=" + report_id + "#submit", "Submit a paper", "primary", icon("arrow"))}
-<div class="flex between"><a href="{BASE}papers/">Browse papers →</a>
+<div class="flex between"><a href="{BASE}papers/?report={report_id}#library">Report sources →</a>
 <button type="button" data-copy>Copy link</button></div></div>"""
 
 
-def detail(r, is_report):
+def source_panel(report_id, documents, explorer=False):
+    """Keep the citations in the published snapshot readable without JS or the API."""
+    def filter_select(key, label, default):
+        values = sorted({p[key] for p in documents})
+        if len(values) < 2:
+            return ""
+        options = "".join(f"<option>{h(v)}</option>" for v in values)
+        return f'<select name="{key}" aria-label="{label}"><option value="">{default}</option>{options}</select>'
+
+    def citation(p):
+        identifiers = [
+            "DOI " + p["doi"] if p["doi"] else "",
+            "PMID " + p["pmid"] if p["pmid"] else "",
+            p["pmcid"], p["trial"],
+        ]
+        reference = " · ".join(filter(None, identifiers)) or urlparse(p["url"]).hostname.removeprefix("www.")
+        info = " · ".join(filter(None, [p["year"], p["kind"], reference]))
+        return f"""<li data-kind="{h(p["kind"])}" data-stage="{h(p["stage"])}" data-aliases="{h(" ".join(p["aliases"]))}">
+<a href="{h(p["url"])}" target="_blank" rel="noopener noreferrer">
+<span><small>{h(info)}</small> <b dir="auto">{h(p["title"])}</b></span>
+<span class="source-stage">{h(p["stage"])}</span>{icon("link")}</a></li>"""
+
+    title = "Explorer sources" if explorer else "Report sources"
+    return f"""<section class="viz source-panel{" wrap" if explorer else ""}" id="sources" aria-labelledby="sources-title" tabindex="-1">
+<div class="flex between"><h2 id="sources-title">{title} <span>{len(documents)}</span></h2>
+<a id="sources-library" href="{BASE}papers/?report={report_id}#library">Open in library {icon("arrow")}</a></div>
+<form id="source-filters" role="search" aria-label="Search {title.lower()}" hidden>
+<label class="search">{icon("search")}<input type="search" name="q" placeholder="Search title, year or identifier" aria-label="Search title, year or identifier"></label>
+{filter_select("kind", "Document type", "All types")}{filter_select("stage", "Assessment", "All statuses")}
+<button type="reset" class="reset" hidden>Clear</button></form>
+<ul id="source-list">{"".join(citation(p) for p in documents)}</ul>
+<div class="flex between" id="source-controls" hidden><span class="muted" role="status" id="source-count"></span>
+<button type="button" class="reset" id="source-more"></button></div></section>"""
+
+
+def detail(r, is_report, documents=()):
     group = "reports" if is_report else "statements"
     path = f"{group}/{r['id']}/"
     trail = pager(r, reports if is_report else records, BASE, group)
@@ -313,7 +348,8 @@ def detail(r, is_report):
     if is_report:
         title = r["title"]
         description = r["summary"]
-        copy = f"""<div class="headrow flex between"><div><span class="subject {color(r)}">{icon(r["category"])}{h(r["category"])}</span><h1>{h(title)}</h1></div>
+        copy = f"""<div class="headrow flex between"><div><div class="flex source-kicker"><span class="subject {color(r)}">{icon(r["category"])}{h(r["category"])}</span>
+<a class="source-jump" href="#sources">{icon("Papers")} {len(documents)} sources ↓</a></div><h1>{h(title)}</h1></div>
 <div class="flex doc-actions">{button(BASE + "read/" + r["id"] + ".html", "Full analysis", "primary", icon("link"))}
 {button(BASE + "pdf/" + r["file"], f"PDF · {r['pages']} pages", "outline", icon("link"))}</div></div>
 {mortality.shortcuts(BASE) if r["category"] == "Mortality" else ""}
@@ -326,7 +362,8 @@ def detail(r, is_report):
 <details><summary>About this report</summary><p>{h(description)}</p></details>
 {"<a class='all-checks' href='" + BASE + "statements/'>Browse all 82 checks →</a>" if r["id"] == "public-statements" else ""}
 <label for="jump">Jump to report</label><select id="jump" data-route="reports">{"".join(f'''<option value="{s['id']}" {"selected" if r == s else ""}>{i:02} · {h(s["title"])}</option>''' for i, s in enumerate(reports, 1))}</select>
-{aside}</section></aside></div>"""
+{aside}</section></aside></div>
+{source_panel(r["id"], documents)}"""
     else:
         title = r["who"] + " · " + r["topic"]
         description = r["claim"]
@@ -413,8 +450,6 @@ def build():
     if not entries or any(set(p["reports"])-set(index) for p in entries):
         raise ValueError("Check catalogue report links")
     (OUT/"catalogue.json").write_text(json.dumps({"papers":entries,"reports":index},ensure_ascii=False))
-    (OUT/"admin").mkdir()
-    (OUT/"admin"/"index.php").write_text((HERE/"admin.php").read_text().replace("ASSET_VERSION",version))
     (OUT / "titles.json").write_text(
         json.dumps(
             {
@@ -486,12 +521,18 @@ def build():
             "keywords": "severity severe death risk mortality intensive care ICU influenza Stockholm infection age sex hospital comorbidities Qatar Emirates UAE Netherlands seasonal flu",
         },
     ]
+    by_report = {
+        slug: [p for p in entries if slug in p["reports"]] for slug in index
+    }
+    if not all(by_report.values()):
+        raise ValueError("A published report is missing its source list")
     mortality.export(DATA.parent, OUT)
     sheet(
         "mortality/",
         "All-cause mortality from day 0",
         "Compare all-cause mortality with exact-day, prior-infection and placebo trial data.",
-        mortality.explorer(BASE, GIT, version),
+        mortality.explorer(BASE, GIT, version)
+        + source_panel("mortality", by_report["mortality"], explorer=True),
         "#reports",
     )
     respiratory_studies = respiratory.export(DATA.parent, OUT / "flu")
@@ -505,14 +546,15 @@ def build():
             version,
             mortality.explore_header(BASE, True),
             respiratory_studies,
-        ),
+        ) + source_panel("flu", by_report["flu"], explorer=True),
         "#reports",
     )
     sheet(
         "flu/emergency/",
         "COVID-19 vs seasonal flu in emergency care",
         "Compare intensive care admission and 30-day mortality among emergency patients by age.",
-        mortality.influenza(BASE, GIT),
+        mortality.influenza(BASE, GIT)
+        + source_panel("flu", by_report["flu"], explorer=True),
         "#reports",
     )
     (OUT / "search.json").write_text(json.dumps(search_index, ensure_ascii=False))
@@ -537,13 +579,13 @@ def build():
         guard = f"""<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{digest}'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer"><link rel="icon" href="{BASE}mark.svg">
 <style>.cvl-links{{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 4%;background:#073e3b;font:540 14px/1.5 'Inter Variable',sans-serif;flex-wrap:wrap}}.cvl-links a{{color:#f6fff7}}.cvl-links a:last-child{{color:#dffc95}}@media print{{.cvl-links{{display:none}}}}</style>"""
-        toolbar = f"""<div class="cvl-links"><a href="{BASE}reports/{r["id"]}/">← Visual summary</a><a href="{BASE}#reports">All reports</a><a href="{BASE}papers/?report={r["id"]}#submit">Submit a paper ↗</a></div>"""
+        toolbar = f"""<div class="cvl-links"><a href="{BASE}reports/{r["id"]}/">← Visual summary</a><a href="{BASE}reports/{r["id"]}/#sources">Report sources</a><a href="{BASE}#reports">All reports</a><a href="{BASE}papers/?report={r["id"]}#submit">Submit a paper ↗</a></div>"""
         transformed = page.replace("<title>", guard + "<title>", 1).replace(
             "<body>", "<body>" + toolbar, 1
         )
         built[0].unlink()
         (OUT / "read" / (r["id"] + ".html")).write_text(transformed)
-        detail(r, True)
+        detail(r, True, by_report[r["id"]])
     for r in records:
         detail(r, False)
     home()

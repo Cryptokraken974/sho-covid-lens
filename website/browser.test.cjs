@@ -75,6 +75,46 @@ async function run() {
     ]) {
       await check(part, [320, 360, 390, 680, 820, 910, 1152, 1400]);
     }
+    const catalogue = await (
+      await page.request.get(base + "catalogue.json")
+    ).json();
+    const checkSources = async (id) => {
+      const expected = catalogue.papers.filter((p) => p.reports.includes(id));
+      assert(expected.length);
+      const list = page.locator("#source-list li");
+      assert.deepEqual(
+        await list
+          .locator("a")
+          .evaluateAll((links) => links.map((a) => a.getAttribute("href"))),
+        expected.map((p) => p.url),
+      );
+      assert.equal(
+        await page.locator("#source-list li:visible").count(),
+        Math.min(5, expected.length),
+      );
+      const scoped = new URL(
+        await page.locator("#sources-library").getAttribute("href"),
+        origin,
+      );
+      assert.equal(scoped.searchParams.get("report"), id);
+      assert.equal(scoped.hash, "#library");
+      const q = page.locator('#source-filters [name="q"]');
+      await q.fill("nonexistent-lens-reference-84943");
+      assert.equal(await page.locator("#source-list li:visible").count(), 0);
+      await page.locator("#source-filters button[type=reset]").click();
+      await page.locator("#source-list li").first().waitFor();
+      if (expected.length > 5) {
+        await page.locator("#source-more").click();
+        assert.equal(
+          await page.locator("#source-list li:visible").count(),
+          expected.length,
+        );
+      }
+    };
+    for (const id of ["mortality", "flu"]) {
+      await check(id + "/", [320, 920]);
+      await checkSources(id);
+    }
     const titles = await (await page.request.get(base + "titles.json")).json();
     assert.equal(Object.keys(titles).length, 94);
     for (const [id, entry] of Object.entries(titles)) {
@@ -87,6 +127,7 @@ async function run() {
           "#submit",
       );
       if (entry.section === "reports") {
+        await checkSources(id);
         const pdf = await page.locator(".outline").getAttribute("href");
         const doc = await page.request.get(origin + pdf);
         assert.equal(doc.status(), 200);
@@ -168,6 +209,41 @@ async function run() {
     }
     assert.equal(chartCount, 38);
     console.log("38 chart panels, data, CSVs and controls passed");
+    // A single query works from the site search, a report and the whole library.
+    const paper = catalogue.papers.find(
+      (p) => p.doi && p.year && p.reports.length > 1,
+    );
+    assert(paper);
+    const reportId = paper.reports[0];
+    await page.goto(base + "reports/" + reportId + "/");
+    await page.locator('#source-filters [name="q"]').fill(paper.doi);
+    await page.locator("#sources-library").click();
+    await page.locator("#paper-results article").first().waitFor();
+    assert.equal(await page.inputValue("#paper-filter-report"), reportId);
+    assert.equal(await page.inputValue("#paper-search"), paper.doi);
+    await page.selectOption("#paper-year", paper.year);
+    await page.reload();
+    await page.locator("#paper-results article").first().waitFor();
+    assert.equal(await page.inputValue("#paper-year"), paper.year);
+    await page.click("#paper-all");
+    assert.equal(await page.inputValue("#paper-filter-report"), "");
+    assert.equal(await page.inputValue("#paper-search"), paper.doi);
+    await page.goto(base);
+    await page.keyboard.press("/");
+    await page.locator("#find-text").fill(paper.doi);
+    await page
+      .locator("#hits a")
+      .filter({ hasText: paper.title })
+      .first()
+      .click();
+    await page
+      .locator("#paper-results article")
+      .filter({ hasText: paper.title })
+      .first()
+      .waitFor();
+    console.log(
+      "14 source lists, search, shared filters and global paper lookup passed",
+    );
     await page.goto(base);
     assert.equal(await page.locator("#rateNow").textContent(), "100.0");
     const file = page.waitForEvent("download");

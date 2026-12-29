@@ -7,7 +7,6 @@ directory. No request goes to the deployed service or a bibliographic provider.
 import http.client
 import json
 import os
-import secrets
 import shutil
 import socket
 import sqlite3
@@ -63,9 +62,6 @@ class Service(unittest.TestCase):
             json.dumps({"papers": [INDEXED], "reports": {REPORT: "Mortality audit"}})
         )
         self.env = {k: v for k, v in os.environ.items() if not k.startswith("CVL_")}
-        self.password = secrets.token_urlsafe(27)
-        self.cookie = ""
-        self.csrf = ""
         with socket.socket() as sock:
             sock.bind(("127.0.0.1", 0))
             self.port = sock.getsockname()[1]
@@ -93,10 +89,8 @@ class Service(unittest.TestCase):
         self.server.terminate()
         self.server.wait(timeout=4)
 
-    def call(self, data=None, code=200, *, admin=False, headers=None, method=None):
+    def call(self, data=None, code=200, *, headers=None, method=None):
         h = {"Content-Type": "application/json", "Origin": self.origin}
-        if admin:
-            h["Cookie"] = self.cookie
         h.update(headers or {})
         body = json.dumps(data).encode() if data is not None else None
         with closing(
@@ -114,16 +108,7 @@ class Service(unittest.TestCase):
             self.assertEqual(response.getheader("Cache-Control"), "no-store")
             self.assertIsNone(response.getheader("Access-Control-Allow-Origin"))
             self.assertNotIn(str(self.root).encode(), raw)
-            self.assertNotIn(self.password.encode(), raw)
-            cookie = response.getheader("Set-Cookie")
-            if cookie:
-                self.assertIn(data["action"], ["login", "logout", "rotate"])
-                self.assertIn("HttpOnly", cookie)
-                self.assertIn("SameSite=Strict", cookie)
-                self.assertIn("Path=/covid19/", cookie)
-            if code == 200 and data and data.get("action") == "login":
-                self.assertRegex(cookie, r"^cvlp=[a-f0-9]{64};")
-                self.cookie = cookie.split(";", 1)[0]
+            self.assertIsNone(response.getheader("Set-Cookie"))
             out = json.loads(raw)
             if code >= 400:
                 self.assertIn("error", out)
@@ -150,11 +135,10 @@ class Service(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         return json.loads(proc.stdout)
 
-    def login(self, *, setup=True):
-        if setup:
-            self.assertEqual(self.cli("init", self.password), {"ok": True})
-        self.csrf = self.call({"action": "login", "password": self.password})["csrf"]
-        self.assertRegex(self.csrf, "^[a-f0-9]{64}$")
+    def manage(self, action, code=200):
+        result = self.cli("manage", action)
+        self.assertEqual(result["status"], code)
+        return result["body"]
 
     def check(self, source, code=200):
         return self.call(
@@ -171,8 +155,8 @@ class Service(unittest.TestCase):
         time.sleep(max(0, int(self.nonce.split(".")[0]) + 3.05 - time.time()))
 
     def listing(self):
-        response = self.call({"action": "list"}, admin=True)
-        self.assertEqual(response["csrf"], self.csrf)
+        response = self.manage({"action": "list"})
+        self.assertNotIn("csrf", response)
         self.assertNotIn("lease", response)
         for row in response["items"]:
             self.assertNotIn("lease", row)
@@ -183,12 +167,11 @@ class Service(unittest.TestCase):
             "action": action,
             "id": item["id"],
             "rev": item["rev"],
-            "csrf": self.csrf,
             "targets": item["targets"],
             "reports": item["reports"],
             "notes": NOTE,
         }
-        return self.call(payload | changes, code, admin=True)
+        return self.manage(payload | changes, code)
 
     def finish(self, claim, result=ANALYSIS):
         return self.cli(
@@ -210,43 +193,30 @@ class Service(unittest.TestCase):
         ]:
             self.assertNotIn(disallowed, raw)
 
-    def test_authentication_session_rotation_and_logout(self):
-        self.call({"action": "list"}, 401)
-        self.call({"action": "login", "password": self.password}, 401)
-        self.login()
-        self.cli("init", secrets.token_urlsafe(27), error=True)
+    def test_management_unavailable_on_public_endpoint(self):
+        for action in ("list", "login", "logout", "rotate", "queue", "save", "assess",
+                       "archive", "restore", "cancel", "manage", "finish", "claim"):
+            self.call({"action": action}, 404, headers={
+                "Cookie": "cvlp=" + "a" * 64, "X-Verified-User": "owner",
+                "X-Forwarded-For": "127.0.0.1",
+            })
         self.assertEqual(self.listing(), [])
-        self.call({"action": "logout"}, 403, admin=True)
-        self.call(
-            {
-                "action": "rotate",
-                "current": self.password,
-                "password": "short",
-                "csrf": self.csrf,
-            },
-            422,
-            admin=True,
-        )
-        new_secret = secrets.token_urlsafe(27)
-        self.call(
-            {
-                "action": "rotate",
-                "current": self.password,
-                "password": new_secret,
-                "csrf": self.csrf,
-            },
-            admin=True,
-        )
-        # Keep the old browser cookie to test server-side invalidation.
-        self.call({"action": "list"}, 401, admin=True)
-        self.call({"action": "login", "password": self.password}, 401)
-        self.password = new_secret
-        self.login(setup=False)
-        self.call({"action": "logout", "csrf": self.csrf}, admin=True)
-        self.call({"action": "list"}, 401, admin=True)
-        self.login(setup=False)
-        self.cli("reset", secrets.token_urlsafe(27))
-        self.call({"action": "list"}, 401, admin=True)
+        self.cli("init", "invalid", error=True)
+        self.cli("reset", "invalid", error=True)
+
+    def test_disable_legacy_sessions_and_password(self):
+        with closing(sqlite3.connect(self.db)) as db:
+            db.executescript("""
+                CREATE TABLE sessions (digest TEXT PRIMARY KEY, csrf TEXT, expires INTEGER);
+                INSERT INTO sessions VALUES ('some','body',2500000000);
+                INSERT INTO config VALUES ('password','obsolete');
+            """)
+        for _ in range(2):
+            self.assertTrue(self.cli("retire-password")["ok"])
+        with closing(sqlite3.connect(self.db)) as db:
+            self.assertFalse(db.execute("SELECT 1 FROM config WHERE name='password'").fetchall())
+            self.assertFalse(db.execute("SELECT 1 FROM sqlite_master WHERE name='sessions'").fetchall())
+        self.assertFalse(self.check(SUBMITTED["source"])["duplicate"])
 
     def test_preflight_rate_limit_and_known_aliases(self):
         examples = [
@@ -334,12 +304,10 @@ class Service(unittest.TestCase):
             {"duplicate": True, "paper": None},
         )
         self.assertIsNone(self.cli("claim"))
-        self.login()
         self.assertEqual(len(self.listing()), 1)
 
     def test_processing_publication_and_private_history(self):
         form = self.form()
-        self.login()
         self.wait_for_form()
         self.call(form, 201)
         (first,) = self.listing()
@@ -347,9 +315,8 @@ class Service(unittest.TestCase):
         self.assertFalse(first["public"])
         self.assertEqual(first["reason"], SUBMITTED["reason"])
         self.assertEqual(first["identifier"], "10.9876/second")
-        self.assertEqual(self.call(admin=True)["papers"], [INDEXED])
-        self.call({"action": "queue", "id": first["id"]}, 401)
-        self.decide(first, "queue", 403, csrf="invalid")
+        self.assertEqual(self.call()["papers"], [INDEXED])
+        self.call({"action": "queue", "id": first["id"]}, 404)
         self.decide(first, "queue", 422, targets=[])
         self.decide(first, "queue", 422, reports=["unknown"])
         self.decide(first, "assess", 409, confirm=True)
@@ -401,7 +368,6 @@ class Service(unittest.TestCase):
 
     def test_worker_resolves_alias_conflict_and_corrected_citation(self):
         form = self.form()
-        self.login()
         self.wait_for_form()
         self.call(form, 201)
         (item,) = self.listing()
@@ -428,7 +394,6 @@ class Service(unittest.TestCase):
 
     def test_worker_expiry_retry_cancel_and_late_results(self):
         form = self.form()
-        self.login()
         self.wait_for_form()
         self.call(form, 201)
         (first,) = self.listing()

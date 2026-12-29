@@ -8,6 +8,16 @@
       maximumFractionDigits: d,
     });
   const pressed = (button, v) => button.setAttribute("aria-pressed", String(v));
+  const sourceText = (value) =>
+    fold(value)
+      .replace(/\p{M}/gu, "")
+      .replace(/[^\p{L}\p{N}]+/gu, " ")
+      .trim();
+  const libraryPath = (text) =>
+    base +
+    "papers/" +
+    (text ? "?q=" + encodeURIComponent(text) : "") +
+    "#library";
   const svg = (p, tag, attrs, text = "") => {
     const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
     for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
@@ -24,8 +34,10 @@
   function search() {
     const dialog = el("finder"),
       input = el("find-text"),
+      papers = el("find-papers"),
       results = el("hits");
     let index,
+      documents = [],
       focus = -1;
     function choose(i) {
       const links = all("a", results);
@@ -36,10 +48,20 @@
       input.setAttribute("aria-activedescendant", links[focus].id);
     }
     function update() {
+      const text = input.value.trim();
+      papers.href = libraryPath(text);
+      one("span", papers).textContent = text
+        ? "Search the library for “" + text + "”"
+        : "Browse all papers and sources";
       if (!index) return;
-      const terms = fold(input.value.trim()).split(/\s+/);
+      const terms = fold(text).split(/\s+/);
       let hits = index.filter((r) => terms.every((t) => r.index.includes(t)));
-      if (input.value.trim()) {
+      if (text) {
+        const words = sourceText(text).split(" ").filter(Boolean);
+        if (words.length)
+          hits.push(
+            ...documents.filter((r) => words.every((t) => r.index.includes(t))),
+          );
         const score = (r) =>
           terms.reduce((s, t) => s + Number(fold(r.title).includes(t)), 0);
         hits.sort((a, b) => score(b) - score(a));
@@ -48,15 +70,24 @@
       focus = -1;
       input.removeAttribute("aria-activedescendant");
       if (!hits.length) {
-        add(results, "p", "No matches. Try a topic, country or name.");
+        add(results, "p", "No matches. Try a keyword or study identifier.");
         return;
       }
       for (const [i, r] of hits.entries()) {
         const link = add(results, "a", "");
         link.id = "hit-" + i;
         link.href =
-          base + (r.section === "explorer" ? "" : r.section + "/") + r.id + "/";
+          r.section === "papers"
+            ? libraryPath(r.id)
+            : base +
+              (r.section === "explorer" ? "" : r.section + "/") +
+              r.id +
+              "/";
         add(link, "b", r.title);
+        if (r.section === "papers") {
+          add(link, "small", r.meta);
+          continue;
+        }
         add(
           link,
           "small",
@@ -78,6 +109,43 @@
       input.select();
       if (!index) {
         results.textContent = "Loading…";
+        // The live library also contains citations published since the last build.
+        // Keep report and statement search independent of service availability.
+        const catalogue = async (path) => {
+          const response = await fetch(base + path);
+          if (!response.ok) throw new Error("Cannot load papers");
+          return response.json();
+        };
+        catalogue("papers.php")
+          .catch(() => catalogue("catalogue.json"))
+          .then((data) => {
+            documents = data.papers.map((p) => ({
+              section: "papers",
+              title: p.title,
+              id: p.doi || p.pmid || p.pmcid || p.trial || p.title,
+              meta: [p.kind, p.year, p.doi || p.trial || p.pmcid || p.stage]
+                .filter(Boolean)
+                .join(" · "),
+              index: sourceText(
+                [
+                  p.title,
+                  p.kind,
+                  p.year,
+                  p.stage,
+                  p.url,
+                  p.doi && "DOI " + p.doi,
+                  p.pmcid,
+                  p.pmid && "PMID " + p.pmid,
+                  p.trial,
+                  ...p.aliases,
+                ].join(" "),
+              ),
+            }));
+            if (dialog.open && input.value.trim() && focus < 0) update();
+          })
+          .catch(() => {
+            // The library link remains available and can load its static catalogue.
+          });
         try {
           const response = await fetch(base + "search.json");
           index = (await response.json()).map((r) => ({
@@ -117,10 +185,68 @@
         );
       } else if (e.key === "Enter") {
         e.preventDefault();
-        all("a", results)[Math.max(0, focus)]?.click();
+        (all("a", results)[Math.max(0, focus)] || papers).click();
       }
     };
     one("form", dialog).onsubmit = (e) => e.preventDefault();
+  }
+
+  function reportSources() {
+    const form = el("source-filters");
+    if (!form) return;
+    const limit = 5,
+      more = el("source-more"),
+      link = el("sources-library"),
+      initial = link.href,
+      rows = all("#source-list li").map((row) => ({
+        row,
+        index: sourceText(
+          [row.textContent, one("a", row).href, row.dataset.aliases].join(" "),
+        ),
+      }));
+    let expanded = false;
+    function render() {
+      const params = new URL(initial);
+      for (const [k, v] of new FormData(form))
+        if (v.trim()) params.searchParams.set(k, v.trim());
+      const filters = params.searchParams,
+        words = sourceText(filters.get("q") || "").split(" ");
+      let total = 0;
+      for (const { row, index } of rows) {
+        const match =
+          ["kind", "stage"].every(
+            (key) => !filters.has(key) || row.dataset[key] === filters.get(key),
+          ) && words.every((word) => index.includes(word));
+        if (match) total++;
+        row.hidden = !match || (!expanded && total > limit);
+      }
+      link.href = params.href;
+      one("button", form).hidden = params.href === initial;
+      el("source-count").textContent = total
+        ? "Showing " +
+          (expanded ? total : Math.min(total, limit)) +
+          " of " +
+          total +
+          (total === 1 ? " source" : " sources")
+        : "No matching sources. Clear the filters or try another search.";
+      more.hidden = total <= limit;
+      more.textContent = expanded
+        ? "Show fewer"
+        : "Show all " + total + " sources ↓";
+    }
+    form.oninput = () => {
+      expanded = false;
+      render();
+    };
+    form.onreset = () => setTimeout(form.oninput);
+    form.onsubmit = (e) => e.preventDefault();
+    more.onclick = () => {
+      expanded = !expanded;
+      render();
+      if (!expanded) form.scrollIntoView({ block: "start" });
+    };
+    form.hidden = el("source-controls").hidden = false;
+    render();
   }
 
   function lists() {
@@ -917,6 +1043,7 @@
   window.addEventListener("scroll", activeTab, { passive: true });
   activeTab();
   search();
+  reportSources();
   lists();
   donuts();
   revision();

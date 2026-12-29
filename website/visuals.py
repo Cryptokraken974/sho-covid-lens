@@ -15,7 +15,7 @@ PATHS = {
     "Overview": "M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z",
     "Reports": "M4 3v18h17M9 16v-5m5 5V4m5 12V8",
     "Statements": "M4 5h16v13H9l-5 4zm4 5h8m-8 4h5",
-    "Papers": "M9 20H4a2 2 0 0 1-2-2v-1a5 5 0 0 1 5-5h3m8-5a3 3 0 1 0-3-3m3 8a4 4 0 0 1 4 4M8 3a3 3 0 1 0 .1 0m4 14 2 2 5-5",
+    "Papers": "M14 2H5v20h14V7l-5-5Zm0 0v5h5M9 12h6m-6 4h6",
     "Method": "M12 6C8 3 6 3 2 4v15c4-1 6-1 10 2 4-3 6-3 10-2V4c-4-1-6-1-10 2v15",
     "search": "M10 3a7 7 0 1 0 .01 0M15 15l6 6",
     "close": "m6 6 12 12M6 18 18 6",
@@ -280,8 +280,9 @@ def navigation(base):
     return f"""<button class="launch" type="button" aria-label="Search all evidence" aria-keyshortcuts="/" title="Search all evidence (/)">{icon("search")}<kbd>/</kbd></button>
 <dialog id="finder" aria-labelledby="finder-title"><form method="dialog">
 <label id="finder-title" for="find-text">Find evidence</label>
-<div class="flex between">{icon("search")}<input type="search" autofocus id="find-text" placeholder="Search reports, names, quotes…" autocomplete="off">
+<div class="flex between">{icon("search")}<input type="search" autofocus id="find-text" placeholder="Reports, papers, DOIs, names…" autocomplete="off">
 <button class="circle-link" aria-label="Close search" type="button">{icon("close")}</button></div></form>
+<a id="find-papers" href="{base}papers/#library">{icon("Papers")}<span>Browse all papers and sources</span>{icon("arrow")}</a>
 <div id="hits" aria-live="polite"></div><small>↑ ↓ Navigate · Enter to open · Esc to close</small></dialog>"""
 
 

@@ -820,3 +820,176 @@ p.lead {
 #confirmation {
   outline: none;
 }
+
+/* Document discovery in the search dialog and on report pages. */
+#find-papers,
+.source-jump {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.83rem;
+  gap: 6px;
+  color: var(--teal);
+}
+#find-papers {
+  display: flex;
+  padding: 11px 22px;
+  background: #eaf6f3;
+}
+#find-papers span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#find-papers .glyph:last-child {
+  margin-left: auto;
+}
+#hits {
+  overflow-wrap: anywhere;
+}
+#hits p {
+  padding: 10px 16px;
+  font-size: 0.9rem;
+}
+.source-kicker,
+.source-panel .between,
+.index-actions {
+  flex-wrap: wrap;
+}
+.source-jump {
+  background: var(--mint);
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  vertical-align: middle;
+}
+.source-jump:hover {
+  background: #d3efe3;
+  text-decoration: none;
+}
+.source-jump .glyph {
+  width: 15px;
+  height: 15px;
+}
+.headrow p .source-jump {
+  margin-left: 10px;
+}
+.source-panel {
+  margin-top: 20px;
+}
+.compare:has(~ .source-panel) {
+  padding-bottom: 0;
+}
+.source-panel.wrap {
+  margin-bottom: 55px;
+}
+.source-panel h2 span {
+  display: inline-block;
+  vertical-align: middle;
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  border-radius: 20px;
+  padding: 4px 9px;
+  margin-left: 4px;
+}
+#sources-library {
+  font-size: 0.85rem;
+}
+#source-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0;
+}
+#source-filters select {
+  width: auto;
+}
+#source-list {
+  list-style: none;
+  padding: 0;
+}
+#source-list li {
+  border-top: 1px solid var(--stroke);
+}
+#source-list a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 20px;
+  align-items: center;
+  padding-block: 15px;
+  overflow-wrap: anywhere;
+}
+#source-list a:hover {
+  text-decoration: none;
+}
+#source-list b {
+  display: block;
+  font-size: 0.94rem;
+  color: var(--ink);
+  font-weight: 590;
+}
+#source-list a:hover b {
+  color: var(--teal);
+  text-decoration: underline;
+}
+#source-list small {
+  display: block;
+  font-size: 0.77rem;
+  font-weight: 470;
+  margin-bottom: 3px;
+}
+.source-stage {
+  border-radius: 8px;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  background: var(--paper);
+}
+#source-list [data-stage="Assessed"] .source-stage {
+  color: var(--teal);
+  background: var(--mint);
+}
+#source-controls {
+  padding-top: 12px;
+  border-top: 1px solid var(--stroke);
+}
+#source-more {
+  min-height: 30px;
+}
+@media (max-width: 760px) {
+  .headrow p .source-jump {
+    display: flex;
+    width: fit-content;
+    margin: 8px 0 0;
+  }
+  #source-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(138px, 1fr));
+    gap: 7px;
+  }
+  #source-filters label,
+  #source-filters button {
+    grid-column: 1 / -1;
+  }
+  #source-filters select {
+    font-size: 0.8rem;
+    padding-inline: 8px;
+  }
+  #source-filters .search input {
+    font-size: 0.8rem;
+  }
+  #source-list a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+  #source-list .source-stage {
+    grid-row: 2;
+    justify-self: start;
+  }
+  #source-list .glyph {
+    grid-area: 1 / 2;
+  }
+}

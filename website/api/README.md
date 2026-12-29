@@ -5,15 +5,30 @@ Visitors search the catalogue and submit a title with a research identifier or a
 ## Installation
 
 1. Build the site using the [project instructions](../../README.md#build-the-public-site). Serve only `dist/covid19/` under `/covid19/` with HTTPS, PHP 8.2 or newer and PDO SQLite. Replace the old directory to remove retired pages. Preserve any previous database separately. Keep the queue CLI, research application, tests, credentials and backups outside every web directory.
-2. Forward the original Host and Origin headers. Keep request bodies out of logs. Bypass caching for the admin page and `papers.php`. Enforce request limits at the web server too. If using a proxy, configure the server to obtain the client address only from trusted proxies.
+2. Forward the original Host and Origin headers. Keep request bodies out of logs. Bypass caching for `papers.php`. Enforce request limits at the web server too. If using a proxy, configure the server to obtain the client address only from trusted proxies.
 3. Set `CVL_PAPERS_DIR` to an absolute private directory in the PHP web and CLI environments. Web PHP defaults to a directory named `covid19-papers` alongside the document root. Create it with mode 0700 under the service account. Protect the SQLite file with mode 0600. The CLI must run with appropriate access to the same store. Ensure no web alias serves this location.
-4. Set `CVL_API` for the CLI to the absolute path of the deployed `papers.php` beside `catalogue.json`. Initialize once using a new random password of 20 to 72 bytes on standard input. For example, from a private terminal at the repository root run
+4. Set `CVL_API` for the CLI to the absolute path of the deployed `papers.php` beside `catalogue.json`. Check that the library loads. On an upgrade, replace the entire web distribution and the private CLI together. Run `php website/api/queue.php retire-password` in the CLI environment once to delete legacy password hashes and sessions. This leaves submissions, assessments and form signing intact.
+5. Check that the previous administration page and its assets have been removed from the server and any caches. Public POST requests accept only `check` and `submit`. Management operations exist exclusively in the private CLI.
 
-```sh
-python3 -c 'import getpass,sys; sys.stdout.write(getpass.getpass("Initial password: "))' | php website/api/queue.php init
-```
+## Owner workspace
 
-5. Sign in at `/covid19/admin/`. Use **Change admin password** to rotate credentials. To recover access from the server, repeat the initialization command with `reset` in place of `init`. Both password changes and resets invalidate active sessions. Store the new password in a password manager.
+Run `node website/desk/server.cjs /absolute/path/to/inbox.config.json` on a private host using Node.js 22.12 or later. Keep the entire desk and its configuration outside the web root. The server binds to IPv4 loopback. Assign a dedicated, private HTTPS origin through a trusted authenticating reverse proxy. Restrict access to the owner's account. The application does not issue login cookies or accept passwords.
+
+Keep the following JSON settings in a file readable only by the service account.
+
+| Field | Value |
+| --- | --- |
+| `host` | Exact proxy hostname with port if nonstandard, without the scheme |
+| `port` | Local listening port between 1024 and 65535 |
+| `owner` | Exact account login recognized by the proxy |
+| `identityHeader` | Name of the verified login header set by the proxy |
+| `route` | Random 32 bytes encoded as 64 lowercase hex characters, private to the proxy and backend |
+| `publicDir` | Absolute local path to the built site for shared styles, logo and fonts |
+| `command` | Fixed JSON array with the absolute executable and arguments invoking the queue CLI with `manage` on the storage host |
+
+The proxy must strip any client-supplied identity headers and set its own verified login on every request. Preserve the original Host and Origin, set the forwarded protocol to HTTPS and prepend the private route segment to the upstream path. The route belongs only in the proxy configuration and backend settings. Do not send it to the browser. Restrict local access to the service host. Disable request logging for private paths, headers and bodies. Keep the workspace separate from all public origins.
+
+Use an authenticated transport for the management command. It exchanges JSON over standard input and output. Never interpolate request fields into the command. Verify that missing or different identities, untrusted origins, direct requests to the local root and attempts to manage submissions through the public API are denied.
 
 ## Research processor
 
@@ -34,4 +49,4 @@ Schedule `python3 website/api/worker.py` every few minutes. Each run processes a
 
 The service checks the request origin, signed expiring form tokens, elapsed time, a hidden field and rolling request limits. It uses keyed address digests for throttling. Submission limits are four attempts per address in 15 minutes, twelve per day and 300 in total per day. These measures reduce automated traffic. A human still decides what reaches analysis or publication.
 
-Run the [release checks](../../README.md#verify-the-release). Use temporary stores and synthetic records for testing. The admin browser test exercises sign-in, processing, citation publication and withdrawal without using a production inbox.
+Run the [release checks](../../README.md#verify-the-release). Use temporary stores and synthetic records for testing. The admin browser test exercises proxy identity checks, cross-origin rejection, processing, citation publication and withdrawal without using a production inbox.

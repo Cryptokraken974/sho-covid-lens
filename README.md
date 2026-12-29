@@ -12,7 +12,7 @@ These investigations are selected examples. They cannot establish how common err
 
 [Compare all-cause mortality](https://djsho.eu/covid19/mortality/) from injection day or view the [Stockholm emergency patients](https://djsho.eu/covid19/flu/emergency/). The [mortality methods](research/docs/EXPLORER.md) explain the three data sources, separate filter options and follow-up limits. The [emergency study notes](research/docs/FLU.md) show how the counts were verified.
 
-Press **/** to search the entire collection. Open a report and choose a measure above its chart. Use the arrow keys to inspect points and the table button to read the values. Download the current view as CSV with its population, time window, source and limitations. The address bar keeps the selected view for sharing.
+Press **/** to search reports, statements and individual sources by title or identifier. Open **Report sources** or **Explorer sources** to search the documents used on a page. **Open in library** keeps the search and filters. Choose **All sources** to widen the search, or **Copy view link** to share a filtered selection. The library includes new editorial citations alongside the references in the published snapshots. Open a report and choose a measure above its chart. Use the arrow keys to inspect points and the table button to read the values. Download the current view as CSV with its population, time window, source and limitations. The address bar keeps the selected view for sharing.
 
 The [visual summaries](website/visuals.py) use the versioned data in [research/data](research/data/). The [trial](website/charts_trials.py), [mortality](website/charts_mortality.py) and [safety](website/charts_safety.py) adapters select the source rows and units. The overview compares two releases of the same official series. The statement breakdown describes only the selected records.
 
@@ -33,7 +33,7 @@ CVL_PAPERS_DIR="$(mktemp -d)" php -S 127.0.0.1:8080 -t dist
 
 Open [the local website](http://127.0.0.1:8080/covid19/). Use a disposable store when testing. The PHP development server is intended for local use only. The build replaces `dist/covid19/`. It generates statement pages from the curated records, rebuilds the interactive dashboards from source and copies the reviewed PDF snapshots. Regenerate and review the PDFs separately when data change.
 
-For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. The live library, intake API and administration page require PHP. Read the [paper inbox installation guide](website/api/README.md) to enable sign-in and connect the private research processor. Keep the database, command line tools and development files outside the document root.
+For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. The live library and intake API require PHP. The public build contains no admin page or management API. The [paper inbox guide](website/api/README.md) covers the separate identity-protected workspace and research processor. Keep the database, command line tools and development files outside the document root.
 
 ## Verify the release
 

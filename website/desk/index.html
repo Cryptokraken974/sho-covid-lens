@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper inbox · COVID Lens</title><link rel="icon" href="mark.svg"><link rel="stylesheet" href="main.css"><link rel="stylesheet" href="admin.css"><script defer src="admin.js"></script></head>
+<body><div class="topbar"><div class="frame line"><a class="brand" href="/"><img src="mark.svg" alt="" width="34" height="34"> COVID Lens</a><a href="https://djsho.eu/covid19/papers/" target="_blank" rel="noopener noreferrer">Public library ↗</a></div></div>
+<main class="frame">
+<p id="alert" role="alert" hidden></p>
+<div id="connecting" class="surface" role="status">Opening the private inbox…</div>
+<section id="desk" hidden>
+<div class="line heading"><div><span class="over">Verified identity · Private workspace</span><h1>Paper inbox</h1></div>
+<div class="controls"><div id="worker"></div><button class="btn outline" id="refresh">Refresh</button></div></div>
+<p class="muted" id="loadInfo" role="status"></p>
+<div id="counts"></div>
+<div class="workarea"><div class="surface inbox"><div class="filters">
+<input type="search" id="search" placeholder="Search title, ID or link" aria-label="Search submissions">
+<select id="stage" aria-label="Submission stage"></select></div>
+<div id="items"></div></div>
+<section class="surface" id="detail">
+<div id="empty"><img src="mark.svg" width="48" height="48" alt=""><h2>Choose a paper</h2><p>Review its source, choose the reports and decide what to reassess.</p></div>
+<div hidden id="record">
+<div class="line"><strong id="status"></strong><small id="date"></small></div>
+<h2 id="paperTitle"></h2><a id="url" target="_blank" rel="noopener noreferrer nofollow"></a>
+<p class="blocknote" id="reason"></p>
+<section class="output" hidden id="analysis"><h3>Screening result</h3><div id="result"></div></section>
+<div id="conflict" hidden>Another citation has the same identifier. Check the original and archive this duplicate, or correct its identifier.</div>
+<fieldset id="fields">
+<details id="edit"><summary>Edit citation</summary>
+<label>Title<input id="title" maxlength="300"></label>
+<label>Identifier or HTTPS link<input id="source" maxlength="1024"></label>
+<small>Replace a publisher link with its DOI or PMID for automated retrieval. Changing the source resets the current screening.</small></details>
+<fieldset><legend>What should be reassessed?</legend><div class="checks" id="targets"></div></fieldset>
+<details id="reports"><summary id="reportCount">Choose related reports</summary><div id="reportList"></div></details>
+<label>Private assessment<textarea id="notes" rows="4" maxlength="3000" placeholder="Assessment, evidence, changes needed or reason to keep the existing result"></textarea></label>
+</fieldset>
+<div class="controls" id="buttons"></div><p class="muted" id="hint"></p>
+<details><summary>Decision history</summary><div id="history"></div></details>
+</div></section></div>
+</section>
+</main></body></html>

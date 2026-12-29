@@ -25,3 +25,4 @@ reports-local/
 *.xlsx
 *.gz
 *.parquet
+inbox.config.json

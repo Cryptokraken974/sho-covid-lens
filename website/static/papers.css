@@ -3,7 +3,15 @@
   overflow-wrap: anywhere;
 }
 .paper-jump {
+  display: block;
+  margin: 15px auto 0;
+  width: fit-content;
+  font-size: 0.82rem;
+}
+.paper-top .paper-jump {
   display: none;
+  color: #b7fbdc;
+  margin: 10px 0 0;
 }
 .papers-layout {
   display: grid;
@@ -22,6 +30,61 @@
 .paper-filters {
   grid-template-columns: minmax(0, 1fr);
 }
+.paper-scope {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 5px;
+  background: #edf3f4;
+  border-radius: 12px;
+  padding: 5px;
+}
+.paper-scope button,
+.paper-scope label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: #3e5b62;
+  position: relative;
+  border-radius: 9px;
+  min-width: 0;
+}
+.paper-scope button,
+.paper-scope select {
+  min-height: 43px;
+  padding: 9px 14px;
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+.paper-scope button span {
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.8;
+}
+.paper-scope label .glyph {
+  position: absolute;
+  left: 13px;
+  pointer-events: none;
+}
+.paper-scope select {
+  background: transparent;
+  padding-left: 39px;
+  border: none;
+  color: inherit;
+}
+.paper-scope button[aria-pressed="true"],
+.paper-scope button[aria-pressed="false"] + label {
+  color: var(--deep);
+  background: white;
+  box-shadow: 0 1px 5px #2546541a;
+}
+.paper-scope button[aria-pressed="false"]:hover,
+.paper-scope button[aria-pressed="true"] + label:hover {
+  color: var(--teal);
+}
+#paper-related {
+  font-size: 0.82rem;
+  width: fit-content;
+}
 .paper-search {
   background: #f7fafb;
   min-height: 48px;
@@ -30,13 +93,19 @@
   font-size: 0.96rem;
 }
 .paper-selects {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) minmax(130px, 0.78fr);
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.86fr) minmax(130px, 1fr);
   gap: 9px;
 }
 .papers-page select {
   text-overflow: ellipsis;
   cursor: pointer;
 }
+.paper-selects select:has(option:not(:first-child):checked) {
+  background: #edf9f4;
+  color: var(--deep);
+  border-color: #9dc6bf;
+}
+.paper-tools,
 .paper-stages {
   gap: 6px;
 }
@@ -48,6 +117,7 @@
   background: #143d42;
   color: #fff;
 }
+.paper-tools,
 .paper-meta,
 .paper-paging,
 .paper-source-row,
@@ -58,20 +128,25 @@
   flex-wrap: wrap;
   gap: 8px;
 }
+.paper-tools,
 .paper-meta,
 .paper-paging,
 .paper-source-row {
   justify-content: space-between;
 }
 .paper-meta {
-  padding: 17px 0 11px;
+  padding: 13px 0 11px;
   border-bottom: 1px solid var(--stroke);
 }
 .paper-meta p,
-.paper-paging output {
+.paper-paging select {
   color: var(--muted);
   font-size: 0.82rem;
   font-variant-numeric: tabular-nums;
+}
+.paper-paging select {
+  width: auto;
+  min-height: 39px;
 }
 .paper-paging {
   padding-top: 16px;
@@ -112,10 +187,6 @@
   color: #425cb3;
   background: #e8eeff;
 }
-.paper-result[data-stage="In review"] .paper-icon {
-  color: #994e14;
-  background: #fff1dc;
-}
 .paper-record {
   width: 100%;
   min-width: 0;
@@ -137,10 +208,6 @@
   color: #394e9d;
   background: #edf2ff;
 }
-.paper-result[data-stage="In review"] .paper-badges span {
-  color: #994e14;
-  background: #fff2df;
-}
 .paper-record h3 {
   font-size: 1.045rem;
   line-height: 1.4;
@@ -161,15 +228,29 @@
   color: var(--teal);
 }
 .paper-reference {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 14px;
   margin-top: 5px;
   color: var(--muted);
   font-size: 0.79rem;
   line-height: 1.45;
 }
+.paper-reference a {
+  font-weight: 500;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #c4d2d7;
+  text-underline-offset: 0.22em;
+}
+.paper-reference a:hover {
+  color: var(--teal);
+}
 .paper-links {
   margin-top: 9px;
   gap: 4px 14px;
   font-size: 0.79rem;
+  color: var(--muted);
 }
 .paper-links a {
   font-weight: 580;
@@ -181,6 +262,10 @@
 .paper-empty p {
   font-size: 0.88rem;
   margin: 8px 0 14px;
+}
+.paper-empty .btn {
+  display: inline-flex;
+  margin: 5px;
 }
 .paper-aside {
   min-width: 0;
@@ -351,7 +436,9 @@
   margin-top: 9px;
 }
 @media (min-width: 940px) and (min-height: 650px) {
-  .paper-aside:not(:has(#paper-details:not([hidden]), .paper-key[open], #paper-answer:not([hidden]))) {
+  .paper-aside:not(
+    :has(#paper-details:not([hidden]), .paper-key[open], #paper-answer:not([hidden]))
+  ) {
     position: sticky;
     top: 96px;
   }
@@ -368,16 +455,11 @@
   }
 }
 @media (max-width: 939px) {
-  .paper-jump {
+  .paper-top .paper-jump {
     display: inline-block;
-    margin-top: 8px;
-    font-size: 0.86rem;
   }
   .papers-layout {
     grid-template-columns: minmax(0, 1fr);
-  }
-  .paper-aside {
-    grid-row: 1;
   }
   .paper-key {
     padding-top: 12px;
@@ -410,12 +492,30 @@
   .papers-page .headrow {
     padding-block: 22px 15px;
   }
-  .paper-selects {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .paper-scope {
+    gap: 3px;
+    padding: 4px;
   }
-  #paper-filter-report {
-    grid-column: 1 / -1;
-    grid-row: 2;
+  .paper-scope button,
+  .paper-scope select {
+    font-size: 0.8rem;
+    padding: 8px;
+    gap: 5px;
+  }
+  .paper-scope .glyph {
+    display: none;
+  }
+  .paper-selects {
+    gap: 5px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.85fr) minmax(0, 1.1fr);
+  }
+  .paper-selects select {
+    font-size: 0.76rem;
+    padding-inline: 5px;
+  }
+  .paper-meta p,
+  .paper-meta button {
+    font-size: 0.76rem;
   }
   .paper-stages.topic-tabs button {
     font-size: 0.76rem;
@@ -439,8 +539,9 @@
     font-size: 0.78rem;
     gap: 2px;
   }
-  .paper-paging output {
+  .paper-paging select {
     font-size: 0.77rem;
+    padding-inline: 5px;
   }
   .paper-paging .glyph {
     display: none;
@@ -455,9 +556,28 @@
     font-size: 0.84rem;
   }
 }
+@media (max-width: 374px) {
+  .paper-stages.topic-tabs {
+    gap: 4px;
+  }
+  .paper-stages.topic-tabs button {
+    padding: 8px 6px;
+  }
+  .paper-stages.topic-tabs button span {
+    margin-left: 1px;
+  }
+  .paper-selects {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  #paper-kind {
+    grid-column: 1 / -1;
+  }
+}
 @media print {
   .paper-aside,
   .paper-filters,
+  .paper-jump,
+  #paper-copy,
   .paper-paging {
     display: none;
   }

@@ -88,7 +88,8 @@ def influenza(base, git):
     views = charts()
     return f"""<div class="wrap compare">{explore_header(base, True)}
     <div class="headrow flex between"><div><h1>COVID-19 vs seasonal flu</h1>
-    <p>Emergency care · Stockholm, Sweden · 2021–22</p></div>{modes(base, True)}</div>
+    <p>Emergency care · Stockholm, Sweden · 2021–22
+    <a class="source-jump" href="{base}papers/?report=flu#library">{icon("Papers")} Flu sources {icon("arrow")}</a></p></div>{modes(base, True)}</div>
     <div class="pagegrid"><div>{chart_panel(views, "seasonal-flu")}
     <noscript>Enable JavaScript to see the charts or open the linked study.</noscript></div>
     <aside class="viz flu-guide"><div class="flag">Who was compared?</div>
@@ -140,7 +141,8 @@ def explorer(base, git, version):
         "split",
     )
     return f"""<div id="explorer" class="wrap compare" data-version="{version}">{explore_header(base)}
-    <div class="headrow flex between"><div><h1>All-cause mortality</h1><p id="mx-lead">Vaccinated vs unvaccinated · day 0 included</p></div>
+    <div class="headrow flex between"><div><h1>All-cause mortality</h1><p><span id="mx-lead">Vaccinated vs unvaccinated · day 0 included</span>
+    <a class="source-jump" href="{base}papers/?report=mortality#library">{icon("Papers")} Browse sources {icon("arrow")}</a></p></div>
     <div class="flex x-actions"><button type="button" class="btn primary" id="mx-see">See rates ↓</button><button type="button" class="btn outline" data-copy>Copy link</button>
     <a href="{base}reports/day-zero-mortality/" class="btn outline">Report {icon("link")}</a></div></div>
     <section class="viz settings">

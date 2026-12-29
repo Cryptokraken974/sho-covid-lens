@@ -8,31 +8,43 @@ def page():
 <div class="wrap papers-page">
   <div class="headrow paper-intro">
     <h1>Papers &amp; studies</h1>
-    <p>Find the original sources behind our reports or suggest a study for review.</p>
-    <a class="paper-jump" href="#library">Browse sources ↓</a>
+    <p>Explore the entire library or choose a report to see its sources.</p>
   </div>
   <noscript><p>Enable JavaScript to search the library and submit a paper.</p></noscript>
   <div class="papers-layout">
     <section class="viz paper-library" aria-label="Evidence library" id="library">
       <div class="paper-filters" role="search" aria-label="Search the evidence library">
+        <div class="paper-scope" role="group" aria-label="Library scope">
+          <button type="button" id="paper-all" aria-pressed="true">{icon("Method")} All sources <span id="paper-total"></span></button>
+          <label>
+            {icon("Reports")}<select id="paper-filter-report" aria-label="Filter by report">
+              <option value="">Choose a report</option>
+            </select>
+          </label>
+        </div>
+        <a id="paper-related" hidden></a>
         <label class="search paper-search">
-          {icon("search")}<input type="search" autocomplete="off" id="paper-search"
-          aria-label="Search papers" placeholder="Search by title, DOI, PMID or trial ID">
+          {icon("search")}<input type="search" autocomplete="off" id="paper-search" maxlength="512"
+          aria-label="Search papers" placeholder="Search titles, links or identifiers">
         </label>
         <div class="paper-selects">
           <select id="paper-kind" aria-label="Document type"><option value="">All types</option></select>
-          <select id="paper-filter-report" aria-label="Filter by report"><option value="">All reports</option></select>
+          <select id="paper-year" aria-label="Document year"><option value="">All years</option></select>
           <select id="paper-sort" aria-label="Sort papers">
             <option value="recent">Newest first</option>
             <option value="oldest">Oldest first</option>
             <option value="title">Title A–Z</option>
           </select>
         </div>
-        <div class="topic-tabs paper-stages" role="group" aria-label="Review status" id="paper-stages"></div>
+        <div class="paper-tools">
+          <div class="topic-tabs paper-stages" role="group" aria-label="Review status" id="paper-stages"></div>
+          <button type="button" class="reset" id="paper-reset" hidden>Clear filters</button>
+        </div>
       </div>
       <div class="paper-meta">
         <p id="paper-count" tabindex="-1" role="status">Loading the library…</p>
-        <button type="button" class="reset" id="paper-reset" hidden>Clear filters</button>
+        <input type="hidden" id="paper-view-url">
+        <button type="button" class="reset" id="paper-copy" data-copy="paper-view-url" hidden>Copy view link</button>
       </div>
       <p class="paper-message" id="paper-load-error" hidden role="alert"></p>
       <button type="button" class="btn outline" id="paper-retry" hidden>Try again</button>
@@ -40,9 +52,10 @@ def page():
       <div id="paper-results"></div>
       <div class="paper-paging" id="paper-paging" hidden>
         <button type="button" class="btn outline" id="paper-previous">{icon("back")} Previous</button>
-        <output id="paper-page"></output>
+        <select id="paper-page" aria-label="Results page"></select>
         <button type="button" class="btn outline" id="paper-next">Next {icon("next")}</button>
       </div>
+      <a class="paper-jump" href="#library">Back to search ↑</a>
     </section>
     <aside class="paper-aside">
       <section id="submit" class="paper-panel" aria-labelledby="paper-heading">
@@ -50,6 +63,7 @@ def page():
           <div class="flag"><i></i> Contribute a source</div>
           <h2 id="paper-heading">Submit a paper</h2>
           <p>First we’ll check the library and the submission queue for a match.</p>
+          <a class="paper-jump" href="#library">Browse the library ↑</a>
         </div>
         <div class="paper-body">
           <form id="paper-form" method="post" autocomplete="off">

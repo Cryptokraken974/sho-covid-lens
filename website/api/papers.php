@@ -61,7 +61,6 @@ function store(): PDO
     CREATE TABLE IF NOT EXISTS history (id TEXT, at TEXT, state TEXT, note TEXT);
     CREATE TABLE IF NOT EXISTS rates (actor TEXT NOT NULL, received INTEGER NOT NULL);
     CREATE INDEX IF NOT EXISTS rate_time ON rates(received);
-    CREATE TABLE IF NOT EXISTS sessions (digest TEXT PRIMARY KEY, csrf TEXT, expires INTEGER);
     CREATE TABLE IF NOT EXISTS config (name TEXT PRIMARY KEY, value TEXT NOT NULL);");
     return $db;
 }
@@ -332,117 +331,6 @@ function intake(PDO $db,array $p): array {
     });
 }
 
-
-function sessionCookie(string $val, int $age): void {
-    $host=$_SERVER['HTTP_HOST']??'';
-    $local=preg_match('/^(localhost|127\.0\.0\.1)(:\d+)?$/D',$host);
-    header('Set-Cookie: cvlp='.$val.'; Path=/covid19/; Max-Age='.$age.'; HttpOnly; SameSite=Strict'.($local?'':'; Secure'));
-}
-
-function selectList($items,array $allowed): array {
-    if (!is_array($items) || count($items)>count($allowed)) reject(422,'Invalid selection.');
-    foreach($items as $item) if (!in_array($item,$allowed,true)) reject(422,'Unknown selection.');
-    return array_values(array_unique($items));
-}
-
-function admin(PDO $db,array $p): array {
-    $a=$p['action'];
-    if ($a==='login') {
-        limit($db,'login',8,40,500);
-        $hash=setting($db,'password');
-        if (!$hash || !is_string($p['password']??null) || strlen($p['password'])>72 || !password_verify($p['password'],$hash))
-            reject(401,'Sign-in failed.');
-        $token=bin2hex(random_bytes(32));
-        $csrf=bin2hex(random_bytes(32));
-        query($db,'DELETE FROM sessions WHERE expires<?',[time()]);
-        query($db,'INSERT INTO sessions VALUES (?,?,?)',[hash('sha256',$token),$csrf,time()+14400]);
-        sessionCookie($token,14400);
-        return [200,['csrf'=>$csrf]];
-    }
-    $digest=hash('sha256',$_COOKIE['cvlp']??'');
-    $csrf=query($db,'SELECT csrf FROM sessions WHERE digest=? AND expires>?',[$digest,time()])->fetchColumn();
-    if (!$csrf) reject(401,'Sign in to manage studies.');
-    if ($a==='list') {
-        $items=$db->query('SELECT id,title,url,identifier,reason,reports,targets,state,created,updated,notes,result,coverage,rev,public,conflict FROM jobs ORDER BY updated DESC,rowid DESC')->fetchAll();
-        $logs=[];
-        foreach($db->query('SELECT * FROM history ORDER BY rowid DESC') as $h) $logs[$h['id']][]=$h;
-        foreach($items as &$row) {
-            $row['reports']=json_decode($row['reports'],true);
-            $row['targets']=json_decode($row['targets'],true);
-            $row['history']=$logs[$row['id']]??[];
-            $row['rev']=(int)$row['rev'];
-            $row['public']=(bool)$row['public'];
-            $row['conflict']=(bool)$row['conflict'];
-        }
-        return [200,['items'=>$items,'reports'=>catalogue()['reports'],'csrf'=>$csrf,'heartbeat'=>setting($db,'heartbeat')]];
-    }
-    if (!is_string($p['csrf']??null) || !hash_equals($csrf,$p['csrf'])) reject(403,'Refresh your session.');
-    if ($a==='logout') {
-        query($db,'DELETE FROM sessions WHERE digest=?',[$digest]);
-        sessionCookie('',0);
-        return [200,['ok'=>true]];
-    }
-    if ($a==='rotate') {
-        $new=$p['password']??null;
-        $old=$p['current']??null;
-        if (!is_string($new)||strlen($new)<16||strlen($new)>72||!is_string($old)||
-            !password_verify($old,setting($db,'password'))) reject(422,'Check the current password and use 16 to 72 bytes for the new one.');
-        $hash=password_hash($new,PASSWORD_DEFAULT);
-        if (!$hash) throw new RuntimeException();
-        atomic($db,function()use($db,$hash){configure($db,'password',$hash);$db->exec('DELETE FROM sessions');});
-        sessionCookie('',0);
-        return [200,['ok'=>true]];
-    }
-    $id=$p['id']??'';
-    if (!is_string($id) || !preg_match('/^[a-f0-9]{32}$/D',$id)) reject(422,'Select a paper.');
-    return atomic($db,function() use($db,$p,$id,$a) {
-        $job=query($db,'SELECT * FROM jobs WHERE id=?',[$id])->fetch();
-        if (!$job) reject(404,'Study unavailable.');
-        if ((int)$job['rev']!==($p['rev']??null)) reject(409,'This record changed. Refresh before deciding.');
-        $state=$job['state'];
-        $allowed=[
-            'save'=>['pending','review','failed','assessed'],
-            'queue'=>['pending','review','failed','assessed'],
-            'assess'=>['review','failed','assessed'],
-            'archive'=>['pending','queued','review','failed','assessed','running'],
-            'restore'=>['archived'],
-            'cancel'=>['queued','running']
-        ];
-        if (!isset($allowed[$a]) || !in_array($state,$allowed[$a],true)) reject(409,'Action unavailable for this stage.');
-        $reports=selectList($p['reports']??[],array_keys(catalogue()['reports']));
-        $targets=selectList($p['targets']??[],['reports','dashboards','conclusions']);
-        $notes=($p['notes']??'')===''?'':clean($p['notes'],'private notes',1,3000);
-        $title=clean($p['title']??$job['title'],'title',5,300);
-        if (preg_match('~https?://|www\.~i',$title)) reject(422,'Keep links out of the title.');
-        $norm=titleKey($title);
-        [$key,$url,$identifier]=source($p['source']??$job['url']);
-        $changed=$url!==$job['url'];
-        if ($changed) {
-            if (!in_array($a,['save','queue'],true)) reject(409,'Save the new citation first.');
-            if (duplicate($db,$key,$norm,$id)) reject(409,'Already in the library or inbox.');
-            query($db,'DELETE FROM aliases WHERE id=?',[$id]);
-            query($db,'UPDATE jobs SET conflict=0 WHERE id=?',[$id]);
-            query($db,'INSERT INTO aliases VALUES (?,?)',[$key,$id]);
-            $state='pending';
-        }
-        if ($a==='queue' && !$targets) reject(422,'Select at least one reassessment target.');
-        if ($a==='assess' && (!$notes || ($p['confirm']??false)!==true))
-            reject(422,'Record the assessment and confirm publication of the citation.');
-        $next=['save'=>$state,'queue'=>'queued','archive'=>'archived','restore'=>'pending','assess'=>'assessed','cancel'=>'pending'][$a];
-        if ($a==='save' && $state==='assessed' && ($title!==$job['title'] || $reports!==json_decode($job['reports'],true)))
-            reject(409,'Use Publish citation to confirm changes to public information.');
-        if ($a==='assess' && ($job['conflict'] || duplicate($db,$key,$norm,$id)))
-            reject(409,'A matching paper already exists. Archive the duplicate.');
-        $result=$changed||$a==='queue'?'':$job['result'];
-        $coverage=$changed||$a==='queue'?'':$job['coverage'];
-        query($db,"UPDATE jobs SET state=?,title=?,title_key=?,url=?,identifier=?,reports=?,targets=?,notes=?,result=?,coverage=?,
-            public=?,lease='',until_at=0,rev=rev+1,updated=? WHERE id=?",[$next,$title,$norm,$url,$identifier,
-            json_encode($reports),json_encode($targets),$notes,$result,$coverage,(int)($next==='assessed'),timeNow(),$id]);
-        history($db,$id,$next,$notes);
-        return [200,['ok'=>true]];
-    });
-}
-
 function serve(): array {
     $db=store();
     if ($_SERVER['REQUEST_METHOD']==='GET') {
@@ -458,7 +346,7 @@ function serve(): array {
     $p=acceptRequest();
     if (!is_string($p['action']??null)) reject(400,'Choose an action.');
     if (in_array($p['action'],['check','submit'],true)) return intake($db,$p);
-    return admin($db,$p);
+    reject(404,'Unknown submission action.');
 }
 
 if (PHP_SAPI!=='cli') {
