@@ -1,0 +1,1543 @@
+{
+  "n": [
+    15180,
+    15166
+  ],
+  "windows": {
+    "d0": {
+      "events": [
+        0,
+        0
+      ],
+      "people": [
+        0,
+        0
+      ],
+      "serious": [
+        0,
+        0
+      ],
+      "fatal": [
+        0,
+        0
+      ],
+      "serious_events": [
+        0,
+        0
+      ],
+      "fatal_events": [
+        0,
+        0
+      ],
+      "person_days": [
+        15180,
+        15166
+      ],
+      "through": [
+        15180,
+        15166
+      ],
+      "per_100k_person_years": [
+        0.0,
+        0.0
+      ]
+    },
+    "d6": {
+      "events": [
+        0,
+        0
+      ],
+      "people": [
+        0,
+        0
+      ],
+      "serious": [
+        0,
+        0
+      ],
+      "fatal": [
+        0,
+        0
+      ],
+      "serious_events": [
+        0,
+        0
+      ],
+      "fatal_events": [
+        0,
+        0
+      ],
+      "person_days": [
+        106244,
+        106142
+      ],
+      "through": [
+        15176,
+        15162
+      ],
+      "per_100k_person_years": [
+        0.0,
+        0.0
+      ]
+    },
+    "d13": {
+      "events": [
+        1,
+        1
+      ],
+      "people": [
+        1,
+        1
+      ],
+      "serious": [
+        1,
+        1
+      ],
+      "fatal": [
+        0,
+        0
+      ],
+      "serious_events": [
+        1,
+        1
+      ],
+      "fatal_events": [
+        0,
+        0
+      ],
+      "person_days": [
+        212430,
+        212240
+      ],
+      "through": [
+        15166,
+        15153
+      ],
+      "per_100k_person_years": [
+        171.94,
+        172.09
+      ]
+    },
+    "d27": {
+      "events": [
+        1,
+        2
+      ],
+      "people": [
+        1,
+        2
+      ],
+      "serious": [
+        1,
+        2
+      ],
+      "fatal": [
+        0,
+        0
+      ],
+      "serious_events": [
+        1,
+        2
+      ],
+      "fatal_events": [
+        0,
+        0
+      ],
+      "person_days": [
+        424454,
+        424115
+      ],
+      "through": [
+        15119,
+        15114
+      ],
+      "per_100k_person_years": [
+        86.05,
+        172.24
+      ]
+    },
+    "d55": {
+      "events": [
+        5,
+        4
+      ],
+      "people": [
+        5,
+        4
+      ],
+      "serious": [
+        5,
+        4
+      ],
+      "fatal": [
+        0,
+        0
+      ],
+      "serious_events": [
+        5,
+        4
+      ],
+      "fatal_events": [
+        0,
+        0
+      ],
+      "person_days": [
+        845967,
+        844662
+      ],
+      "through": [
+        15017,
+        14963
+      ],
+      "per_100k_person_years": [
+        215.88,
+        172.97
+      ]
+    },
+    "blind": {
+      "events": [
+        11,
+        15
+      ],
+      "people": [
+        11,
+        15
+      ],
+      "serious": [
+        10,
+        15
+      ],
+      "fatal": [
+        2,
+        4
+      ],
+      "serious_events": [
+        10,
+        15
+      ],
+      "fatal_events": [
+        2,
+        4
+      ],
+      "person_days": [
+        2209013,
+        2164832
+      ],
+      "through": null,
+      "per_100k_person_years": [
+        181.88,
+        253.08
+      ]
+    }
+  },
+  "terms": {
+    "Acute myocardial infarction": {
+      "events": [
+        4,
+        6
+      ],
+      "people": [
+        4,
+        6
+      ],
+      "serious": [
+        3,
+        6
+      ],
+      "fatal": [
+        0,
+        0
+      ],
+      "serious_events": [
+        3,
+        6
+      ],
+      "fatal_events": [
+        0,
+        0
+      ]
+    },
+    "Myocardial infarction": {
+      "events": [
+        7,
+        9
+      ],
+      "people": [
+        7,
+        9
+      ],
+      "serious": [
+        7,
+        9
+      ],
+      "fatal": [
+        2,
+        4
+      ],
+      "serious_events": [
+        7,
+        9
+      ],
+      "fatal_events": [
+        2,
+        4
+      ]
+    }
+  },
+  "by_dose": {
+    "1": {
+      "total": {
+        "events": [
+          1,
+          4
+        ],
+        "people": [
+          1,
+          4
+        ],
+        "serious": [
+          1,
+          4
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          1,
+          4
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d0": {
+        "events": [
+          0,
+          0
+        ],
+        "people": [
+          0,
+          0
+        ],
+        "serious": [
+          0,
+          0
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          0,
+          0
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d1_6": {
+        "events": [
+          0,
+          0
+        ],
+        "people": [
+          0,
+          0
+        ],
+        "serious": [
+          0,
+          0
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          0,
+          0
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d7_27": {
+        "events": [
+          1,
+          2
+        ],
+        "people": [
+          1,
+          2
+        ],
+        "serious": [
+          1,
+          2
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          1,
+          2
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d28plus": {
+        "events": [
+          0,
+          2
+        ],
+        "people": [
+          0,
+          2
+        ],
+        "serious": [
+          0,
+          2
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          0,
+          2
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      }
+    },
+    "2": {
+      "total": {
+        "events": [
+          10,
+          11
+        ],
+        "people": [
+          10,
+          11
+        ],
+        "serious": [
+          9,
+          11
+        ],
+        "fatal": [
+          2,
+          4
+        ],
+        "serious_events": [
+          9,
+          11
+        ],
+        "fatal_events": [
+          2,
+          4
+        ]
+      },
+      "d0": {
+        "events": [
+          0,
+          0
+        ],
+        "people": [
+          0,
+          0
+        ],
+        "serious": [
+          0,
+          0
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          0,
+          0
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d1_6": {
+        "events": [
+          0,
+          0
+        ],
+        "people": [
+          0,
+          0
+        ],
+        "serious": [
+          0,
+          0
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          0,
+          0
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d7_27": {
+        "events": [
+          4,
+          0
+        ],
+        "people": [
+          4,
+          0
+        ],
+        "serious": [
+          4,
+          0
+        ],
+        "fatal": [
+          0,
+          0
+        ],
+        "serious_events": [
+          4,
+          0
+        ],
+        "fatal_events": [
+          0,
+          0
+        ]
+      },
+      "d28plus": {
+        "events": [
+          6,
+          11
+        ],
+        "people": [
+          6,
+          11
+        ],
+        "serious": [
+          5,
+          11
+        ],
+        "fatal": [
+          2,
+          4
+        ],
+        "serious_events": [
+          5,
+          11
+        ],
+        "fatal_events": [
+          2,
+          4
+        ]
+      }
+    }
+  },
+  "second_doses": [
+    14727,
+    14635
+  ],
+  "trial": "P301",
+  "order": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "cutoff": "2021-03-26",
+  "extract": "2021-05-04",
+  "either_dose_0_27": {
+    "events": [
+      5,
+      2
+    ],
+    "people": [
+      5,
+      2
+    ],
+    "serious": [
+      5,
+      2
+    ],
+    "fatal": [
+      0,
+      0
+    ],
+    "serious_events": [
+      5,
+      2
+    ],
+    "fatal_events": [
+      0,
+      0
+    ]
+  },
+  "either_dose_0_6": {
+    "events": [
+      0,
+      0
+    ],
+    "people": [
+      0,
+      0
+    ],
+    "serious": [
+      0,
+      0
+    ],
+    "fatal": [
+      0,
+      0
+    ],
+    "serious_events": [
+      0,
+      0
+    ],
+    "fatal_events": [
+      0,
+      0
+    ]
+  },
+  "post_unblinding": {
+    "events": [
+      5,
+      7
+    ],
+    "people": [
+      5,
+      7
+    ],
+    "serious": [
+      5,
+      7
+    ],
+    "fatal": [
+      2,
+      0
+    ],
+    "serious_events": [
+      5,
+      7
+    ],
+    "fatal_events": [
+      2,
+      0
+    ],
+    "n_unblinded": [
+      14563,
+      14310
+    ],
+    "n_crossover": [
+      0,
+      12649
+    ],
+    "n_open_vaccine": [
+      193,
+      12649
+    ],
+    "after_open_vaccine": [
+      0,
+      7
+    ],
+    "after_crossover": [
+      0,
+      7
+    ],
+    "within_0_27_of_crossover_dose": [
+      0,
+      3
+    ],
+    "after_march_cutoff": [
+      0,
+      4
+    ],
+    "before_or_on_march_cutoff": [
+      5,
+      3
+    ]
+  },
+  "through_release": {
+    "events": [
+      16,
+      22
+    ],
+    "people": [
+      16,
+      22
+    ],
+    "serious": [
+      15,
+      22
+    ],
+    "fatal": [
+      4,
+      4
+    ],
+    "serious_events": [
+      15,
+      22
+    ],
+    "fatal_events": [
+      4,
+      4
+    ]
+  },
+  "followup_checks": {
+    "after_death": [
+      0,
+      0
+    ],
+    "after_discontinuation": [
+      0,
+      0
+    ],
+    "after_study_end": [
+      0,
+      0
+    ],
+    "on_or_after_unblinding": [
+      0,
+      0
+    ],
+    "end_on_recorded_death": [
+      16,
+      15
+    ],
+    "end_on_study_exit": [
+      411,
+      651
+    ]
+  },
+  "subtypes": {
+    "STEMI": [
+      0,
+      1
+    ],
+    "NSTEMI": [
+      3,
+      2
+    ],
+    "other_acute": [
+      1,
+      3
+    ],
+    "generic": [
+      7,
+      9
+    ],
+    "old": [
+      0,
+      0
+    ]
+  },
+  "deaths": {
+    "all": [
+      16,
+      15
+    ],
+    "among_mi": [
+      2,
+      4
+    ],
+    "fatal_mi": [
+      2,
+      4
+    ],
+    "other_fatal_ae": [
+      0,
+      0
+    ]
+  },
+  "sensitivity": {
+    "wording": {
+      "n": [
+        15180,
+        15166
+      ],
+      "windows": {
+        "d0": {
+          "events": [
+            0,
+            0
+          ],
+          "people": [
+            0,
+            0
+          ],
+          "serious": [
+            0,
+            0
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            0,
+            0
+          ],
+          "fatal_events": [
+            0,
+            0
+          ],
+          "person_days": [
+            15180,
+            15166
+          ],
+          "through": [
+            15180,
+            15166
+          ]
+        },
+        "d6": {
+          "events": [
+            0,
+            0
+          ],
+          "people": [
+            0,
+            0
+          ],
+          "serious": [
+            0,
+            0
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            0,
+            0
+          ],
+          "fatal_events": [
+            0,
+            0
+          ],
+          "person_days": [
+            106244,
+            106142
+          ],
+          "through": [
+            15176,
+            15162
+          ]
+        },
+        "d13": {
+          "events": [
+            1,
+            1
+          ],
+          "people": [
+            1,
+            1
+          ],
+          "serious": [
+            1,
+            1
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            1,
+            1
+          ],
+          "fatal_events": [
+            0,
+            0
+          ],
+          "person_days": [
+            212430,
+            212240
+          ],
+          "through": [
+            15166,
+            15153
+          ]
+        },
+        "d27": {
+          "events": [
+            1,
+            2
+          ],
+          "people": [
+            1,
+            2
+          ],
+          "serious": [
+            1,
+            2
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            1,
+            2
+          ],
+          "fatal_events": [
+            0,
+            0
+          ],
+          "person_days": [
+            424454,
+            424115
+          ],
+          "through": [
+            15119,
+            15114
+          ]
+        },
+        "d55": {
+          "events": [
+            5,
+            4
+          ],
+          "people": [
+            5,
+            4
+          ],
+          "serious": [
+            5,
+            4
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            5,
+            4
+          ],
+          "fatal_events": [
+            0,
+            0
+          ],
+          "person_days": [
+            845967,
+            844662
+          ],
+          "through": [
+            15017,
+            14963
+          ]
+        },
+        "blind": {
+          "events": [
+            12,
+            15
+          ],
+          "people": [
+            12,
+            15
+          ],
+          "serious": [
+            11,
+            15
+          ],
+          "fatal": [
+            2,
+            4
+          ],
+          "serious_events": [
+            11,
+            15
+          ],
+          "fatal_events": [
+            2,
+            4
+          ],
+          "person_days": [
+            2208927,
+            2164832
+          ],
+          "through": null
+        }
+      },
+      "terms": {
+        "ACS with reported NSTEMI": {
+          "events": [
+            1,
+            0
+          ],
+          "people": [
+            1,
+            0
+          ],
+          "serious": [
+            1,
+            0
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            1,
+            0
+          ],
+          "fatal_events": [
+            0,
+            0
+          ]
+        },
+        "Acute myocardial infarction": {
+          "events": [
+            4,
+            6
+          ],
+          "people": [
+            4,
+            6
+          ],
+          "serious": [
+            3,
+            6
+          ],
+          "fatal": [
+            0,
+            0
+          ],
+          "serious_events": [
+            3,
+            6
+          ],
+          "fatal_events": [
+            0,
+            0
+          ]
+        },
+        "Myocardial infarction": {
+          "events": [
+            7,
+            9
+          ],
+          "people": [
+            7,
+            9
+          ],
+          "serious": [
+            7,
+            9
+          ],
+          "fatal": [
+            2,
+            4
+          ],
+          "serious_events": [
+            7,
+            9
+          ],
+          "fatal_events": [
+            2,
+            4
+          ]
+        }
+      },
+      "by_dose": {
+        "1": {
+          "total": {
+            "events": [
+              1,
+              4
+            ],
+            "people": [
+              1,
+              4
+            ],
+            "serious": [
+              1,
+              4
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              1,
+              4
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d0": {
+            "events": [
+              0,
+              0
+            ],
+            "people": [
+              0,
+              0
+            ],
+            "serious": [
+              0,
+              0
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              0,
+              0
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d1_6": {
+            "events": [
+              0,
+              0
+            ],
+            "people": [
+              0,
+              0
+            ],
+            "serious": [
+              0,
+              0
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              0,
+              0
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d7_27": {
+            "events": [
+              1,
+              2
+            ],
+            "people": [
+              1,
+              2
+            ],
+            "serious": [
+              1,
+              2
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              1,
+              2
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d28plus": {
+            "events": [
+              0,
+              2
+            ],
+            "people": [
+              0,
+              2
+            ],
+            "serious": [
+              0,
+              2
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              0,
+              2
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          }
+        },
+        "2": {
+          "total": {
+            "events": [
+              11,
+              11
+            ],
+            "people": [
+              11,
+              11
+            ],
+            "serious": [
+              10,
+              11
+            ],
+            "fatal": [
+              2,
+              4
+            ],
+            "serious_events": [
+              10,
+              11
+            ],
+            "fatal_events": [
+              2,
+              4
+            ]
+          },
+          "d0": {
+            "events": [
+              0,
+              0
+            ],
+            "people": [
+              0,
+              0
+            ],
+            "serious": [
+              0,
+              0
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              0,
+              0
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d1_6": {
+            "events": [
+              0,
+              0
+            ],
+            "people": [
+              0,
+              0
+            ],
+            "serious": [
+              0,
+              0
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              0,
+              0
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d7_27": {
+            "events": [
+              4,
+              0
+            ],
+            "people": [
+              4,
+              0
+            ],
+            "serious": [
+              4,
+              0
+            ],
+            "fatal": [
+              0,
+              0
+            ],
+            "serious_events": [
+              4,
+              0
+            ],
+            "fatal_events": [
+              0,
+              0
+            ]
+          },
+          "d28plus": {
+            "events": [
+              7,
+              11
+            ],
+            "people": [
+              7,
+              11
+            ],
+            "serious": [
+              6,
+              11
+            ],
+            "fatal": [
+              2,
+              4
+            ],
+            "serious_events": [
+              6,
+              11
+            ],
+            "fatal_events": [
+              2,
+              4
+            ]
+          }
+        }
+      },
+      "second_doses": [
+        14727,
+        14635
+      ]
+    },
+    "exclude_old": [
+      11,
+      15
+    ],
+    "serious_only": [
+      10,
+      15
+    ],
+    "acute_pt_only": [
+      4,
+      6
+    ]
+  },
+  "verification": {
+    "sponsor_serious": {
+      "Myocardial infarction": [
+        7,
+        9
+      ],
+      "Acute myocardial infarction": [
+        3,
+        6
+      ]
+    },
+    "sponsor_any_dose_28": {
+      "Myocardial infarction": [
+        3,
+        1
+      ],
+      "Acute myocardial infarction": [
+        2,
+        1
+      ]
+    },
+    "sponsor_related_acute": [
+      0,
+      1
+    ],
+    "sponsor_open_label": {
+      "Myocardial infarction": [
+        0,
+        4,
+        2
+      ],
+      "Acute myocardial infarction": [
+        0,
+        3,
+        3
+      ]
+    },
+    "open_label_order": [
+      "Placebo without crossover",
+      "Placebo then mRNA-1273",
+      "Original mRNA-1273"
+    ],
+    "registry": {
+      "Acute myocardial infarction": [
+        4,
+        6
+      ],
+      "Myocardial infarction": [
+        8,
+        10
+      ]
+    },
+    "registry_date": "2024-03-21",
+    "registry_difference": {
+      "Myocardial infarction": [
+        1,
+        1
+      ],
+      "Acute myocardial infarction": [
+        1,
+        0
+      ]
+    },
+    "registry_limit": "The registry followed Part A to its specified transition or last observation and was posted later. It does not expose participant overlap between preferred terms. The aggregate differences cannot identify additional people, reclassification or revisions to individual records.",
+    "safety_n_as_treated": [
+      15184,
+      15162
+    ],
+    "all_mi_rows": 38,
+    "ae_adae_matches": 38,
+    "s27_matches": 38,
+    "s27_renumbered": 23,
+    "missing_or_partial_onset": [
+      0,
+      0
+    ],
+    "before_first_dose": [
+      0,
+      0
+    ],
+    "dose_day": [
+      0,
+      0
+    ],
+    "after_blind": [
+      5,
+      7
+    ],
+    "serious_related": [
+      0,
+      1
+    ],
+    "any_dose_d28_flag": [
+      5,
+      2
+    ],
+    "any_dose_d28_related": [
+      0,
+      0
+    ],
+    "word_search": {
+      "raw_rows": 40,
+      "coded_without_raw_mention": 0,
+      "blinded_raw_mentions": [
+        13,
+        15
+      ],
+      "blinded_raw_people": [
+        12,
+        15
+      ],
+      "blinded_extra_mentions": [
+        2,
+        0
+      ],
+      "extra_terms": {
+        "Nausea": 1,
+        "Acute coronary syndrome": 1
+      },
+      "extra_people_without_mi": [
+        1,
+        0
+      ]
+    }
+  },
+  "methods": [
+    "Moderna COVE P301 S3. Use randomized participants with dose one recorded and group by original assignment. Follow from dose day zero through the earlier of AP01EDT and 26 March 2021 inclusive. Verify that observation ends before unblinding and no later than recorded death or study exit.",
+    "Use the MedDRA preferred terms Myocardial infarction and Acute myocardial infarction. Subdivide by coded lower-level term for STEMI and NSTEMI. The other categories do not establish clinical subtype. Search verbatim reports separately for myocardial infarction, heart attack, MI, AMI, STEMI and NSTEMI. A mention alone is insufficient to count a diagnosis.",
+    "Each coded event has a full onset date. None began on a blinded injection day, so unknown time of day did not affect assignment. Cumulative windows start at dose one. The any-dose window restarts at the most recent blinded injection. Count distinct people per window and retain event counts separately.",
+    "Person-days run through first MI or observed window end inclusive. Rates use 365.25 days per year. Through counts people still followed on the last day. Routine unsolicited events had a 28-day collection window after each dose. Serious and medically attended events were collected throughout follow-up. Complete capture cannot be assumed.",
+    "Serious means AESER=Y. Fatal requires AESDTH=Y, a fatal outcome and event end matching the registered death date. DD records an adverse event as the cause category. The specific diagnosis comes from AE. This is a coded association without independent clinical adjudication.",
+    "The sponsor uses treatment received. All coded MI cases had matching assigned and received groups. The S27 check uses participant, terms, onset, end and outcome fields because sequence numbers changed. Do not count the second release as another cohort.",
+    "Part B is separate through the 4 May 2021 extraction. Identify crossover by original placebo assignment and recorded open-label mRNA-1273 in EX. Compare onset against each open-label injection date. Follow-up length varies and the original placebo group no longer represents an unvaccinated control."
+  ],
+  "findings": [
+    "Within 28 days of either blinded injection, 5 vaccine and 2 placebo recipients had an MI. Within 28 days of dose one alone the counts were 1 and 2. No MI started within the first seven days after either injection.",
+    "Across blinded follow-up there were 11 versus 15 participants with MI, including 10 versus 15 with serious MI and 2 versus 4 with fatal MI. The short and long windows answer different questions. These small counts do not establish a causal effect.",
+    "All blinded serious counts by preferred term match the Part A report. One investigator-related serious event was in the placebo group beyond the 28-day window. None in that window was considered related.",
+    "One serious record coded acute coronary syndrome explicitly reports a non-ST elevation MI. Including it gives 12 vs 15 people. The additional nausea report belongs to a person already counted. Clinical adjudication remains unavailable.",
+    "Twelve more people had MI after unblinding, 5 originally assigned vaccine and 7 originally assigned placebo. All seven placebo-assigned cases followed crossover and three began within 28 days of a crossover injection.",
+    "The 2024 registry reports more serious cases for some preferred terms than the 2021 report. Public aggregate results cannot establish why those numbers changed."
+  ],
+  "sha256": {
+    "adsl": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "dm": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "ex": "6a10a9e4a2a64cfb44c15326b340942a4b3afcd0b08cdb45d4e3aec27c41f4b5",
+    "ae": "e240bd635f082e250dc40f2b3b118936d67fd3e2fb21cdc3ca51d9c512a70d88",
+    "adae": "09c71604c710619abf69d250b00871a66efdf447de1d54feb5e6a86cb16e82e4",
+    "dd": "c2151a533340d92b5aec43acd468648f3690cba65131a64dd08bc9b67b48ffe7",
+    "s27_ae": "3b3e5b92287c1b9a2aa69023210fe5133dc655d4228e02d57c63e1b2a55236a9",
+    "mi_blind.pdf": "9aaadebb2ac56fb79406f5a1385f84ad746a7fb05dc5ffbb69a6d3ea15c516ea",
+    "mi_body.pdf": "d045a5dbdc0fca11d870a9bc0ef996a0d62f0fe8ca706c351ae8304a90c00d04",
+    "mireg.json": "816703506cb048e48d9607aea011cd0b722456b63e18ceea5cd505f9ce657749"
+  },
+  "sources": [
+    {
+      "title": "FDA SPIKEVAX review, p. 76 · MI within 28 days of any dose",
+      "url": "https://www.fda.gov/media/156342/download#page=76"
+    },
+    {
+      "title": "Moderna P301 Part A report · Tables 7-22, 7-23 and 14.3.1.8.1.1, PDF pp. 344–345, 354 and 2994",
+      "url": "https://drive.google.com/file/d/1HxYlwRHJ784CvvV-gYjHfkoYaW9LE1Th/view"
+    },
+    {
+      "title": "Moderna P301 addendum 1 · Table 14.3.1.32.1.1, PDF p. 279",
+      "url": "https://drive.google.com/file/d/1CsGxS50MnhevSjvSET5TQPuVCeWfqhdR/view"
+    },
+    {
+      "title": "ClinicalTrials.gov NCT04470427 · March 2024 results, serious events in Part A",
+      "url": "https://clinicaltrials.gov/study/NCT04470427?tab=results"
+    },
+    {
+      "title": "P301 statistical analysis plan v2, p. 59 · safety collection windows",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf#page=59"
+    },
+    {
+      "title": "FDA release · P301 S3 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732"
+    },
+    {
+      "title": "FDA release · P301 S3 DM",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932"
+    },
+    {
+      "title": "FDA release · P301 S3 EX",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342601532"
+    },
+    {
+      "title": "FDA release · P301 S3 AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343371932"
+    },
+    {
+      "title": "FDA release · P301 S3 ADAE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343338332"
+    },
+    {
+      "title": "FDA release · P301 S3 DD",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343379132"
+    },
+    {
+      "title": "FDA release · P301 S27 AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343299932"
+    }
+  ]
+}

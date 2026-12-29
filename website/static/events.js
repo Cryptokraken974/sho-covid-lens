@@ -46,8 +46,10 @@
       n +
       (n === 1 ? " event" : " events");
   }
-  field.addEventListener("input", filter);
-  filter();
+  if (field) {
+    field.addEventListener("input", filter);
+    filter();
+  }
   root
     .querySelector("#ev-print")
     .addEventListener("click", () => window.print());

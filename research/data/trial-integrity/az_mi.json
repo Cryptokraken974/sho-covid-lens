@@ -1,0 +1,255 @@
+{
+  "order": [
+    "AZD1222",
+    "Placebo"
+  ],
+  "trial": "D8110C00001",
+  "n": [
+    21587,
+    10793
+  ],
+  "assigned": [
+    21583,
+    10797
+  ],
+  "cutoff": "2023-03-21",
+  "basis": "Treatment received. Final registry tables from dose 1, with up to about two years of safety follow-up. The exact MI reporting period is unresolved.",
+  "terms": [
+    {
+      "term": "Acute myocardial infarction",
+      "people": [
+        27,
+        7
+      ],
+      "events": [
+        27,
+        7
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "related": [
+        0,
+        0
+      ],
+      "related_deaths": [
+        0,
+        0
+      ],
+      "per_100k": [
+        125.08,
+        64.86
+      ]
+    },
+    {
+      "term": "Myocardial infarction",
+      "people": [
+        12,
+        10
+      ],
+      "events": [
+        12,
+        10
+      ],
+      "deaths": [
+        3,
+        2
+      ],
+      "related": [
+        1,
+        0
+      ],
+      "related_deaths": [
+        0,
+        0
+      ],
+      "per_100k": [
+        55.59,
+        92.65
+      ]
+    }
+  ],
+  "events": [
+    39,
+    17
+  ],
+  "deaths": [
+    4,
+    3
+  ],
+  "death_bounds": [
+    [
+      3,
+      4
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "people_bounds": [
+    [
+      27,
+      39
+    ],
+    [
+      10,
+      17
+    ]
+  ],
+  "risk_bounds_per_100k": [
+    [
+      125.08,
+      180.66
+    ],
+    [
+      92.65,
+      157.51
+    ]
+  ],
+  "rr_bounds": [
+    0.794,
+    1.95
+  ],
+  "timing": null,
+  "assigned_sensitivity": {
+    "people_bounds": [
+      [
+        23,
+        39
+      ],
+      [
+        10,
+        21
+      ]
+    ],
+    "risk_bounds_per_100k": [
+      [
+        106.57,
+        180.7
+      ],
+      [
+        92.62,
+        194.5
+      ]
+    ],
+    "rr_bounds": [
+      0.548,
+      1.951
+    ],
+    "note": "Four people assigned placebo received AZD1222 and counted in its safety arm. Moving between zero and four people with MI back to placebo gives these outer bounds for the same unresolved period."
+  },
+  "primary": {
+    "cutoff": "2021-03-05",
+    "n": [
+      21587,
+      10792
+    ],
+    "deaths": [
+      7,
+      7
+    ],
+    "fatal_event_records": [
+      7,
+      9
+    ],
+    "explicit_fatal_mi_terms": [
+      0,
+      0
+    ],
+    "related_serious_mi_terms": [
+      0,
+      0
+    ],
+    "unspecified_deaths": [
+      1,
+      1
+    ],
+    "cardiac_arrest": [
+      0,
+      1
+    ],
+    "all_serious_mi": null,
+    "note": "No listed fatal event explicitly names MI at the primary blinded cutoff. One death in each arm was unspecified. A placebo cardiac arrest does not identify its cause. Table S3 lists only events judged treatment-related."
+  },
+  "followup": {
+    "whole_median_days": [
+      714,
+      710
+    ],
+    "before_outside_vaccine_median_days": [
+      328,
+      100
+    ],
+    "all_sae": {
+      "people": [
+        1039,
+        467
+      ],
+      "events": [
+        1492,
+        629
+      ],
+      "term_deaths": [
+        64,
+        35
+      ],
+      "deaths": [
+        62,
+        33
+      ]
+    },
+    "before_outside_vaccine_sae_events": [
+      870,
+      180
+    ],
+    "after_outside_vaccine_sae_events": [
+      622,
+      449
+    ],
+    "note": "Median days are measured from dose 1. Censoring at outside vaccination differs from censoring at unblinding. No compatible MI person-time by arm or dose is established."
+  },
+  "findings": [
+    "At the primary blinded cutoff, none of the listed fatal diagnoses explicitly named MI. The final registries list four and three death counts across the two MI terms. Different follow-up windows prevent a direct comparison.",
+    "One vaccine-arm myocardial infarction was classified as treatment-related. The two-year report lists MI among related serious events before outside vaccination. Neither registry arm had an MI death classified as treatment-related.",
+    "Both registries label adverse events as double-blind only, yet all 732 serious terms sum to 1,492 and 629 events. These exactly match the full study totals, including 622 and 449 events after outside vaccination. The MI rows cannot be assigned confidently to the blinded period.",
+    "Across all serious terms, EU deaths sum to 64 and 35. The reported totals are 62 and 33 people. Multiple fatal diagnoses can refer to one death. The MI counts also lack a participant crosswalk."
+  ],
+  "methods": [
+    "Check all serious-event terms against both registries. Count explicit MI terms, including acute MI and any STEMI or NSTEMI labels. The latter two do not appear separately. Exclude acute coronary syndrome, myocardial ischaemia, cardiac arrest and infarctions outside the heart.",
+    "The non-serious table has a 5% reporting threshold. Absence of a separate MI row there does not establish zero non-serious MIs. Death counts come from the EU term rows. Investigator attribution alone cannot establish cause.",
+    "Within each arm, distinct participants range from the larger term count to the sum. Divide by the arm size for crude bounds per 100,000, then combine opposite extremes for risk-ratio bounds. These ranges reflect unknown overlap and omit sampling uncertainty.",
+    "The EU final analysis date is 21 March 2023. The US record lists study completion on 10 February 2023. Neither date identifies the individual end of blinded follow-up. Dose-specific and day 0–6, 0–27 or 0–55 MI counts require onset dates and participant linkage."
+  ],
+  "sources": [
+    {
+      "title": "EU results · cardiac disorders, serious events and deaths",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005226-28/results"
+    },
+    {
+      "title": "ClinicalTrials.gov · NCT04516746, serious adverse events",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results"
+    },
+    {
+      "title": "AstraZeneca clinical study synopsis · blinded deaths, p. 16",
+      "url": "https://s3.amazonaws.com/ctr-med-7111/D8110C00001/a07258a5-fe26-409c-a940-ae25552c538b/7e743468-f278-44fe-9148-a50e0477e4f3/D8110C00001_Clinical_Study_Report_Synopsis_Redacted-v1.pdf#page=16"
+    },
+    {
+      "title": "Primary analysis · Tables S2–S3, PDF pp. 32–33",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf#page=32"
+    },
+    {
+      "title": "Six-month report · Table 1, assignment and receipt",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf#page=4"
+    },
+    {
+      "title": "Two-year report · treatment-related SAE list and Table 1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf#page=7"
+    },
+    {
+      "title": "Two-year supplement · Tables S1 and S3, pp. 4–5 and 10 (ZIP)",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip"
+    }
+  ]
+}

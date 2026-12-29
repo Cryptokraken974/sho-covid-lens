@@ -1,0 +1,44 @@
+{
+  "checked": 2,
+  "dose": 2,
+  "calendar_day": 1,
+  "age_band": "70–79",
+  "sex": "Male",
+  "both_hospitalized": true,
+  "both_resolved": true,
+  "alternate_reason_verified": true,
+  "history_checked": true,
+  "heart_attack": {
+    "product": "BNT162b2",
+    "term": "Non-ST-elevation myocardial infarction",
+    "grade": 3,
+    "rough_hours": 25,
+    "attribution": "The investigator cited three-vessel coronary disease."
+  },
+  "fall": {
+    "product": "Placebo",
+    "term": "Fall",
+    "grade": 2,
+    "rough_hours": 21,
+    "attribution": "The explanation repeats the event name. Hypotension is entered on the separate injury record."
+  },
+  "sha256": {
+    "support": "c459a0c728c6a1001c267b45e1332ba899d4733f5aeef7334abec1aa13feabaa",
+    "history": "65c923f80ebd97bbe314fa0bdf89bdb7e8b359114423597a120b93edf55361a5",
+    "supplement": "f0959d5906fa3074fdc71e38285bf0a633c794614e01bd347efe84f21e0fec2a"
+  },
+  "methods": [
+    "Link serious events from the missed-week cohort to the actual product, study day, analysis timing, specific causality fields and reported medical history. Require agreement with both supporting profiles. The case profiles, event files and histories come from the same sponsor.",
+    "Elapsed time uses the recorded injection and onset clocks. Day 0 means the injection date. Hours shown here are rounded to the nearest hour. Exact ages, individual histories and patient identifiers are withheld."
+  ],
+  "sources": [
+    {
+      "title": "Pfizer C4591001 · six-month clinical study report, serious events by term",
+      "url": "https://icandecide.org/wp-content/uploads/2023/04/125742_S1_M5_5351_c4591001-interim-mth6-report-body-1.pdf#page=248"
+    },
+    {
+      "title": "WHO · assessment of causality after immunization",
+      "url": "https://iris.who.int/bitstream/handle/10665/340802/9789241516990-eng.pdf#page=19"
+    }
+  ]
+}

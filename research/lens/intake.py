@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "heart-attacks": {
+        "title": "Heart attacks from day 0",
+        "summary": "Trial heart attacks, timing, crossover and two Pfizer case profiles.",
+        "question": "Can the source verify an MI diagnosis, timing, trial denominator or attribution?",
+    },
     "pfizer-events": {
         "title": "Pfizer’s 84 adverse events",
         "summary": "Pfizer safety records during missing diary weeks, symptoms, timing and published counts.",

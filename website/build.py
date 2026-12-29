@@ -20,6 +20,7 @@ import trial_day_zero
 import assessments
 import diaries
 import events
+import heart
 import mortality
 import respiratory
 from visuals import (
@@ -58,6 +59,7 @@ ASSETS = (
     "diaries.js",
     "events.js",
     "events.css",
+    "heart.css",
     "synthetic.css",
     "synthetic.js",
     "fauci.js",
@@ -197,8 +199,10 @@ def sheet(path, title, description, content, active=""):
         if path.startswith("flu/")
         else ""
     )
-    if path == "pfizer-events/":
+    if path in ("pfizer-events/", "heart-attacks/"):
         flu_css += f'<link rel="stylesheet" href="{BASE}trial-day-zero.css?v={version}"><link rel="stylesheet" href="{BASE}assessments.css?v={version}"><link rel="stylesheet" href="{BASE}events.css?v={version}"><script defer src="{BASE}events.js?v={version}"></script>'
+    if path == "heart-attacks/":
+        flu_css += f'<link rel="stylesheet" href="{BASE}heart.css?v={version}">'
     if path == "diary-audit/":
         flu_css += f'<link rel="stylesheet" href="{BASE}trial-day-zero.css?v={version}"><link rel="stylesheet" href="{BASE}assessments.css?v={version}"><link rel="stylesheet" href="{BASE}diaries.css?v={version}"><script defer src="{BASE}diaries.js?v={version}"></script>'
     if path == "missing-assessments/":
@@ -297,7 +301,7 @@ def home():
 <p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks
 <a class="source-jump" href="{BASE}papers/#library">{icon("Papers")} Browse all sources {icon("arrow")}</a></p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
-<div class="focus-audits"><a class="focus-assessments" href="{BASE}pfizer-events/"><strong>Pfizer’s 84 adverse events</strong><span>From missing diaries to official safety reports</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}missing-assessments/"><strong>Missed assessments and deaths</strong><span>Trace Moderna’s 8 vs 1 and compare other trials</span>{icon("arrow")}</a></div><div class="featured-reviews"><a class="focus-fauci focus-day" href="{BASE}trial-day-zero/"><span>Day 0 · Trial comparisons</span><strong>Vaccine trials from day 0</strong><small>Exclusions · Safety · Efficacy</small>{icon("arrow")}</a><a class="focus-fauci focus-trials" href="{BASE}trial-data/"><span>Clinical records</span><strong>Vaccine trial data audit</strong><small>Pfizer · Moderna · AstraZeneca</small>{icon("arrow")}</a><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+<div class="focus-audits"><a class="focus-assessments" href="{BASE}heart-attacks/"><strong>Heart attacks from day 0</strong><span>Follow two cases and compare three trials</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}pfizer-events/"><strong>Pfizer’s 84 adverse events</strong><span>From missing diaries to official safety reports</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}missing-assessments/"><strong>Missed assessments and deaths</strong><span>Trace Moderna’s 8 vs 1 and compare other trials</span>{icon("arrow")}</a></div><div class="featured-reviews"><a class="focus-fauci focus-day" href="{BASE}trial-day-zero/"><span>Day 0 · Trial comparisons</span><strong>Vaccine trials from day 0</strong><small>Exclusions · Safety · Efficacy</small>{icon("arrow")}</a><a class="focus-fauci focus-trials" href="{BASE}trial-data/"><span>Clinical records</span><strong>Vaccine trial data audit</strong><small>Pfizer · Moderna · AstraZeneca</small>{icon("arrow")}</a><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
 <div class="lib-head"><h2>Research library</h2>
 <div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
@@ -488,6 +492,7 @@ def build():
     index["trial-data"]=trial_data.TITLE
     index["diary-audit"]=diaries.TITLE
     index["pfizer-events"]=events.TITLE
+    index["heart-attacks"]=heart.TITLE
     index["missing-assessments"]=assessments.TITLE
     index["trial-day-zero"]=trial_day_zero.TITLE
     index.update(synthetic=synthetic.TITLE,fauci=fauci.TITLE,flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
@@ -552,6 +557,8 @@ def build():
     ]
     search_index = [dict(section="explorer", id="trial-data", title=trial_data.TITLE,
                         meta="Clinical data integrity", keywords="Pfizer Moderna AstraZeneca vaccine trials random sequence synthetic lab measurements deaths adverse events efficacy missing files C4591001 P301 AZD1222"),
+                    dict(section="explorer", id="heart-attacks", title=heart.TITLE,
+                        meta="Heart attacks · three trials", keywords="infarction myocardial MI heart attack day 0 timing fall hospitalization dose 2 NSTEMI 84 Pfizer Moderna AstraZeneca crossover SAE placebo"),
                     dict(section="explorer", id="pfizer-events", title=events.TITLE,
                         meta="Safety reports · Pfizer", keywords="84 events missing negative diary diaries 686 38 people age sex dose fatigue symptoms timing onset severity myocardium hospitalization Pfizer C4591001 FDA adverse events myocardial infarction"),
                     dict(section="explorer", id="diary-audit", title=diaries.TITLE,
@@ -669,6 +676,9 @@ def build():
     sheet("pfizer-events/", events.TITLE, "Follow 84 events into Pfizer’s safety reports. Compare symptoms, severity, onset, dose, age and sex.",
           events.page() + '<div class="wrap">' + source_panel("pfizer-events",by_report["pfizer-events"]) + '</div>')
     events.export(OUT / "pfizer-events")
+    sheet("heart-attacks/", heart.TITLE, "Compare heart attacks by arm and dose in Pfizer, Moderna and AstraZeneca trials. Review two serious events after dose 2.",
+          heart.page() + '<div class="wrap">' + source_panel("heart-attacks",by_report["heart-attacks"]) + '</div>')
+    heart.export(OUT / "heart-attacks")
     subprocess.run(
         ["python3", "scripts/claims_archive.py", str(OUT.parent / "tables")],
         cwd=RESEARCH,

@@ -126,7 +126,7 @@ def symptoms(b):
     <div class="ev-search"><label>Find a less frequent term<input id="ev-filter" type="search" placeholder="Search the 19 terms" maxlength="60" autocomplete="off"></label><output id="ev-found" aria-live="polite"></output></div>
     <ul class="ev-terms">{term_list}</ul></article>
     <div class="dz-columns"><article class="dz-panel"><h3>Two serious events</h3>
-    <p><b>One acute myocardial infarction and one fall.</b> Each involved hospitalization. There was one serious event per arm. Both appear in separate sponsor narratives. Investigators judged both unrelated to study product.</p></article>
+    <p><b>The heart attack followed Pfizer dose 2. The fall followed placebo dose 2.</b> Both involved hospitalization. Investigators judged both unrelated to study product. <a href="../heart-attacks/#cases">Check the timing, reasons and full trials ↗</a></p></article>
     <article class="dz-panel"><h3>How investigators judged relatedness</h3>
     <p>Staff marked 62 of 65 vaccine events and 11 of 19 placebo events as related to study product. These are investigator assessments made in a blinded trial. They cannot establish causation.</p></article></div></section>"""
 
@@ -248,7 +248,7 @@ def page():
     )
     return f"""<div class="wrap dz ma ev">
     <div class="dz-head"><div><span>Pfizer C4591001 · Safety audit</span><h1>{TITLE}</h1></div>
-    <div class="dz-links"><a href="../diary-audit/">Diary audit</a><a href="events.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="ev-print">Print / PDF</button></div></div>
+    <div class="dz-links"><a href="../diary-audit/">Diary audit</a><a href="../heart-attacks/">Heart attacks ↗</a><a href="events.csv" download>Export CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="ev-print">Print / PDF</button></div></div>
     <p class="dz-lead"><b>Were they included? Yes.</b> All 84 appear in Pfizer’s safety analysis file and case listings. They came from a separate log during weeks when daily diaries were missing but weekly summaries said “no” to every symptom.</p>
     <div role="navigation" aria-label="Event audit" class="ma-nav">{tabs}</div>
     {overview()}{checks(d)}{patterns(b)}{symptoms(b)}{detail(d, read("pfizer_youth_safety"))}

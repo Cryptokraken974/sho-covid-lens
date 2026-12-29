@@ -1,0 +1,354 @@
+.mi .mi-case {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.mi-case strong {
+  font-size: clamp(28px, 3vw, 44px);
+  color: var(--a);
+  margin: 10px 0 0;
+  letter-spacing: -0.04em;
+}
+.mi-case + .mi-case strong,
+.mi-case + .mi-case .dz-kicker {
+  color: var(--p);
+}
+.mi-case small {
+  font-weight: 600;
+  color: #476378;
+}
+.mi .ev-flow strong {
+  font-size: clamp(30px, 3vw, 48px);
+}
+.mi .mi-interactive,
+.mi .mi-print {
+  display: none;
+}
+.mi.ev-live .mi-interactive {
+  display: block;
+}
+.mi .mi-pickers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 12px 0;
+  gap: 12px;
+}
+.mi .mi-pickers [data-switch] {
+  border: 1px solid var(--stroke);
+  background: #fff;
+  margin-top: 0;
+}
+.mi .mi-caption {
+  font-size: 14px;
+}
+.mi .mi-bar,
+.mi-key {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr 1fr;
+  align-items: center;
+  text-align: right;
+  gap: 3px 8px;
+  padding: 8px 0;
+}
+.mi-key {
+  font-size: 12px;
+  color: #425962;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.mi-key span:first-child,
+.mi-bar span {
+  text-align: left;
+}
+.mi .mi-bar strong {
+  font-size: 23px;
+}
+.mi-bar svg {
+  grid-column: 1/-1;
+}
+.mi .mi-cards small {
+  display: inline-block;
+  font-size: 13px;
+}
+.mi-bar b,
+.mi-range span,
+.mi-bar span {
+  font-weight: 650;
+}
+.mi .mi-tables td {
+  white-space: nowrap;
+}
+.mi .mi-tables td,
+.mi .mi-tables th {
+  padding: 9px 5px;
+}
+.mi .mi-range {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+}
+.mi .mi-range b {
+  font-size: 17px;
+}
+.mi .mi-time tr th {
+  white-space: nowrap;
+}
+.mi .mi-time td b {
+  font-size: 16px;
+}
+.mi .dz-callout {
+  margin: 16px 0;
+}
+.mi .mi-time td,
+.mi .mi-time th {
+  padding: 12px 6px;
+}
+.mi .mi-time td:last-child {
+  font-weight: 600;
+  color: #0b645c;
+}
+.mi a:focus-visible,
+.mi button:focus-visible {
+  outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .mi .ev-flow article {
+    grid-template-columns: 112px 1fr;
+  }
+  .mi .ev-flow article strong {
+    font-size: 27px;
+  }
+  .mi .dz-panel td,
+  .mi .dz-panel th {
+    padding: 7px 3px;
+  }
+  .mi .mi-tables th:first-child {
+    width: 24%;
+  }
+  .mi .mi-tables td {
+    white-space: normal;
+  }
+  .mi .mi-time td b {
+    display: block;
+    font-size: 13px;
+  }
+  .mi .mi-time th:first-child {
+    width: auto;
+  }
+  .mi .mi-time tr th {
+    white-space: normal;
+  }
+  .mi .mi-bar strong {
+    font-size: 17px;
+  }
+  .mi .mi-bar b {
+    font-size: 13px;
+  }
+  .mi .mi-bar span {
+    font-size: 14px;
+  }
+  .mi .mi-pickers [data-switch] {
+    gap: 4px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+  }
+  .mi .mi-pickers button {
+    min-height: 38px;
+    line-height: 1.35;
+  }
+}
+@media (max-width: 370px) {
+  .mi .ev-flow article {
+    grid-template-columns: 87px 1fr;
+    padding: 12px;
+  }
+  .mi .ev-flow article strong {
+    font-size: 21px;
+  }
+  .mi .ev-flow article b {
+    font-size: 14px;
+  }
+  .mi .mi-bar b {
+    font-size: 12px;
+  }
+  .mi .mi-bar,
+  .mi-key {
+    gap: 4px;
+    grid-template-columns: 1fr 1.55fr 0.85fr;
+  }
+  .mi .mi-pickers button {
+    padding: 5px;
+  }
+  .mi .mi-key span {
+    font-size: 11px;
+  }
+}
+@media print {
+  .mi.ev-live .mi-interactive {
+    display: none;
+  }
+  .mi .mi-case {
+    display: block;
+  }
+  .mi .mi-case strong {
+    display: block;
+    font-size: 19pt;
+    margin-top: 6px;
+  }
+  .mi .ev-flow strong {
+    font-size: 21pt;
+  }
+  .mi .ev-flow article strong {
+    font-size: 21pt;
+  }
+  .mi .ev-flow article {
+    padding: 12px;
+  }
+  .mi .ev-flow article b {
+    font-size: 10pt;
+  }
+  .mi .mi-case small {
+    font-size: 9pt;
+  }
+  .mi .dz-panel p,
+  .mi .dz-section p,
+  .mi .dz-selected p,
+  .mi .dz-callout {
+    font-size: 10pt;
+    line-height: 1.45;
+  }
+  .mi .dz-panel h3 {
+    font-size: 13pt;
+  }
+  .mi .dz-panel th,
+  .mi .dz-panel td {
+    font-size: 9pt;
+    padding: 8px 4px;
+  }
+  .mi .mi-tables th,
+  .mi .mi-tables td {
+    font-size: 8.5pt;
+    padding: 9px 2px;
+  }
+  .mi .mi-tables td {
+    white-space: nowrap;
+  }
+  .mi .mi-time td,
+  .mi .mi-time th {
+    font-size: 9pt;
+  }
+  .mi .mi-time td b {
+    font-size: 10pt;
+  }
+  .mi .ev-flow article p {
+    font-size: 9pt;
+  }
+  .mi .mi-case p,
+  .mi #az p {
+    font-size: 9.5pt;
+  }
+  .mi .ev-spaced,
+  .mi .dz-columns {
+    margin-top: 17px;
+  }
+  .mi .mi-range b,
+  .mi .mi-range span {
+    font-size: 10pt;
+  }
+  .mi #downloads p {
+    font-size: 9pt;
+  }
+  .mi .dz-columns .dz-panel {
+    padding: 14px;
+  }
+  .mi .dz-section {
+    margin: 14px 0;
+  }
+}
+
+.mi .mi-observation {
+  margin: 15px 7px;
+  font-size: 14px;
+}
+@media screen and (min-width: 681px) and (max-width: 820px) {
+  .mi .ev-flow article {
+    padding: 14px;
+  }
+  .mi .ev-flow span {
+    font-size: 10px;
+  }
+  .mi .ev-flow strong {
+    font-size: 26px;
+  }
+  .mi table {
+    table-layout: auto;
+  }
+  .mi .mi-time tr th {
+    white-space: normal;
+  }
+}
+@media print {
+  .mi .mi-print {
+    display: block;
+  }
+  .mi .mi-print .mi-cards {
+    margin-top: 5px;
+  }
+  .mi .mi-print .mi-cards .dz-panel {
+    padding: 9px;
+  }
+  .mi .mi-print .mi-bar,
+  .mi .mi-print .mi-key {
+    padding: 3px 0;
+    font-size: 8pt;
+  }
+  .mi .mi-print .mi-bar strong {
+    font-size: 10pt;
+  }
+  .mi .mi-print .mi-cards p,
+  .mi .mi-print .mi-cards small {
+    font-size: 8pt;
+  }
+  .mi #compare .mi-tables .dz-panel {
+    padding: 10px;
+  }
+  .mi #compare .mi-tables th,
+  .mi #compare .mi-tables td {
+    padding: 5px 2px;
+  }
+  .mi #compare .mi-time p,
+  .mi #compare .dz-selected p {
+    font-size: 9pt;
+  }
+  .mi #timing .mi-observation {
+    font-size: 9pt;
+    margin-top: 8px;
+  }
+  .mi #timing td,
+  .mi #timing th {
+    padding: 6px 3px;
+  }
+  .mi #timing .dz-selected p,
+  .mi #timing .dz-panel p,
+  .mi #timing .dz-callout {
+    font-size: 9.4pt;
+    line-height: 1.38;
+  }
+}
+
+@media (max-width: 680px) {
+  .mi .mi-pickers [data-switch="endpoint"] {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media print {
+  .mi #coding .dz-panel p {
+    font-size: 9.5pt;
+    line-height: 1.41;
+  }
+}
