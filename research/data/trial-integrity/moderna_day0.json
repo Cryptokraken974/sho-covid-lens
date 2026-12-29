@@ -1,0 +1,4399 @@
+{
+  "trial": "Moderna mRNA-1273-P301 S3",
+  "order": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "rows": [
+    {
+      "group": "all",
+      "window": "d0",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        1,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        299,
+        288
+      ],
+      "ae_upper": [
+        335,
+        330
+      ],
+      "ae_events": [
+        327,
+        320
+      ],
+      "sae": [
+        1,
+        1
+      ],
+      "sae_upper": [
+        2,
+        3
+      ],
+      "sae_events": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        566,
+        478
+      ],
+      "sae_excluding_reactions": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        237,
+        223
+      ],
+      "case_days": [
+        15180,
+        15166
+      ],
+      "days": [
+        15180,
+        15166
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "in",
+      "window": "d0",
+      "n": [
+        14287,
+        14164
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        272,
+        253
+      ],
+      "ae_upper": [
+        304,
+        290
+      ],
+      "ae_events": [
+        299,
+        279
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        1,
+        2
+      ],
+      "sae_events": [
+        0,
+        0
+      ],
+      "ae_plus_reactions": [
+        521,
+        432
+      ],
+      "sae_excluding_reactions": [
+        0,
+        0
+      ],
+      "ae_earlier_time": [
+        60,
+        55
+      ],
+      "ae_without_earlier_times": [
+        217,
+        200
+      ],
+      "case_days": [
+        14287,
+        14164
+      ],
+      "days": [
+        14287,
+        14164
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "out",
+      "window": "d0",
+      "n": [
+        893,
+        1002
+      ],
+      "cases": [
+        1,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        27,
+        35
+      ],
+      "ae_upper": [
+        31,
+        40
+      ],
+      "ae_events": [
+        28,
+        41
+      ],
+      "sae": [
+        1,
+        1
+      ],
+      "sae_upper": [
+        1,
+        1
+      ],
+      "sae_events": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        45,
+        46
+      ],
+      "sae_excluding_reactions": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        8,
+        12
+      ],
+      "ae_without_earlier_times": [
+        20,
+        23
+      ],
+      "case_days": [
+        893,
+        1002
+      ],
+      "days": [
+        893,
+        1002
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "itt",
+      "window": "d0",
+      "n": [
+        15209,
+        15206
+      ],
+      "cases": null,
+      "severe": null,
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        300,
+        289
+      ],
+      "ae_upper": [
+        336,
+        331
+      ],
+      "ae_events": [
+        328,
+        321
+      ],
+      "sae": [
+        1,
+        1
+      ],
+      "sae_upper": [
+        2,
+        3
+      ],
+      "sae_events": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        567,
+        479
+      ],
+      "sae_excluding_reactions": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        238,
+        224
+      ],
+      "case_days": null,
+      "days": [
+        15209,
+        15206
+      ],
+      "early_censors": [
+        0,
+        0
+      ],
+      "available_cases": [
+        1,
+        0
+      ],
+      "available_severe": [
+        0,
+        0
+      ],
+      "available_case_days": [
+        15209,
+        15206
+      ]
+    },
+    {
+      "group": "all",
+      "window": "d6",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        5,
+        4
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "ae": [
+        903,
+        863
+      ],
+      "ae_upper": [
+        938,
+        904
+      ],
+      "ae_events": [
+        1142,
+        1090
+      ],
+      "sae": [
+        11,
+        11
+      ],
+      "sae_upper": [
+        12,
+        13
+      ],
+      "sae_events": [
+        13,
+        13
+      ],
+      "ae_plus_reactions": [
+        1678,
+        1473
+      ],
+      "sae_excluding_reactions": [
+        11,
+        11
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        848,
+        805
+      ],
+      "case_days": [
+        106233,
+        106140
+      ],
+      "days": [
+        106244,
+        106142
+      ],
+      "early_censors": [
+        4,
+        4
+      ]
+    },
+    {
+      "group": "in",
+      "window": "d6",
+      "n": [
+        14287,
+        14164
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        810,
+        770
+      ],
+      "ae_upper": [
+        841,
+        806
+      ],
+      "ae_events": [
+        1030,
+        963
+      ],
+      "sae": [
+        9,
+        6
+      ],
+      "sae_upper": [
+        10,
+        8
+      ],
+      "sae_events": [
+        11,
+        8
+      ],
+      "ae_plus_reactions": [
+        1541,
+        1339
+      ],
+      "sae_excluding_reactions": [
+        9,
+        6
+      ],
+      "ae_earlier_time": [
+        60,
+        55
+      ],
+      "ae_without_earlier_times": [
+        761,
+        720
+      ],
+      "case_days": [
+        100009,
+        99148
+      ],
+      "days": [
+        100009,
+        99148
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "out",
+      "window": "d6",
+      "n": [
+        893,
+        1002
+      ],
+      "cases": [
+        5,
+        4
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "ae": [
+        93,
+        93
+      ],
+      "ae_upper": [
+        97,
+        98
+      ],
+      "ae_events": [
+        112,
+        127
+      ],
+      "sae": [
+        2,
+        5
+      ],
+      "sae_upper": [
+        2,
+        5
+      ],
+      "sae_events": [
+        2,
+        5
+      ],
+      "ae_plus_reactions": [
+        137,
+        134
+      ],
+      "sae_excluding_reactions": [
+        2,
+        5
+      ],
+      "ae_earlier_time": [
+        8,
+        12
+      ],
+      "ae_without_earlier_times": [
+        87,
+        85
+      ],
+      "case_days": [
+        6224,
+        6992
+      ],
+      "days": [
+        6235,
+        6994
+      ],
+      "early_censors": [
+        4,
+        4
+      ]
+    },
+    {
+      "group": "itt",
+      "window": "d6",
+      "n": [
+        15209,
+        15206
+      ],
+      "cases": null,
+      "severe": null,
+      "deaths": [
+        0,
+        1
+      ],
+      "ae": [
+        904,
+        864
+      ],
+      "ae_upper": [
+        939,
+        905
+      ],
+      "ae_events": [
+        1143,
+        1091
+      ],
+      "sae": [
+        11,
+        11
+      ],
+      "sae_upper": [
+        12,
+        13
+      ],
+      "sae_events": [
+        13,
+        13
+      ],
+      "ae_plus_reactions": [
+        1678,
+        1474
+      ],
+      "sae_excluding_reactions": [
+        11,
+        11
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        849,
+        806
+      ],
+      "case_days": null,
+      "days": [
+        106285,
+        106215
+      ],
+      "early_censors": [
+        31,
+        39
+      ],
+      "available_cases": [
+        5,
+        4
+      ],
+      "available_severe": [
+        0,
+        0
+      ],
+      "available_case_days": [
+        106274,
+        106213
+      ]
+    },
+    {
+      "group": "all",
+      "window": "d13",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        10,
+        15
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "deaths": [
+        0,
+        2
+      ],
+      "ae": [
+        1611,
+        1416
+      ],
+      "ae_upper": [
+        1643,
+        1456
+      ],
+      "ae_events": [
+        2293,
+        1975
+      ],
+      "sae": [
+        22,
+        29
+      ],
+      "sae_upper": [
+        22,
+        31
+      ],
+      "sae_events": [
+        29,
+        36
+      ],
+      "ae_plus_reactions": [
+        2376,
+        2015
+      ],
+      "sae_excluding_reactions": [
+        22,
+        29
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        1560,
+        1360
+      ],
+      "case_days": [
+        212365,
+        212178
+      ],
+      "days": [
+        212431,
+        212242
+      ],
+      "early_censors": [
+        14,
+        11
+      ]
+    },
+    {
+      "group": "in",
+      "window": "d13",
+      "n": [
+        14287,
+        14164
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        1467,
+        1266
+      ],
+      "ae_upper": [
+        1495,
+        1301
+      ],
+      "ae_events": [
+        2057,
+        1751
+      ],
+      "sae": [
+        15,
+        18
+      ],
+      "sae_upper": [
+        15,
+        20
+      ],
+      "sae_events": [
+        20,
+        23
+      ],
+      "ae_plus_reactions": [
+        2190,
+        1825
+      ],
+      "sae_excluding_reactions": [
+        15,
+        18
+      ],
+      "ae_earlier_time": [
+        60,
+        55
+      ],
+      "ae_without_earlier_times": [
+        1421,
+        1218
+      ],
+      "case_days": [
+        200018,
+        198296
+      ],
+      "days": [
+        200018,
+        198296
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "out",
+      "window": "d13",
+      "n": [
+        893,
+        1002
+      ],
+      "cases": [
+        10,
+        15
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "deaths": [
+        0,
+        2
+      ],
+      "ae": [
+        144,
+        150
+      ],
+      "ae_upper": [
+        148,
+        155
+      ],
+      "ae_events": [
+        236,
+        224
+      ],
+      "sae": [
+        7,
+        11
+      ],
+      "sae_upper": [
+        7,
+        11
+      ],
+      "sae_events": [
+        9,
+        13
+      ],
+      "ae_plus_reactions": [
+        186,
+        190
+      ],
+      "sae_excluding_reactions": [
+        7,
+        11
+      ],
+      "ae_earlier_time": [
+        8,
+        12
+      ],
+      "ae_without_earlier_times": [
+        139,
+        142
+      ],
+      "case_days": [
+        12347,
+        13882
+      ],
+      "days": [
+        12413,
+        13946
+      ],
+      "early_censors": [
+        14,
+        11
+      ]
+    },
+    {
+      "group": "itt",
+      "window": "d13",
+      "n": [
+        15209,
+        15206
+      ],
+      "cases": null,
+      "severe": null,
+      "deaths": [
+        0,
+        2
+      ],
+      "ae": [
+        1611,
+        1417
+      ],
+      "ae_upper": [
+        1643,
+        1457
+      ],
+      "ae_events": [
+        2293,
+        1976
+      ],
+      "sae": [
+        22,
+        29
+      ],
+      "sae_upper": [
+        22,
+        31
+      ],
+      "sae_events": [
+        29,
+        36
+      ],
+      "ae_plus_reactions": [
+        2376,
+        2016
+      ],
+      "sae_excluding_reactions": [
+        22,
+        29
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        1560,
+        1361
+      ],
+      "case_days": null,
+      "days": [
+        212484,
+        212343
+      ],
+      "early_censors": [
+        42,
+        49
+      ],
+      "available_cases": [
+        10,
+        15
+      ],
+      "available_severe": [
+        0,
+        1
+      ],
+      "available_case_days": [
+        212418,
+        212279
+      ]
+    },
+    {
+      "group": "all",
+      "window": "d27",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        12,
+        34
+      ],
+      "severe": [
+        1,
+        3
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "ae": [
+        2411,
+        2318
+      ],
+      "ae_upper": [
+        2442,
+        2354
+      ],
+      "ae_events": [
+        3699,
+        3546
+      ],
+      "sae": [
+        43,
+        65
+      ],
+      "sae_upper": [
+        43,
+        67
+      ],
+      "sae_events": [
+        63,
+        91
+      ],
+      "ae_plus_reactions": [
+        3172,
+        2865
+      ],
+      "sae_excluding_reactions": [
+        43,
+        65
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        2366,
+        2264
+      ],
+      "case_days": [
+        424243,
+        423750
+      ],
+      "days": [
+        424469,
+        424133
+      ],
+      "early_censors": [
+        59,
+        50
+      ]
+    },
+    {
+      "group": "in",
+      "window": "d27",
+      "n": [
+        14287,
+        14164
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        2207,
+        2065
+      ],
+      "ae_upper": [
+        2234,
+        2098
+      ],
+      "ae_events": [
+        3322,
+        3104
+      ],
+      "sae": [
+        22,
+        38
+      ],
+      "sae_upper": [
+        22,
+        40
+      ],
+      "sae_events": [
+        33,
+        52
+      ],
+      "ae_plus_reactions": [
+        2932,
+        2580
+      ],
+      "sae_excluding_reactions": [
+        22,
+        38
+      ],
+      "ae_earlier_time": [
+        60,
+        55
+      ],
+      "ae_without_earlier_times": [
+        2166,
+        2019
+      ],
+      "case_days": [
+        400036,
+        396592
+      ],
+      "days": [
+        400036,
+        396592
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "out",
+      "window": "d27",
+      "n": [
+        893,
+        1002
+      ],
+      "cases": [
+        12,
+        34
+      ],
+      "severe": [
+        1,
+        3
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "ae": [
+        204,
+        253
+      ],
+      "ae_upper": [
+        208,
+        256
+      ],
+      "ae_events": [
+        377,
+        442
+      ],
+      "sae": [
+        21,
+        27
+      ],
+      "sae_upper": [
+        21,
+        27
+      ],
+      "sae_events": [
+        30,
+        39
+      ],
+      "ae_plus_reactions": [
+        240,
+        285
+      ],
+      "sae_excluding_reactions": [
+        21,
+        27
+      ],
+      "ae_earlier_time": [
+        8,
+        12
+      ],
+      "ae_without_earlier_times": [
+        200,
+        245
+      ],
+      "case_days": [
+        24207,
+        27158
+      ],
+      "days": [
+        24433,
+        27541
+      ],
+      "early_censors": [
+        59,
+        50
+      ]
+    },
+    {
+      "group": "itt",
+      "window": "d27",
+      "n": [
+        15209,
+        15206
+      ],
+      "cases": null,
+      "severe": null,
+      "deaths": [
+        2,
+        2
+      ],
+      "ae": [
+        2412,
+        2319
+      ],
+      "ae_upper": [
+        2443,
+        2355
+      ],
+      "ae_events": [
+        3700,
+        3547
+      ],
+      "sae": [
+        43,
+        65
+      ],
+      "sae_upper": [
+        43,
+        67
+      ],
+      "sae_events": [
+        63,
+        91
+      ],
+      "ae_plus_reactions": [
+        3173,
+        2866
+      ],
+      "sae_excluding_reactions": [
+        43,
+        65
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        2367,
+        2265
+      ],
+      "case_days": null,
+      "days": [
+        424526,
+        424257
+      ],
+      "early_censors": [
+        88,
+        89
+      ],
+      "available_cases": [
+        12,
+        34
+      ],
+      "available_severe": [
+        1,
+        3
+      ],
+      "available_case_days": [
+        424300,
+        423874
+      ]
+    },
+    {
+      "group": "all",
+      "window": "blind",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        75,
+        844
+      ],
+      "severe": [
+        4,
+        117
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5736,
+        6065
+      ],
+      "ae_upper": [
+        5754,
+        6088
+      ],
+      "ae_events": [
+        12437,
+        13248
+      ],
+      "sae": [
+        265,
+        288
+      ],
+      "sae_upper": [
+        265,
+        290
+      ],
+      "sae_events": [
+        394,
+        429
+      ],
+      "ae_plus_reactions": [
+        6544,
+        6579
+      ],
+      "sae_excluding_reactions": [
+        264,
+        288
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5711,
+        6031
+      ],
+      "case_days": [
+        2204455,
+        2115651
+      ],
+      "days": [
+        2209664,
+        2165693
+      ]
+    },
+    {
+      "group": "in",
+      "window": "blind",
+      "n": [
+        14287,
+        14164
+      ],
+      "cases": [
+        57,
+        770
+      ],
+      "severe": [
+        2,
+        108
+      ],
+      "deaths": [
+        12,
+        12
+      ],
+      "ae": [
+        5399,
+        5660
+      ],
+      "ae_upper": [
+        5415,
+        5681
+      ],
+      "ae_events": [
+        11575,
+        12262
+      ],
+      "sae": [
+        224,
+        246
+      ],
+      "sae_upper": [
+        224,
+        248
+      ],
+      "sae_events": [
+        330,
+        350
+      ],
+      "ae_plus_reactions": [
+        6178,
+        6142
+      ],
+      "sae_excluding_reactions": [
+        223,
+        246
+      ],
+      "ae_earlier_time": [
+        60,
+        55
+      ],
+      "ae_without_earlier_times": [
+        5376,
+        5632
+      ],
+      "case_days": [
+        2095511,
+        1997236
+      ],
+      "days": [
+        2098485,
+        2039899
+      ]
+    },
+    {
+      "group": "out",
+      "window": "blind",
+      "n": [
+        893,
+        1002
+      ],
+      "cases": [
+        18,
+        74
+      ],
+      "severe": [
+        2,
+        9
+      ],
+      "deaths": [
+        4,
+        3
+      ],
+      "ae": [
+        337,
+        405
+      ],
+      "ae_upper": [
+        339,
+        407
+      ],
+      "ae_events": [
+        862,
+        986
+      ],
+      "sae": [
+        41,
+        42
+      ],
+      "sae_upper": [
+        41,
+        42
+      ],
+      "sae_events": [
+        64,
+        79
+      ],
+      "ae_plus_reactions": [
+        366,
+        437
+      ],
+      "sae_excluding_reactions": [
+        41,
+        42
+      ],
+      "ae_earlier_time": [
+        8,
+        12
+      ],
+      "ae_without_earlier_times": [
+        335,
+        399
+      ],
+      "case_days": [
+        108944,
+        118415
+      ],
+      "days": [
+        111179,
+        125794
+      ]
+    },
+    {
+      "group": "itt",
+      "window": "blind",
+      "n": [
+        15209,
+        15206
+      ],
+      "cases": null,
+      "severe": null,
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5737,
+        6066
+      ],
+      "ae_upper": [
+        5755,
+        6089
+      ],
+      "ae_events": [
+        12438,
+        13249
+      ],
+      "sae": [
+        265,
+        288
+      ],
+      "sae_upper": [
+        265,
+        290
+      ],
+      "sae_events": [
+        394,
+        429
+      ],
+      "ae_plus_reactions": [
+        6545,
+        6580
+      ],
+      "sae_excluding_reactions": [
+        264,
+        288
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5712,
+        6032
+      ],
+      "case_days": null,
+      "days": [
+        2209880,
+        2165958
+      ],
+      "available_cases": [
+        75,
+        844
+      ],
+      "available_severe": [
+        4,
+        117
+      ],
+      "available_case_days": [
+        2204671,
+        2115916
+      ]
+    },
+    {
+      "group": "all",
+      "window": "all",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        95,
+        917
+      ],
+      "severe": [
+        5,
+        130
+      ],
+      "deaths": [
+        21,
+        19
+      ],
+      "ae": [
+        6442,
+        7244
+      ],
+      "ae_upper": [
+        6460,
+        7265
+      ],
+      "ae_events": [
+        14944,
+        18212
+      ],
+      "sae": [
+        350,
+        387
+      ],
+      "sae_upper": [
+        350,
+        389
+      ],
+      "sae_events": [
+        520,
+        579
+      ],
+      "ae_plus_reactions": [
+        7180,
+        7686
+      ],
+      "sae_excluding_reactions": [
+        349,
+        387
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        6418,
+        7213
+      ],
+      "case_days": [
+        3117992,
+        2912964
+      ],
+      "days": [
+        3127682,
+        3009359
+      ]
+    },
+    {
+      "group": "in",
+      "window": "all",
+      "n": [
+        14287,
+        14164
+      ],
+      "cases": [
+        77,
+        839
+      ],
+      "severe": [
+        3,
+        121
+      ],
+      "deaths": [
+        17,
+        14
+      ],
+      "ae": [
+        6080,
+        6790
+      ],
+      "ae_upper": [
+        6096,
+        6809
+      ],
+      "ae_events": [
+        13957,
+        17015
+      ],
+      "sae": [
+        306,
+        339
+      ],
+      "sae_upper": [
+        306,
+        341
+      ],
+      "sae_events": [
+        453,
+        485
+      ],
+      "ae_plus_reactions": [
+        6790,
+        7205
+      ],
+      "sae_excluding_reactions": [
+        305,
+        339
+      ],
+      "ae_earlier_time": [
+        60,
+        55
+      ],
+      "ae_without_earlier_times": [
+        6058,
+        6765
+      ],
+      "case_days": [
+        2971791,
+        2758120
+      ],
+      "days": [
+        2978421,
+        2843628
+      ]
+    },
+    {
+      "group": "out",
+      "window": "all",
+      "n": [
+        893,
+        1002
+      ],
+      "cases": [
+        18,
+        78
+      ],
+      "severe": [
+        2,
+        9
+      ],
+      "deaths": [
+        4,
+        5
+      ],
+      "ae": [
+        362,
+        454
+      ],
+      "ae_upper": [
+        364,
+        456
+      ],
+      "ae_events": [
+        987,
+        1197
+      ],
+      "sae": [
+        44,
+        48
+      ],
+      "sae_upper": [
+        44,
+        48
+      ],
+      "sae_events": [
+        67,
+        94
+      ],
+      "ae_plus_reactions": [
+        390,
+        481
+      ],
+      "sae_excluding_reactions": [
+        44,
+        48
+      ],
+      "ae_earlier_time": [
+        8,
+        12
+      ],
+      "ae_without_earlier_times": [
+        360,
+        448
+      ],
+      "case_days": [
+        146201,
+        154844
+      ],
+      "days": [
+        149261,
+        165731
+      ]
+    },
+    {
+      "group": "itt",
+      "window": "all",
+      "n": [
+        15209,
+        15206
+      ],
+      "cases": null,
+      "severe": null,
+      "deaths": [
+        21,
+        19
+      ],
+      "ae": [
+        6443,
+        7245
+      ],
+      "ae_upper": [
+        6461,
+        7266
+      ],
+      "ae_events": [
+        14945,
+        18213
+      ],
+      "sae": [
+        350,
+        387
+      ],
+      "sae_upper": [
+        350,
+        389
+      ],
+      "sae_events": [
+        520,
+        579
+      ],
+      "ae_plus_reactions": [
+        7181,
+        7687
+      ],
+      "sae_excluding_reactions": [
+        349,
+        387
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        6419,
+        7214
+      ],
+      "case_days": null,
+      "days": [
+        3127898,
+        3009624
+      ],
+      "available_cases": [
+        95,
+        917
+      ],
+      "available_severe": [
+        5,
+        130
+      ],
+      "available_case_days": [
+        3118208,
+        2913229
+      ]
+    }
+  ],
+  "sensitivities": [
+    {
+      "group": "as_received",
+      "window": "d0",
+      "n": [
+        15178,
+        15166
+      ],
+      "cases": [
+        1,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        299,
+        288
+      ],
+      "ae_upper": [
+        335,
+        330
+      ],
+      "ae_events": [
+        327,
+        320
+      ],
+      "sae": [
+        1,
+        1
+      ],
+      "sae_upper": [
+        2,
+        3
+      ],
+      "sae_events": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        566,
+        478
+      ],
+      "sae_excluding_reactions": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        237,
+        223
+      ],
+      "case_days": [
+        15178,
+        15166
+      ],
+      "days": [
+        15178,
+        15166
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "as_received",
+      "window": "d6",
+      "n": [
+        15178,
+        15166
+      ],
+      "cases": [
+        5,
+        4
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "ae": [
+        903,
+        863
+      ],
+      "ae_upper": [
+        938,
+        904
+      ],
+      "ae_events": [
+        1142,
+        1090
+      ],
+      "sae": [
+        11,
+        11
+      ],
+      "sae_upper": [
+        12,
+        13
+      ],
+      "sae_events": [
+        13,
+        13
+      ],
+      "ae_plus_reactions": [
+        1678,
+        1473
+      ],
+      "sae_excluding_reactions": [
+        11,
+        11
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        848,
+        805
+      ],
+      "case_days": [
+        106219,
+        106140
+      ],
+      "days": [
+        106230,
+        106142
+      ],
+      "early_censors": [
+        4,
+        4
+      ]
+    },
+    {
+      "group": "as_received",
+      "window": "d13",
+      "n": [
+        15178,
+        15166
+      ],
+      "cases": [
+        10,
+        15
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "deaths": [
+        0,
+        2
+      ],
+      "ae": [
+        1611,
+        1416
+      ],
+      "ae_upper": [
+        1643,
+        1456
+      ],
+      "ae_events": [
+        2293,
+        1975
+      ],
+      "sae": [
+        22,
+        29
+      ],
+      "sae_upper": [
+        22,
+        31
+      ],
+      "sae_events": [
+        29,
+        36
+      ],
+      "ae_plus_reactions": [
+        2376,
+        2015
+      ],
+      "sae_excluding_reactions": [
+        22,
+        29
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        1560,
+        1360
+      ],
+      "case_days": [
+        212337,
+        212178
+      ],
+      "days": [
+        212403,
+        212242
+      ],
+      "early_censors": [
+        14,
+        11
+      ]
+    },
+    {
+      "group": "as_received",
+      "window": "d27",
+      "n": [
+        15178,
+        15166
+      ],
+      "cases": [
+        12,
+        34
+      ],
+      "severe": [
+        1,
+        3
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "ae": [
+        2411,
+        2318
+      ],
+      "ae_upper": [
+        2442,
+        2354
+      ],
+      "ae_events": [
+        3699,
+        3546
+      ],
+      "sae": [
+        43,
+        65
+      ],
+      "sae_upper": [
+        43,
+        67
+      ],
+      "sae_events": [
+        63,
+        91
+      ],
+      "ae_plus_reactions": [
+        3172,
+        2865
+      ],
+      "sae_excluding_reactions": [
+        43,
+        65
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        2366,
+        2264
+      ],
+      "case_days": [
+        424187,
+        423750
+      ],
+      "days": [
+        424413,
+        424133
+      ],
+      "early_censors": [
+        59,
+        50
+      ]
+    },
+    {
+      "group": "as_received",
+      "window": "blind",
+      "n": [
+        15178,
+        15166
+      ],
+      "cases": [
+        74,
+        845
+      ],
+      "severe": [
+        4,
+        117
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5736,
+        6065
+      ],
+      "ae_upper": [
+        5754,
+        6088
+      ],
+      "ae_events": [
+        12435,
+        13250
+      ],
+      "sae": [
+        265,
+        288
+      ],
+      "sae_upper": [
+        265,
+        290
+      ],
+      "sae_events": [
+        394,
+        429
+      ],
+      "ae_plus_reactions": [
+        6544,
+        6579
+      ],
+      "sae_excluding_reactions": [
+        264,
+        288
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5711,
+        6031
+      ],
+      "case_days": [
+        2204311,
+        2115579
+      ],
+      "days": [
+        2209371,
+        2165770
+      ]
+    },
+    {
+      "group": "as_received",
+      "window": "all",
+      "n": [
+        15178,
+        15166
+      ],
+      "cases": [
+        94,
+        918
+      ],
+      "severe": [
+        5,
+        130
+      ],
+      "deaths": [
+        21,
+        19
+      ],
+      "ae": [
+        6442,
+        7244
+      ],
+      "ae_upper": [
+        6460,
+        7265
+      ],
+      "ae_events": [
+        14942,
+        18214
+      ],
+      "sae": [
+        350,
+        387
+      ],
+      "sae_upper": [
+        350,
+        389
+      ],
+      "sae_events": [
+        520,
+        579
+      ],
+      "ae_plus_reactions": [
+        7180,
+        7686
+      ],
+      "sae_excluding_reactions": [
+        349,
+        387
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        6418,
+        7213
+      ],
+      "case_days": [
+        3117810,
+        2912858
+      ],
+      "days": [
+        3127328,
+        3009425
+      ]
+    },
+    {
+      "group": "multi",
+      "window": "d0",
+      "n": [
+        15181,
+        15170
+      ],
+      "cases": [
+        1,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        299,
+        288
+      ],
+      "ae_upper": [
+        335,
+        330
+      ],
+      "ae_events": [
+        327,
+        320
+      ],
+      "sae": [
+        1,
+        1
+      ],
+      "sae_upper": [
+        2,
+        3
+      ],
+      "sae_events": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        566,
+        478
+      ],
+      "sae_excluding_reactions": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        237,
+        223
+      ],
+      "case_days": [
+        15181,
+        15170
+      ],
+      "days": [
+        15181,
+        15170
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "group": "multi",
+      "window": "d6",
+      "n": [
+        15181,
+        15170
+      ],
+      "cases": [
+        5,
+        4
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        1
+      ],
+      "ae": [
+        903,
+        863
+      ],
+      "ae_upper": [
+        938,
+        904
+      ],
+      "ae_events": [
+        1142,
+        1090
+      ],
+      "sae": [
+        11,
+        11
+      ],
+      "sae_upper": [
+        12,
+        13
+      ],
+      "sae_events": [
+        13,
+        13
+      ],
+      "ae_plus_reactions": [
+        1678,
+        1473
+      ],
+      "sae_excluding_reactions": [
+        11,
+        11
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        848,
+        805
+      ],
+      "case_days": [
+        106240,
+        106168
+      ],
+      "days": [
+        106251,
+        106170
+      ],
+      "early_censors": [
+        4,
+        4
+      ]
+    },
+    {
+      "group": "multi",
+      "window": "d13",
+      "n": [
+        15181,
+        15170
+      ],
+      "cases": [
+        10,
+        15
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "deaths": [
+        0,
+        2
+      ],
+      "ae": [
+        1611,
+        1416
+      ],
+      "ae_upper": [
+        1643,
+        1456
+      ],
+      "ae_events": [
+        2293,
+        1975
+      ],
+      "sae": [
+        22,
+        29
+      ],
+      "sae_upper": [
+        22,
+        31
+      ],
+      "sae_events": [
+        29,
+        36
+      ],
+      "ae_plus_reactions": [
+        2376,
+        2015
+      ],
+      "sae_excluding_reactions": [
+        22,
+        29
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        1560,
+        1360
+      ],
+      "case_days": [
+        212379,
+        212234
+      ],
+      "days": [
+        212445,
+        212298
+      ],
+      "early_censors": [
+        14,
+        11
+      ]
+    },
+    {
+      "group": "multi",
+      "window": "d27",
+      "n": [
+        15181,
+        15170
+      ],
+      "cases": [
+        12,
+        34
+      ],
+      "severe": [
+        1,
+        3
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "ae": [
+        2411,
+        2318
+      ],
+      "ae_upper": [
+        2442,
+        2354
+      ],
+      "ae_events": [
+        3699,
+        3546
+      ],
+      "sae": [
+        43,
+        65
+      ],
+      "sae_upper": [
+        43,
+        67
+      ],
+      "sae_events": [
+        63,
+        91
+      ],
+      "ae_plus_reactions": [
+        3172,
+        2865
+      ],
+      "sae_excluding_reactions": [
+        43,
+        65
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        2366,
+        2264
+      ],
+      "case_days": [
+        424271,
+        423862
+      ],
+      "days": [
+        424497,
+        424245
+      ],
+      "early_censors": [
+        59,
+        50
+      ]
+    },
+    {
+      "group": "multi",
+      "window": "blind",
+      "n": [
+        15181,
+        15170
+      ],
+      "cases": [
+        75,
+        844
+      ],
+      "severe": [
+        4,
+        117
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5736,
+        6065
+      ],
+      "ae_upper": [
+        5754,
+        6088
+      ],
+      "ae_events": [
+        12437,
+        13248
+      ],
+      "sae": [
+        265,
+        288
+      ],
+      "sae_upper": [
+        265,
+        290
+      ],
+      "sae_events": [
+        394,
+        429
+      ],
+      "ae_plus_reactions": [
+        6544,
+        6579
+      ],
+      "sae_excluding_reactions": [
+        264,
+        288
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5711,
+        6031
+      ],
+      "case_days": [
+        2204588,
+        2116316
+      ],
+      "days": [
+        2209797,
+        2166358
+      ]
+    },
+    {
+      "group": "multi",
+      "window": "all",
+      "n": [
+        15181,
+        15170
+      ],
+      "cases": [
+        95,
+        917
+      ],
+      "severe": [
+        5,
+        130
+      ],
+      "deaths": [
+        21,
+        19
+      ],
+      "ae": [
+        6442,
+        7244
+      ],
+      "ae_upper": [
+        6460,
+        7265
+      ],
+      "ae_events": [
+        14944,
+        18212
+      ],
+      "sae": [
+        350,
+        387
+      ],
+      "sae_upper": [
+        350,
+        389
+      ],
+      "sae_events": [
+        520,
+        579
+      ],
+      "ae_plus_reactions": [
+        7180,
+        7686
+      ],
+      "sae_excluding_reactions": [
+        349,
+        387
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        6418,
+        7213
+      ],
+      "case_days": [
+        3118190,
+        2913687
+      ],
+      "days": [
+        3127880,
+        3010082
+      ]
+    },
+    {
+      "group": "to_unblind",
+      "window": "blind",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        75,
+        858
+      ],
+      "severe": [
+        4,
+        121
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5751,
+        6092
+      ],
+      "ae_upper": [
+        5769,
+        6115
+      ],
+      "ae_events": [
+        12480,
+        13321
+      ],
+      "sae": [
+        267,
+        293
+      ],
+      "sae_upper": [
+        267,
+        295
+      ],
+      "sae_events": [
+        396,
+        437
+      ],
+      "ae_plus_reactions": [
+        6558,
+        6606
+      ],
+      "sae_excluding_reactions": [
+        266,
+        293
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5726,
+        6058
+      ],
+      "case_days": [
+        2224758,
+        2133028
+      ],
+      "days": [
+        2230016,
+        2184877
+      ]
+    },
+    {
+      "group": "no_external",
+      "window": "blind",
+      "n": [
+        15180,
+        15165
+      ],
+      "cases": [
+        75,
+        844
+      ],
+      "severe": [
+        4,
+        117
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5736,
+        6063
+      ],
+      "ae_upper": [
+        5754,
+        6086
+      ],
+      "ae_events": [
+        12435,
+        13232
+      ],
+      "sae": [
+        265,
+        287
+      ],
+      "sae_upper": [
+        265,
+        289
+      ],
+      "sae_events": [
+        394,
+        426
+      ],
+      "ae_plus_reactions": [
+        6544,
+        6577
+      ],
+      "sae_excluding_reactions": [
+        264,
+        287
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5711,
+        6029
+      ],
+      "case_days": [
+        2201401,
+        2106275
+      ],
+      "days": [
+        2206610,
+        2156004
+      ]
+    },
+    {
+      "group": "to_accidental",
+      "window": "blind",
+      "n": [
+        15180,
+        15165
+      ],
+      "cases": [
+        75,
+        844
+      ],
+      "severe": [
+        4,
+        117
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5735,
+        6064
+      ],
+      "ae_upper": [
+        5753,
+        6087
+      ],
+      "ae_events": [
+        12436,
+        13246
+      ],
+      "sae": [
+        265,
+        288
+      ],
+      "sae_upper": [
+        265,
+        290
+      ],
+      "sae_events": [
+        394,
+        429
+      ],
+      "ae_plus_reactions": [
+        6543,
+        6578
+      ],
+      "sae_excluding_reactions": [
+        264,
+        288
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5710,
+        6030
+      ],
+      "case_days": [
+        2204104,
+        2115374
+      ],
+      "days": [
+        2209313,
+        2165416
+      ]
+    },
+    {
+      "group": "trial_safety",
+      "window": "blind",
+      "n": [
+        15184,
+        15162
+      ],
+      "cases": [
+        74,
+        866
+      ],
+      "severe": [
+        4,
+        122
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "ae": [
+        5739,
+        6106
+      ],
+      "ae_upper": [
+        5757,
+        6128
+      ],
+      "ae_events": [
+        12452,
+        13379
+      ],
+      "sae": [
+        266,
+        290
+      ],
+      "sae_upper": [
+        266,
+        292
+      ],
+      "sae_events": [
+        395,
+        437
+      ],
+      "ae_plus_reactions": [
+        6547,
+        6619
+      ],
+      "sae_excluding_reactions": [
+        265,
+        290
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        5714,
+        6073
+      ],
+      "case_days": [
+        2206458,
+        2137006
+      ],
+      "days": [
+        2211546,
+        2190365
+      ]
+    },
+    {
+      "group": "all_recorded",
+      "window": "tail",
+      "n": [
+        15180,
+        15166
+      ],
+      "cases": [
+        95,
+        917
+      ],
+      "severe": [
+        5,
+        130
+      ],
+      "deaths": [
+        24,
+        20
+      ],
+      "ae": [
+        6457,
+        7251
+      ],
+      "ae_upper": [
+        6475,
+        7272
+      ],
+      "ae_events": [
+        15004,
+        18267
+      ],
+      "sae": [
+        391,
+        428
+      ],
+      "sae_upper": [
+        391,
+        429
+      ],
+      "sae_events": [
+        580,
+        635
+      ],
+      "ae_plus_reactions": [
+        7194,
+        7692
+      ],
+      "sae_excluding_reactions": [
+        390,
+        428
+      ],
+      "ae_earlier_time": [
+        68,
+        67
+      ],
+      "ae_without_earlier_times": [
+        6433,
+        7220
+      ]
+    }
+  ],
+  "subsets": [
+    {
+      "group": "Positive at baseline",
+      "window": "blind",
+      "n": [
+        347,
+        337
+      ],
+      "cases": [
+        5,
+        6
+      ],
+      "severe": [
+        0,
+        2
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        98,
+        123
+      ],
+      "ae_upper": [
+        99,
+        124
+      ],
+      "ae_events": [
+        233,
+        245
+      ],
+      "sae": [
+        1,
+        7
+      ],
+      "sae_upper": [
+        1,
+        7
+      ],
+      "sae_events": [
+        2,
+        12
+      ],
+      "ae_plus_reactions": [
+        108,
+        136
+      ],
+      "sae_excluding_reactions": [
+        1,
+        7
+      ],
+      "ae_earlier_time": [
+        4,
+        10
+      ],
+      "ae_without_earlier_times": [
+        97,
+        117
+      ],
+      "case_days": [
+        47262,
+        47393
+      ],
+      "days": [
+        48094,
+        48170
+      ]
+    },
+    {
+      "group": "Missing baseline tests",
+      "window": "blind",
+      "n": [
+        87,
+        84
+      ],
+      "cases": [
+        0,
+        3
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        28,
+        20
+      ],
+      "ae_upper": [
+        28,
+        21
+      ],
+      "ae_events": [
+        58,
+        30
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "sae_events": [
+        1,
+        0
+      ],
+      "ae_plus_reactions": [
+        32,
+        23
+      ],
+      "sae_excluding_reactions": [
+        1,
+        0
+      ],
+      "ae_earlier_time": [
+        1,
+        0
+      ],
+      "ae_without_earlier_times": [
+        28,
+        20
+      ],
+      "case_days": [
+        12809,
+        12643
+      ],
+      "days": [
+        12809,
+        12792
+      ]
+    },
+    {
+      "group": "Incorrect vaccination",
+      "window": "blind",
+      "n": [
+        6,
+        7
+      ],
+      "cases": [
+        1,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        2,
+        2
+      ],
+      "ae_upper": [
+        2,
+        2
+      ],
+      "ae_events": [
+        4,
+        2
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "sae_events": [
+        0,
+        0
+      ],
+      "ae_plus_reactions": [
+        2,
+        2
+      ],
+      "sae_excluding_reactions": [
+        0,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "ae_without_earlier_times": [
+        2,
+        2
+      ],
+      "case_days": [
+        842,
+        1090
+      ],
+      "days": [
+        991,
+        1090
+      ]
+    },
+    {
+      "group": "Missed second dose",
+      "window": "blind",
+      "n": [
+        334,
+        425
+      ],
+      "cases": [
+        10,
+        56
+      ],
+      "severe": [
+        2,
+        6
+      ],
+      "deaths": [
+        4,
+        3
+      ],
+      "ae": [
+        143,
+        181
+      ],
+      "ae_upper": [
+        143,
+        181
+      ],
+      "ae_events": [
+        393,
+        517
+      ],
+      "sae": [
+        32,
+        35
+      ],
+      "sae_upper": [
+        32,
+        35
+      ],
+      "sae_events": [
+        48,
+        67
+      ],
+      "ae_plus_reactions": [
+        155,
+        191
+      ],
+      "sae_excluding_reactions": [
+        32,
+        35
+      ],
+      "ae_earlier_time": [
+        1,
+        1
+      ],
+      "ae_without_earlier_times": [
+        142,
+        181
+      ],
+      "case_days": [
+        29524,
+        35060
+      ],
+      "days": [
+        30723,
+        40953
+      ]
+    },
+    {
+      "group": "Second dose outside window",
+      "window": "blind",
+      "n": [
+        102,
+        119
+      ],
+      "cases": [
+        1,
+        8
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        56,
+        64
+      ],
+      "ae_upper": [
+        57,
+        64
+      ],
+      "ae_events": [
+        145,
+        164
+      ],
+      "sae": [
+        6,
+        0
+      ],
+      "sae_upper": [
+        6,
+        0
+      ],
+      "sae_events": [
+        11,
+        0
+      ],
+      "ae_plus_reactions": [
+        59,
+        69
+      ],
+      "sae_excluding_reactions": [
+        6,
+        0
+      ],
+      "ae_earlier_time": [
+        2,
+        1
+      ],
+      "ae_without_earlier_times": [
+        56,
+        64
+      ],
+      "case_days": [
+        16042,
+        18015
+      ],
+      "days": [
+        16061,
+        18549
+      ]
+    },
+    {
+      "group": "Other major deviation",
+      "window": "blind",
+      "n": [
+        17,
+        30
+      ],
+      "cases": [
+        1,
+        1
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        10,
+        15
+      ],
+      "ae_upper": [
+        10,
+        15
+      ],
+      "ae_events": [
+        29,
+        28
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "sae_events": [
+        2,
+        0
+      ],
+      "ae_plus_reactions": [
+        10,
+        16
+      ],
+      "sae_excluding_reactions": [
+        1,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "ae_without_earlier_times": [
+        10,
+        15
+      ],
+      "case_days": [
+        2465,
+        4214
+      ],
+      "days": [
+        2501,
+        4240
+      ]
+    },
+    {
+      "group": "No second dose",
+      "window": "blind",
+      "n": [
+        453,
+        531
+      ],
+      "cases": [
+        15,
+        60
+      ],
+      "severe": [
+        2,
+        7
+      ],
+      "deaths": [
+        4,
+        3
+      ],
+      "ae": [
+        177,
+        226
+      ],
+      "ae_upper": [
+        177,
+        226
+      ],
+      "ae_events": [
+        451,
+        593
+      ],
+      "sae": [
+        33,
+        37
+      ],
+      "sae_upper": [
+        33,
+        37
+      ],
+      "sae_events": [
+        50,
+        74
+      ],
+      "ae_plus_reactions": [
+        191,
+        238
+      ],
+      "sae_excluding_reactions": [
+        33,
+        37
+      ],
+      "ae_earlier_time": [
+        5,
+        11
+      ],
+      "ae_without_earlier_times": [
+        175,
+        220
+      ],
+      "case_days": [
+        44063,
+        48817
+      ],
+      "days": [
+        46094,
+        55321
+      ]
+    },
+    {
+      "group": "Significant deviation",
+      "window": "blind",
+      "n": [
+        3955,
+        4800
+      ],
+      "cases": [
+        49,
+        524
+      ],
+      "severe": [
+        3,
+        79
+      ],
+      "deaths": [
+        10,
+        4
+      ],
+      "ae": [
+        1550,
+        2139
+      ],
+      "ae_upper": [
+        1552,
+        2141
+      ],
+      "ae_events": [
+        3833,
+        5082
+      ],
+      "sae": [
+        117,
+        125
+      ],
+      "sae_upper": [
+        117,
+        125
+      ],
+      "sae_events": [
+        192,
+        210
+      ],
+      "ae_plus_reactions": [
+        1773,
+        2294
+      ],
+      "sae_excluding_reactions": [
+        117,
+        125
+      ],
+      "ae_earlier_time": [
+        18,
+        26
+      ],
+      "ae_without_earlier_times": [
+        1544,
+        2126
+      ],
+      "case_days": [
+        583741,
+        665013
+      ],
+      "days": [
+        587189,
+        696030
+      ]
+    },
+    {
+      "group": "Missing endpoint assessment",
+      "window": "blind",
+      "n": [
+        1921,
+        2174
+      ],
+      "cases": [
+        26,
+        229
+      ],
+      "severe": [
+        3,
+        41
+      ],
+      "deaths": [
+        8,
+        1
+      ],
+      "ae": [
+        711,
+        910
+      ],
+      "ae_upper": [
+        712,
+        910
+      ],
+      "ae_events": [
+        1759,
+        2114
+      ],
+      "sae": [
+        57,
+        55
+      ],
+      "sae_upper": [
+        57,
+        55
+      ],
+      "sae_events": [
+        92,
+        90
+      ],
+      "ae_plus_reactions": [
+        805,
+        977
+      ],
+      "sae_excluding_reactions": [
+        57,
+        55
+      ],
+      "ae_earlier_time": [
+        10,
+        11
+      ],
+      "ae_without_earlier_times": [
+        707,
+        905
+      ],
+      "case_days": [
+        282034,
+        300712
+      ],
+      "days": [
+        283948,
+        314087
+      ]
+    },
+    {
+      "group": "Accidental unblinding",
+      "window": "blind",
+      "n": [
+        3,
+        2
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "ae": [
+        1,
+        1
+      ],
+      "ae_upper": [
+        1,
+        1
+      ],
+      "ae_events": [
+        1,
+        2
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "sae_events": [
+        0,
+        0
+      ],
+      "ae_plus_reactions": [
+        2,
+        1
+      ],
+      "sae_excluding_reactions": [
+        0,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "ae_without_earlier_times": [
+        1,
+        1
+      ],
+      "case_days": [
+        428,
+        306
+      ],
+      "days": [
+        428,
+        306
+      ]
+    }
+  ],
+  "flow": {
+    "all_randomized_records": [
+      15212,
+      15211
+    ],
+    "enrollment_issues": [
+      3,
+      5
+    ],
+    "invalid_dosed": [
+      1,
+      4
+    ],
+    "valid": [
+      15209,
+      15206
+    ],
+    "no_dose_date": [
+      29,
+      40
+    ],
+    "no_dose_date_blinded_days": [
+      57,
+      171
+    ],
+    "no_dose_date_with_case_surveillance": [
+      0,
+      0
+    ],
+    "dosed": [
+      15180,
+      15166
+    ],
+    "modified_itt": [
+      14746,
+      14745
+    ],
+    "per_protocol": [
+      14287,
+      14164
+    ],
+    "delayed_dose1": [
+      22,
+      17
+    ],
+    "blank_product_with_date": [
+      2,
+      0
+    ],
+    "different_product": [
+      3,
+      3
+    ],
+    "safety_group_changed": [
+      3,
+      7
+    ],
+    "reasons": {
+      "Positive at baseline": [
+        347,
+        337
+      ],
+      "Missing baseline tests": [
+        87,
+        84
+      ],
+      "Incorrect vaccination": [
+        6,
+        7
+      ],
+      "Missed second dose": [
+        334,
+        425
+      ],
+      "Second dose outside window": [
+        102,
+        119
+      ],
+      "Other major deviation": [
+        17,
+        30
+      ]
+    },
+    "major_any_reason": [
+      22,
+      40
+    ],
+    "no_second_reason": {
+      "Due to SARS-CoV-2": [
+        81,
+        119
+      ],
+      "Adverse Event": [
+        47,
+        44
+      ],
+      "Serious Adverse Event": [
+        12,
+        18
+      ],
+      "Death": [
+        2,
+        3
+      ],
+      "Lost to Follow-Up": [
+        76,
+        73
+      ]
+    }
+  },
+  "deviations": {
+    "raw": 82100,
+    "analysis": 82039,
+    "screen_failure_rows": 61,
+    "screen_failure_people": 58,
+    "part_a": {
+      "rows": [
+        29218,
+        33100
+      ],
+      "people": [
+        9316,
+        9759
+      ],
+      "retained": [
+        8542,
+        8889
+      ]
+    },
+    "significant": {
+      "rows": [
+        5497,
+        7180
+      ],
+      "people": [
+        3955,
+        4800
+      ],
+      "retained": [
+        3432,
+        4203
+      ]
+    },
+    "categories": {
+      "Accidental Unblinding": {
+        "rows": [
+          4,
+          3
+        ],
+        "people": [
+          3,
+          2
+        ],
+        "retained": [
+          2,
+          2
+        ]
+      },
+      "Concomitant Medication": {
+        "rows": [
+          133,
+          164
+        ],
+        "people": [
+          124,
+          152
+        ],
+        "retained": [
+          116,
+          134
+        ]
+      },
+      "Data Privacy": {
+        "rows": [
+          16,
+          16
+        ],
+        "people": [
+          16,
+          15
+        ],
+        "retained": [
+          15,
+          15
+        ]
+      },
+      "Exclusion Criteria": {
+        "rows": [
+          18,
+          19
+        ],
+        "people": [
+          18,
+          19
+        ],
+        "retained": [
+          4,
+          7
+        ]
+      },
+      "ICF Process/Timing": {
+        "rows": [
+          498,
+          545
+        ],
+        "people": [
+          471,
+          512
+        ],
+        "retained": [
+          445,
+          486
+        ]
+      },
+      "Inclusion Criteria": {
+        "rows": [
+          6,
+          2
+        ],
+        "people": [
+          6,
+          2
+        ],
+        "retained": [
+          3,
+          1
+        ]
+      },
+      "Inv Adequate Resources": {
+        "rows": [
+          1,
+          0
+        ],
+        "people": [
+          1,
+          0
+        ],
+        "retained": [
+          1,
+          0
+        ]
+      },
+      "Inv Communication with Ethics": {
+        "rows": [
+          3,
+          9
+        ],
+        "people": [
+          3,
+          9
+        ],
+        "retained": [
+          3,
+          9
+        ]
+      },
+      "Inv Oversight": {
+        "rows": [
+          0,
+          4
+        ],
+        "people": [
+          0,
+          3
+        ],
+        "retained": [
+          0,
+          3
+        ]
+      },
+      "Inv Qualifications/Agreements": {
+        "rows": [
+          2,
+          8
+        ],
+        "people": [
+          2,
+          8
+        ],
+        "retained": [
+          2,
+          6
+        ]
+      },
+      "Inv Randomization/Unblinding": {
+        "rows": [
+          1,
+          0
+        ],
+        "people": [
+          1,
+          0
+        ],
+        "retained": [
+          1,
+          0
+        ]
+      },
+      "Inv Record Keeping Source Docs": {
+        "rows": [
+          1,
+          3
+        ],
+        "people": [
+          1,
+          2
+        ],
+        "retained": [
+          1,
+          2
+        ]
+      },
+      "Inv Safety Reporting (CRF)": {
+        "rows": [
+          9,
+          56
+        ],
+        "people": [
+          9,
+          55
+        ],
+        "retained": [
+          8,
+          45
+        ]
+      },
+      "Inv Safety Rptg (Reg/Sponsor)": {
+        "rows": [
+          31,
+          236
+        ],
+        "people": [
+          29,
+          231
+        ],
+        "retained": [
+          26,
+          215
+        ]
+      },
+      "Inv Subject Medical Care": {
+        "rows": [
+          0,
+          1
+        ],
+        "people": [
+          0,
+          1
+        ],
+        "retained": [
+          0,
+          1
+        ]
+      },
+      "Missing Endpoint Assessments": {
+        "rows": [
+          2407,
+          2808
+        ],
+        "people": [
+          1921,
+          2174
+        ],
+        "retained": [
+          1724,
+          1954
+        ]
+      },
+      "Study Procedures/Assessments": {
+        "rows": [
+          458,
+          881
+        ],
+        "people": [
+          405,
+          718
+        ],
+        "retained": [
+          375,
+          662
+        ]
+      },
+      "Study Treatment Admin/Dispense": {
+        "rows": [
+          537,
+          933
+        ],
+        "people": [
+          513,
+          891
+        ],
+        "retained": [
+          261,
+          568
+        ]
+      },
+      "Study Treatment Randomization": {
+        "rows": [
+          563,
+          602
+        ],
+        "people": [
+          563,
+          600
+        ],
+        "retained": [
+          531,
+          562
+        ]
+      },
+      "Visit Scheduling": {
+        "rows": [
+          809,
+          889
+        ],
+        "people": [
+          767,
+          840
+        ],
+        "retained": [
+          601,
+          652
+        ]
+      },
+      "Withdrawal/Term Criteria": {
+        "rows": [
+          0,
+          1
+        ],
+        "people": [
+          0,
+          1
+        ],
+        "retained": [
+          0,
+          1
+        ]
+      }
+    },
+    "early_accidental": [
+      1,
+      2
+    ],
+    "missing_assessment_timing": {
+      "first_prior_to_entry": [
+        66,
+        83
+      ],
+      "first_after_exit": [
+        3,
+        17
+      ],
+      "blind_deaths_with_first_at_least_one_day_before": [
+        8,
+        1
+      ],
+      "blind_deaths_with_first_at_least_28_days_before": [
+        7,
+        1
+      ],
+      "limit": "Descriptive, post hoc subgroup. A missing assessment is not proof of an unreported clinical event. Deviation dates can predate injection or fall after blinded follow-up. Conditioning on these records breaks randomization."
+    },
+    "missing_accidental_date": [
+      0,
+      0
+    ],
+    "rules": "Part A uses ADDV.APERIOD=1 for all valid dosed assignments. It includes screening deviations. Categories can overlap. DVSIG denotes a recorded significance classification. The narrower PPEREAS major-deviation criterion governs eligibility. An accidental-unblinding deviation does not identify who learned assignment."
+  },
+  "followup": {
+    "median_days": [
+      147.0,
+      145.0
+    ],
+    "unblinded": [
+      14486,
+      14275
+    ],
+    "unblinded_by_d27": [
+      0,
+      0
+    ],
+    "unblinded_before_dose2": [
+      220,
+      275
+    ],
+    "censored_before_unblind_minus_one": [
+      822,
+      784
+    ],
+    "decision_after_boundary": [
+      14594,
+      14344
+    ],
+    "decision_not_after_boundary": [
+      20,
+      9
+    ],
+    "part_b_before_unblinding": [
+      0,
+      2
+    ],
+    "external_before_end": [
+      124,
+      448
+    ],
+    "external_before_dose": [
+      0,
+      1
+    ],
+    "open_label_vaccine": [
+      190,
+      12645
+    ],
+    "part_b_exposed": [
+      191,
+      12646
+    ],
+    "missing_part_a_end": [
+      155,
+      165
+    ],
+    "study_exit_by_blind_end": [
+      411,
+      651
+    ],
+    "withdrawal_by_blind_end": [
+      142,
+      228
+    ],
+    "lost_by_blind_end": [
+      160,
+      189
+    ],
+    "death_after_exit": [
+      0,
+      1
+    ],
+    "deaths_after_cutoff": [
+      3,
+      1
+    ],
+    "deaths_after_blind_by_cutoff": [
+      5,
+      4
+    ],
+    "followed_to_day": [
+      {
+        "day": 0,
+        "n": [
+          15180,
+          15166
+        ]
+      },
+      {
+        "day": 6,
+        "n": [
+          15176,
+          15162
+        ]
+      },
+      {
+        "day": 13,
+        "n": [
+          15166,
+          15153
+        ]
+      },
+      {
+        "day": 27,
+        "n": [
+          15119,
+          15114
+        ]
+      },
+      {
+        "day": 42,
+        "n": [
+          15050,
+          15014
+        ]
+      },
+      {
+        "day": 90,
+        "n": [
+          14578,
+          14467
+        ]
+      },
+      {
+        "day": 120,
+        "n": [
+          12731,
+          12271
+        ]
+      },
+      {
+        "day": 150,
+        "n": [
+          6798,
+          6145
+        ]
+      },
+      {
+        "day": 180,
+        "n": [
+          1432,
+          1196
+        ]
+      }
+    ]
+  },
+  "replication": {
+    "TTCVDC1": {
+      "events": [
+        58,
+        754
+      ],
+      "per_protocol": [
+        55,
+        744
+      ],
+      "prior_infection_censor": [
+        1,
+        3
+      ],
+      "early_case_censor": [
+        16,
+        87
+      ],
+      "non_event_date_before_part_a_end": [
+        132,
+        482
+      ]
+    },
+    "TTCVDC4": {
+      "events": [
+        74,
+        841
+      ],
+      "per_protocol": [
+        56,
+        769
+      ],
+      "prior_infection_censor": [
+        1,
+        3
+      ],
+      "early_case_censor": [
+        0,
+        0
+      ],
+      "non_event_date_before_part_a_end": [
+        116,
+        395
+      ],
+      "recorded_days_from_assignment": [
+        2201654,
+        2106766
+      ],
+      "days_from_first_injection": [
+        2201495,
+        2106672
+      ]
+    },
+    "TTCVDC5": {
+      "events": [
+        74,
+        841
+      ],
+      "per_protocol": [
+        56,
+        769
+      ],
+      "prior_infection_censor": [
+        1,
+        3
+      ],
+      "early_case_censor": [
+        0,
+        0
+      ],
+      "non_event_date_before_part_a_end": [
+        116,
+        395
+      ]
+    },
+    "table10": {
+      "printed": [
+        14297,
+        14164
+      ],
+      "printed_total": 28451,
+      "from_mitt_minus_exclusions": [
+        14287,
+        14164
+      ],
+      "finding": "The FDA review, p. 39, Table 10 prints 14,297, but 14,746 minus 459 is 14,287. The listed grand total, Table 15 and the participant file support 14,287. This is consistent with a transcription error."
+    }
+  },
+  "ae_dates": {
+    "day0_earlier_clock_time_rows": [
+      69,
+      70
+    ],
+    "day0_earlier_serious_rows": [
+      0,
+      0
+    ],
+    "day0_ae_without_time": [
+      51,
+      48
+    ],
+    "incomplete_rows": [
+      43,
+      48
+    ],
+    "incomplete_serious_rows": [
+      2,
+      2
+    ],
+    "incomplete_reaction_rows": [
+      1,
+      1
+    ],
+    "blank_term_rows": [
+      11,
+      12
+    ],
+    "predose_rows": [
+      0,
+      3
+    ],
+    "after_cutoff_rows": [
+      60,
+      56
+    ],
+    "outside_subject_file": 8
+  },
+  "methods": [
+    "Count people once per endpoint by assigned arm. The primary day-zero population includes every valid randomization with a first injection date, irrespective of baseline infection, completion or adherence. The per-protocol split uses PPROTFL. The disjoint reasons apply baseline exclusions then the order of FDA Table 10. Reasons can overlap in source records. Postrandomization events can affect whether a second dose is given.",
+    "The randomization sensitivity starts at RANDDT. Undosed participants lack ADTTEA follow-up. Their available records are shown without imputing COVID status. Eight records flagged RANDFL=N involve enrollment issues including duplicate enrollment. The multi sensitivity counts dosed records, including five invalid entries, rather than distinct participants. Assignment and actual treatment differ. As received uses EX first injection product where recorded. Trial safety uses TRT01A, which can reflect either blinded injection, and AP01SEDT.",
+    "Day zero is the first injection date, including its whole calendar day. AE uses AECAT=ADVERSE EVENT from raw AE. SAE includes any AESER=Y, including reaction records. The extended count includes AE-file REACTOGENICITY, not the complete diary. Missing onset dates are excluded. Upper counts include each possibly affected participant with any undated row even if it is blank. The clock sensitivity removes recorded earlier times that day. Unsolicited events and serious events had different collection windows.",
+    "Blinded follow-up through AP01EDT capped at 26 March 2021 includes both boundaries. This common endpoint differs from the longer safety collection for some participants. To-unblind instead stops the day before UBLDDT or at earlier death, exit or cutoff. To-accidental also stops before an accidental-unblinding deviation. No-external stops before outside vaccine and omits one impossible pre-dose ordering.",
+    "The all window runs through 26 March and includes open-label data and deaths reported after exit. Exposure changes and incomplete ascertainment limit interpretation. Tail adds all available post-cutoff dates through extraction, with no equal surveillance assumed. The dated case file itself ends on 26 March.",
+    "Cases and severe cases are adjudicated ADEFF COVIDA and COVIDSVA onset dates. We count all such records in each window without imposing a dose-two delay or censoring earlier infection. ADTTEA TTCVDC4 counts cases from dose one with earlier infection censoring. Its STARTDT and AVAL run from assignment, adding 159 vs 94 pre-dose days. Our case days start on the injection date. TTCVDC1 also requires 14 days after dose two. TTCVDC5 starts at assignment but covers only dosed participants. Cases may differ from trial endpoints.",
+    "Days include entry and last observed date capped at study exit, including for open-label person-time. Case days stop on the first symptomatic case, otherwise at the window boundary. Counts are descriptive. A day without an event in these files cannot establish absence of disease. No independent adjudication or verification against vital registries was possible."
+  ],
+  "sources": [
+    {
+      "title": "FDA review · Tables 10 and 15",
+      "url": "https://www.fda.gov/media/156342/download#page=39"
+    },
+    {
+      "title": "Part A plan · populations, timing and safety",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/27/NCT04470427/SAP_001.pdf#page=22"
+    },
+    {
+      "title": "Reviewer guide · enrollment issues and overlap",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342435932"
+    },
+    {
+      "title": "Adjudicated time-to-event rules · pp. 19–20",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342433532"
+    },
+    {
+      "title": "P301 S3 · ADSL",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732"
+    },
+    {
+      "title": "P301 S3 · DM",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343215932"
+    },
+    {
+      "title": "P301 S3 · AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343371932"
+    },
+    {
+      "title": "P301 S3 · ADEFF",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342603932"
+    },
+    {
+      "title": "P301 S3 · ADTTEA",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342515132"
+    },
+    {
+      "title": "P301 S3 · EX",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342601532"
+    },
+    {
+      "title": "P301 S3 · DV",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342565532"
+    },
+    {
+      "title": "P301 S3 · ADDV",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342599132"
+    },
+    {
+      "title": "P301 S3 · ADSLSF",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342582332"
+    }
+  ],
+  "digests": {
+    "adsl": "55a6f0ec8fcc6000861156ddd3517b6450593503f3ec8b498c8b09253e2e31ef",
+    "dm": "13c95339598bda9c92c674167a76bcbd2c8b94427537f486f4f3456a8650a5bf",
+    "ae": "e240bd635f082e250dc40f2b3b118936d67fd3e2fb21cdc3ca51d9c512a70d88",
+    "adeff": "116f2a83db5f73c2eb6f2c81f982fb0b27bf4bce09d8604924e17457b2125d61",
+    "adttea": "3d38419f96b3fbd2ed001f3e5dfac42b967fb5cc4488ac8ba8a82349154fd6d3",
+    "ex": "6a10a9e4a2a64cfb44c15326b340942a4b3afcd0b08cdb45d4e3aec27c41f4b5",
+    "dv": "dd3c168811a64a1c16dacb67d130b7a6594e8e93739a8d01ba39104a69f79843",
+    "addv": "864d7f15827538ad58442f804a7922f8fac23399f4cb1611ef83db735720f3ae",
+    "adslsf": "5ba76991eca05f1dd4d91ffae539d64584c188745bf6568395519375fa460eb0"
+  }
+}

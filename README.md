@@ -8,6 +8,8 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
+[Recalculate trial outcomes from day 0](https://djsho.eu/covid19/trial-day-zero/). Compare all dosed participants, those included and those excluded. Inspect adverse events, deaths, protocol deviations and how observation ended. The [methods and reproduction steps](research/docs/TRIAL_DAY_ZERO.md) distinguish individual record checks from aggregate calculations.
+
 [Review vaccine trial data](https://djsho.eu/covid19/trial-data/). Compare clinical measurements, adverse-event counts, case definitions and deaths for Pfizer, Moderna and AstraZeneca. The [file inventory](https://djsho.eu/covid19/trial-data/#files) distinguishes testable data from unavailable or unreviewed sources. The [reproduction guide](research/docs/TRIAL_NUMBERS.md) describes the checks and gaps.
 
 [Inspect synthetic data checks](https://djsho.eu/covid19/synthetic/) across 38 files. Follow one seeded sequence through the published albumin tables, compare alternative seeds and test how much the result depends on the selected rows. The [offline screening instructions](research/docs/SYNTHETIC.md) explain the checks and limits.

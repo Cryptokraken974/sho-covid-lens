@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "trial-day-zero": {
+        "title": "Vaccine trials from day 0",
+        "summary": "First-dose events, exclusions, deviations, censoring and unblinding.",
+        "question": "Can the source change the cohort, event counts or follow-up available from day 0?",
+    },
     "trial-data": {
         "title": "Vaccine trial data audit",
         "summary": "Pfizer, Moderna and AstraZeneca clinical files and outcome reconciliation.",

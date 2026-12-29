@@ -16,6 +16,7 @@ import papers
 import fauci
 import synthetic
 import trial_data
+import trial_day_zero
 import mortality
 import respiratory
 from visuals import (
@@ -39,13 +40,15 @@ OUT = HERE.parent / "dist" / "covid19"
 BASE = "/covid19/"
 ORIGIN = "https://djsho.eu"
 GIT = "https://github.com/Cryptokraken974/sho-covid-lens"
-EDITION = "28 Dec 2026"
+EDITION = "29 Dec 2026"
 ASSETS = (
     "mark.svg",
     "main.css",
     "main.js",
     "trial-data.css",
     "trial-data.js",
+    "trial-day-zero.css",
+    "trial-day-zero.js",
     "synthetic.css",
     "synthetic.js",
     "fauci.js",
@@ -185,6 +188,8 @@ def sheet(path, title, description, content, active=""):
         if path.startswith("flu/")
         else ""
     )
+    if path == "trial-day-zero/":
+        flu_css += f'<link rel="stylesheet" href="{BASE}trial-day-zero.css?v={version}"><script defer src="{BASE}trial-day-zero.js?v={version}"></script>'
     if path == "trial-data/":
         flu_css += f'<link rel="stylesheet" href="{BASE}synthetic.css?v={version}"><link rel="stylesheet" href="{BASE}trial-data.css?v={version}"><script defer src="{BASE}trial-data.js?v={version}"></script>'
     if path == "synthetic/":
@@ -277,7 +282,7 @@ def home():
 <p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks
 <a class="source-jump" href="{BASE}papers/#library">{icon("Papers")} Browse all sources {icon("arrow")}</a></p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
-<div class="featured-reviews"><a class="focus-fauci focus-trials" href="{BASE}trial-data/"><span>Clinical records</span><strong>Vaccine trial data audit</strong><small>Pfizer · Moderna · AstraZeneca</small>{icon("arrow")}</a><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+<div class="featured-reviews"><a class="focus-fauci focus-day" href="{BASE}trial-day-zero/"><span>Day 0 · New analysis</span><strong>Vaccine trials from day 0</strong><small>Exclusions · Safety · Efficacy</small>{icon("arrow")}</a><a class="focus-fauci focus-trials" href="{BASE}trial-data/"><span>Clinical records</span><strong>Vaccine trial data audit</strong><small>Pfizer · Moderna · AstraZeneca</small>{icon("arrow")}</a><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
 <div class="lib-head"><h2>Research library</h2>
 <div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
@@ -466,6 +471,7 @@ def build():
     assert {r["verdict"] for r in records} == set(labels)
     index = {r["id"]:r["title"] for r in reports}
     index["trial-data"]=trial_data.TITLE
+    index["trial-day-zero"]=trial_day_zero.TITLE
     index.update(synthetic=synthetic.TITLE,fauci=fauci.TITLE,flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
     entries=catalogue()
     if not entries or any(set(p["reports"])-set(index) for p in entries):
@@ -528,6 +534,8 @@ def build():
     ]
     search_index = [dict(section="explorer", id="trial-data", title=trial_data.TITLE,
                         meta="Clinical data integrity", keywords="Pfizer Moderna AstraZeneca vaccine trials random sequence synthetic lab measurements deaths adverse events efficacy missing files C4591001 P301 AZD1222"),
+                    dict(section="explorer", id="trial-day-zero", title=trial_day_zero.TITLE,
+                        meta="Exclusions, unblinding and clinical outcomes", keywords="C4591001 P301 COVE D8110C00001 Pfizer Moderna AstraZeneca vaccine day 0 protocol deviations exclusions withdrawals adverse events death placebo timing censoring efficacy safety unblinding crossover"),
                     dict(section="explorer", id="synthetic", title=synthetic.TITLE,
                         meta="Numerical forensics", keywords="synthetic fabrication fabricated fraud generated random numbers PRNG Python NumPy PubBug spreadsheet albumin MIS-C seed 42 10.1371/journal.pone.0313843")] + fauci.search_entries() + search_index
     search_index += [
@@ -625,6 +633,9 @@ def build():
     sheet("trial-data/", trial_data.TITLE, "Explore Pfizer, Moderna and AstraZeneca trial disclosures, clinical outcomes, numerical checks and missing files.",
           trial_data.page() + '<div class="wrap">' + source_panel("trial-data",by_report["trial-data"]) + '</div>')
     trial_data.export(OUT / "trial-data")
+    sheet("trial-day-zero/", trial_day_zero.TITLE, "Compare dated trial outcomes from the first dose, inspect eligibility rules and follow participants through unblinding.",
+          trial_day_zero.page() + '<div class="wrap">' + source_panel("trial-day-zero",by_report["trial-day-zero"]) + '</div>')
+    trial_day_zero.export(OUT / "trial-day-zero")
     subprocess.run(
         ["python3", "scripts/claims_archive.py", str(OUT.parent / "tables")],
         cwd=RESEARCH,

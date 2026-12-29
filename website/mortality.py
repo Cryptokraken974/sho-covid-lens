@@ -171,7 +171,7 @@ def explorer(base, git, version):
     </section></div>
     <section class="viz mx-methods">
     <div class="flex between"><div class="flag">{icon("info")} How to read this</div><a id="mx-source" rel="noopener noreferrer" target="_blank"></a></div>
-    <p id="mx-note"></p><details><summary>Who was counted and how?</summary><p id="mx-methodology"></p><p id="mx-overlap"></p>
+    <p id="mx-note"></p><p><a href="{base}trial-day-zero/">Review trial exclusions and day 0 outcomes {icon("arrow")}</a></p><details><summary>Who was counted and how?</summary><p id="mx-methodology"></p><p id="mx-overlap"></p>
     <a href="{git}/blob/main/research/docs/EXPLORER.md">Calculations and sources {icon("link")}</a></details>
     <div class="flex between"><a href="{base}reports/dcci-follow-up/">Check follow-up {icon("arrow")}</a>
     <a href="{base}papers/?report=mortality#submit">Submit a paper {icon("arrow")}</a></div></section></div></div>

@@ -1,0 +1,760 @@
+{
+  "trial": "D8110C00001",
+  "order": [
+    "AZD1222",
+    "Placebo"
+  ],
+  "rows": [
+    {
+      "label": "All dosed · blinded",
+      "window": "Day 0 to unblinding",
+      "group": "By assignment",
+      "n": [
+        21583,
+        10797
+      ],
+      "cases": [
+        374,
+        370
+      ],
+      "ae": null,
+      "sae": null,
+      "deaths": null,
+      "note": "All baseline antibody groups. Stop at unblinding, outside vaccination, exit or 30 Jul 2021. Published rates of 59.7 vs 129.3 per 1,000 person-years imply 53.8% lower incidence.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=15",
+      "years": null,
+      "recalculated": {
+        "cases": {
+          "percent": [
+            1.73285,
+            3.42688
+          ],
+          "risk_ratio": 0.505663,
+          "difference_per_10000": -169.403,
+          "crude_reduction_pct": 49.434,
+          "published_rates_per_1000_person_years": [
+            59.7,
+            129.3
+          ],
+          "reduction_from_rounded_rates_pct": 53.828,
+          "published_adjusted_ve_pct_with_ci95": [
+            53.9,
+            46.7,
+            60.1
+          ]
+        }
+      }
+    },
+    {
+      "label": "Keep unblinded follow-up",
+      "window": "Day 0 to outside dose",
+      "group": "By assignment",
+      "n": [
+        21583,
+        10797
+      ],
+      "cases": [
+        571,
+        408
+      ],
+      "ae": null,
+      "sae": null,
+      "deaths": null,
+      "note": "Same starting cohort. Stop at outside vaccination, exit or 30 Jul 2021. Unequal follow-up changes the result. Rates of 47.7 vs 120.9 per 1,000 person-years imply 60.5% lower incidence.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=15",
+      "years": null,
+      "recalculated": {
+        "cases": {
+          "percent": [
+            2.6456,
+            3.77883
+          ],
+          "risk_ratio": 0.700112,
+          "difference_per_10000": -113.323,
+          "crude_reduction_pct": 29.989,
+          "published_rates_per_1000_person_years": [
+            47.7,
+            120.9
+          ],
+          "reduction_from_rounded_rates_pct": 60.546,
+          "published_adjusted_ve_pct_with_ci95": [
+            59.7,
+            54.2,
+            64.5
+          ]
+        }
+      }
+    },
+    {
+      "label": "Early cases",
+      "window": "<15 days after dose 1",
+      "group": "By assignment",
+      "n": [
+        21583,
+        10797
+      ],
+      "cases": [
+        96,
+        45
+      ],
+      "ae": null,
+      "sae": null,
+      "deaths": null,
+      "note": "Table 9 combines early days. Trial Day 1 is injection day. Adjusted efficacy was −6.7% (95% CI −51.9 to 25.1). Infection could have preceded vaccination.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=15",
+      "years": null,
+      "recalculated": {
+        "cases": {
+          "percent": [
+            0.44479,
+            0.41678
+          ],
+          "risk_ratio": 1.06721,
+          "difference_per_10000": 2.801,
+          "crude_reduction_pct": -6.721,
+          "published_rates_per_1000_person_years": [
+            116.9,
+            109.6
+          ],
+          "reduction_from_rounded_rates_pct": -6.661,
+          "published_adjusted_ve_pct_with_ci95": [
+            -6.7,
+            -51.9,
+            25.1
+          ]
+        }
+      }
+    },
+    {
+      "label": "After the first injection",
+      "window": "First 28 days",
+      "group": "By treatment received",
+      "n": [
+        21587,
+        10793
+      ],
+      "cases": null,
+      "ae": [
+        9315,
+        2695
+      ],
+      "sae": [
+        59,
+        39
+      ],
+      "deaths": null,
+      "note": "Unsolicited events through 28 days after dose one. Stop at unblinding or outside vaccination. Two vs five participants had events with fatal outcomes. Exact death dates are unavailable.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=7",
+      "years": null,
+      "recalculated": {
+        "ae": {
+          "percent": [
+            43.15097,
+            24.96989
+          ],
+          "risk_ratio": 1.72812,
+          "difference_per_10000": 1818.108
+        },
+        "sae": {
+          "percent": [
+            0.27331,
+            0.36135
+          ],
+          "risk_ratio": 0.756375,
+          "difference_per_10000": -8.803
+        }
+      }
+    },
+    {
+      "label": "After either injection",
+      "window": "28 days per dose",
+      "group": "By treatment received",
+      "n": [
+        21587,
+        10793
+      ],
+      "cases": null,
+      "ae": [
+        11167,
+        3798
+      ],
+      "sae": [
+        109,
+        57
+      ],
+      "deaths": null,
+      "note": "Participants counted once across both unsolicited event windows through 30 Jul 2021. Includes dose one. Stop at unblinding or outside vaccination.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=7",
+      "years": null,
+      "recalculated": {
+        "ae": {
+          "percent": [
+            51.73021,
+            35.18947
+          ],
+          "risk_ratio": 1.470048,
+          "difference_per_10000": 1654.073
+        },
+        "sae": {
+          "percent": [
+            0.50493,
+            0.52812
+          ],
+          "risk_ratio": 0.956096,
+          "difference_per_10000": -2.319
+        }
+      }
+    },
+    {
+      "label": "Primary data cut · first dose",
+      "window": "First 28 days",
+      "group": "By treatment received",
+      "n": [
+        21587,
+        10792
+      ],
+      "cases": null,
+      "ae": [
+        5736,
+        1926
+      ],
+      "sae": null,
+      "deaths": null,
+      "note": "Registry outcome 2, primary analysis. One placebo record was later restored. The July table also reports many more unsolicited events in both arms.",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results",
+      "years": null,
+      "recalculated": {
+        "ae": {
+          "percent": [
+            26.57155,
+            17.84655
+          ],
+          "risk_ratio": 1.48889,
+          "difference_per_10000": 872.499
+        }
+      }
+    },
+    {
+      "label": "Seronegative at baseline",
+      "window": "Day 0 to unblinding",
+      "group": "By assignment",
+      "n": [
+        20589,
+        10300
+      ],
+      "cases": [
+        287,
+        303
+      ],
+      "ae": null,
+      "sae": null,
+      "deaths": null,
+      "note": "Through 5 Mar 2021 or earlier unblinding, outside vaccination or exit. Includes those without a second dose. Adjusted efficacy was 54.47%.",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results",
+      "years": null,
+      "recalculated": {
+        "cases": {
+          "percent": [
+            1.39395,
+            2.94175
+          ],
+          "risk_ratio": 0.47385,
+          "difference_per_10000": -154.78,
+          "crude_reduction_pct": 52.615,
+          "published_adjusted_ve_pct_with_ci95": [
+            54.47,
+            46.48,
+            61.26
+          ]
+        }
+      }
+    },
+    {
+      "label": "Original primary endpoint",
+      "window": "≥15 days after dose 2",
+      "group": "By assignment",
+      "n": [
+        17662,
+        8550
+      ],
+      "cases": [
+        73,
+        130
+      ],
+      "ae": null,
+      "sae": null,
+      "deaths": null,
+      "note": "Same March cutoff. Two doses, baseline seronegative, still followed and no earlier confirmed illness. Adjusted efficacy was 73.98%.",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results",
+      "years": null,
+      "recalculated": {
+        "cases": {
+          "percent": [
+            0.41332,
+            1.52047
+          ],
+          "risk_ratio": 0.271835,
+          "difference_per_10000": -110.715,
+          "crude_reduction_pct": 72.816,
+          "published_adjusted_ve_pct_with_ci95": [
+            73.98,
+            65.34,
+            80.47
+          ]
+        }
+      }
+    },
+    {
+      "label": "Primary safety analysis",
+      "window": "Day 0 to 5 Mar 2021",
+      "group": "By treatment received",
+      "n": [
+        21587,
+        10792
+      ],
+      "cases": null,
+      "ae": null,
+      "sae": null,
+      "deaths": [
+        7,
+        7
+      ],
+      "note": "Participants with fatal adverse events through the primary analysis. Seven vs nine fatal events involved seven people per arm.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf#page=32",
+      "years": null,
+      "recalculated": {
+        "deaths": {
+          "percent": [
+            0.03243,
+            0.06486
+          ],
+          "risk_ratio": 0.499931,
+          "difference_per_10000": -3.244
+        }
+      }
+    },
+    {
+      "label": "Full study follow-up",
+      "window": "Day 0 through study end",
+      "group": "By treatment received",
+      "n": [
+        21587,
+        10793
+      ],
+      "cases": null,
+      "ae": null,
+      "sae": [
+        1039,
+        467
+      ],
+      "deaths": [
+        62,
+        33
+      ],
+      "note": "Through 21 Mar 2023 including after unblinding and outside vaccination. Only 71.8% completed follow-up. Deaths include all causes. Serious events are overall two-year table counts.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf#page=8",
+      "years": [
+        37311,
+        17297
+      ],
+      "recalculated": {
+        "sae": {
+          "percent": [
+            4.81308,
+            4.32688
+          ],
+          "risk_ratio": 1.112368,
+          "difference_per_10000": 48.62,
+          "people_per_1000_person_years": [
+            27.847,
+            26.9989
+          ],
+          "people_per_person_year_ratio": 1.031413
+        },
+        "deaths": {
+          "percent": [
+            0.28721,
+            0.30575
+          ],
+          "risk_ratio": 0.93935,
+          "difference_per_10000": -1.854,
+          "people_per_1000_person_years": [
+            1.6617,
+            1.9078
+          ],
+          "people_per_person_year_ratio": 0.870987
+        }
+      }
+    }
+  ],
+  "audit": [
+    {
+      "title": "Who enters the comparison?",
+      "text": "Of 32,450 randomized, 51 vs 19 had no recorded first dose. All 32,380 in the dosed set enter the broad case count. Four placebo assignments move to the vaccine arm for safety.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf#page=3"
+    },
+    {
+      "title": "Missed second doses",
+      "text": "At six months 813 vs 843 missed dose two. Protocol deviations accounted for 65 vs 58 and adverse events for 284 vs 170. These participants remain in the broad first-dose analysis.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf#page=3"
+    },
+    {
+      "title": "When the rules changed",
+      "text": "September 2020 already excluded early cases from the primary endpoint. October named the fully vaccinated group. The 14 December amendment added censoring at unblinding, the day eligible participants began learning their assignment.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/Prot_000.pdf#page=113"
+    },
+    {
+      "title": "A documented exclusion",
+      "text": "One participant enrolled at two sites received four doses. The analysis plan excluded that person from efficacy and safety analyses. The separate deviation log and linked outcomes are unavailable.",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=31"
+    },
+    {
+      "title": "Unblinding changes follow-up",
+      "text": "By July, 94.3% vs 94.6% of the fully vaccinated blinded analysis group had been unblinded or vaccinated elsewhere. Final median safety follow-up before outside vaccination was 328 vs 100 days.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf#page=4"
+    },
+    {
+      "title": "Person-time discrepancy",
+      "text": "Table 5 lists 4,171 placebo participants with events and 1,470 person-years. That gives 2.84 per year versus 1.19 printed. All four checked placebo rates conflict with that header. The true denominator remains unresolved.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=9"
+    },
+    {
+      "title": "Records changed",
+      "text": "The six-month report removed one duplicate and reinstated one placebo record. First-dose adverse event totals rose by 3,579 vs 769 people across releases. Aggregate tables cannot separate later reporting, recoding and changes in follow-up.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=7"
+    },
+    {
+      "title": "Flow counts need reconciliation",
+      "text": "At six months, 10,816 placebo assignments minus 8,528 included gives 2,288 excluded. Figure 1 prints 2,285. The two-year vaccine diagram shows 812 missing dose two where subtraction gives 813.",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf#page=3"
+    }
+  ],
+  "scope": "US, Chile and Peru. Aggregate counts. Day 0 is trial Day 1. The source labels early cases as less than 15 days after dose one. Exact daily data, untreated outcomes and time of death cannot be reconstructed.",
+  "methods": "Cases are symptomatic RT-PCR-confirmed COVID-19. Crude reduction equals 100 × (1 − ratio of observed proportions). Censoring changes observed time. Rounded incidence rates and published adjusted estimates are shown separately. No independent reproduction of adjusted models. Event categories and periods overlap.",
+  "flow": {
+    "randomized": [
+      21634,
+      10816
+    ],
+    "first": [
+      21583,
+      10797
+    ],
+    "second": [
+      20770,
+      9954
+    ],
+    "untreated": [
+      51,
+      19
+    ],
+    "dosed_by_receipt": [
+      21587,
+      10793
+    ],
+    "no_second": [
+      813,
+      843
+    ],
+    "no_second_deviation": [
+      65,
+      58
+    ],
+    "no_second_adverse_event": [
+      284,
+      170
+    ],
+    "no_second_death_reason": [
+      2,
+      3
+    ],
+    "hold_delayed_second_by_receipt": [
+      516,
+      259
+    ],
+    "fully_vaccinated_blinded_july": [
+      17617,
+      8528
+    ],
+    "reported_excluded": [
+      4017,
+      2285
+    ],
+    "reported_no_second_final": [
+      812,
+      843
+    ],
+    "expected_excluded": [
+      4017,
+      2288
+    ],
+    "july_overlapping_reasons": {
+      "unblinded_or_outside_vaccine_early": [
+        2206,
+        920
+      ],
+      "baseline_status": [
+        950,
+        460
+      ],
+      "fewer_than_two_doses": [
+        864,
+        862
+      ],
+      "short_followup": [
+        124,
+        99
+      ],
+      "early_confirmed": [
+        75,
+        74
+      ]
+    },
+    "fully_vaccinated_allow_unblinding_july": [
+      19569,
+      8868
+    ],
+    "completed": [
+      16099,
+      7213
+    ],
+    "lost": [
+      3431,
+      1831
+    ],
+    "source": "Manual readings from both Figure 1 diagrams, checked against final registry milestones. Dose-two reasons use July 2021. Reasons may change across releases. The final figure gives 283 vs 170 for adverse events."
+  },
+  "censored": {
+    "march_unblind_or_outside": [
+      6100,
+      3253
+    ],
+    "march_fully_vaccinated": [
+      17662,
+      8550
+    ],
+    "july_unblind_or_outside": [
+      16606,
+      8065
+    ],
+    "july_fully_vaccinated": [
+      17617,
+      8528
+    ],
+    "july_safety_median_days_to_outside": [
+      228,
+      103
+    ],
+    "final_safety_median_days_to_outside": [
+      328,
+      100
+    ],
+    "final_unblinded": 29478,
+    "final_safety_median_days": [
+      714,
+      710
+    ],
+    "published_sensitivity": "July fully vaccinated, retain unblinded time until outside vaccination. Table 11 gives 65.05% unweighted, 61.7% standardized inverse-censoring weights, 53.4% and 55.2% with truncated weights. Different estimators and populations limit comparison with day 0."
+  },
+  "table3_fatal_ae_people": {
+    "first_dose": [
+      2,
+      5
+    ],
+    "either_dose": [
+      3,
+      5
+    ]
+  },
+  "release_difference": {
+    "first_dose_ae_people": [
+      3579,
+      769
+    ],
+    "safety_population": [
+      0,
+      1
+    ],
+    "followup_note": "The March and July analyses have different cutoffs. The counts do not identify which events changed."
+  },
+  "table5": {
+    "printed_person_years": [
+      12190,
+      1470
+    ],
+    "rates": {
+      "Any AE": {
+        "people": [
+          12062,
+          4171
+        ],
+        "printed_per_year": [
+          0.99,
+          1.19
+        ],
+        "calculated_per_year": [
+          0.99,
+          2.84
+        ],
+        "compatible_with_rounding": [
+          true,
+          false
+        ]
+      },
+      "Any SAE": {
+        "people": [
+          353,
+          121
+        ],
+        "printed_per_year": [
+          0.03,
+          0.03
+        ],
+        "calculated_per_year": [
+          0.03,
+          0.08
+        ],
+        "compatible_with_rounding": [
+          true,
+          false
+        ]
+      },
+      "Any MAAE": {
+        "people": [
+          3162,
+          1135
+        ],
+        "printed_per_year": [
+          0.26,
+          0.32
+        ],
+        "calculated_per_year": [
+          0.26,
+          0.77
+        ],
+        "compatible_with_rounding": [
+          true,
+          false
+        ]
+      },
+      "Any AESI": {
+        "people": [
+          932,
+          528
+        ],
+        "printed_per_year": [
+          0.08,
+          0.15
+        ],
+        "calculated_per_year": [
+          0.08,
+          0.36
+        ],
+        "compatible_with_rounding": [
+          true,
+          false
+        ]
+      }
+    },
+    "note": "Both PDFs match. The placebo header and rates conflict. No denominator was substituted."
+  },
+  "sources": [
+    {
+      "title": "ClinicalTrials.gov · NCT04516746",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results"
+    },
+    {
+      "title": "September 2020 · Protocol §9.4.1",
+      "url": "https://docs.house.gov/meetings/IF/IF02/20200930/111063/HHRG-116-IF02-20200930-SD010.pdf#page=69"
+    },
+    {
+      "title": "Protocol amendments · pp. 113–118",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/Prot_000.pdf#page=113"
+    },
+    {
+      "title": "Analysis plan · §§5, 6, 9.2, 16, 18",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=31"
+    },
+    {
+      "title": "Primary analysis · Figure 1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/PMC8522798.1.pdf#page=5"
+    },
+    {
+      "title": "Primary supplement · Table S2",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf#page=32"
+    },
+    {
+      "title": "Six months · Figure 1 and Table 1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf#page=3"
+    },
+    {
+      "title": "Six months · Tables 2, 3, 5, 9, 11",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=7"
+    },
+    {
+      "title": "Two years · Figure 1 and Table 1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf#page=6"
+    },
+    {
+      "title": "Two years · Table S3",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip"
+    }
+  ],
+  "files": [
+    {
+      "file": "az-supplement.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf",
+      "sha256": "87f2b6ddff5612150e49b384dda42642da1daae0b01dac5d7f51ad55f2ccb65b"
+    },
+    {
+      "file": "az-six-months.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/PMC9479753.1.pdf",
+      "sha256": "0efe5e9fecca2f22cebc483ba88f7a37404bbdb51dc0e6be9f51b07220b7066b"
+    },
+    {
+      "file": "az-followup.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf",
+      "sha256": "dbf4db803b087fa66b264d97f71ee3f851dc7cc647027fb4a62dc1c3e6e5625b"
+    },
+    {
+      "file": "az-extra.zip",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip",
+      "sha256": "d0a623df0e99d3a26f0f2850a020d07837fd6c31a99235e63b95cee91879034d"
+    },
+    {
+      "file": "az-us-sap.pdf",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf",
+      "sha256": "af2374b6153a2027965cb11a2f0a48c6b24bdc66034db2230df4d56641fd0544"
+    },
+    {
+      "file": "NCT04516746.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04516746",
+      "sha256": "dc867f67db9a2cdbb153e1cd282d4b56987c29dc8c320092d869e1e341f0619b"
+    },
+    {
+      "file": "az-primary.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/PMC8522798.1.pdf",
+      "sha256": "e61d731f4dce11d2eb80b884dbd22977e7b01fdd9e4c9f0175c3e7945d83c32e"
+    },
+    {
+      "file": "am2.pdf",
+      "url": "https://docs.house.gov/meetings/IF/IF02/20200930/111063/HHRG-116-IF02-20200930-SD010.pdf",
+      "sha256": "e408f4885908745fa95b7b687b977f1ad93ed2ca1851505462e782876970c275"
+    },
+    {
+      "file": "am6.pdf",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/Prot_000.pdf",
+      "sha256": "92dab4ba5b313d682216fd9efd4a86e63bc227f8a2f8d07cfc92c89e561b3a51"
+    },
+    {
+      "file": "jci149.pdf",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf",
+      "sha256": "a0112c12c5cd1015fd0d5c6f7b602701cfd0507276788b79ee7c11b924892935"
+    },
+    {
+      "file": "journal.pdf",
+      "url": "https://www.jci.org/articles/view/160565/sd/pdf/render/3",
+      "sha256": "a0112c12c5cd1015fd0d5c6f7b602701cfd0507276788b79ee7c11b924892935"
+    }
+  ]
+}

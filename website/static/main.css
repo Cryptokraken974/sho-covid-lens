@@ -1018,9 +1018,12 @@ p.lead {
 
 .featured-reviews .focus-trials{background:#ffefd9;border-color:#f6dcb7;color:#6b391c}
 .featured-reviews .focus-trials span{color:#8a491a}
-.featured-reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:16px 0 22px}
+.featured-reviews .focus-day{background:#084743;color:#fff;border-color:#084743}
+.featured-reviews .focus-day span,.featured-reviews .focus-day small{color:#bbf6df}
+.featured-reviews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:16px 0 22px}
 .featured-reviews .focus-fauci{margin:0;display:grid;grid-template-columns:1fr 22px;gap:3px;align-content:center}
 .featured-reviews .focus-fauci svg{grid-area:1/2/4/3}
 .featured-reviews .focus-synthetic{background:#e8eefc;border-color:#cddcf7;color:#163d67}
 .featured-reviews .focus-synthetic span{color:#345c97}
-@media (max-width:850px){.featured-reviews{grid-template-columns:1fr;gap:9px}}
+@media (max-width:1100px){.featured-reviews{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.featured-reviews{grid-template-columns:1fr;gap:9px}}

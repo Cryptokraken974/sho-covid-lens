@@ -1,0 +1,496 @@
+{
+  "Pfizer": [
+    {
+      "n": 23161,
+      "person_days": 3154828,
+      "deaths": 16,
+      "rate_per_100k_years": 185.24,
+      "points": [
+        {
+          "day": 0,
+          "at_risk": 23161,
+          "person_days": 23161,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 6,
+          "at_risk": 23151,
+          "person_days": 162070,
+          "deaths": 1,
+          "km_per_100k": 4.3193
+        },
+        {
+          "day": 13,
+          "at_risk": 23096,
+          "person_days": 323799,
+          "deaths": 1,
+          "km_per_100k": 4.3193
+        },
+        {
+          "day": 27,
+          "at_risk": 23019,
+          "person_days": 646719,
+          "deaths": 1,
+          "km_per_100k": 4.3193
+        },
+        {
+          "day": 55,
+          "at_risk": 22707,
+          "person_days": 1288371,
+          "deaths": 3,
+          "km_per_100k": 13.0536
+        },
+        {
+          "day": 83,
+          "at_risk": 21167,
+          "person_days": 1904086,
+          "deaths": 5,
+          "km_per_100k": 22.236
+        },
+        {
+          "day": 111,
+          "at_risk": 17550,
+          "person_days": 2448151,
+          "deaths": 11,
+          "km_per_100k": 53.3793
+        },
+        {
+          "day": 139,
+          "at_risk": 11501,
+          "person_days": 2857206,
+          "deaths": 15,
+          "km_per_100k": 82.7306
+        },
+        {
+          "day": 167,
+          "at_risk": 4589,
+          "person_days": 3076339,
+          "deaths": 16,
+          "km_per_100k": 92.2967
+        }
+      ],
+      "ends": {
+        "Death": 16,
+        "Before unblinding": 20450,
+        "Study exit": 327,
+        "Data cutoff": 2368,
+        "Before period two": 0
+      },
+      "unblinded": 20450,
+      "unblind_first_28": 71,
+      "period_two_dose": 0,
+      "later_dose_before_unblind_or_no_date": 0,
+      "deaths_after_blind_before_unmasking": 0,
+      "deaths_since_unmasking": 3,
+      "deaths_since_later_dose": 0,
+      "deaths_through_cut": 19
+    },
+    {
+      "n": 23159,
+      "person_days": 3107128,
+      "deaths": 15,
+      "rate_per_100k_years": 176.328,
+      "points": [
+        {
+          "day": 0,
+          "at_risk": 23159,
+          "person_days": 23159,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 6,
+          "at_risk": 23149,
+          "person_days": 162057,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 13,
+          "at_risk": 23143,
+          "person_days": 324077,
+          "deaths": 1,
+          "km_per_100k": 4.32
+        },
+        {
+          "day": 27,
+          "at_risk": 23047,
+          "person_days": 647506,
+          "deaths": 2,
+          "km_per_100k": 8.6412
+        },
+        {
+          "day": 55,
+          "at_risk": 22715,
+          "person_days": 1289690,
+          "deaths": 5,
+          "km_per_100k": 21.7772
+        },
+        {
+          "day": 83,
+          "at_risk": 21057,
+          "person_days": 1904034,
+          "deaths": 5,
+          "km_per_100k": 21.7772
+        },
+        {
+          "day": 111,
+          "at_risk": 17362,
+          "person_days": 2443493,
+          "deaths": 12,
+          "km_per_100k": 58.2159
+        },
+        {
+          "day": 139,
+          "at_risk": 11060,
+          "person_days": 2843037,
+          "deaths": 13,
+          "km_per_100k": 64.6451
+        },
+        {
+          "day": 167,
+          "at_risk": 4024,
+          "person_days": 3046713,
+          "deaths": 15,
+          "km_per_100k": 89.9275
+        }
+      ],
+      "ends": {
+        "Death": 15,
+        "Before unblinding": 21011,
+        "Study exit": 470,
+        "Data cutoff": 1663,
+        "Before period two": 0
+      },
+      "unblinded": 21011,
+      "unblind_first_28": 23,
+      "period_two_dose": 19661,
+      "later_dose_before_unblind_or_no_date": 0,
+      "deaths_after_blind_before_unmasking": 0,
+      "deaths_since_unmasking": 4,
+      "deaths_since_later_dose": 2,
+      "deaths_through_cut": 19
+    }
+  ],
+  "Moderna": [
+    {
+      "n": 15180,
+      "person_days": 2209664,
+      "deaths": 16,
+      "rate_per_100k_years": 264.475,
+      "points": [
+        {
+          "day": 0,
+          "at_risk": 15180,
+          "person_days": 15180,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 6,
+          "at_risk": 15176,
+          "person_days": 106244,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 13,
+          "at_risk": 15166,
+          "person_days": 212431,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 27,
+          "at_risk": 15119,
+          "person_days": 424469,
+          "deaths": 2,
+          "km_per_100k": 13.1987
+        },
+        {
+          "day": 55,
+          "at_risk": 15017,
+          "person_days": 846046,
+          "deaths": 3,
+          "km_per_100k": 19.8344
+        },
+        {
+          "day": 83,
+          "at_risk": 14737,
+          "person_days": 1263624,
+          "deaths": 5,
+          "km_per_100k": 33.2937
+        },
+        {
+          "day": 111,
+          "at_risk": 13640,
+          "person_days": 1663426,
+          "deaths": 9,
+          "km_per_100k": 60.925
+        },
+        {
+          "day": 139,
+          "at_risk": 9549,
+          "person_days": 1995563,
+          "deaths": 12,
+          "km_per_100k": 87.9794
+        },
+        {
+          "day": 167,
+          "at_risk": 2836,
+          "person_days": 2161490,
+          "deaths": 12,
+          "km_per_100k": 87.9794
+        }
+      ],
+      "ends": {
+        "Death": 16,
+        "Before unblinding": 13664,
+        "Study exit": 395,
+        "Data cutoff": 236,
+        "Before period two": 869
+      },
+      "unblinded": 14486,
+      "unblind_first_28": 0,
+      "period_two_dose": 191,
+      "later_dose_before_unblind_or_no_date": 0,
+      "deaths_after_blind_before_unmasking": 0,
+      "deaths_since_unmasking": 5,
+      "deaths_since_later_dose": 0,
+      "deaths_through_cut": 21,
+      "outside_dose_by_end": 124,
+      "outside_on_or_before_entry": 0,
+      "stop_before_external": {
+        "n": 15180,
+        "person_days": 2206610,
+        "deaths": 16,
+        "rate_per_100k_years": 264.841,
+        "points": [
+          {
+            "day": 0,
+            "at_risk": 15180,
+            "person_days": 15180,
+            "deaths": 0,
+            "km_per_100k": 0.0
+          },
+          {
+            "day": 6,
+            "at_risk": 15176,
+            "person_days": 106244,
+            "deaths": 0,
+            "km_per_100k": 0.0
+          },
+          {
+            "day": 13,
+            "at_risk": 15166,
+            "person_days": 212431,
+            "deaths": 0,
+            "km_per_100k": 0.0
+          },
+          {
+            "day": 27,
+            "at_risk": 15119,
+            "person_days": 424469,
+            "deaths": 2,
+            "km_per_100k": 13.1987
+          },
+          {
+            "day": 55,
+            "at_risk": 15016,
+            "person_days": 846044,
+            "deaths": 3,
+            "km_per_100k": 19.8344
+          },
+          {
+            "day": 83,
+            "at_risk": 14730,
+            "person_days": 1263515,
+            "deaths": 5,
+            "km_per_100k": 33.2987
+          },
+          {
+            "day": 111,
+            "at_risk": 13617,
+            "person_days": 1662995,
+            "deaths": 9,
+            "km_per_100k": 60.9474
+          },
+          {
+            "day": 139,
+            "at_risk": 9505,
+            "person_days": 1994190,
+            "deaths": 12,
+            "km_per_100k": 88.0977
+          },
+          {
+            "day": 167,
+            "at_risk": 2809,
+            "person_days": 2159088,
+            "deaths": 12,
+            "km_per_100k": 88.0977
+          }
+        ]
+      }
+    },
+    {
+      "n": 15166,
+      "person_days": 2165693,
+      "deaths": 15,
+      "rate_per_100k_years": 252.979,
+      "points": [
+        {
+          "day": 0,
+          "at_risk": 15166,
+          "person_days": 15166,
+          "deaths": 0,
+          "km_per_100k": 0.0
+        },
+        {
+          "day": 6,
+          "at_risk": 15162,
+          "person_days": 106142,
+          "deaths": 1,
+          "km_per_100k": 6.5954
+        },
+        {
+          "day": 13,
+          "at_risk": 15153,
+          "person_days": 212242,
+          "deaths": 2,
+          "km_per_100k": 13.1935
+        },
+        {
+          "day": 27,
+          "at_risk": 15114,
+          "person_days": 424133,
+          "deaths": 2,
+          "km_per_100k": 13.1935
+        },
+        {
+          "day": 55,
+          "at_risk": 14963,
+          "person_days": 844775,
+          "deaths": 3,
+          "km_per_100k": 19.8446
+        },
+        {
+          "day": 83,
+          "at_risk": 14656,
+          "person_days": 1260727,
+          "deaths": 5,
+          "km_per_100k": 33.2664
+        },
+        {
+          "day": 111,
+          "at_risk": 13404,
+          "person_days": 1656317,
+          "deaths": 8,
+          "km_per_100k": 54.588
+        },
+        {
+          "day": 139,
+          "at_risk": 8879,
+          "person_days": 1974286,
+          "deaths": 13,
+          "km_per_100k": 98.4918
+        },
+        {
+          "day": 167,
+          "at_risk": 2439,
+          "person_days": 2124488,
+          "deaths": 14,
+          "km_per_100k": 118.0267
+        }
+      ],
+      "ends": {
+        "Death": 15,
+        "Before unblinding": 13492,
+        "Study exit": 635,
+        "Data cutoff": 203,
+        "Before period two": 821
+      },
+      "unblinded": 14275,
+      "unblind_first_28": 0,
+      "period_two_dose": 12646,
+      "later_dose_before_unblind_or_no_date": 2,
+      "deaths_after_blind_before_unmasking": 1,
+      "deaths_since_unmasking": 3,
+      "deaths_since_later_dose": 2,
+      "deaths_through_cut": 19,
+      "outside_dose_by_end": 448,
+      "outside_on_or_before_entry": 1,
+      "stop_before_external": {
+        "n": 15165,
+        "person_days": 2156004,
+        "deaths": 15,
+        "rate_per_100k_years": 254.116,
+        "points": [
+          {
+            "day": 0,
+            "at_risk": 15165,
+            "person_days": 15165,
+            "deaths": 0,
+            "km_per_100k": 0.0
+          },
+          {
+            "day": 6,
+            "at_risk": 15161,
+            "person_days": 106135,
+            "deaths": 1,
+            "km_per_100k": 6.5959
+          },
+          {
+            "day": 13,
+            "at_risk": 15152,
+            "person_days": 212228,
+            "deaths": 2,
+            "km_per_100k": 13.1944
+          },
+          {
+            "day": 27,
+            "at_risk": 15113,
+            "person_days": 424105,
+            "deaths": 2,
+            "km_per_100k": 13.1944
+          },
+          {
+            "day": 55,
+            "at_risk": 14961,
+            "person_days": 844702,
+            "deaths": 3,
+            "km_per_100k": 19.846
+          },
+          {
+            "day": 83,
+            "at_risk": 14631,
+            "person_days": 1260256,
+            "deaths": 5,
+            "km_per_100k": 33.2777
+          },
+          {
+            "day": 111,
+            "at_risk": 13313,
+            "person_days": 1654472,
+            "deaths": 8,
+            "km_per_100k": 54.6832
+          },
+          {
+            "day": 139,
+            "at_risk": 8754,
+            "person_days": 1969007,
+            "deaths": 13,
+            "km_per_100k": 99.0746
+          },
+          {
+            "day": 167,
+            "at_risk": 2367,
+            "person_days": 2116272,
+            "deaths": 14,
+            "km_per_100k": 119.007
+          }
+        ]
+      }
+    }
+  ]
+}

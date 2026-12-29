@@ -1,0 +1,158 @@
+{
+  "order": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "source": "P301 S3 ADDV, ADSL and AE. See moderna_day0.json for file digests and URLs.",
+  "reporting_rule": "Significant Part A I12.01 deviations refer to reporting a serious event or event of special interest beyond 24 hours after site awareness. The recorded deviation date is not a verified awareness or reporting timestamp.",
+  "late": {
+    "rows": [
+      30,
+      234
+    ],
+    "people": [
+      28,
+      229
+    ],
+    "with_covid_ae": [
+      20,
+      220
+    ],
+    "onset_to_deviation_days": {
+      "0": [
+        0,
+        4
+      ],
+      "7": [
+        6,
+        64
+      ],
+      "14": [
+        16,
+        139
+      ],
+      "28": [
+        19,
+        195
+      ]
+    },
+    "after_blind": [
+      0,
+      10
+    ]
+  },
+  "also_within_blind_dates": {
+    "rows": [
+      30,
+      224
+    ],
+    "people": [
+      28,
+      219
+    ],
+    "with_covid_ae": [
+      20,
+      213
+    ],
+    "onset_to_deviation_days": {
+      "0": [
+        0,
+        4
+      ],
+      "7": [
+        6,
+        63
+      ],
+      "14": [
+        16,
+        137
+      ],
+      "28": [
+        19,
+        190
+      ]
+    },
+    "after_blind": [
+      0,
+      0
+    ]
+  },
+  "comparison": "Check whether the same participant had a dated COVID-19 term in AE during the blinded window. Intervals use days from any such onset to deviation date. There is no verified event-level link. The deviation could relate to a different event.",
+  "covid_ae_people": [
+    90,
+    973
+  ],
+  "missing": {
+    "people": [
+      1921,
+      2174
+    ],
+    "codes": {
+      "P07.01": [
+        99,
+        125
+      ],
+      "P07.02": [
+        0,
+        3
+      ],
+      "P07.03": [
+        1040,
+        1194
+      ],
+      "P07.04": [
+        117,
+        120
+      ],
+      "P07.05": [
+        8,
+        8
+      ],
+      "P07.06": [
+        61,
+        71
+      ],
+      "P07.07": [
+        48,
+        150
+      ],
+      "P07.08": [
+        4,
+        43
+      ],
+      "P07.09": [
+        11,
+        16
+      ],
+      "P07.10": [
+        821,
+        790
+      ],
+      "P08.13": [
+        2,
+        0
+      ]
+    },
+    "deaths_with_flag": [
+      8,
+      1
+    ],
+    "deaths_without_flag": [
+      8,
+      14
+    ],
+    "deaths_with_earlier_flag_date": [
+      8,
+      1
+    ],
+    "deaths_with_earlier_flag_by_28_days": [
+      7,
+      1
+    ],
+    "deaths_with_any_diary_code": [
+      6,
+      1
+    ],
+    "rule": "Exploratory subset selected after assignment. Missing endpoint assessments can include diary entries, swabs and blood tests. Follow-up or illness can affect flagging. This comparison does not estimate a treatment effect."
+  }
+}

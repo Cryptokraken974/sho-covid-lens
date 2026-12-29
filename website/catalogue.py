@@ -399,6 +399,9 @@ def catalogue():
     for key, source in _read("trial-integrity/sources").items():
         library.add(source["url"], source["title"], report="trial-data",
                     assessed=key not in {"az-request", "az-share"})
+    for brand in ("pfizer", "moderna", "az"):
+        for doc in _read(f"trial-integrity/{brand}_day0")["sources"]:
+            library.add(doc["url"], doc["title"], report="trial-day-zero", assessed=True)
     for source in _read("synthetic/sources"):
         library.add(source["url"], source.get("article", source["title"]), report="synthetic",
                     assessed=source["group"] != "Clinical", doi=source.get("doi",""),

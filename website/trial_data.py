@@ -200,7 +200,7 @@ def findings(i, brand):
         else "Safety checks cover all dates in these releases. Only efficacy counts use the trial’s post-dose window."
     )
     return f'''<section data-findings="{brand}"><div class="td-title"><h2>{brand}</h2><span>{TRIALS[i]}</span></div>
-    <p>{sub}</p><div class="sn-grid">{lab(brand)}{content}</div>
+    <p>{sub} <a href="../trial-day-zero/?product={brand}">Recalculate from day 0 →</a></p><div class="sn-grid">{lab(brand)}{content}</div>
     <p class="sn-links">{sum(d["report"]["values"] for d in parts):,} numeric entries across releases · {sum(d["report"]["windows"] for d in parts):,} windows <a href="#files" data-area="">All {brand} files ↓</a></p>{reaction_panel() if brand == "Moderna" else ""}</section>'''
 
 
@@ -343,11 +343,11 @@ def page():
     pending = sum(r["state"] == "Unreviewed" for r in RECORDS)
     return f"""<div class="wrap sn td">
     <div class="sn-top"><div><p class="sn-label">Data integrity · 29 Dec 2026</p><h1>{TITLE}</h1></div>
-    <div class="sn-links"><a href="#compare">Compare coverage</a><a href="#files">File inventory</a><a href="#limits">Gaps &amp; method</a><button type="button" data-copy>Copy link</button><button type="button" id="td-print">Print / PDF</button></div></div>
+    <div class="sn-links"><a href="../trial-day-zero/">Day 0 &amp; exclusions →</a><a href="#compare">Compare coverage</a><a href="#files">File inventory</a><a href="#limits">Gaps &amp; method</a><button type="button" data-copy>Copy link</button><button type="button" id="td-print">Print / PDF</button></div></div>
     <section class="sn-hero"><div><span class="sn-label">Numerical screen · Three vaccines</span>
     <h2>No matches to the random sequences tested</h2>
     <p>We compared ordered values with fixed outputs from common random number generators. A negative screen cannot authenticate a record or rule out fabrication.</p>
-    <div class="sn-links"><a href="#files" id="td-pending">{pending} FDA files still unreviewed ↓</a></div></div>
+    <div class="sn-links"><a href="#files" id="td-pending">{pending} FDA listings outside this screen ↓</a></div></div>
     <div class="sn-tally"><p><strong>{TESTED}</strong> / {len(FILES)} <span>files with testable sequences</span></p>
     <div class="td-dots" aria-hidden="true">{"".join("<i></i>" if i < TESTED else "<i class='off'></i>" for i in range(len(FILES)))}</div>
     <small>Each dot represents one distinct file. The {len(FILES) - TESTED} grey dots lacked usable sequences. Trials and participants overlap.</small></div></section>
@@ -357,7 +357,7 @@ def page():
     {"".join(findings(i, b) for i, b in enumerate(BRANDS))}</div>
     {inventory()}
     <section class="sn-card" id="limits"><span class="sn-label">Scope &amp; missing evidence</span><h2>How much could we verify?</h2>
-    <p>We indexed 516 Pfizer and 364 Moderna file listings across FDA submissions. {pending} remain unreviewed, including supporting datasets and supplementary fields. Two Moderna clinical event files (S5 and S80 FACE) were listed but could not be retrieved. We did not audit every case form, diary or protocol deviation.</p>
+    <p>We indexed 516 Pfizer and 364 Moderna file listings across FDA submissions. {pending} remain unreviewed for numerical sequences. The <a href="../trial-day-zero/">day 0 analysis</a> separately examines protocol deviation files and follow-up dates. Two Moderna clinical event files (S5 and S80 FACE) were listed but could not be retrieved. We did not audit every case form, diary or protocol deviation.</p>
     <p>The AstraZeneca sources include selected figure measurements, derived results and group summaries. We found no unrestricted full trial files linking safety, efficacy and deaths. The registry also gives conflicting time windows for severe illness in outcome 10.</p>
     <p>After removing four unrelated matches, the intervention search retained {len(REGISTRY)} registrations. {sum(d["results"] for d in REGISTRY)} have posted results and {sum(d["plan"] == "YES" for d in REGISTRY)} list plans to share individual data. These are search leads, including other sponsors, product combinations and comparators. A sharing plan does not guarantee access.</p>
     <p class="sn-links"><a href="registry.csv" download>Trial search ↓</a> {ref("fda", "FDA index")} {ref("az-share", "Oxford policy")} {ref("az-request", "AstraZeneca policy")}</p>

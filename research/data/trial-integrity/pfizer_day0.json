@@ -1,0 +1,5423 @@
+{
+  "trial": "C4591001 · Phase 2/3 · S1 · 13 March 2021",
+  "order": [
+    "BNT162b2",
+    "Placebo"
+  ],
+  "rows": [
+    {
+      "window": "d0",
+      "group": "all",
+      "n": [
+        23161,
+        23159
+      ],
+      "cases": [
+        0,
+        2
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        8,
+        10
+      ],
+      "ae": [
+        1751,
+        477
+      ],
+      "ae_upper": [
+        1762,
+        487
+      ],
+      "ae_plus_reactions": [
+        1876,
+        612
+      ],
+      "medication_errors": [
+        196,
+        60
+      ],
+      "ae_without_earlier_times": [
+        1679,
+        443
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        8,
+        12
+      ],
+      "days": [
+        23161,
+        23159
+      ],
+      "case_days": [
+        23161,
+        23159
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d0",
+      "group": "in",
+      "n": [
+        22255,
+        22410
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        7,
+        9
+      ],
+      "ae": [
+        1679,
+        456
+      ],
+      "ae_upper": [
+        1687,
+        464
+      ],
+      "ae_plus_reactions": [
+        1800,
+        583
+      ],
+      "medication_errors": [
+        14,
+        42
+      ],
+      "ae_without_earlier_times": [
+        1610,
+        424
+      ],
+      "ae_earlier_time": [
+        73,
+        36
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        7,
+        9
+      ],
+      "days": [
+        22255,
+        22410
+      ],
+      "case_days": [
+        22255,
+        22410
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d0",
+      "group": "out",
+      "n": [
+        906,
+        749
+      ],
+      "cases": [
+        0,
+        2
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        1,
+        1
+      ],
+      "ae": [
+        72,
+        21
+      ],
+      "ae_upper": [
+        75,
+        23
+      ],
+      "ae_plus_reactions": [
+        76,
+        29
+      ],
+      "medication_errors": [
+        182,
+        18
+      ],
+      "ae_without_earlier_times": [
+        69,
+        19
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        1,
+        3
+      ],
+      "days": [
+        906,
+        749
+      ],
+      "case_days": [
+        906,
+        749
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d0",
+      "group": "itt",
+      "n": [
+        23219,
+        23210
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        2
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        8,
+        10
+      ],
+      "ae": [
+        1751,
+        479
+      ],
+      "ae_upper": [
+        1762,
+        489
+      ],
+      "ae_plus_reactions": [
+        1876,
+        614
+      ],
+      "medication_errors": [
+        195,
+        60
+      ],
+      "ae_without_earlier_times": [
+        1679,
+        445
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        23219,
+        23210
+      ],
+      "case_days": null,
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d6",
+      "group": "all",
+      "n": [
+        23161,
+        23159
+      ],
+      "cases": [
+        27,
+        31
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        67,
+        63
+      ],
+      "ae": [
+        3167,
+        1143
+      ],
+      "ae_upper": [
+        3177,
+        1153
+      ],
+      "ae_plus_reactions": [
+        3545,
+        1518
+      ],
+      "medication_errors": [
+        196,
+        62
+      ],
+      "ae_without_earlier_times": [
+        3107,
+        1113
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        8,
+        12
+      ],
+      "sae_upper": [
+        8,
+        12
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        94,
+        94
+      ],
+      "days": [
+        162070,
+        162057
+      ],
+      "case_days": [
+        162005,
+        161969
+      ],
+      "early_censors": [
+        9,
+        10
+      ]
+    },
+    {
+      "window": "d6",
+      "group": "in",
+      "n": [
+        22255,
+        22410
+      ],
+      "cases": [
+        3,
+        5
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        54,
+        56
+      ],
+      "ae": [
+        3032,
+        1089
+      ],
+      "ae_upper": [
+        3040,
+        1097
+      ],
+      "ae_plus_reactions": [
+        3392,
+        1445
+      ],
+      "medication_errors": [
+        14,
+        42
+      ],
+      "ae_without_earlier_times": [
+        2974,
+        1061
+      ],
+      "ae_earlier_time": [
+        73,
+        36
+      ],
+      "sae": [
+        7,
+        11
+      ],
+      "sae_upper": [
+        7,
+        11
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        57,
+        61
+      ],
+      "days": [
+        155785,
+        156870
+      ],
+      "case_days": [
+        155781,
+        156855
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d6",
+      "group": "out",
+      "n": [
+        906,
+        749
+      ],
+      "cases": [
+        24,
+        26
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        13,
+        7
+      ],
+      "ae": [
+        135,
+        54
+      ],
+      "ae_upper": [
+        137,
+        56
+      ],
+      "ae_plus_reactions": [
+        153,
+        73
+      ],
+      "medication_errors": [
+        182,
+        20
+      ],
+      "ae_without_earlier_times": [
+        133,
+        52
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        1,
+        1
+      ],
+      "sae_upper": [
+        1,
+        1
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        37,
+        33
+      ],
+      "days": [
+        6285,
+        5187
+      ],
+      "case_days": [
+        6224,
+        5114
+      ],
+      "early_censors": [
+        9,
+        10
+      ]
+    },
+    {
+      "window": "d6",
+      "group": "itt",
+      "n": [
+        23219,
+        23210
+      ],
+      "cases": null,
+      "available_cases": [
+        27,
+        31
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        67,
+        63
+      ],
+      "ae": [
+        3167,
+        1144
+      ],
+      "ae_upper": [
+        3177,
+        1154
+      ],
+      "ae_plus_reactions": [
+        3545,
+        1519
+      ],
+      "medication_errors": [
+        195,
+        62
+      ],
+      "ae_without_earlier_times": [
+        3107,
+        1114
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        8,
+        12
+      ],
+      "sae_upper": [
+        8,
+        12
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "days": [
+        162149,
+        162157
+      ],
+      "case_days": null,
+      "early_censors": [
+        64,
+        54
+      ]
+    },
+    {
+      "window": "d13",
+      "group": "all",
+      "n": [
+        23161,
+        23159
+      ],
+      "cases": [
+        44,
+        71
+      ],
+      "severe": [
+        0,
+        3
+      ],
+      "unresolved_illness": [
+        115,
+        116
+      ],
+      "ae": [
+        3461,
+        1441
+      ],
+      "ae_upper": [
+        3474,
+        1459
+      ],
+      "ae_plus_reactions": [
+        3830,
+        1804
+      ],
+      "medication_errors": [
+        196,
+        62
+      ],
+      "ae_without_earlier_times": [
+        3401,
+        1412
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        34,
+        27
+      ],
+      "sae_upper": [
+        34,
+        28
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        159,
+        187
+      ],
+      "days": [
+        323799,
+        324077
+      ],
+      "case_days": [
+        323470,
+        323657
+      ],
+      "early_censors": [
+        64,
+        15
+      ]
+    },
+    {
+      "window": "d13",
+      "group": "in",
+      "n": [
+        22255,
+        22410
+      ],
+      "cases": [
+        3,
+        6
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        97,
+        104
+      ],
+      "ae": [
+        3291,
+        1361
+      ],
+      "ae_upper": [
+        3302,
+        1377
+      ],
+      "ae_plus_reactions": [
+        3642,
+        1706
+      ],
+      "medication_errors": [
+        14,
+        42
+      ],
+      "ae_without_earlier_times": [
+        3233,
+        1334
+      ],
+      "ae_earlier_time": [
+        73,
+        36
+      ],
+      "sae": [
+        23,
+        18
+      ],
+      "sae_upper": [
+        23,
+        19
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        100,
+        110
+      ],
+      "days": [
+        311570,
+        313740
+      ],
+      "case_days": [
+        311545,
+        313687
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d13",
+      "group": "out",
+      "n": [
+        906,
+        749
+      ],
+      "cases": [
+        41,
+        65
+      ],
+      "severe": [
+        0,
+        3
+      ],
+      "unresolved_illness": [
+        18,
+        12
+      ],
+      "ae": [
+        170,
+        80
+      ],
+      "ae_upper": [
+        172,
+        82
+      ],
+      "ae_plus_reactions": [
+        188,
+        98
+      ],
+      "medication_errors": [
+        182,
+        20
+      ],
+      "ae_without_earlier_times": [
+        168,
+        78
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        11,
+        9
+      ],
+      "sae_upper": [
+        11,
+        9
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        59,
+        77
+      ],
+      "days": [
+        12229,
+        10337
+      ],
+      "case_days": [
+        11925,
+        9970
+      ],
+      "early_censors": [
+        64,
+        15
+      ]
+    },
+    {
+      "window": "d13",
+      "group": "itt",
+      "n": [
+        23219,
+        23210
+      ],
+      "cases": null,
+      "available_cases": [
+        44,
+        71
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        3
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        115,
+        116
+      ],
+      "ae": [
+        3463,
+        1442
+      ],
+      "ae_upper": [
+        3476,
+        1460
+      ],
+      "ae_plus_reactions": [
+        3832,
+        1805
+      ],
+      "medication_errors": [
+        195,
+        62
+      ],
+      "ae_without_earlier_times": [
+        3403,
+        1413
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        34,
+        27
+      ],
+      "sae_upper": [
+        34,
+        28
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "days": [
+        323892,
+        324226
+      ],
+      "case_days": null,
+      "early_censors": [
+        120,
+        59
+      ]
+    },
+    {
+      "window": "d27",
+      "group": "all",
+      "n": [
+        23161,
+        23159
+      ],
+      "cases": [
+        48,
+        138
+      ],
+      "severe": [
+        0,
+        7
+      ],
+      "unresolved_illness": [
+        241,
+        210
+      ],
+      "ae": [
+        6182,
+        2348
+      ],
+      "ae_upper": [
+        6196,
+        2374
+      ],
+      "ae_plus_reactions": [
+        6723,
+        2857
+      ],
+      "medication_errors": [
+        242,
+        68
+      ],
+      "ae_without_earlier_times": [
+        6148,
+        2322
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        75,
+        54
+      ],
+      "sae_upper": [
+        75,
+        55
+      ],
+      "deaths": [
+        1,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        289,
+        348
+      ],
+      "days": [
+        646719,
+        647506
+      ],
+      "case_days": [
+        645757,
+        645673
+      ],
+      "early_censors": [
+        141,
+        110
+      ]
+    },
+    {
+      "window": "d27",
+      "group": "in",
+      "n": [
+        22255,
+        22410
+      ],
+      "cases": [
+        7,
+        39
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        217,
+        194
+      ],
+      "ae": [
+        5915,
+        2214
+      ],
+      "ae_upper": [
+        5926,
+        2238
+      ],
+      "ae_plus_reactions": [
+        6438,
+        2706
+      ],
+      "medication_errors": [
+        15,
+        46
+      ],
+      "ae_without_earlier_times": [
+        5883,
+        2189
+      ],
+      "ae_earlier_time": [
+        73,
+        36
+      ],
+      "sae": [
+        55,
+        35
+      ],
+      "sae_upper": [
+        55,
+        36
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        224,
+        233
+      ],
+      "days": [
+        623096,
+        627439
+      ],
+      "case_days": [
+        623005,
+        627191
+      ],
+      "early_censors": [
+        9,
+        8
+      ]
+    },
+    {
+      "window": "d27",
+      "group": "out",
+      "n": [
+        906,
+        749
+      ],
+      "cases": [
+        41,
+        99
+      ],
+      "severe": [
+        0,
+        7
+      ],
+      "unresolved_illness": [
+        24,
+        16
+      ],
+      "ae": [
+        267,
+        134
+      ],
+      "ae_upper": [
+        270,
+        136
+      ],
+      "ae_plus_reactions": [
+        285,
+        151
+      ],
+      "medication_errors": [
+        227,
+        22
+      ],
+      "ae_without_earlier_times": [
+        265,
+        133
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        20,
+        19
+      ],
+      "sae_upper": [
+        20,
+        19
+      ],
+      "deaths": [
+        1,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        65,
+        115
+      ],
+      "days": [
+        23623,
+        20067
+      ],
+      "case_days": [
+        22752,
+        18482
+      ],
+      "early_censors": [
+        132,
+        102
+      ]
+    },
+    {
+      "window": "d27",
+      "group": "itt",
+      "n": [
+        23219,
+        23210
+      ],
+      "cases": null,
+      "available_cases": [
+        48,
+        138
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        7
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        241,
+        210
+      ],
+      "ae": [
+        6182,
+        2350
+      ],
+      "ae_upper": [
+        6196,
+        2376
+      ],
+      "ae_plus_reactions": [
+        6723,
+        2859
+      ],
+      "medication_errors": [
+        241,
+        68
+      ],
+      "ae_without_earlier_times": [
+        6148,
+        2324
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        75,
+        54
+      ],
+      "sae_upper": [
+        75,
+        55
+      ],
+      "deaths": [
+        1,
+        2
+      ],
+      "days": [
+        646817,
+        647742
+      ],
+      "case_days": null,
+      "early_censors": [
+        199,
+        155
+      ]
+    },
+    {
+      "window": "blind",
+      "group": "all",
+      "n": [
+        23161,
+        23159
+      ],
+      "cases": [
+        132,
+        1032
+      ],
+      "severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": [
+        543,
+        620
+      ],
+      "ae": [
+        7057,
+        3627
+      ],
+      "ae_upper": [
+        7081,
+        3685
+      ],
+      "ae_plus_reactions": [
+        7560,
+        4111
+      ],
+      "medication_errors": [
+        243,
+        69
+      ],
+      "ae_without_earlier_times": [
+        7024,
+        3604
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        272,
+        269
+      ],
+      "sae_upper": [
+        275,
+        272
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "cases_if_unresolved_positive": [
+        675,
+        1635
+      ],
+      "days": [
+        3154828,
+        3107128
+      ],
+      "case_days": [
+        3145006,
+        3045808
+      ]
+    },
+    {
+      "window": "blind",
+      "group": "in",
+      "n": [
+        22255,
+        22410
+      ],
+      "cases": [
+        88,
+        908
+      ],
+      "severe": [
+        1,
+        21
+      ],
+      "unresolved_illness": [
+        512,
+        596
+      ],
+      "ae": [
+        6759,
+        3449
+      ],
+      "ae_upper": [
+        6780,
+        3507
+      ],
+      "ae_plus_reactions": [
+        7245,
+        3919
+      ],
+      "medication_errors": [
+        15,
+        46
+      ],
+      "ae_without_earlier_times": [
+        6728,
+        3427
+      ],
+      "ae_earlier_time": [
+        73,
+        36
+      ],
+      "sae": [
+        246,
+        240
+      ],
+      "sae_upper": [
+        249,
+        243
+      ],
+      "deaths": [
+        13,
+        13
+      ],
+      "cases_if_unresolved_positive": [
+        600,
+        1488
+      ],
+      "days": [
+        3054985,
+        3025185
+      ],
+      "case_days": [
+        3050119,
+        2976694
+      ]
+    },
+    {
+      "window": "blind",
+      "group": "out",
+      "n": [
+        906,
+        749
+      ],
+      "cases": [
+        44,
+        124
+      ],
+      "severe": [
+        0,
+        10
+      ],
+      "unresolved_illness": [
+        31,
+        24
+      ],
+      "ae": [
+        298,
+        178
+      ],
+      "ae_upper": [
+        301,
+        178
+      ],
+      "ae_plus_reactions": [
+        315,
+        192
+      ],
+      "medication_errors": [
+        228,
+        23
+      ],
+      "ae_without_earlier_times": [
+        296,
+        177
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        26,
+        29
+      ],
+      "sae_upper": [
+        26,
+        29
+      ],
+      "deaths": [
+        3,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        75,
+        147
+      ],
+      "days": [
+        99843,
+        81943
+      ],
+      "case_days": [
+        94887,
+        69114
+      ]
+    },
+    {
+      "window": "blind",
+      "group": "itt",
+      "n": [
+        23219,
+        23210
+      ],
+      "cases": null,
+      "available_cases": [
+        132,
+        1032
+      ],
+      "severe": null,
+      "available_severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        543,
+        620
+      ],
+      "ae": [
+        7060,
+        3629
+      ],
+      "ae_upper": [
+        7084,
+        3687
+      ],
+      "ae_plus_reactions": [
+        7563,
+        4113
+      ],
+      "medication_errors": [
+        242,
+        69
+      ],
+      "ae_without_earlier_times": [
+        7027,
+        3606
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        272,
+        269
+      ],
+      "sae_upper": [
+        275,
+        272
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "days": [
+        3155106,
+        3107975
+      ],
+      "case_days": null
+    },
+    {
+      "window": "all",
+      "group": "all",
+      "n": [
+        23161,
+        23159
+      ],
+      "cases": null,
+      "available_cases": [
+        133,
+        1041
+      ],
+      "severe": null,
+      "available_severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        545,
+        622
+      ],
+      "ae": [
+        7185,
+        7510
+      ],
+      "ae_upper": [
+        7209,
+        7551
+      ],
+      "ae_plus_reactions": [
+        7682,
+        7904
+      ],
+      "medication_errors": [
+        243,
+        99
+      ],
+      "ae_without_earlier_times": [
+        7152,
+        7494
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        321,
+        340
+      ],
+      "sae_upper": [
+        324,
+        344
+      ],
+      "deaths": [
+        19,
+        19
+      ],
+      "days": [
+        4172710,
+        4138489
+      ],
+      "case_days": null
+    },
+    {
+      "window": "all",
+      "group": "in",
+      "n": [
+        22255,
+        22410
+      ],
+      "cases": null,
+      "available_cases": [
+        88,
+        917
+      ],
+      "severe": null,
+      "available_severe": [
+        1,
+        21
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        514,
+        598
+      ],
+      "ae": [
+        6869,
+        7272
+      ],
+      "ae_upper": [
+        6889,
+        7313
+      ],
+      "ae_plus_reactions": [
+        7349,
+        7653
+      ],
+      "medication_errors": [
+        15,
+        74
+      ],
+      "ae_without_earlier_times": [
+        6838,
+        7257
+      ],
+      "ae_earlier_time": [
+        73,
+        36
+      ],
+      "sae": [
+        291,
+        311
+      ],
+      "sae_upper": [
+        294,
+        315
+      ],
+      "deaths": [
+        14,
+        17
+      ],
+      "days": [
+        4031217,
+        4035301
+      ],
+      "case_days": null
+    },
+    {
+      "window": "all",
+      "group": "out",
+      "n": [
+        906,
+        749
+      ],
+      "cases": null,
+      "available_cases": [
+        45,
+        124
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        10
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        31,
+        24
+      ],
+      "ae": [
+        316,
+        238
+      ],
+      "ae_upper": [
+        320,
+        238
+      ],
+      "ae_plus_reactions": [
+        333,
+        251
+      ],
+      "medication_errors": [
+        228,
+        25
+      ],
+      "ae_without_earlier_times": [
+        314,
+        237
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        30,
+        29
+      ],
+      "sae_upper": [
+        30,
+        29
+      ],
+      "deaths": [
+        5,
+        2
+      ],
+      "days": [
+        141493,
+        103188
+      ],
+      "case_days": null
+    },
+    {
+      "window": "all",
+      "group": "itt",
+      "n": [
+        23219,
+        23210
+      ],
+      "cases": null,
+      "available_cases": [
+        133,
+        1041
+      ],
+      "severe": null,
+      "available_severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        545,
+        622
+      ],
+      "ae": [
+        7188,
+        7512
+      ],
+      "ae_upper": [
+        7212,
+        7553
+      ],
+      "ae_plus_reactions": [
+        7685,
+        7906
+      ],
+      "medication_errors": [
+        242,
+        99
+      ],
+      "ae_without_earlier_times": [
+        7155,
+        7496
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        321,
+        340
+      ],
+      "sae_upper": [
+        324,
+        344
+      ],
+      "deaths": [
+        19,
+        19
+      ],
+      "days": [
+        4172988,
+        4139336
+      ],
+      "case_days": null
+    }
+  ],
+  "sensitivities": [
+    {
+      "window": "d0",
+      "group": "as_received",
+      "n": [
+        23161,
+        23156
+      ],
+      "cases": [
+        0,
+        2
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        8,
+        10
+      ],
+      "ae": [
+        1751,
+        477
+      ],
+      "ae_upper": [
+        1762,
+        487
+      ],
+      "ae_plus_reactions": [
+        1876,
+        612
+      ],
+      "medication_errors": [
+        196,
+        57
+      ],
+      "ae_without_earlier_times": [
+        1679,
+        443
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        8,
+        12
+      ],
+      "days": [
+        23161,
+        23156
+      ],
+      "case_days": [
+        23161,
+        23156
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d6",
+      "group": "as_received",
+      "n": [
+        23161,
+        23156
+      ],
+      "cases": [
+        27,
+        31
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        67,
+        63
+      ],
+      "ae": [
+        3167,
+        1143
+      ],
+      "ae_upper": [
+        3177,
+        1153
+      ],
+      "ae_plus_reactions": [
+        3546,
+        1517
+      ],
+      "medication_errors": [
+        196,
+        59
+      ],
+      "ae_without_earlier_times": [
+        3107,
+        1113
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        8,
+        12
+      ],
+      "sae_upper": [
+        8,
+        12
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        94,
+        94
+      ],
+      "days": [
+        162070,
+        162036
+      ],
+      "case_days": [
+        162005,
+        161948
+      ],
+      "early_censors": [
+        9,
+        10
+      ]
+    },
+    {
+      "window": "d13",
+      "group": "as_received",
+      "n": [
+        23161,
+        23156
+      ],
+      "cases": [
+        44,
+        71
+      ],
+      "severe": [
+        0,
+        3
+      ],
+      "unresolved_illness": [
+        115,
+        116
+      ],
+      "ae": [
+        3461,
+        1441
+      ],
+      "ae_upper": [
+        3474,
+        1459
+      ],
+      "ae_plus_reactions": [
+        3831,
+        1803
+      ],
+      "medication_errors": [
+        196,
+        59
+      ],
+      "ae_without_earlier_times": [
+        3401,
+        1412
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        34,
+        27
+      ],
+      "sae_upper": [
+        34,
+        28
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        159,
+        187
+      ],
+      "days": [
+        323799,
+        324035
+      ],
+      "case_days": [
+        323470,
+        323615
+      ],
+      "early_censors": [
+        64,
+        15
+      ]
+    },
+    {
+      "window": "d27",
+      "group": "as_received",
+      "n": [
+        23161,
+        23156
+      ],
+      "cases": [
+        48,
+        138
+      ],
+      "severe": [
+        0,
+        7
+      ],
+      "unresolved_illness": [
+        241,
+        210
+      ],
+      "ae": [
+        6183,
+        2347
+      ],
+      "ae_upper": [
+        6197,
+        2373
+      ],
+      "ae_plus_reactions": [
+        6725,
+        2855
+      ],
+      "medication_errors": [
+        242,
+        65
+      ],
+      "ae_without_earlier_times": [
+        6149,
+        2321
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        75,
+        54
+      ],
+      "sae_upper": [
+        75,
+        55
+      ],
+      "deaths": [
+        1,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        289,
+        348
+      ],
+      "days": [
+        646719,
+        647422
+      ],
+      "case_days": [
+        645757,
+        645589
+      ],
+      "early_censors": [
+        141,
+        110
+      ]
+    },
+    {
+      "window": "blind",
+      "group": "as_received",
+      "n": [
+        23161,
+        23156
+      ],
+      "cases": [
+        132,
+        1032
+      ],
+      "severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": [
+        543,
+        620
+      ],
+      "ae": [
+        7058,
+        3625
+      ],
+      "ae_upper": [
+        7082,
+        3683
+      ],
+      "ae_plus_reactions": [
+        7562,
+        4108
+      ],
+      "medication_errors": [
+        243,
+        66
+      ],
+      "ae_without_earlier_times": [
+        7025,
+        3602
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        272,
+        269
+      ],
+      "sae_upper": [
+        275,
+        272
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "cases_if_unresolved_positive": [
+        675,
+        1635
+      ],
+      "days": [
+        3154555,
+        3106816
+      ],
+      "case_days": [
+        3144733,
+        3045496
+      ]
+    },
+    {
+      "window": "all",
+      "group": "as_received",
+      "n": [
+        23161,
+        23156
+      ],
+      "cases": null,
+      "available_cases": [
+        133,
+        1041
+      ],
+      "severe": null,
+      "available_severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        545,
+        622
+      ],
+      "ae": [
+        7186,
+        7508
+      ],
+      "ae_upper": [
+        7210,
+        7549
+      ],
+      "ae_plus_reactions": [
+        7684,
+        7901
+      ],
+      "medication_errors": [
+        243,
+        96
+      ],
+      "ae_without_earlier_times": [
+        7153,
+        7492
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        321,
+        340
+      ],
+      "sae_upper": [
+        324,
+        344
+      ],
+      "deaths": [
+        19,
+        19
+      ],
+      "days": [
+        4172724,
+        4137828
+      ],
+      "case_days": null
+    },
+    {
+      "window": "d0",
+      "group": "multi",
+      "n": [
+        23168,
+        23164
+      ],
+      "cases": [
+        0,
+        2
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        8,
+        10
+      ],
+      "ae": [
+        1751,
+        477
+      ],
+      "ae_upper": [
+        1762,
+        487
+      ],
+      "ae_plus_reactions": [
+        1876,
+        612
+      ],
+      "medication_errors": [
+        196,
+        60
+      ],
+      "ae_without_earlier_times": [
+        1679,
+        443
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        8,
+        12
+      ],
+      "days": [
+        23168,
+        23164
+      ],
+      "case_days": [
+        23168,
+        23164
+      ],
+      "early_censors": [
+        0,
+        0
+      ]
+    },
+    {
+      "window": "d6",
+      "group": "multi",
+      "n": [
+        23168,
+        23164
+      ],
+      "cases": [
+        27,
+        31
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        68,
+        63
+      ],
+      "ae": [
+        3167,
+        1144
+      ],
+      "ae_upper": [
+        3177,
+        1154
+      ],
+      "ae_plus_reactions": [
+        3545,
+        1519
+      ],
+      "medication_errors": [
+        196,
+        62
+      ],
+      "ae_without_earlier_times": [
+        3107,
+        1114
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        8,
+        12
+      ],
+      "sae_upper": [
+        8,
+        12
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        95,
+        94
+      ],
+      "days": [
+        162119,
+        162092
+      ],
+      "case_days": [
+        162054,
+        162004
+      ],
+      "early_censors": [
+        9,
+        10
+      ]
+    },
+    {
+      "window": "d13",
+      "group": "multi",
+      "n": [
+        23168,
+        23164
+      ],
+      "cases": [
+        44,
+        71
+      ],
+      "severe": [
+        0,
+        3
+      ],
+      "unresolved_illness": [
+        116,
+        116
+      ],
+      "ae": [
+        3461,
+        1442
+      ],
+      "ae_upper": [
+        3474,
+        1460
+      ],
+      "ae_plus_reactions": [
+        3830,
+        1805
+      ],
+      "medication_errors": [
+        196,
+        62
+      ],
+      "ae_without_earlier_times": [
+        3401,
+        1413
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        34,
+        27
+      ],
+      "sae_upper": [
+        34,
+        28
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        160,
+        187
+      ],
+      "days": [
+        323897,
+        324147
+      ],
+      "case_days": [
+        323568,
+        323727
+      ],
+      "early_censors": [
+        64,
+        15
+      ]
+    },
+    {
+      "window": "d27",
+      "group": "multi",
+      "n": [
+        23168,
+        23164
+      ],
+      "cases": [
+        48,
+        138
+      ],
+      "severe": [
+        0,
+        7
+      ],
+      "unresolved_illness": [
+        242,
+        210
+      ],
+      "ae": [
+        6184,
+        2349
+      ],
+      "ae_upper": [
+        6198,
+        2375
+      ],
+      "ae_plus_reactions": [
+        6725,
+        2858
+      ],
+      "medication_errors": [
+        242,
+        68
+      ],
+      "ae_without_earlier_times": [
+        6150,
+        2323
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        75,
+        54
+      ],
+      "sae_upper": [
+        75,
+        55
+      ],
+      "deaths": [
+        1,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        290,
+        348
+      ],
+      "days": [
+        646915,
+        647646
+      ],
+      "case_days": [
+        645953,
+        645813
+      ],
+      "early_censors": [
+        141,
+        110
+      ]
+    },
+    {
+      "window": "blind",
+      "group": "multi",
+      "n": [
+        23168,
+        23164
+      ],
+      "cases": [
+        132,
+        1032
+      ],
+      "severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": [
+        544,
+        620
+      ],
+      "ae": [
+        7060,
+        3628
+      ],
+      "ae_upper": [
+        7084,
+        3686
+      ],
+      "ae_plus_reactions": [
+        7563,
+        4112
+      ],
+      "medication_errors": [
+        243,
+        69
+      ],
+      "ae_without_earlier_times": [
+        7027,
+        3605
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        272,
+        269
+      ],
+      "sae_upper": [
+        275,
+        272
+      ],
+      "deaths": [
+        16,
+        15
+      ],
+      "cases_if_unresolved_positive": [
+        676,
+        1635
+      ],
+      "days": [
+        3155820,
+        3107743
+      ],
+      "case_days": [
+        3145998,
+        3046423
+      ]
+    },
+    {
+      "window": "all",
+      "group": "multi",
+      "n": [
+        23168,
+        23164
+      ],
+      "cases": null,
+      "available_cases": [
+        133,
+        1041
+      ],
+      "severe": null,
+      "available_severe": [
+        1,
+        31
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        546,
+        622
+      ],
+      "ae": [
+        7188,
+        7511
+      ],
+      "ae_upper": [
+        7212,
+        7552
+      ],
+      "ae_plus_reactions": [
+        7685,
+        7905
+      ],
+      "medication_errors": [
+        243,
+        99
+      ],
+      "ae_without_earlier_times": [
+        7155,
+        7495
+      ],
+      "ae_earlier_time": [
+        76,
+        38
+      ],
+      "sae": [
+        321,
+        340
+      ],
+      "sae_upper": [
+        324,
+        344
+      ],
+      "deaths": [
+        19,
+        19
+      ],
+      "days": [
+        4173891,
+        4139265
+      ],
+      "case_days": null
+    }
+  ],
+  "subsets": [
+    {
+      "window": "blind",
+      "group": "eligibility",
+      "n": [
+        13,
+        16
+      ],
+      "cases": [
+        0,
+        1
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        4,
+        1
+      ],
+      "ae": [
+        4,
+        3
+      ],
+      "ae_upper": [
+        4,
+        3
+      ],
+      "ae_plus_reactions": [
+        4,
+        3
+      ],
+      "medication_errors": [
+        0,
+        0
+      ],
+      "ae_without_earlier_times": [
+        4,
+        3
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        1
+      ],
+      "sae_upper": [
+        2,
+        1
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        4,
+        2
+      ],
+      "days": [
+        1890,
+        2334
+      ],
+      "case_days": [
+        1890,
+        2210
+      ]
+    },
+    {
+      "window": "all",
+      "group": "eligibility",
+      "n": [
+        13,
+        16
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        1
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        4,
+        1
+      ],
+      "ae": [
+        4,
+        5
+      ],
+      "ae_upper": [
+        4,
+        5
+      ],
+      "ae_plus_reactions": [
+        4,
+        5
+      ],
+      "medication_errors": [
+        0,
+        0
+      ],
+      "ae_without_earlier_times": [
+        4,
+        5
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        1
+      ],
+      "sae_upper": [
+        2,
+        1
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        2425,
+        2712
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "oversight",
+      "n": [
+        21,
+        22
+      ],
+      "cases": [
+        1,
+        5
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "unresolved_illness": [
+        3,
+        1
+      ],
+      "ae": [
+        4,
+        5
+      ],
+      "ae_upper": [
+        4,
+        5
+      ],
+      "ae_plus_reactions": [
+        6,
+        5
+      ],
+      "medication_errors": [
+        0,
+        2
+      ],
+      "ae_without_earlier_times": [
+        4,
+        5
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        4,
+        6
+      ],
+      "days": [
+        3435,
+        3524
+      ],
+      "case_days": [
+        3384,
+        3168
+      ]
+    },
+    {
+      "window": "all",
+      "group": "oversight",
+      "n": [
+        21,
+        22
+      ],
+      "cases": null,
+      "available_cases": [
+        1,
+        5
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        1
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        3,
+        1
+      ],
+      "ae": [
+        4,
+        6
+      ],
+      "ae_upper": [
+        4,
+        6
+      ],
+      "ae_plus_reactions": [
+        6,
+        6
+      ],
+      "medication_errors": [
+        0,
+        2
+      ],
+      "ae_without_earlier_times": [
+        4,
+        6
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        4552,
+        4363
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "assignment_or_spacing",
+      "n": [
+        674,
+        697
+      ],
+      "cases": [
+        44,
+        120
+      ],
+      "severe": [
+        0,
+        9
+      ],
+      "unresolved_illness": [
+        25,
+        23
+      ],
+      "ae": [
+        225,
+        159
+      ],
+      "ae_upper": [
+        227,
+        159
+      ],
+      "ae_plus_reactions": [
+        238,
+        173
+      ],
+      "medication_errors": [
+        39,
+        9
+      ],
+      "ae_without_earlier_times": [
+        223,
+        158
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        22,
+        25
+      ],
+      "sae_upper": [
+        22,
+        25
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        69,
+        142
+      ],
+      "days": [
+        74070,
+        75747
+      ],
+      "case_days": [
+        69114,
+        63265
+      ]
+    },
+    {
+      "window": "all",
+      "group": "assignment_or_spacing",
+      "n": [
+        674,
+        697
+      ],
+      "cases": null,
+      "available_cases": [
+        45,
+        120
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        9
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        25,
+        23
+      ],
+      "ae": [
+        236,
+        211
+      ],
+      "ae_upper": [
+        238,
+        211
+      ],
+      "ae_plus_reactions": [
+        249,
+        224
+      ],
+      "medication_errors": [
+        39,
+        11
+      ],
+      "ae_without_earlier_times": [
+        234,
+        210
+      ],
+      "ae_earlier_time": [
+        3,
+        2
+      ],
+      "sae": [
+        23,
+        25
+      ],
+      "sae_upper": [
+        23,
+        25
+      ],
+      "deaths": [
+        3,
+        2
+      ],
+      "days": [
+        97604,
+        94545
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "early_unblinding",
+      "n": [
+        45,
+        11
+      ],
+      "cases": [
+        1,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        11,
+        6
+      ],
+      "ae_upper": [
+        11,
+        6
+      ],
+      "ae_plus_reactions": [
+        11,
+        6
+      ],
+      "medication_errors": [
+        23,
+        0
+      ],
+      "ae_without_earlier_times": [
+        11,
+        6
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        3,
+        1
+      ],
+      "sae_upper": [
+        3,
+        1
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        1,
+        0
+      ],
+      "days": [
+        953,
+        270
+      ],
+      "case_days": [
+        882,
+        270
+      ]
+    },
+    {
+      "window": "all",
+      "group": "early_unblinding",
+      "n": [
+        45,
+        11
+      ],
+      "cases": null,
+      "available_cases": [
+        1,
+        0
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        16,
+        7
+      ],
+      "ae_upper": [
+        16,
+        7
+      ],
+      "ae_plus_reactions": [
+        16,
+        7
+      ],
+      "medication_errors": [
+        23,
+        0
+      ],
+      "ae_without_earlier_times": [
+        16,
+        7
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        4,
+        1
+      ],
+      "sae_upper": [
+        4,
+        1
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        7070,
+        1233
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "important_by_day7",
+      "n": [
+        240,
+        60
+      ],
+      "cases": [
+        1,
+        7
+      ],
+      "severe": [
+        0,
+        2
+      ],
+      "unresolved_illness": [
+        9,
+        2
+      ],
+      "ae": [
+        73,
+        21
+      ],
+      "ae_upper": [
+        74,
+        21
+      ],
+      "ae_plus_reactions": [
+        79,
+        22
+      ],
+      "medication_errors": [
+        195,
+        20
+      ],
+      "ae_without_earlier_times": [
+        73,
+        21
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        3
+      ],
+      "sae_upper": [
+        2,
+        3
+      ],
+      "deaths": [
+        1,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        10,
+        9
+      ],
+      "days": [
+        29361,
+        8821
+      ],
+      "case_days": [
+        29310,
+        8285
+      ]
+    },
+    {
+      "window": "all",
+      "group": "important_by_day7",
+      "n": [
+        240,
+        60
+      ],
+      "cases": null,
+      "available_cases": [
+        2,
+        7
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        2
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        9,
+        2
+      ],
+      "ae": [
+        80,
+        29
+      ],
+      "ae_upper": [
+        82,
+        29
+      ],
+      "ae_plus_reactions": [
+        86,
+        30
+      ],
+      "medication_errors": [
+        195,
+        20
+      ],
+      "ae_without_earlier_times": [
+        80,
+        29
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        4,
+        3
+      ],
+      "sae_upper": [
+        4,
+        3
+      ],
+      "deaths": [
+        2,
+        0
+      ],
+      "days": [
+        47587,
+        11398
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "day8",
+      "n": [
+        52,
+        0
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        2,
+        0
+      ],
+      "ae_upper": [
+        2,
+        0
+      ],
+      "ae_plus_reactions": [
+        2,
+        0
+      ],
+      "medication_errors": [
+        52,
+        0
+      ],
+      "ae_without_earlier_times": [
+        2,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        0,
+        0
+      ],
+      "days": [
+        416,
+        0
+      ],
+      "case_days": [
+        416,
+        0
+      ]
+    },
+    {
+      "window": "all",
+      "group": "day8",
+      "n": [
+        52,
+        0
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        0
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        12,
+        0
+      ],
+      "ae_upper": [
+        12,
+        0
+      ],
+      "ae_plus_reactions": [
+        12,
+        0
+      ],
+      "medication_errors": [
+        52,
+        0
+      ],
+      "ae_without_earlier_times": [
+        12,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        10489,
+        0
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "any_incorrect_dose",
+      "n": [
+        106,
+        55
+      ],
+      "cases": [
+        0,
+        6
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        0,
+        1
+      ],
+      "ae": [
+        33,
+        13
+      ],
+      "ae_upper": [
+        33,
+        13
+      ],
+      "ae_plus_reactions": [
+        33,
+        13
+      ],
+      "medication_errors": [
+        106,
+        45
+      ],
+      "ae_without_earlier_times": [
+        33,
+        13
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        0,
+        7
+      ],
+      "days": [
+        8339,
+        7525
+      ],
+      "case_days": [
+        8339,
+        7130
+      ]
+    },
+    {
+      "window": "all",
+      "group": "any_incorrect_dose",
+      "n": [
+        106,
+        55
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        6
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        0,
+        1
+      ],
+      "ae": [
+        44,
+        33
+      ],
+      "ae_upper": [
+        44,
+        33
+      ],
+      "ae_plus_reactions": [
+        44,
+        33
+      ],
+      "medication_errors": [
+        106,
+        55
+      ],
+      "ae_without_earlier_times": [
+        44,
+        33
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        21659,
+        10749
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "important",
+      "n": [
+        386,
+        583
+      ],
+      "cases": [
+        1,
+        34
+      ],
+      "severe": [
+        0,
+        4
+      ],
+      "unresolved_illness": [
+        16,
+        23
+      ],
+      "ae": [
+        129,
+        129
+      ],
+      "ae_upper": [
+        130,
+        134
+      ],
+      "ae_plus_reactions": [
+        137,
+        136
+      ],
+      "medication_errors": [
+        228,
+        64
+      ],
+      "ae_without_earlier_times": [
+        129,
+        126
+      ],
+      "ae_earlier_time": [
+        1,
+        3
+      ],
+      "sae": [
+        12,
+        24
+      ],
+      "sae_upper": [
+        12,
+        25
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        17,
+        57
+      ],
+      "days": [
+        45518,
+        78756
+      ],
+      "case_days": [
+        45467,
+        76469
+      ]
+    },
+    {
+      "window": "all",
+      "group": "important",
+      "n": [
+        386,
+        583
+      ],
+      "cases": null,
+      "available_cases": [
+        2,
+        34
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        4
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        16,
+        23
+      ],
+      "ae": [
+        143,
+        167
+      ],
+      "ae_upper": [
+        145,
+        170
+      ],
+      "ae_plus_reactions": [
+        151,
+        173
+      ],
+      "medication_errors": [
+        228,
+        85
+      ],
+      "ae_without_earlier_times": [
+        143,
+        164
+      ],
+      "ae_earlier_time": [
+        1,
+        3
+      ],
+      "sae": [
+        14,
+        25
+      ],
+      "sae_upper": [
+        14,
+        26
+      ],
+      "deaths": [
+        2,
+        1
+      ],
+      "days": [
+        72991,
+        94004
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "unsuitable_16plus",
+      "n": [
+        110,
+        0
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        2,
+        0
+      ],
+      "ae": [
+        25,
+        0
+      ],
+      "ae_upper": [
+        25,
+        0
+      ],
+      "ae_plus_reactions": [
+        28,
+        0
+      ],
+      "medication_errors": [
+        108,
+        0
+      ],
+      "ae_without_earlier_times": [
+        25,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        2,
+        0
+      ],
+      "days": [
+        13883,
+        0
+      ],
+      "case_days": [
+        13883,
+        0
+      ]
+    },
+    {
+      "window": "all",
+      "group": "unsuitable_16plus",
+      "n": [
+        110,
+        0
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        0
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        2,
+        0
+      ],
+      "ae": [
+        27,
+        0
+      ],
+      "ae_upper": [
+        28,
+        0
+      ],
+      "ae_plus_reactions": [
+        30,
+        0
+      ],
+      "medication_errors": [
+        108,
+        0
+      ],
+      "ae_without_earlier_times": [
+        27,
+        0
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        21602,
+        0
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "incorrect_dose_16plus",
+      "n": [
+        76,
+        3
+      ],
+      "cases": [
+        0,
+        1
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        31,
+        1
+      ],
+      "ae_upper": [
+        31,
+        1
+      ],
+      "ae_plus_reactions": [
+        31,
+        1
+      ],
+      "medication_errors": [
+        76,
+        3
+      ],
+      "ae_without_earlier_times": [
+        31,
+        1
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        0,
+        1
+      ],
+      "days": [
+        7919,
+        415
+      ],
+      "case_days": [
+        7919,
+        374
+      ]
+    },
+    {
+      "window": "all",
+      "group": "incorrect_dose_16plus",
+      "n": [
+        76,
+        3
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        1
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        36,
+        2
+      ],
+      "ae_upper": [
+        36,
+        2
+      ],
+      "ae_plus_reactions": [
+        36,
+        2
+      ],
+      "medication_errors": [
+        76,
+        3
+      ],
+      "ae_without_earlier_times": [
+        36,
+        2
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        1,
+        0
+      ],
+      "sae_upper": [
+        1,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        15634,
+        631
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "outside_safety",
+      "n": [
+        6,
+        4
+      ],
+      "cases": [
+        0,
+        2
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        1,
+        0
+      ],
+      "ae": [
+        1,
+        1
+      ],
+      "ae_upper": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        1,
+        1
+      ],
+      "medication_errors": [
+        0,
+        1
+      ],
+      "ae_without_earlier_times": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        1,
+        2
+      ],
+      "days": [
+        968,
+        675
+      ],
+      "case_days": [
+        968,
+        540
+      ]
+    },
+    {
+      "window": "all",
+      "group": "outside_safety",
+      "n": [
+        6,
+        4
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        2
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        1,
+        0
+      ],
+      "ae": [
+        1,
+        1
+      ],
+      "ae_upper": [
+        1,
+        1
+      ],
+      "ae_plus_reactions": [
+        1,
+        1
+      ],
+      "medication_errors": [
+        0,
+        1
+      ],
+      "ae_without_earlier_times": [
+        1,
+        1
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        1227,
+        748
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "outside_saf1",
+      "n": [
+        108,
+        105
+      ],
+      "cases": [
+        1,
+        4
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        9,
+        4
+      ],
+      "ae": [
+        30,
+        17
+      ],
+      "ae_upper": [
+        30,
+        17
+      ],
+      "ae_plus_reactions": [
+        38,
+        23
+      ],
+      "medication_errors": [
+        3,
+        2
+      ],
+      "ae_without_earlier_times": [
+        30,
+        17
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        2
+      ],
+      "sae_upper": [
+        2,
+        2
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        10,
+        8
+      ],
+      "days": [
+        12400,
+        11411
+      ],
+      "case_days": [
+        12300,
+        11184
+      ]
+    },
+    {
+      "window": "all",
+      "group": "outside_saf1",
+      "n": [
+        108,
+        105
+      ],
+      "cases": null,
+      "available_cases": [
+        1,
+        4
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        9,
+        4
+      ],
+      "ae": [
+        30,
+        35
+      ],
+      "ae_upper": [
+        30,
+        35
+      ],
+      "ae_plus_reactions": [
+        38,
+        39
+      ],
+      "medication_errors": [
+        3,
+        3
+      ],
+      "ae_without_earlier_times": [
+        30,
+        35
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        2
+      ],
+      "sae_upper": [
+        2,
+        2
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "days": [
+        17158,
+        16248
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "outside_all_available",
+      "n": [
+        21,
+        22
+      ],
+      "cases": [
+        1,
+        5
+      ],
+      "severe": [
+        0,
+        1
+      ],
+      "unresolved_illness": [
+        3,
+        1
+      ],
+      "ae": [
+        4,
+        5
+      ],
+      "ae_upper": [
+        4,
+        5
+      ],
+      "ae_plus_reactions": [
+        6,
+        5
+      ],
+      "medication_errors": [
+        0,
+        2
+      ],
+      "ae_without_earlier_times": [
+        4,
+        5
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        4,
+        6
+      ],
+      "days": [
+        3435,
+        3524
+      ],
+      "case_days": [
+        3384,
+        3168
+      ]
+    },
+    {
+      "window": "all",
+      "group": "outside_all_available",
+      "n": [
+        21,
+        22
+      ],
+      "cases": null,
+      "available_cases": [
+        1,
+        5
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        1
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        3,
+        1
+      ],
+      "ae": [
+        4,
+        6
+      ],
+      "ae_upper": [
+        4,
+        6
+      ],
+      "ae_plus_reactions": [
+        6,
+        6
+      ],
+      "medication_errors": [
+        0,
+        2
+      ],
+      "ae_without_earlier_times": [
+        4,
+        6
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        4552,
+        4363
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "HIV",
+      "n": [
+        100,
+        100
+      ],
+      "cases": [
+        1,
+        2
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        8,
+        4
+      ],
+      "ae": [
+        29,
+        15
+      ],
+      "ae_upper": [
+        29,
+        15
+      ],
+      "ae_plus_reactions": [
+        37,
+        21
+      ],
+      "medication_errors": [
+        1,
+        0
+      ],
+      "ae_without_earlier_times": [
+        29,
+        15
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        2
+      ],
+      "sae_upper": [
+        2,
+        2
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "cases_if_unresolved_positive": [
+        9,
+        6
+      ],
+      "days": [
+        11057,
+        10526
+      ],
+      "case_days": [
+        10957,
+        10434
+      ]
+    },
+    {
+      "window": "all",
+      "group": "HIV",
+      "n": [
+        100,
+        100
+      ],
+      "cases": null,
+      "available_cases": [
+        1,
+        2
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        8,
+        4
+      ],
+      "ae": [
+        29,
+        33
+      ],
+      "ae_upper": [
+        29,
+        33
+      ],
+      "ae_plus_reactions": [
+        37,
+        37
+      ],
+      "medication_errors": [
+        1,
+        1
+      ],
+      "ae_without_earlier_times": [
+        29,
+        33
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        2,
+        2
+      ],
+      "sae_upper": [
+        2,
+        2
+      ],
+      "deaths": [
+        1,
+        1
+      ],
+      "days": [
+        15510,
+        15274
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "missing_product",
+      "n": [
+        2,
+        1
+      ],
+      "cases": [
+        0,
+        0
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        0,
+        1
+      ],
+      "ae_upper": [
+        0,
+        1
+      ],
+      "ae_plus_reactions": [
+        0,
+        1
+      ],
+      "medication_errors": [
+        2,
+        1
+      ],
+      "ae_without_earlier_times": [
+        0,
+        1
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "cases_if_unresolved_positive": [
+        0,
+        0
+      ],
+      "days": [
+        375,
+        210
+      ],
+      "case_days": [
+        375,
+        210
+      ]
+    },
+    {
+      "window": "all",
+      "group": "missing_product",
+      "n": [
+        2,
+        1
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        0
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        0,
+        0
+      ],
+      "ae": [
+        0,
+        1
+      ],
+      "ae_upper": [
+        0,
+        1
+      ],
+      "ae_plus_reactions": [
+        0,
+        1
+      ],
+      "medication_errors": [
+        2,
+        1
+      ],
+      "ae_without_earlier_times": [
+        0,
+        1
+      ],
+      "ae_earlier_time": [
+        0,
+        0
+      ],
+      "sae": [
+        0,
+        0
+      ],
+      "sae_upper": [
+        0,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "days": [
+        421,
+        226
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "one_dose",
+      "n": [
+        326,
+        392
+      ],
+      "cases": [
+        39,
+        100
+      ],
+      "severe": [
+        0,
+        6
+      ],
+      "unresolved_illness": [
+        13,
+        17
+      ],
+      "ae": [
+        82,
+        76
+      ],
+      "ae_upper": [
+        84,
+        76
+      ],
+      "ae_plus_reactions": [
+        88,
+        84
+      ],
+      "medication_errors": [
+        32,
+        3
+      ],
+      "ae_without_earlier_times": [
+        80,
+        75
+      ],
+      "ae_earlier_time": [
+        3,
+        1
+      ],
+      "sae": [
+        17,
+        17
+      ],
+      "sae_upper": [
+        17,
+        17
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "cases_if_unresolved_positive": [
+        52,
+        116
+      ],
+      "days": [
+        25747,
+        33224
+      ],
+      "case_days": [
+        21256,
+        22111
+      ]
+    },
+    {
+      "window": "all",
+      "group": "one_dose",
+      "n": [
+        326,
+        392
+      ],
+      "cases": null,
+      "available_cases": [
+        39,
+        100
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        6
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        13,
+        17
+      ],
+      "ae": [
+        91,
+        93
+      ],
+      "ae_upper": [
+        93,
+        93
+      ],
+      "ae_plus_reactions": [
+        97,
+        101
+      ],
+      "medication_errors": [
+        32,
+        4
+      ],
+      "ae_without_earlier_times": [
+        89,
+        92
+      ],
+      "ae_earlier_time": [
+        3,
+        1
+      ],
+      "sae": [
+        17,
+        17
+      ],
+      "sae_upper": [
+        17,
+        17
+      ],
+      "deaths": [
+        2,
+        2
+      ],
+      "days": [
+        34656,
+        39421
+      ],
+      "case_days": null
+    },
+    {
+      "window": "blind",
+      "group": "unknown_or_no_positive_surveillance",
+      "n": [
+        546,
+        623
+      ],
+      "cases": [
+        0,
+        15
+      ],
+      "severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": [
+        543,
+        617
+      ],
+      "ae": [
+        242,
+        191
+      ],
+      "ae_upper": [
+        243,
+        192
+      ],
+      "ae_plus_reactions": [
+        259,
+        211
+      ],
+      "medication_errors": [
+        5,
+        2
+      ],
+      "ae_without_earlier_times": [
+        241,
+        189
+      ],
+      "ae_earlier_time": [
+        3,
+        3
+      ],
+      "sae": [
+        19,
+        23
+      ],
+      "sae_upper": [
+        20,
+        23
+      ],
+      "deaths": [
+        1,
+        3
+      ],
+      "cases_if_unresolved_positive": [
+        543,
+        618
+      ],
+      "days": [
+        79360,
+        87138
+      ],
+      "case_days": [
+        79360,
+        86591
+      ]
+    },
+    {
+      "window": "all",
+      "group": "unknown_or_no_positive_surveillance",
+      "n": [
+        546,
+        623
+      ],
+      "cases": null,
+      "available_cases": [
+        0,
+        15
+      ],
+      "severe": null,
+      "available_severe": [
+        0,
+        0
+      ],
+      "unresolved_illness": null,
+      "available_unresolved_illness": [
+        545,
+        619
+      ],
+      "ae": [
+        246,
+        293
+      ],
+      "ae_upper": [
+        247,
+        294
+      ],
+      "ae_plus_reactions": [
+        263,
+        310
+      ],
+      "medication_errors": [
+        5,
+        2
+      ],
+      "ae_without_earlier_times": [
+        245,
+        291
+      ],
+      "ae_earlier_time": [
+        3,
+        3
+      ],
+      "sae": [
+        23,
+        26
+      ],
+      "sae_upper": [
+        24,
+        26
+      ],
+      "deaths": [
+        1,
+        4
+      ],
+      "days": [
+        102995,
+        114442
+      ],
+      "case_days": null
+    }
+  ],
+  "flow": {
+    "all_randomized_records": [
+      23226,
+      23215
+    ],
+    "multiple_enrollments": [
+      7,
+      5
+    ],
+    "no_dose_date": [
+      58,
+      51
+    ],
+    "no_dose_date_blinded_days": [
+      98,
+      754
+    ],
+    "no_dose_date_with_case_surveillance": [
+      0,
+      0
+    ],
+    "blank_product_with_date": [
+      2,
+      1
+    ],
+    "different_product": [
+      2,
+      4
+    ],
+    "delayed_dose1": [
+      30,
+      18
+    ],
+    "all_ages": {
+      "randomized": [
+        23219,
+        23210
+      ],
+      "dosed": [
+        23161,
+        23159
+      ],
+      "all_available_dose1": [
+        23140,
+        23137
+      ],
+      "all_available_dose2": [
+        22771,
+        22741
+      ],
+      "evaluable": [
+        22255,
+        22410
+      ],
+      "excluded": [
+        964,
+        800
+      ],
+      "eligibility": [
+        33,
+        30
+      ],
+      "oversight": [
+        21,
+        22
+      ],
+      "assignment_or_spacing": [
+        732,
+        748
+      ],
+      "early_unblinding": [
+        45,
+        11
+      ],
+      "important_by_day7": [
+        240,
+        60
+      ],
+      "multiple_reasons": [
+        85,
+        53
+      ],
+      "joint_early_unblind_and_important": [
+        23,
+        0
+      ],
+      "unexplained_exclusion": [
+        0,
+        0
+      ],
+      "evaluable_despite_reason": [
+        0,
+        0
+      ]
+    },
+    "table12_16plus": {
+      "randomized": [
+        22085,
+        22080
+      ],
+      "dosed": [
+        22030,
+        22030
+      ],
+      "all_available_dose1": [
+        22009,
+        22008
+      ],
+      "all_available_dose2": [
+        21648,
+        21624
+      ],
+      "evaluable": [
+        21136,
+        21300
+      ],
+      "excluded": [
+        949,
+        780
+      ],
+      "eligibility": [
+        32,
+        30
+      ],
+      "oversight": [
+        21,
+        22
+      ],
+      "assignment_or_spacing": [
+        718,
+        729
+      ],
+      "early_unblinding": [
+        44,
+        11
+      ],
+      "important_by_day7": [
+        240,
+        58
+      ],
+      "multiple_reasons": [
+        84,
+        52
+      ],
+      "joint_early_unblind_and_important": [
+        23,
+        0
+      ],
+      "unexplained_exclusion": [
+        0,
+        0
+      ],
+      "evaluable_despite_reason": [
+        0,
+        0
+      ]
+    },
+    "dosed": {
+      "randomized": [
+        23161,
+        23159
+      ],
+      "dosed": [
+        23161,
+        23159
+      ],
+      "all_available_dose1": [
+        23140,
+        23137
+      ],
+      "all_available_dose2": [
+        22771,
+        22741
+      ],
+      "evaluable": [
+        22255,
+        22410
+      ],
+      "excluded": [
+        906,
+        749
+      ],
+      "eligibility": [
+        13,
+        16
+      ],
+      "oversight": [
+        21,
+        22
+      ],
+      "assignment_or_spacing": [
+        674,
+        697
+      ],
+      "early_unblinding": [
+        45,
+        11
+      ],
+      "important_by_day7": [
+        240,
+        60
+      ],
+      "multiple_reasons": [
+        65,
+        39
+      ],
+      "joint_early_unblind_and_important": [
+        23,
+        0
+      ],
+      "unexplained_exclusion": [
+        0,
+        0
+      ],
+      "evaluable_despite_reason": [
+        0,
+        0
+      ]
+    }
+  },
+  "deviations": {
+    "all_release_rows_verified": 37113,
+    "dosed_rows": [
+      16766,
+      19695
+    ],
+    "any": [
+      9461,
+      10731
+    ],
+    "important_rows": [
+      424,
+      657
+    ],
+    "important_people": [
+      386,
+      583
+    ],
+    "important_blind": [
+      302,
+      293
+    ],
+    "important_after_blind": [
+      46,
+      262
+    ],
+    "important_before_dose": [
+      45,
+      47
+    ],
+    "categories": {
+      "Uncoded": [
+        1,
+        0
+      ],
+      "Concomitant Medications": [
+        91,
+        413
+      ],
+      "Inclusion/Exclusion": [
+        26,
+        51
+      ],
+      "Investigational Product": [
+        238,
+        91
+      ],
+      "Laboratory": [
+        2,
+        2
+      ],
+      "Other": [
+        21,
+        22
+      ],
+      "Procedures/Tests": [
+        15,
+        17
+      ]
+    },
+    "product_any_date_16plus": [
+      203,
+      25
+    ],
+    "product_on_deviation_date_16plus": [
+      203,
+      23
+    ],
+    "unsuitable_product_16plus": [
+      110,
+      0
+    ],
+    "incorrect_dose_16plus": [
+      76,
+      3
+    ],
+    "ie_subjects": [
+      13,
+      29
+    ],
+    "day8": {
+      "n": [
+        52,
+        0
+      ],
+      "dose_day_incorrect_dose": [
+        52,
+        0
+      ],
+      "incorrect_dose_rows": [
+        54,
+        0
+      ],
+      "uncoded_incorrect_dose_rows": [
+        1,
+        0
+      ],
+      "medication_error_record_on_day0": [
+        52,
+        0
+      ],
+      "sites": 1,
+      "distinct_dose_dates": 1,
+      "no_second_dose": [
+        29,
+        0
+      ],
+      "second_dose_after_unblind": [
+        23,
+        0
+      ],
+      "early_unblinding_reason": [
+        23,
+        0
+      ],
+      "outside_evaluable": [
+        52,
+        0
+      ],
+      "retained_in_safety": [
+        52,
+        0
+      ],
+      "retained_in_all_available": [
+        52,
+        0
+      ]
+    }
+  },
+  "followup": {
+    "unblinded": [
+      20450,
+      21011
+    ],
+    "unblinded_day0_13": [
+      52,
+      1
+    ],
+    "unblinded_day0_27": [
+      71,
+      23
+    ],
+    "unblinded_before_dose2_or_no_second": [
+      146,
+      156
+    ],
+    "crossover": [
+      0,
+      19661
+    ],
+    "lost": [
+      178,
+      217
+    ],
+    "lost_blind": [
+      174,
+      191
+    ],
+    "withdrawn": [
+      179,
+      449
+    ],
+    "withdrawn_blind": [
+      123,
+      227
+    ],
+    "discontinued_for_deviation": [
+      46,
+      271
+    ],
+    "discontinued_for_ae": [
+      10,
+      10
+    ],
+    "last_recorded_visit_before_blind_end_30d": [
+      1497,
+      1049
+    ],
+    "no_dated_visit": [
+      0,
+      0
+    ],
+    "deaths_after_unblinding": [
+      3,
+      4
+    ],
+    "deaths_on_or_after_crossover": [
+      0,
+      2
+    ],
+    "first_case_on_unblind_date": [
+      1,
+      9
+    ],
+    "median_blind_days": [
+      139.0,
+      138.0
+    ],
+    "blind_end_reasons": {
+      "unblinding": [
+        20450,
+        21011
+      ],
+      "study_discontinued": [
+        343,
+        485
+      ],
+      "administrative": [
+        2368,
+        1663
+      ]
+    }
+  },
+  "replication": {
+    "before_second_or_none": [
+      47,
+      113
+    ],
+    "excluded_before_second_or_none": [
+      42,
+      105
+    ],
+    "excluded_first_28_days": [
+      41,
+      99
+    ],
+    "table20_16plus": {
+      "n": [
+        21909,
+        21908
+      ],
+      "cases": [
+        128,
+        998
+      ],
+      "at_risk": [
+        21385,
+        21315
+      ],
+      "days": [
+        2978775,
+        2875760
+      ],
+      "thousand_years": [
+        8.15544,
+        7.8734
+      ],
+      "reported_thousand_years": [
+        8.155,
+        7.874
+      ],
+      "incidence_rate_efficacy_percent": 87.618,
+      "excluded_for_unknown_or_missing": [
+        524,
+        592
+      ],
+      "positive_despite_unknown_or_missing": [
+        0,
+        15
+      ]
+    },
+    "primary_case_flags_all_ages": [
+      77,
+      850
+    ],
+    "primary_case_flags_16plus": [
+      77,
+      834
+    ],
+    "cdecase": [
+      77,
+      850
+    ],
+    "cdecase_first_case_on_unblind_date": [
+      0,
+      9
+    ],
+    "same_day_not_flagged_after_dose": [
+      0,
+      1
+    ],
+    "positive_onsets_after_blind": [
+      1,
+      9
+    ],
+    "missing_st1pda": [
+      0,
+      0
+    ],
+    "nonpositive_st1pda": [
+      0,
+      1
+    ]
+  },
+  "ae_dates": {
+    "day0_earlier_clock_time_rows": [
+      84,
+      43
+    ],
+    "day0_earlier_serious_rows": [
+      0,
+      0
+    ],
+    "incomplete_rows": [
+      88,
+      110
+    ],
+    "incomplete_serious_rows": [
+      4,
+      5
+    ],
+    "predose_rows": [
+      8,
+      2
+    ],
+    "day0_ae_without_time": [
+      449,
+      111
+    ]
+  },
+  "methods": {
+    "population": "S1 ADSL phase 2/3 participants aged 12 and over. Use RAND1FL=Y to remove records marked as multiple enrollments. All dosed means VAX101DT present and equal to TR01SDT. Keep three unnamed products, six first-dose assignment mismatches, the separate HIV cohort and participants with investigator oversight concerns. Assign by TRT01P. No adjustment for age or prior infection.",
+    "groups": "in uses EVALEFFL=Y. out includes every other dated first injection, with no exclusion for protocol or safety flags. These are post-randomization groups. Earlier illness, withdrawal or death can themselves prevent a second injection and affect evaluability. Neither subgroup is a randomized estimate of treatment effect.",
+    "itt": "Start instead at RANDDT for all RAND1FL records. No dose date exists for 109 people and none has ST1PDA surveillance. Keep their available records without inventing post-injection time. Efficacy is unavailable for the complete randomized population. Values labelled available are only the records found.",
+    "sensitivity": "as_received uses VAX101, dropping unnamed products. multi returns the 12 multiple enrollment records to the assigned groups. This counts enrollment records and cannot be interpreted as distinct people.",
+    "time": "Each daily window starts on the index calendar date inclusive and ends on the last named day or BDCSRDT if earlier. blind ends at BDCSRDT, the day before recorded unblinding where present. all ends at STCSRDT, including open follow-up and placebo crossover through 13 March 2021. days is the sum of inclusive days under these cutoffs. early_censors excludes deaths. Neither date guarantees active contact. No extrapolation beyond the filing.",
+    "illness": "Count distinct people with ADC19EF C19ONST AVALC=POS and ADT in the window, without requiring the first-occurrence, prior infection, evaluability or no-deviation flags. SEVCONST identifies severe illness. case_days counts inclusive days to first such case or censor, whichever came first. Calendar day 0 includes one illness marked as not after injection. ADC19EF cannot establish illness incidence during open follow-up. Unresolved illness counts dated unknown or indeterminate results. The scenario adding them to confirmed cases is a stress test, not a diagnosis.",
+    "events": "Count people with exact AE.AESTDTC onsets by calendar date, AECAT=ADVERSE EVENT. AESER=Y defines serious. Medication errors and solicited reactions are different categories. ae_plus_reactions adds the reaction category present in AE only. Death uses DTHDT regardless of cause. The file measures recorded events, with different collection periods for serious and nonserious events. An observed event need not be related to vaccination.",
+    "timing": "ae_without_earlier_times drops time-stamped onsets before VAX101TM on the first injection date. Equal times or missing times remain. ae_upper and sae_upper add distinct people with any incomplete date compatible with the window using the recorded year or month. A blank date is unconstrained. These are bounds from dates alone, not bounds on underreporting.",
+    "deviations": "Compare DV with ADDV on participant, sequence, category, coded term and start date. Verify CAPE against SUPPDV. Count people in overlapping categories. Important deviations include immunogenicity-related findings not used to exclude efficacy cases. IE counts records of eligibility criteria separately. SV measures recorded visit starts only. It cannot verify loss of contact between visits.",
+    "eligibility": "Reconstruct reasons from EXCRIT1, RSEXSAF, dose products compared with assignment, missing products, a dose gap outside 19–42 days, UNBLNDDT before dose 2 plus seven days, and EXCRIT6 containing within 7 days. All are overlapping. The FDA Table 12 comparison uses AGEGR1 and includes the HIV cohort. This recovers 240 versus 58. The narrative reports 240 versus 60, which is the all-age count. This numerical explanation does not establish how the text was drafted.",
+    "product": "Within the age 16+ efficacy deviation group, link an important investigational product deviation to ADSL.DVSTDT by exact date. The unsuitable product and incorrect dose subgroups use the recorded DVTERM. The FDA review discusses temperature excursions and dilution. Individual error mechanisms cannot be verified from these terms alone.",
+    "day8": "Exploratory review of the unblinding-day cluster. Every member had a medication error in AE and an important wrong-dose deviation in DV on the injection date. Include one blank DVDECOD using DVTERM. The 54 matching rows describe 52 participants at one site on one dose date. The records do not independently establish who learned the assignment, why or whether blinding had broken earlier.",
+    "replication": "Table 20 sensitivity uses age 16+, AAI1EFFL=Y, HIVFL=N, first positive C19ONST with FILOCRFL and ILD1FL. Reconstruct surveillance with positive ST1PDA AVAL and PDRMUFL=N or a qualifying case. This retrospective rule reproduces case and at-risk counts. The placebo time in thousands of person-years rounds to 7.873 rather than the reported 7.874. Its exact derivation remains unresolved. The separate post-dose-2 case reconstruction uses FILOCRFL, ILD27FL, PDP27FL, NMPDOCFL and EVALEFFL with HIVFL=N, checked against CDECASE totals. Counts can include illness on the day of unblinding."
+  },
+  "sources": [
+    {
+      "title": "FDA clinical review · pp. 40–41 and 51–52",
+      "url": "https://www.fda.gov/media/152256/download#page=40"
+    },
+    {
+      "title": "Analysis reviewer guide · C4591001 S1",
+      "url": "https://phmpt.org/wp-content/uploads/2022/03/125742_S1_M5_c4591001-A-adrg.pdf"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · AE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084028302"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · ADC19EF",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084021102"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · IE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083838702"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · SUPPDM",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083836302"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · SUPPDV",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083814702"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · DV",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083665902"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · ADDV",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083653902"
+    },
+    {
+      "title": "Pfizer C4591001 · FDA S1 · SV",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199083634702"
+    }
+  ],
+  "inputs": {
+    "ae": {
+      "sha256": "e9b09fe57aa4a2cfb3abeae3e7e667439b424df77ac58ec6aa67fe0e00bb053d",
+      "bytes": 38284080,
+      "member": "FDA-CBER-2021-5683-0775805-0776791_125742_S1_M5_C4591001-S-D_ae.xpt",
+      "reference": "2199084028302",
+      "domain": "AE"
+    },
+    "adc19ef": {
+      "sha256": "94b3c8897ac899ff8ab4905d3c323bd5a8991272bd2ffc42b57031a03929db76",
+      "bytes": 1381826640,
+      "member": "FDA-CBER-2021-5683-0710069-0763793-125742_S1_M5_c4591001-A-D-adc19ef.xpt",
+      "reference": "2199084021102",
+      "domain": "ADC19EF"
+    },
+    "s1": {
+      "sha256": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+      "bytes": 125838160,
+      "member": "FDA-CBER-2021-5683-0772469-0773670_125742_S1_M5_C4591001-A-D_adsl.xpt",
+      "reference": "2199084033102",
+      "domain": "ADSL"
+    },
+    "ie": {
+      "bytes": 491120,
+      "member": "FDA-CBER-2021-5683-0282329 to -0282365_125742_S1_M5_c4591001-S-D-ie.xpt",
+      "reference": "2199083838702",
+      "domain": "IE",
+      "sha256": "70d7b09e07005823af7790c7780ea03195df9254f5975385bdf6eb56682e6035"
+    },
+    "suppdm": {
+      "bytes": 14366880,
+      "member": "FDA-CBER-2021-5683-0169082 to -0171523_125742_S1_M5_c4591001-S-D-suppdm.xpt",
+      "reference": "2199083836302",
+      "domain": "SUPPDM",
+      "sha256": "a9553e2f55759b98c08a4d64c2d9edca844c49fe2d5df880059b286a93221aae"
+    },
+    "suppdv": {
+      "bytes": 24506320,
+      "member": "FDA-CBER-2021-5683-0174607 to -0178318_125742_S1_M5_c4591001-S-D-suppdv.xpt",
+      "reference": "2199083814702",
+      "domain": "SUPPDV",
+      "sha256": "a2038a02610807b04858c98d4e12ff8af5e3eb7751c95cf9926a254e0b1917a5"
+    },
+    "dv": {
+      "bytes": 11989840,
+      "member": "FDA-CBER-2021-5683-0158560 to -0159486_125742_S1_M5_c4591001-S-D-dv.xpt",
+      "reference": "2199083665902",
+      "domain": "DV",
+      "sha256": "7d8b1494c281afb37fa06ca16b467eb25b2a28c8304cd07e339912e062feef50"
+    },
+    "addv": {
+      "bytes": 45659200,
+      "member": "FDA-CBER-2021-5683-0065774 to -0066700_125742_S1_M5_c4591001-A-D-addv.xpt",
+      "reference": "2199083653902",
+      "domain": "ADDV",
+      "sha256": "ead2fce25282c5e0ec866efaad1e0c0196aa55b85c8cdd26d5004c155644a3df"
+    },
+    "sv": {
+      "bytes": 35394960,
+      "member": "FDA-CBER-2021-5683-0616659-0623310-125742_S1_M5_c4591001-S-D-sv.xpt",
+      "reference": "2199083634702",
+      "domain": "SV",
+      "sha256": "8687337d6506860462b3f69150963b8eb315b973544ec8c7616ea8e006bc0d75"
+    }
+  }
+}
