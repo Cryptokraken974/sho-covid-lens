@@ -1,0 +1,171 @@
+.fd-card {
+  --fd-v: var(--teal, #007564);
+  --fd-u: #385889;
+  container-type: inline-size;
+  background: white;
+  color: var(--ink, #132d36);
+  padding: clamp(14px, 3vw, 26px);
+  border: 1px solid var(--stroke, #dbe4e6);
+  border-radius: 18px;
+  min-width: 0;
+  font-variant-numeric: tabular-nums;
+}
+.fd-card .fd-top,
+.fd-card .fd-key,
+.fd-rate span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px 12px;
+}
+.fd-card .fd-top {
+  color: var(--teal);
+  font-size: 13px;
+  font-weight: 650;
+}
+.fd-card a:hover {
+  text-decoration: underline;
+}
+.fd-card h3 {
+  margin: 8px 0 18px;
+  font-size: clamp(20px, 4cqw, 26px);
+  letter-spacing: -.025em;
+  line-height: 1.18;
+}
+.fd-card h4 {
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+.fd-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.fd-card .fd-grid,
+.fd-card .fd-tables {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.fd-grid > section {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background: var(--paper, #f4f7f8);
+  border-radius: 12px;
+  min-width: 0;
+}
+.fd-grid p {
+  flex: 1;
+  margin-bottom: 12px;
+}
+.fd-grid svg {
+  display: block;
+  width: 100%;
+  height: 11px;
+  border-radius: 3px;
+  margin: 5px 0 0;
+}
+.fd-share .fd-bar svg {
+  height: 16px;
+  margin-bottom: 12px;
+}
+.fd-grid .fd-rail {
+  fill: #dce5e7;
+}
+.fd-share .fd-rail,
+.fd-grid .fd-u {
+  fill: var(--fd-u);
+}
+.fd-grid .fd-v {
+  fill: var(--fd-v);
+}
+.fd-card .fd-key,
+.fd-card .fd-rate {
+  font-size: 13px;
+  color: var(--fd-v);
+}
+.fd-key strong {
+  display: block;
+  font-size: 23px;
+  line-height: 1.25;
+}
+.fd-key div:last-child {
+  text-align: right;
+  color: var(--fd-u);
+}
+.fd-rate b {
+  font-size: 17px;
+}
+.fd-card .fd-rate + .fd-rate {
+  margin-top: 8px;
+  color: var(--fd-u);
+}
+.fd-card p.fd-may {
+  margin: 14px 0 8px;
+  color: inherit;
+}
+.fd-card p.fd-note,
+.fd-card details p {
+  font-size: 13px;
+}
+.fd-card details {
+  margin-top: 16px;
+  border-top: 1px solid var(--stroke);
+  padding-top: 12px;
+}
+.fd-card summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--teal);
+}
+.fd-card details p {
+  margin-top: 10px;
+}
+.fd-tables table {
+  width: 100%;
+  min-width: 0;
+  border-collapse: collapse;
+  font-size: clamp(11px, 3.2cqw, 13px);
+}
+.fd-tables caption {
+  padding: 14px 0 6px;
+  text-align: left;
+  font-weight: 650;
+  font-size: 14px;
+}
+.fd-tables th,
+.fd-tables td {
+  border-bottom: 1px solid var(--stroke);
+  padding: 6px 1px;
+  white-space: nowrap;
+  text-align: right;
+}
+.fd-tables th[scope="row"],
+.fd-tables th[rowspan] {
+  text-align: left;
+}
+.fd-tables th[scope="colgroup"] {
+  color: var(--muted);
+}
+@container (min-width: 560px) {
+  .fd-card .fd-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (min-width: 670px) {
+  .fd-card .fd-tables {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@container (max-width: 300px) {
+  .fd-card .fd-key {
+    font-size: 11px;
+  }
+  .fd-grid > section {
+    padding: 11px;
+  }
+}

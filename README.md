@@ -8,6 +8,8 @@ These investigations are selected examples. They cannot establish how common err
 
 ## Explore the evidence
 
+[Review Anthony Fauci’s COVID-19 statements](https://djsho.eu/covid19/fauci/) in a separate collection of 19 checks. Compare each quotation with what was known at the time and what emerged later. [Reproduce the CDC mortality comparison](research/scripts/fauci_mortality.py) using the two archived exports described in the script.
+
 [Compare COVID-19 and seasonal flu](https://djsho.eu/covid19/flu/) per 100,000 estimated infections. Explore hospital admission, intensive care and death by age, sex, medical risk and study period where the data allow. The [methods and source tables](research/docs/RESPIRATORY.md) explain the infection estimates, uncertainty and missing groups.
 
 [Compare all-cause mortality](https://djsho.eu/covid19/mortality/) from injection day or view the [Stockholm emergency patients](https://djsho.eu/covid19/flu/emergency/). The [mortality methods](research/docs/EXPLORER.md) explain the three data sources, separate filter options and follow-up limits. The [emergency study notes](research/docs/FLU.md) show how the counts were verified.

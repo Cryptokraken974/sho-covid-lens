@@ -35,6 +35,13 @@ SOURCES = {
     "mortality": "dayzero:daily trials weekly az",
 }
 
+# These sources supply numbers checked in the statement review. Other
+# citations keep their existing status, including assessments in other reports.
+FAUCI_ASSESSED = {
+    "ensemble", "ky", "chi", "mn", "vsafe", "preprint",
+    "rates", "eyre", "qatar", "recovery", "moderna",
+}
+
 # The flu chapters also document relevant cohorts excluded from pooling.
 METHODS = [
     ("FLU.md", "https://doi.org/10.1093/cid/ciad660", True),
@@ -181,6 +188,10 @@ class Library:
                         raise ValueError("Ambiguous bibliographic record: " + val)
                     self.metadata[val] = work
         self.links = frozen["publisherLinks"]
+        # The article, its Table 3 and the full PDF are one Minnesota study.
+        eid = "https://wwwnc.cdc.gov/eid/article/30/7/"
+        for page in ("23-1522-t3", "23-1522_article"):
+            self.links[eid + page] = self.links[eid + "pdfs/23-1522-combined.pdf"]
         self.entries = {}
 
     def add(
@@ -233,7 +244,9 @@ class Library:
                 "title": title,
                 "year": year,
                 "kind": kind,
-                "url": canonical,
+                # A preprint DOI can redirect to a later version. Keep the
+                # dated PDF used in the analysis as the direct reading link.
+                "url": url if source_type == "Preprint" else canonical,
                 "doi": doi,
                 "pmid": pmid,
                 "pmcid": pmcid,
@@ -378,6 +391,15 @@ def catalogue():
     for filename in ["announcements", "concerns", "early-reports", "statements"]:
         for row in _read(filename):
             library.add(row["url"], row["title"], date=row["date"])
+    for key, source in _read("fauci/sources").items():
+        library.add(
+            source["url"],
+            source["title"],
+            report="fauci",
+            assessed=key in FAUCI_ASSESSED,
+            date=source["year"],
+            source_type=source["kind"],
+        )
     return sorted(
         library.entries.values(),
         key=lambda row: (-int(row["year"] or 0), row["title"].casefold(), row["id"]),

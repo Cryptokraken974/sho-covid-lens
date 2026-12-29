@@ -1,0 +1,347 @@
+[
+  {
+    "id": "trial",
+    "date": "2021-05-18",
+    "topic": "Vaccines",
+    "verdict": "Overstated",
+    "title": "Did J&J prevent virtually all serious disease?",
+    "quote": "virtually 100 percent protection against serious disease, hospitalization, and deaths.",
+    "summary": "In South Africa, four severe or critical cases occurred in the vaccine arm from day 28. Fauci grouped three different outcomes together.",
+    "then": "Asked about variants, he acknowledged limited J&J data and the need for confirmation. The interim trial had been online since 21 April. Its South African estimates for severe or critical disease were 73.1% from day 14 and 81.7% from day 28.",
+    "check": "For illness starting from day 28 in South Africa, hospital admissions were 0 versus 6. All five COVID deaths in the interim trial were in South African placebo recipients. Those sparse outcomes explain the optimistic description for admissions and deaths. They cannot establish near-total protection against serious disease.",
+    "limits": "The longer, multinational analysis estimated 74.6% efficacy against severe or critical COVID-19 (95% CI 64.7–82.1). Different follow-up and geography make it a separate check. This comparison concerns the single-dose Janssen product.",
+    "refs": [
+      "jj",
+      "ensemble",
+      "final"
+    ]
+  },
+  {
+    "id": "symptoms",
+    "date": "2021-05-16",
+    "topic": "Vaccines",
+    "verdict": "Overstated",
+    "title": "Were breakthrough infections almost always silent?",
+    "quote": "almost always the people are asymptomatic",
+    "summary": "Two CDC reports, both public on 21 April, had already found symptoms in more than a third of detected breakthroughs in their settings.",
+    "then": "Dickerson asked about a vaccinated person without symptoms. Fauci broadened the answer to breakthroughs generally. The two early reports used active screening in nursing facilities. Chicago classified 14 of 22 possible breakthroughs as asymptomatic. Kentucky counted eight symptomatic cases among 22 infections in vaccinated residents and personnel.",
+    "check": "In Kentucky, symptomatic cases made up 8 of 127 vaccinated people versus 20 of 62 unvaccinated people. A smaller risk of symptomatic illness across the group can coexist with symptoms among many of the people who do get infected.",
+    "limits": "Neither setting represents all ages or exposures. Both studies used a 14-day post-series definition. Kentucky excluded two infected residents who had received dose two less than 14 days before the outbreak. Later US passive surveillance captured 2,725 asymptomatic cases in 10,262 reports, with silent infections especially likely to go undetected. These data cannot recover the national symptom fraction.",
+    "refs": [
+      "cbs",
+      "ky",
+      "chi",
+      "passive"
+    ]
+  },
+  {
+    "id": "transmission",
+    "date": "2021-05-20",
+    "topic": "Vaccines",
+    "verdict": "Overstated",
+    "title": "Was a vaccinated person a dead end for transmission?",
+    "quote": "it will be a dead end if you’re vaccinated",
+    "summary": "The wording implied that vaccination stopped a chain of transmission. The evidence supported fewer opportunities for spread, with risk remaining.",
+    "then": "On 16 May he explicitly called spread extremely unlikely and allowed it could happen. On 20 May, discussing community responsibility, he used categorical language. England had reported 38–49% less household transmission after one dose given at least three weeks earlier. That finding could not settle the effect of two doses.",
+    "check": "Later English data on 146,243 tested contacts found lower PCR positivity after exposure to vaccinated index cases. The reduction depended on the vaccine, variant and time since vaccination. On 1 August he explicitly acknowledged that vaccinated people could spread Delta.",
+    "limits": "In his January 2024 House interview, pp. 194–195, he defended the earlier message in terms of individual protection and acknowledged waning. His May interviews explicitly discussed community spread. A literal guarantee fails, and a claim that he always denied transmission also fails.",
+    "refs": [
+      "wash",
+      "cbs",
+      "eng",
+      "eyre",
+      "abc",
+      "house"
+    ]
+  },
+  {
+    "id": "deaths",
+    "date": "2021-07-04",
+    "topic": "Mortality",
+    "verdict": "Unresolved",
+    "title": "Were 99.2% of June COVID deaths in unvaccinated people?",
+    "quote": "about 99.2% of them are unvaccinated. About 0.8% are vaccinated.",
+    "summary": "We could not verify the national June percentage. The apparent precision exceeds what the public sources establish.",
+    "then": "Chuck Todd asked about nearly 10,000 US deaths in June. Fauci gave a split without identifying its source. A 24 June Associated Press analysis reported about 150 fully vaccinated deaths out of more than 18,000 in May. AP noted incomplete breakthrough reporting. The matching 0.8% does not prove that Fauci used AP’s data.",
+    "check": "Subtracting the fully vaccinated fraction from 100% also leaves partially vaccinated people and any unclassified deaths in the remainder. A later CDC study in 13 jurisdictions grouped everyone short of full vaccination together. It reported fully vaccinated shares of 8% for 4 April–19 June and 16% for 20 June–17 July.",
+    "limits": "The separate CDC extraction below uses different coverage, dates and exclusions. It cannot replace the national figure. To reproduce the broadcast answer we would need all US June deaths by death date, vaccination dates, partial and unknown status, linkage completeness and the data available on 4 July.",
+    "refs": [
+      "nbc",
+      "ap",
+      "rates",
+      "scobie"
+    ]
+  },
+  {
+    "id": "closures",
+    "date": "2022-07-25",
+    "topic": "Policy",
+    "verdict": "Contradicted",
+    "title": "Did he recommend any closures?",
+    "quote": "I didn’t recommend locking anything down.",
+    "summary": "Taken literally, this broad denial conflicts with his own account of recommending targeted closures. Who issued orders and how long they lasted are separate questions.",
+    "then": "The Hill asked about schools. Fauci stressed CDC’s institutional role and the costs of closing schools. His diary entry for 15 March 2020, quoted in the Senate record, says he told the mayor that “he should close the bars and restaurants in NYC”. The same account says the mayor had already decided to close schools.",
+    "check": "The diary review also describes 9 March advice to close schools in one affected area. The 16 March guidance recommended local closures where community spread warranted them. In January 2024, p. 138, Fauci confirmed supporting initial school closures and described discussions about early federal pauses.",
+    "limits": "He was advising officials. He did not control local school boards. In November 2020 he argued for keeping schools open. These records do not show that he recommended every stay-at-home order or prolonged nationwide school closures. The finding concerns the breadth of his denial.",
+    "refs": [
+      "closures",
+      "excerpt",
+      "senate",
+      "diary",
+      "guide",
+      "school",
+      "open",
+      "house"
+    ]
+  },
+  {
+    "id": "awareness",
+    "date": "2021-11-28",
+    "topic": "Policy",
+    "verdict": "Overstated",
+    "title": "When did he know about spread without symptoms?",
+    "quote": "we didn’t realize at the time that there was being asymptomatic spread",
+    "summary": "By 5 February 2020 he had received reports of symptom-free transmission. How frequently it occurred remained an open question.",
+    "then": "Discussing January and February mask advice on CBS, he described a lack of awareness. Yet a 5 February email to Howard Bauchner said “they are seeing asymptomatic transmission (low level) in China.” He had discussed the possibility publicly on 28 January. On 3 March he explicitly separated occurrence from frequency.",
+    "check": "In the same 2021 interview he also described underestimating how efficiently this happened. That narrower explanation fits the early record better. A later model estimated that 35% of spread occurred before symptoms and another 24% from people who never developed symptoms in its baseline scenario.",
+    "limits": "Those percentages depend on modelling assumptions. A person who feels well today may develop symptoms later. Early reports did not reliably separate those two groups. Knowing some transmission occurred does not mean he knew its scale.",
+    "refs": [
+      "recall",
+      "mail",
+      "brief",
+      "npr",
+      "model"
+    ]
+  },
+  {
+    "id": "boosters",
+    "date": "2021-09-02",
+    "topic": "Vaccines",
+    "verdict": "Contradicted",
+    "title": "Did the Israeli booster study show an 11% reduction?",
+    "quote": "about a 10, 11 or 12 percent reduction",
+    "summary": "The published transcript switches between a factor and a percentage. The two descriptions cannot both report the same result. The percentage understates the study estimate.",
+    "then": "One slide earlier Fauci correctly described a greater than tenfold reduction from day 12. The preprint reported a factor of 11.4 for confirmed infection after adjustment, equivalent to about 91.2% lower incidence. The 1,144,690 figure counted eligible people, including those who had yet to receive a booster.",
+    "check": "The comparison was among adults aged 60 and older after two Pfizer doses. Follow-up in the two-dose group ended at boosting. The headline boosted period began on day 12. Days 0–11 were outside that comparison. They did not count as unvaccinated time. Comparing day 12 onward with days 4–6 gave a smaller 4.7-fold estimate.",
+    "limits": "Early testing behavior, selection and different observation windows matter. The published analysis extended follow-up and reported factors of 11.3 and 5.4. Neither analysis measured all-cause mortality starting on vaccination day. The transcript alone cannot distinguish a verbal slip from a transcription error.",
+    "refs": [
+      "boost",
+      "preprint",
+      "boostfinal"
+    ]
+  },
+  {
+    "id": "prior-immunity",
+    "date": "2021-05-05",
+    "topic": "Vaccines",
+    "verdict": "Needs context",
+    "title": "Were vaccines better than prior infection?",
+    "quote": "They are better than the traditional response you get from natural infection.",
+    "summary": "His evidence concerned immune responses. A single ranking across all clinical outcomes, products and times since exposure does not follow.",
+    "then": "He acknowledged that same-strain reinfections were rare. He presented antibody comparisons and the boost seen when previously infected people were vaccinated. The SIREN cohort had already found substantially less infection among previously infected English health workers.",
+    "check": "In Qatar, previously infected unvaccinated survivors had lower recorded infection hazards than matched recipients of two doses without prior infection. The adjusted hazard ratios were 0.47 (95% CI 0.45–0.48) versus Pfizer and 0.51 (0.49–0.54) versus Moderna. A separate BA.2 analysis found the strongest symptomatic protection in the prior-infection plus three-dose Pfizer group among those Pfizer comparisons.",
+    "limits": "This is a survivor comparison. It excludes the cost of the original infection and is sensitive to testing and time since exposure. It cannot justify deliberately getting infected or settle whether a particular person benefits from a further dose.",
+    "refs": [
+      "prior",
+      "siren",
+      "qatar",
+      "hybrid"
+    ]
+  },
+  {
+    "id": "safety",
+    "date": "2021-02-25",
+    "topic": "Safety",
+    "verdict": "Overstated",
+    "title": "How common were symptoms beyond a sore arm?",
+    "quote": "rarely",
+    "summary": "The CBS summary understated ordinary first-dose symptoms. It did correctly convey that systemic symptoms were more common after the second Pfizer dose.",
+    "then": "CBS used this one quoted word when describing his answer about discomfort after dose one. It supplied a journalistic summary rather than a full verbatim answer. Six days earlier, CDC had published day-one responses from its voluntary v-safe programme.",
+    "check": "After dose one, 21.9% of Pfizer respondents and 25.1% of Moderna respondents reported fatigue on day one. For headache the figures were 17.5% and 19.9%. Pfizer fatigue reached 53.5% after dose two. People could report multiple symptoms.",
+    "limits": "The comparison tests the public wording as reported by CBS. These are solicited symptoms among volunteers. They do not measure severe injury, incidence in every recipient or the excess over a placebo group.",
+    "refs": [
+      "safety",
+      "vsafe"
+    ]
+  },
+  {
+    "id": "follow-up",
+    "date": "2020-12-23",
+    "topic": "Safety",
+    "verdict": "Needs context",
+    "title": "Could two months of observation settle long-term safety?",
+    "quote": "way past the time where the overwhelming majority of long-term adverse effects occur",
+    "summary": "His reassurance blurred when an event begins, when surveillance can detect a rare pattern and how long the effects may persist.",
+    "then": "Fauci invoked past experience and the trial follow-up requirement. The FDA’s December review described limited follow-up. A common short-term reaction can be identified in a trial much more readily than an event concentrated in a small age and sex subgroup.",
+    "check": "Among 323 people under 30 meeting CDC myocarditis case definitions in a 2021 review, the median onset was two days and 92% began within a week. In a separate US follow-up of 12–29-year-olds, clinicians considered 320 of 393 assessed patients recovered at least 90 days after onset. At last follow-up 104 of 393 were prescribed daily cardiac-related medication.",
+    "limits": "The follow-up categories can overlap. These are selected patients with reported myocarditis. They do not give risk per dose. A later safety signal with early symptoms does not refute an early-onset pattern. It shows why longer surveillance and follow-up still mattered.",
+    "refs": [
+      "delayed",
+      "pfizer",
+      "myo",
+      "recovery"
+    ]
+  },
+  {
+    "id": "children",
+    "date": "2022-06-23",
+    "topic": "Safety",
+    "verdict": "Qualified",
+    "title": "What did zero myocarditis cases establish in young children?",
+    "quote": "There was no incidence of myocarditis or multisystem inflammatory syndrome of children.",
+    "summary": "The Moderna trial reported no such events at the published cutoff. The size of the trial left rare risks unresolved.",
+    "then": "Fauci was describing the trial in children from six months through five years. FDA counted 3,031 vaccinated children aged two to five and 1,761 aged six to 23 months. Median blinded follow-up after dose two was 71 and 68 days respectively.",
+    "check": "The trial report used a 21 February cutoff. The expanded FDA account also records a later inflammatory syndrome case in a placebo recipient after infection. A later surveillance analysis reported no myocarditis or pericarditis in days 1–21 after 112,006 Moderna and 135,005 Pfizer doses in young children.",
+    "limits": "That surveillance window excluded day zero. Doses and children are different denominators. These findings do not establish risk for adolescent males. Zero observed cases in a trial cannot exclude rare events.",
+    "refs": [
+      "pedi",
+      "moderna",
+      "kidcove",
+      "vaccine-safety"
+    ]
+  },
+  {
+    "id": "targets",
+    "date": "2020-12-24",
+    "topic": "Policy",
+    "verdict": "Needs context",
+    "title": "Did public polling shape his herd immunity targets?",
+    "quote": "I can nudge this up a bit",
+    "summary": "Yes. He told a reporter that public willingness influenced the estimates he chose to communicate. He also said the true threshold was uncertain.",
+    "then": "Fauci described moving from 70–75% to 80–85% as polls showed greater willingness. The reporting also cites evolving evidence. On 6 January he used a measles comparison and a 94–95% vaccine efficacy figure to explain a 70–85% estimate, explicitly calling it a guess.",
+    "check": "The pivotal efficacy percentages addressed symptomatic COVID-19. FDA’s December review said evidence on transmission was limited. An uptake target for interrupting spread also depends on infection, infectiousness, contact patterns and duration of immunity. Polls measure willingness to take a vaccine.",
+    "limits": "His later coauthored article questioned the applicability of a classical herd immunity threshold. Changing an estimate can be justified. The transparency issue is how he chose among uncertain numbers based partly on anticipated public reaction.",
+    "refs": [
+      "polls",
+      "rub",
+      "pfizer",
+      "herd"
+    ]
+  },
+  {
+    "id": "certificates",
+    "date": "2021-01-06",
+    "topic": "Mortality",
+    "verdict": "Unresolved",
+    "title": "Did missed and overcounted COVID deaths cancel out?",
+    "quote": "it’s going to be a wash",
+    "summary": "A Minnesota comparison found a small net gap alongside hundreds of disagreements. That does not validate cancellation across the United States.",
+    "then": "Fauci defended a US toll above 350,000 and predicted missed and overcounted deaths would roughly offset. The final national count with COVID-19 as the underlying cause in calendar 2020 was 350,831. The time windows and definitions differ. A similar total cannot audit the coding.",
+    "check": "Minnesota compared death certificates mentioning COVID-19 with its investigation definition from 19 March 2020 through 2022. Both approaches included 13,108 deaths. Investigators included another 483. Certificates alone included another 413.",
+    "limits": "The state process itself drew on death certificates, so it was not an independent reference standard. These disagreements can reflect different definitions. The comparison does not count fraudulent certificates or establish a national correction factor.",
+    "refs": [
+      "rub",
+      "nchs",
+      "mn",
+      "mnmethod"
+    ]
+  },
+  {
+    "id": "flu",
+    "date": "2020-03-11",
+    "topic": "Mortality",
+    "verdict": "Needs context",
+    "title": "Was COVID ten times as lethal as flu?",
+    "quote": "10 times more lethal than the seasonal flu",
+    "summary": "The division works. An age-matched estimate per infection needs compatible denominators for both viruses.",
+    "then": "Fauci compared about 1% for COVID-19 after allowing for undetected infections with 0.1% for seasonal flu. He did not specify a matched influenza infection denominator in that answer.",
+    "check": "For scale, CDC’s revised 2018–19 flu estimate was 27,619 deaths per 28,908,721 symptomatic illnesses, or 95.5 per 100,000 illnesses. A US probability survey estimated 0.85% COVID infection fatality among adults through 30 October 2020, with a 95% credible interval of 0.76–0.97%.",
+    "limits": "Those are different populations, time periods and units. We cannot divide them to validate his multiplier. The early adult estimate makes about 1% plausible in context. A universal ratio for every age or later period would be misleading.",
+    "refs": [
+      "flu",
+      "fluburden",
+      "ifr"
+    ]
+  },
+  {
+    "id": "masks",
+    "date": "2020-03-08",
+    "topic": "Policy",
+    "verdict": "Revised",
+    "title": "Why did the public mask advice change?",
+    "quote": "There’s no reason to be walking around with a mask",
+    "summary": "The categorical advice changed within a month. The original broadcast already mentioned supply shortages and some droplet blocking.",
+    "then": "The answer concerned healthy members of the public. On 3 March Fauci had acknowledged reports of symptom-free transmission while stressing uncertainties about frequency. That left a rationale for limiting spread from people who felt well.",
+    "check": "CDC recommended cloth coverings on 3 April when distancing was difficult. Fauci endorsed that approach on 5 April. Later, a Bangladesh randomized community programme raised observed proper mask use from 13.3% to 42.3%. Its adjusted prevalence ratio for symptomatic seropositivity was 0.91 (95% CI 0.82–1.00).",
+    "limits": "The trial tested distribution and promotion in a particular setting. It does not isolate individual mask efficacy or justify every mandate. The original recording undercuts the idea that he first mentioned shortages only after reversing course.",
+    "refs": [
+      "masks",
+      "brief",
+      "cloth",
+      "six",
+      "bangla"
+    ]
+  },
+  {
+    "id": "distance",
+    "date": "2020-04-05",
+    "topic": "Policy",
+    "verdict": "Needs context",
+    "title": "Was six feet a proven safety boundary?",
+    "quote": "Physically separate. Six feet away.",
+    "summary": "Fauci repeated a specific distance without explaining how uncertain the cutoff was. The general rationale for distance and the exact six-foot threshold are distinct.",
+    "then": "His advice came during a discussion of stay-at-home orders. In January 2024 he said he did not recall how the specific number emerged. In June he attributed the guidance to CDC and explained that he meant there was no controlled comparison establishing that exact rule.",
+    "check": "CDC allowed three feet in some masked classrooms in March 2021. Corrected Massachusetts school data estimated a student incidence rate ratio of 0.709 for six versus three feet after demographic adjustment (95% CI 0.487–1.01). That interval includes both a substantial reduction and little difference.",
+    "limits": "The school comparison was observational. It cannot prove the two policies equivalent or identify a universally safe boundary. His testimony does not establish that he personally invented the distance.",
+    "refs": [
+      "six",
+      "house",
+      "hearing",
+      "class",
+      "district"
+    ]
+  },
+  {
+    "id": "origins",
+    "date": "2020-05-05",
+    "topic": "Origins",
+    "verdict": "Unresolved",
+    "title": "Did natural evolution settle the route into humans?",
+    "quote": "But that means it was in the wild to begin with.",
+    "summary": "The answer left the interviewer’s question unresolved. A naturally occurring virus could reach people through more than one route.",
+    "then": "National Geographic specifically asked about a naturally occurring virus brought into a laboratory and later released accidentally. Fauci replied that the virus would have existed in the wild and described the argument as circular. That addressed its prior existence while leaving the route of emergence open.",
+    "check": "In his January 2024 House interview, p. 74, he acknowledged both possibilities. In June 2025 the WHO advisory group said the available evidence favored zoonotic spillover and identified missing information that prevented a full assessment of alternatives.",
+    "limits": "Unresolved routes need not be equally likely. The interview reveals a gap in reasoning. It does not establish the origin or prove concealment.",
+    "refs": [
+      "origins",
+      "house",
+      "who"
+    ]
+  },
+  {
+    "id": "delta",
+    "date": "2021-08-01",
+    "topic": "Vaccines",
+    "verdict": "Qualified",
+    "title": "Did he ever acknowledge transmission by vaccinated people?",
+    "quote": "vaccinated, asymptomatic, mildly symptomatic people who are infected can spread the infection",
+    "summary": "Yes. He explicitly acknowledged onward transmission while explaining revised guidance during Delta.",
+    "then": "The August answer addressed whether vaccinated people could transmit. Even in May, when his assurances were much stronger, he acknowledged a nonzero chance.",
+    "check": "The English contact analysis later estimated that contact PCR positivity after exposure to a two-dose Pfizer index case was about half that after an unvaccinated index case with Delta. The corresponding AstraZeneca ratio was 0.76. Both associations weakened over time.",
+    "limits": "Transmission being possible does not mean transmission rates were identical. This later acknowledgement also does not remove the earlier overstatement.",
+    "refs": [
+      "abc",
+      "cbs",
+      "eyre"
+    ]
+  },
+  {
+    "id": "school-role",
+    "date": "2022-10-16",
+    "topic": "Policy",
+    "verdict": "Needs context",
+    "title": "What role did he have in school closures?",
+    "quote": "I had nothing to do.",
+    "summary": "The exchange was about how long schools stayed closed. His answer downplayed his early advisory role, while the interviewer acknowledged that he did not run a school board.",
+    "then": "Jonathan Karl asked if keeping schools closed for so long was a mistake. Fauci acknowledged collateral consequences and said his calls to keep schools open received too little attention. In November 2020 he had publicly supported open schools.",
+    "check": "In January 2024 he described involvement in discussions about early federal pauses that he believed included schools and confirmed supporting initial closures. Contemporaneous guidance covered targeted closures in areas of community transmission.",
+    "limits": "The clipped phrase leaves out the interruption about school boards. Recommending temporary closures and later favoring reopening can both be true. The record does not assign him sole responsibility for local decisions or their duration.",
+    "refs": [
+      "school",
+      "open",
+      "house",
+      "diary",
+      "guide"
+    ]
+  }
+]

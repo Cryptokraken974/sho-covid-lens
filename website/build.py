@@ -13,6 +13,7 @@ from urllib.parse import urlparse
 
 from catalogue import catalogue
 import papers
+import fauci
 import mortality
 import respiratory
 from visuals import (
@@ -41,6 +42,9 @@ ASSETS = (
     "mark.svg",
     "main.css",
     "main.js",
+    "fauci.js",
+    "fauci.css",
+    "fauci-deaths.css",
     "papers.js",
     "papers.css",
     "explore.css",
@@ -175,6 +179,8 @@ def sheet(path, title, description, content, active=""):
         if path.startswith("flu/")
         else ""
     )
+    if path == "fauci/":
+        flu_css += f'<link rel="stylesheet" href="{BASE}fauci.css?v={version}"><link rel="stylesheet" href="{BASE}fauci-deaths.css?v={version}"><script defer src="{BASE}fauci.js?v={version}"></script>'
     if path == "papers/":
         flu_css += f'<link rel="stylesheet" href="{BASE}papers.css?v={version}"><script defer src="{BASE}papers.js?v={version}"></script>'
     file = OUT / path / "index.html"
@@ -247,6 +253,10 @@ def color(r):
     }[r["category"]]
 
 
+def spotlight():
+    return f'<a class="focus-fauci" href="{BASE}fauci/"><span>In depth</span><strong>Anthony Fauci on COVID-19</strong><small>{len(fauci.CASES)} checks · Trials, mortality &amp; public policy</small>{icon("arrow")}</a>'
+
+
 def home():
     pills = "".join(
         f'<button type="button" aria-pressed="false" data-select="category" data-option="{h(v)}">{h(v)}<span>{sum(1 for r in reports if r["category"] == v)}</span></button>'
@@ -257,7 +267,7 @@ def home():
 <p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks
 <a class="source-jump" href="{BASE}papers/#library">{icon("Papers")} Browse all sources {icon("arrow")}</a></p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
-{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+{spotlight()}{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
 <div class="lib-head"><h2>Research library</h2>
 <div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
@@ -288,7 +298,7 @@ def statements():
 <div class="flex index-actions"><a href="{BASE}papers/?report=public-statements#library">{icon("Papers")} Sources</a>
 <a href="{BASE}method/#ratings">Assessment guide</a>
 <a href="{BASE}reports/public-statements/">Report {icon("link")}</a><a href="{BASE}statements.csv" download>{icon("download")} CSV</a></div></div>
-<div class="explore-claims">
+{spotlight()}<div class="explore-claims">
 <section class="viz summary-viz"><div class="flex between"><h2>Assessment</h2><span class="count-note">Full sample</span></div><p class="read-guide">Each segment counts statements with the same assessment.</p>{ring(records, BASE, False)}</section>
 {group_bars(records)}</div>
 <div class="filter-tray"><div class="flex between"><h2>Statement index</h2><span class="live-total" aria-live="polite"></span></div>
@@ -390,7 +400,7 @@ def detail(r, is_report, documents=()):
 <a href="{BASE}method/#ratings">Assessment guide {icon("arrow")}</a></div></section>
 <aside>{supporting(b, BASE)}<div class="viz">{aside}</div></aside></div>{related_topic(records, r, BASE)}"""
     content = (
-        f'<article class="wrap detail-page">{trail}{copy}</article>'
+        f'<article class="wrap detail-page">{trail}{spotlight() if r["id"]=="public-statements" or r.get("who")=="Anthony Fauci" else ""}{copy}</article>'
     )
     sheet(path, title, description, content, "#reports" if is_report else "statements/")
 
@@ -415,7 +425,7 @@ def editorial():
 {"".join('<div class="definition">' + badge(k) + "<p>" + v + "</p></div>" for k, v in labels.items())}
 <h2>Verification and corrections</h2>
 <p>Review the <a href="{BASE}statements.csv" download>statement table</a>, <a href="{BASE}sources.csv" download>citation list</a> and <a href="{BASE}benchmarks.csv" download>comparison notes</a>. Source files, methods and tests are on {external(GIT, "GitHub")}. The public code includes aggregated results. Repeating some analyses from scratch requires access to the original source datasets.</p>
-<p>Suggest new evidence in the <a href="{BASE}papers/">papers library</a>. A reviewer selects studies for screening and checks how they affect our analyses. Each scientific change needs a separate review and publication step.</p>
+<p>Suggest new evidence in the <a href="{BASE}papers/">papers library</a>. A reviewer checks submissions manually. The website cannot start a research job. Each scientific change needs a separate review and publication step.</p>
 <h2 id="privacy">Privacy and submissions</h2>
 <p>Use a public study identifier or citation link. Leave out personal details, patient records, confidential data and private access links. No account is needed to submit. We store the citation and optional note in a private inbox. An approved citation can appear in the library after assessment. Your note stays private.</p>
 <p>The site checks duplicate references and limits submissions using a keyed identifier derived from the connection address. Rate records older than a day are cleared on later attempts. Hosting logs are separate. We use no advertising or analytics. Public bibliographic identifiers may be sent to research databases to obtain the study. Source links open external sites with their own policies.</p>
@@ -445,7 +455,7 @@ def build():
     assert set(modes) == {r["id"] for r in reports}
     assert {r["verdict"] for r in records} == set(labels)
     index = {r["id"]:r["title"] for r in reports}
-    index.update(flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
+    index.update(fauci=fauci.TITLE,flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
     entries=catalogue()
     if not entries or any(set(p["reports"])-set(index) for p in entries):
         raise ValueError("Check catalogue report links")
@@ -505,6 +515,7 @@ def build():
         }
         for r in records
     ]
+    search_index = fauci.search_entries() + search_index
     search_index += [
         {
             "section": "explorer",
@@ -591,6 +602,9 @@ def build():
     home()
     statements()
     editorial()
+    sheet("fauci/", fauci.TITLE, "Compare 19 checks of Anthony Fauci’s pandemic statements with trial data, public records and later research.",
+          fauci.page(len(by_report["fauci"])) + '<div class="wrap">' + source_panel("fauci",by_report["fauci"]) + '</div>', "statements/")
+    fauci.export(OUT / "fauci")
     subprocess.run(
         ["python3", "scripts/claims_archive.py", str(OUT.parent / "tables")],
         cwd=RESEARCH,

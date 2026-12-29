@@ -165,6 +165,8 @@ async function run() {
         assert(v.sentence.length > 30);
         const rows = panel.locator(".plot-row,.line-zones button");
         assert.equal(await rows.count(), v.rows.length);
+        // Park the pointer so scrolling to keyboard focus cannot hover another row.
+        await page.mouse.move(1, 1);
         await rows.last().focus();
         assert(
           (await panel.locator(".chart-focus").textContent()).includes(
@@ -298,6 +300,32 @@ async function run() {
     await page.locator("aside a.btn").click();
     await page.waitForURL(/papers\/\?report=public-statements#submit/);
     await testPapers(page);
+    await check("fauci/", [320, 390, 780, 1280]);
+    await checkSources("fauci");
+    assert.equal(await page.locator(".af-check").count(), 19);
+    await page.click('.af-options [data-label="Overstated"]');
+    assert.equal(
+      await page
+        .locator('.af-check:visible:not([data-verdict="Overstated"])')
+        .count(),
+      0,
+    );
+    await page.click("#af-reset");
+    await page.fill("#af-search", "myocarditis");
+    assert.equal(await page.locator(".af-check:visible").count(), 2);
+    await page.click("#af-reset");
+    await page.click('.af-feature a[href="#deaths"]');
+    await page.locator("#fd-heading").waitFor();
+    await page.locator("#deaths .fd-card summary").click();
+    assert.equal(await page.locator("#deaths .fd-tables tbody tr").count(), 12);
+    await page.locator(".af-links a").first().click();
+    await page.locator("#paper-results article").first().waitFor();
+    assert.equal(await page.inputValue("#paper-filter-report"), "fauci");
+    await page.goto(base);
+    await page.keyboard.press("/");
+    await page.fill("#find-text", "Fauci");
+    await page.locator('#hits a[href*="/fauci/#"]').first().click();
+    await page.locator(".af-check[open]").first().waitFor();
     assert.deepEqual(errors, []);
     console.log(
       "Public library filters, duplicate checks and private study submissions passed",

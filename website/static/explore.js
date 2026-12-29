@@ -84,6 +84,11 @@
               r.id +
               "/";
         add(link, "b", r.title);
+        if (r.section === "fauci") {
+          link.href = base + "fauci/#" + r.id;
+          add(link, "small", r.meta);
+          continue;
+        }
         if (r.section === "papers") {
           add(link, "small", r.meta);
           continue;

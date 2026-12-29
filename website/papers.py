@@ -106,7 +106,7 @@ def page():
             <button type="button" class="btn outline" id="paper-another">Check another paper</button>
           </div>
           <p id="paper-service" hidden role="alert" class="paper-message"></p>
-          <p class="paper-disclosure">No account needed. A reviewer decides what enters the library. We may check the paper using public bibliographic services.</p>
+          <p class="paper-disclosure">No account needed. A reviewer checks each suggestion manually. Submitting a paper never starts an analysis.</p>
         </div>
       </section>
       <details class="paper-key">

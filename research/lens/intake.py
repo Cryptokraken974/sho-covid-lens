@@ -22,8 +22,13 @@ SITE = ROOT / "dist" / "covid19"
 REPORTS = ROOT / "website" / "reports.json"
 MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
-# The two interactive explorers are separate from the narrative reports.
-EXPLORERS = {
+# These destinations have their own routes outside the narrative reports.
+STANDALONE = {
+    "fauci": {
+        "title": "Anthony Fauci · COVID-19 statements",
+        "summary": "Public statements, primary sources and dated evidence.",
+        "question": "Which statement does the source address and what evidence was available when it was made?",
+    },
     "flu": {
         "title": "COVID-19 vs seasonal flu",
         "summary": "Hospital admission, intensive care and death by age, sex, comorbidities and period.",
@@ -246,7 +251,7 @@ def chart(report_id, topics):
 
 def reassess(job, ids, doc, lines):
     reports = {r["id"]: r for r in json.loads(REPORTS.read_text(encoding="utf-8"))}
-    reports.update(EXPLORERS)
+    reports.update(STANDALONE)
     available = {}
     trial_ids = set()
     texts = passages(doc) if doc else [("submitted title", job.get("title", ""))]
@@ -305,9 +310,9 @@ def reassess(job, ids, doc, lines):
         )
     for key in selected or suggestions:
         r = reports[key]
-        route = key if key in EXPLORERS else f"reports/{key}"
+        route = key if key in STANDALONE else f"reports/{key}"
         lines.append(f"{r['title']} · /covid19/{route}/ — {r['question']}")
-        if key not in EXPLORERS and (view := chart(key, topics)):
+        if key not in STANDALONE and (view := chart(key, topics)):
             lines.append(
                 f"Compare “{clean(view['tab'], 48)}” · {clean(view['sentence'], 160)}"
             )

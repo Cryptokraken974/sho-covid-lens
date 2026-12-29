@@ -1,0 +1,443 @@
+{
+  "jj": {
+    "title": "White House · Fauci on J&J and variants",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "18 May · Erin Billups Q&A, first answer",
+    "url": "https://www.presidency.ucsb.edu/documents/press-briefing-white-house-covid-19-response-team-and-public-health-officials-33"
+  },
+  "ensemble": {
+    "title": "Sadoff et al. · Single-dose Ad26.COV2.S interim analysis",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "Table 3, South Africa and country-specific outcomes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8220996/"
+  },
+  "final": {
+    "title": "Sadoff et al. · Final ENSEMBLE analysis",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Abstract, efficacy by endpoint",
+    "url": "https://doi.org/10.1056/NEJMoa2117608"
+  },
+  "cbs": {
+    "title": "Face the Nation · Fauci on breakthrough infections",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "16 May · John Dickerson on testing and the Yankees",
+    "url": "https://www.cbsnews.com/news/transcript-dr-anthony-fauci-face-the-nation-05-16-2021/"
+  },
+  "ky": {
+    "title": "CDC · Kentucky nursing facility outbreak",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "21 Apr early release · Table, residents and personnel",
+    "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7017e2.htm"
+  },
+  "chi": {
+    "title": "CDC · Breakthroughs in 75 Chicago nursing facilities",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "21 Apr early release · Results and Table 2",
+    "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7017e1.htm"
+  },
+  "passive": {
+    "title": "CDC · US breakthrough reports, January–April",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "25 May · symptoms and limitations",
+    "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7021e3.htm"
+  },
+  "wash": {
+    "title": "Washington Post Live · Anthony Fauci",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "20 May · Yasmeen Abutaleb on regional uptake",
+    "url": "https://www.washingtonpost.com/washington-post-live/2021/05/20/transcript-coronavirus-leadership-during-crisis-with-anthony-s-fauci-md/"
+  },
+  "eng": {
+    "title": "Public Health England · Household transmission after one dose",
+    "year": "2021",
+    "kind": "Official document",
+    "where": "28 Apr · contacts of confirmed cases",
+    "url": "https://www.gov.uk/government/news/one-dose-of-covid-19-vaccine-can-cut-household-transmission-by-up-to-half"
+  },
+  "eyre": {
+    "title": "Eyre et al. · Transmission of Alpha and Delta",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Results · adjusted rate ratios for tested contacts",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34986294/"
+  },
+  "abc": {
+    "title": "ABC This Week · Fauci on Delta transmission",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "1 Aug · indoor masks, Jonathan Karl",
+    "url": "https://abcnews.com/Politics/week-transcript-21-dr-anthony-fauci-secretary-pete/story?id=79192774"
+  },
+  "house": {
+    "title": "House interview with Anthony Fauci · Day 2",
+    "year": "2024",
+    "kind": "Official document",
+    "where": "9 Jan · pp. 74, 138, 183–184 and 194–195",
+    "url": "https://oversight.house.gov/wp-content/uploads/2024/05/Fauci-Part-2-Transcript.pdf"
+  },
+  "nbc": {
+    "title": "NBC Meet the Press · Fauci on June deaths",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "4 Jul · Chuck Todd’s opening question",
+    "url": "https://www.nbcnews.com/meet-the-press/meet-press-july-4-2021-n1273065"
+  },
+  "ap": {
+    "title": "Associated Press · May breakthrough deaths",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "24 Jun · 150 deaths, state reporting caveat",
+    "url": "https://www.latimes.com/science/story/2021-06-24/nearly-all-covid-deaths-in-us-are-now-among-unvaccinated"
+  },
+  "rates": {
+    "title": "CDC · Cases and deaths by age and vaccination status",
+    "year": "2023",
+    "kind": "Dataset",
+    "where": "3rge-nu2a · February 2023 revision, definitions",
+    "url": "https://data.cdc.gov/Public-Health-Surveillance/Rates-of-COVID-19-Cases-or-Deaths-by-Age-Group-and/3rge-nu2a/about_data"
+  },
+  "scobie": {
+    "title": "Scobie et al. · Surveillance in 13 US jurisdictions",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "Table · split at 20 June, vaccination definition",
+    "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7037e1.htm"
+  },
+  "closures": {
+    "title": "The Hill, Rising · Fauci on closures",
+    "year": "2022",
+    "kind": "Public statement",
+    "where": "25 Jul · question about school shutdowns",
+    "url": "https://www.youtube.com/watch?v=WXrWTkEjDtQ"
+  },
+  "excerpt": {
+    "title": "The Hill · interview transcript excerpt",
+    "year": "2022",
+    "kind": "Public statement",
+    "where": "Posted 26 Jul · first two paragraphs",
+    "url": "https://news.grabien.com/story/fauci-i-didnt-recommend-locking-anything-down"
+  },
+  "senate": {
+    "title": "Senate hearing · Fauci diary excerpts",
+    "year": "2026",
+    "kind": "Official document",
+    "where": "Moody exchange on the 15 March 2020 de Blasio call",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-119shrg64382/html/CHRG-119shrg64382.htm"
+  },
+  "diary": {
+    "title": "PolitiFact · Fauci diary and public statements",
+    "year": "2026",
+    "kind": "Public statement",
+    "where": "3 Aug · School closures, 9 and 16 March entries",
+    "url": "https://www.politifact.com/article/2026/aug/03/fauci-diary-lab-leak-masks-school-closures/"
+  },
+  "guide": {
+    "title": "President’s coronavirus guidelines for America",
+    "year": "2020",
+    "kind": "Official document",
+    "where": "16 Mar · p. 2, community spread and venues",
+    "url": "https://stacks.cdc.gov/view/cdc/86082/cdc_86082_DS1.pdf#page=2"
+  },
+  "school": {
+    "title": "ABC This Week · School closure decisions",
+    "year": "2022",
+    "kind": "Public statement",
+    "where": "16 Oct · Jonathan Karl on duration and school boards",
+    "url": "https://abcnews.com/Politics/week-transcript-10-16-22-secretary-pete-buttigieg/story?id=91553731"
+  },
+  "open": {
+    "title": "ABC This Week · Reopening schools",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "29 Nov · Martha Raddatz on New York schools",
+    "url": "https://abcnews.com/Politics/week-transcript-11-29-20-dr-anthony-fauci/story?id=74446435"
+  },
+  "recall": {
+    "title": "Face the Nation · Fauci recalls early masking decisions",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "28 Nov · Margaret Brennan on the flu model and asymptomatic spread",
+    "url": "https://www.cbsnews.com/news/transcript-dr-anthony-fauci-on-face-the-nation-november-28-2021/"
+  },
+  "mail": {
+    "title": "NIH · Fauci to Howard Bauchner",
+    "year": "2020",
+    "kind": "Official document",
+    "where": "5 Feb, 5:20 am · tranche 10-B, PDF p. 84, NIH-002141",
+    "url": "https://www.nih.gov/sites/default/files/institutes/foia/tranche-10-b.pdf#page=84"
+  },
+  "brief": {
+    "title": "White House · Fauci on asymptomatic transmission",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "3 Mar · remaining uncertainties",
+    "url": "https://trumpwhitehouse.archives.gov/briefings-statements/press-briefing-vice-president-pence-members-white-house-coronavirus-task-force/"
+  },
+  "npr": {
+    "title": "NPR · Richard Harris on the HHS briefing",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "28 Jan · final paragraphs on symptom-free spread",
+    "url": "https://woub.org/2020/01/28/as-chinas-coronavirus-cases-rise-u-s-agencies-map-out-domestic-containment-plans/"
+  },
+  "model": {
+    "title": "Johansson et al. · Transmission by people without symptoms",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "Figure 1 · baseline scenario and sensitivity analyses",
+    "url": "https://doi.org/10.1001/jamanetworkopen.2020.35057"
+  },
+  "masks": {
+    "title": "60 Minutes · Fauci on masks",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "8 Mar · opening answer and shortage warning",
+    "url": "https://www.cbsnews.com/news/preventing-coronavirus-facemask-60-minutes-2020-03-08/"
+  },
+  "cloth": {
+    "title": "CDC · Cloth face coverings",
+    "year": "2020",
+    "kind": "Official document",
+    "where": "3 Apr · rationale for community use",
+    "url": "https://stacks.cdc.gov/view/cdc/86440/cdc_86440_DS1.pdf#page=1"
+  },
+  "six": {
+    "title": "Face the Nation · Distancing and masks",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "5 Apr · masking and stay-at-home questions",
+    "url": "https://www.cbsnews.com/news/transcript-dr-anthony-fauci-discusses-coronavirus-on-face-the-nation-april-5-2020/"
+  },
+  "bangla": {
+    "title": "Abaluck et al. · Community masking trial in Bangladesh",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Abstract · mask uptake and symptomatic seroprevalence",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34855513/"
+  },
+  "district": {
+    "title": "Massachusetts school distancing · corrected estimates",
+    "year": "2022",
+    "kind": "Journal notice",
+    "where": "Corrected Table 3, demographics-adjusted student analysis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9125402/"
+  },
+  "hearing": {
+    "title": "House public hearing with Anthony Fauci",
+    "year": "2024",
+    "kind": "Official document",
+    "where": "3 Jun · printed p. 24, six-foot guidance and controlled trials",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-118hhrg55830/html/CHRG-118hhrg55830.htm"
+  },
+  "class": {
+    "title": "CDC · Revised school distancing recommendations",
+    "year": "2021",
+    "kind": "Official document",
+    "where": "19 Mar · three feet and masking conditions",
+    "url": "https://archive.cdc.gov/www_cdc_gov/media/releases/2021/p0319-new-evidence-classroom-physical-distance.html"
+  },
+  "rub": {
+    "title": "Economic Club of Washington · Fauci with David Rubenstein",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "6 Jan · pp. 7–8 on immunity targets and deaths",
+    "url": "https://www.economicclub.org/sites/default/files/transcripts/fauci_edited_transcript.pdf"
+  },
+  "polls": {
+    "title": "Donald McNeil Jr. · Fauci on herd immunity estimates",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "24 Dec · New York Times interview syndicated by WRAL, polling discussion",
+    "url": "https://www.wral.com/archive/19443671/"
+  },
+  "herd": {
+    "title": "Morens, Folkers and Fauci · Classical herd immunity",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Discussion of durability and population immunity",
+    "url": "https://doi.org/10.1093/infdis/jiac109"
+  },
+  "pfizer": {
+    "title": "FDA · Pfizer vaccine briefing",
+    "year": "2020",
+    "kind": "Trial document",
+    "where": "10 Dec · pp. 47–48, uncertain benefits",
+    "url": "https://www.fda.gov/media/144245/download"
+  },
+  "mn": {
+    "title": "Minnesota · COVID death certificate comparison",
+    "year": "2024",
+    "kind": "Paper",
+    "where": "Table 3 · state case definition against certificates",
+    "url": "https://wwwnc.cdc.gov/eid/article/30/7/23-1522-t3"
+  },
+  "mnmethod": {
+    "title": "Minnesota · Death investigation methods",
+    "year": "2024",
+    "kind": "Paper",
+    "where": "Discussion · dependence of the two definitions",
+    "url": "https://wwwnc.cdc.gov/eid/article/30/7/23-1522_article"
+  },
+  "nchs": {
+    "title": "NCHS · Final US mortality for 2020",
+    "year": "2021",
+    "kind": "Official document",
+    "where": "Summary · underlying cause",
+    "url": "https://www.cdc.gov/nchs/products/databriefs/db427.htm"
+  },
+  "flu": {
+    "title": "House hearing · COVID-19 versus seasonal flu",
+    "year": "2020",
+    "kind": "Official document",
+    "where": "11 Mar · Rep. Cloud, printed p. 29",
+    "url": "https://www.govinfo.gov/content/pkg/CHRG-116hhrg40428/html/CHRG-116hhrg40428.htm"
+  },
+  "fluburden": {
+    "title": "CDC · Influenza burden in 2018–19",
+    "year": "2019",
+    "kind": "Dataset",
+    "where": "Table 1 · deaths and symptomatic illnesses, all ages",
+    "url": "https://archive.cdc.gov/www_cdc_gov/flu/about/burden/2018-2019.html"
+  },
+  "ifr": {
+    "title": "US national probability survey · Adult infection fatality ratio",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "Results · estimated IFR after waning correction",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8406864/"
+  },
+  "prior": {
+    "title": "White House · Fauci compares infection and vaccination",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "5 May · immune responses, closing recommendation",
+    "url": "https://www.presidency.ucsb.edu/documents/press-briefing-white-house-covid-19-response-team-and-public-health-officials-30"
+  },
+  "siren": {
+    "title": "Hall et al. · SIREN cohort of English health workers",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "Findings · prior infection and reinfection",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33844963/"
+  },
+  "qatar": {
+    "title": "Qatar · Prior infection versus two mRNA doses",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Findings · matched cohorts and adjusted infection hazards",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9651957/"
+  },
+  "hybrid": {
+    "title": "Altarawneh et al. · Previous infection and vaccination against Omicron",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Results · symptomatic BA.2, Pfizer groups",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35704396/"
+  },
+  "boost": {
+    "title": "White House · Fauci on Israeli booster data",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "2 Sep · two consecutive slides on adults aged 60 and older",
+    "url": "https://www.presidency.ucsb.edu/documents/press-briefing-white-house-covid-19-response-team-and-public-health-officials-46"
+  },
+  "preprint": {
+    "title": "Bar-On et al. · Israeli booster study, version 1",
+    "year": "2021",
+    "kind": "Preprint",
+    "where": "31 Aug · pp. 4–7, Table 2 and Figures 1–2",
+    "url": "https://www.medrxiv.org/content/10.1101/2021.08.27.21262679v1.full.pdf"
+  },
+  "boostfinal": {
+    "title": "Bar-On et al. · Published analysis of booster protection",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "Methods and Results · expanded follow-up",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8461568/"
+  },
+  "safety": {
+    "title": "CBSN · Fauci on symptoms after the first dose",
+    "year": "2021",
+    "kind": "Public statement",
+    "where": "25 Feb · CBS account of pain-reliever question",
+    "url": "https://www.cbsnews.com/news/fauci-covid-vaccine-questions-live-stream-today-2021-02-25/"
+  },
+  "vsafe": {
+    "title": "CDC · First month of US vaccine safety monitoring",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "19 Feb early release · Table 2, day 1 after dose 1",
+    "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7008e3.htm"
+  },
+  "delayed": {
+    "title": "CBS News · Fauci on the safety observation period",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "23 Dec · discussion of 45 days and trial follow-up",
+    "url": "https://www.cbsnews.com/news/anthony-fauci-cbsn-interview-watch-live-stream-today-2020-12-23/"
+  },
+  "myo": {
+    "title": "CDC · Myocarditis after mRNA vaccination",
+    "year": "2021",
+    "kind": "Paper",
+    "where": "323 case-definition matches in people under 30, symptom onset",
+    "url": "https://www.cdc.gov/mmwr/volumes/70/wr/mm7027e2.htm"
+  },
+  "recovery": {
+    "title": "Kracalik et al. · Follow-up after myocarditis in ages 12–29",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Findings · provider assessment at least 90 days after onset",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36152650/"
+  },
+  "pedi": {
+    "title": "White House · Moderna in young children",
+    "year": "2022",
+    "kind": "Public statement",
+    "where": "23 Jun · safety slide before Pfizer discussion",
+    "url": "https://www.presidency.ucsb.edu/documents/press-briefing-white-house-covid-19-response-team-and-public-health-officials-83"
+  },
+  "kidcove": {
+    "title": "Anderson et al. · mRNA-1273 in children under six",
+    "year": "2022",
+    "kind": "Paper",
+    "where": "Safety · 21 February data cutoff",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9634866/"
+  },
+  "moderna": {
+    "title": "FDA · Moderna vaccine in children",
+    "year": "2022",
+    "kind": "Trial document",
+    "where": "June · PDF pp. 11 and 131–132, blinded follow-up and adverse events",
+    "url": "https://www.fda.gov/media/159189/download"
+  },
+  "vaccine-safety": {
+    "title": "Vaccine Safety Datalink · Children aged 6 months to 5 years",
+    "year": "2023",
+    "kind": "Paper",
+    "where": "Tables 1–2 · 1–21 day comparison",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10468817/"
+  },
+  "origins": {
+    "title": "National Geographic · Fauci on the pandemic’s origin",
+    "year": "2020",
+    "kind": "Public statement",
+    "where": "5 May · follow-up about a virus first found outside a lab",
+    "url": "https://www.nationalgeographic.com/science/article/anthony-fauci-no-scientific-evidence-the-coronavirus-was-made-in-a-chinese-lab-cvd"
+  },
+  "who": {
+    "title": "WHO · Independent advisory group on COVID-19 origins",
+    "year": "2025",
+    "kind": "Official document",
+    "where": "27 Jun · weight of evidence and remaining gaps",
+    "url": "https://www.who.int/news/item/27-06-2025-who-scientific-advisory-group-issues-report-on-origins-of-covid-19"
+  }
+}

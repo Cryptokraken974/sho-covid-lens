@@ -993,3 +993,25 @@ p.lead {
     grid-area: 1 / 2;
   }
 }
+
+.focus-fauci {
+  background: #e6f4f0;
+  color: var(--deep);
+  display:flex;
+  align-items:center;
+  gap:10px 16px;
+  flex-wrap:wrap;
+  padding:15px 20px;
+  border:1px solid #cde4de;
+  border-radius:14px;
+  margin:16px 0 22px;
+}
+.focus-fauci span {font-size:11px;font-weight:720;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.focus-fauci strong {letter-spacing:-.02em}
+.focus-fauci small {font-size:13px;font-weight:500}
+.focus-fauci svg {margin-left:auto;width:20px;height:20px}
+.focus-fauci:hover strong {text-decoration:underline}
+@media (max-width:660px) {
+  .focus-fauci {display:grid;grid-template-columns:1fr 22px;gap:4px;padding:14px 16px}
+  .focus-fauci svg {grid-area:1/2/4/3}
+}

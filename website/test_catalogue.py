@@ -20,7 +20,7 @@ class CatalogueTest(unittest.TestCase):
         self.assertGreaterEqual(len(self.rows), 400)
         reports = json.loads((mod.HERE / "reports.json").read_text(encoding="utf-8"))
         self.assertEqual(
-            {r["id"] for r in reports} | {"flu", "mortality"},
+            {r["id"] for r in reports} | {"flu", "mortality", "fauci"},
             {tag for row in self.rows for tag in row["reports"]},
         )
         self.assertEqual({r["stage"] for r in self.rows}, {"Assessed", "Cited"})
@@ -88,6 +88,29 @@ class CatalogueTest(unittest.TestCase):
         retraction = next(r for r in self.rows if r["pmid"] == "32511943")
         self.assertEqual(retraction["pmcid"], "PMC7274621")
         self.assertNotIn("PMC7274594", str(retraction))
+
+    def test_fauci_sources_reuse_existing_documents_and_preserve_versions(self):
+        sources = mod._read("fauci/sources")
+        indexed = {
+            url: row
+            for row in self.rows
+            if "fauci" in row["reports"]
+            for url in [row["url"], *row["aliases"]]
+        }
+        records = {key: indexed[mod._clean(s["url"])] for key, s in sources.items()}
+        for key in mod.FAUCI_ASSESSED:
+            self.assertEqual(records[key]["stage"], "Assessed")
+        self.assertIn("public-statements", records["cbs"]["reports"])
+        self.assertIn("public-statements", records["abc"]["reports"])
+        self.assertNotEqual(records["cbs"]["id"], records["abc"]["id"])
+        self.assertIs(records["mn"], records["mnmethod"])
+        self.assertIs(records["mn"], self.by_doi["10.3201/eid3007.231522"])
+        self.assertEqual(records["eyre"]["pmid"], "34986294")
+        self.assertIs(records["eyre"], self.by_doi["10.1056/nejmoa2116597"])
+        self.assertEqual(records["preprint"]["url"], sources["preprint"]["url"])
+        self.assertNotEqual(records["preprint"]["id"], records["boostfinal"]["id"])
+        self.assertEqual(records["district"]["kind"], "Journal notice")
+        self.assertEqual(records["rates"]["kind"], "Dataset")
 
     def test_excludes_nonpublic_or_unsafe_links(self):
         for value in [
