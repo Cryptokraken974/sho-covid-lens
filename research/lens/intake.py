@@ -24,6 +24,11 @@ MAX_INPUT = 65_536
 MAX_SUMMARY = 4800
 # These destinations have their own routes outside the narrative reports.
 STANDALONE = {
+    "request-45": {
+        "title": "FDA request 45 · The 29 missing rows",
+        "summary": "Moderna’s 28-day response, follow-up and comparison with Pfizer and AstraZeneca.",
+        "question": "Does this source explain the scope, correct the table or confirm a second-dose count?",
+    },
     "mi-followup": {
         "title": "13 heart attacks in detail",
         "summary": "Moderna dose 2, trial crossover, clinical histories and FDA request 45.",

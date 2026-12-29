@@ -1,0 +1,349 @@
+{
+  "coverage": {
+    "archives": 24,
+    "members": 3295,
+    "bla_members": 3287,
+    "named_replies": 1,
+    "fda_records": 45,
+    "sponsor_members": 44,
+    "sponsor_reviewed": 44,
+    "final_fda_documents": 2,
+    "documents": 91,
+    "pdfs": 83,
+    "docx": 8,
+    "pdf_pages": 13757,
+    "pages": 13757,
+    "sparse_pages": 75,
+    "by_type": {
+      "Inspection": 7,
+      "Letter": 2,
+      "Memo": 21,
+      "Telecon": 15,
+      "cover": 10,
+      "form": 10,
+      "label_docx": 8,
+      "label_pdf": 8,
+      "lot_protocol": 1,
+      "minutes": 1,
+      "pbrer": 1,
+      "reply": 5
+    },
+    "box_filename_only": {
+      "fda": 410,
+      "eua": 232
+    }
+  },
+  "timeline": [
+    {
+      "sequence": 46,
+      "date": "January 14, 2022",
+      "subject": "IR45 · chest symptoms and myocardial infarction",
+      "members": 3,
+      "reviewed": 3
+    },
+    {
+      "sequence": 47,
+      "date": "January 17, 2022",
+      "subject": "IR46 · lot release protocol template",
+      "members": 4,
+      "reviewed": 4
+    },
+    {
+      "sequence": 48,
+      "date": "January 20, 2022",
+      "subject": "Updated prescribing information",
+      "members": 6,
+      "reviewed": 6
+    },
+    {
+      "sequence": 49,
+      "date": "January 25, 2022",
+      "subject": "IR47 · severe fatigue and joint pain",
+      "members": 3,
+      "reviewed": 3
+    },
+    {
+      "sequence": 50,
+      "date": "January 26, 2022",
+      "subject": "Launch lot meeting minutes",
+      "members": 3,
+      "reviewed": 3
+    },
+    {
+      "sequence": 51,
+      "date": "January 27, 2022",
+      "subject": "IR48 · delayed injection site reactions and labeling",
+      "members": 7,
+      "reviewed": 7
+    },
+    {
+      "sequence": 52,
+      "date": "January 28, 2022",
+      "subject": "IR49 · revised prescribing information",
+      "members": 6,
+      "reviewed": 6
+    },
+    {
+      "sequence": 53,
+      "date": "February 1, 2022",
+      "subject": "Final labeling",
+      "members": 6,
+      "reviewed": 6
+    },
+    {
+      "sequence": 55,
+      "date": "March 14, 2022",
+      "subject": "Second periodic safety report covering July–December 2021",
+      "members": 3,
+      "reviewed": 3
+    },
+    {
+      "sequence": 57,
+      "date": "March 16, 2022",
+      "subject": "Dermatographism safety request",
+      "members": 3,
+      "reviewed": 3
+    }
+  ],
+  "pbrer": {
+    "pdf_pages": 13123,
+    "sparse_pages": 37,
+    "matching_pages": {
+      "reference": 0,
+      "chest_pain": 2858,
+      "chest_discomfort": 894,
+      "myocardial_infarction": 512,
+      "placebo": 99,
+      "period": 108,
+      "part_a": 40,
+      "p301": 74,
+      "request_scope": 0,
+      "request_name": 0
+    },
+    "all_three_terms": 71,
+    "three_and_placebo": 0,
+    "three_and_part_a": 0,
+    "three_and_28_days": 0,
+    "any_term_and_p301": 5,
+    "three_and_p301": 0
+  },
+  "hits": {
+    "request_or_sequence": [
+      "FDA 84",
+      "S46 cover",
+      "S46 form",
+      "S46 reply"
+    ],
+    "symptom_or_infarction": [
+      "FDA 84",
+      "S46 reply",
+      "S53 label_docx recipient",
+      "S53 label_pdf recipient",
+      "S55 pbrer"
+    ],
+    "revision_words": 52
+  },
+  "findings": [
+    "FDA asked for either injection in Part A and requested an amendment by 10 a.m. EST on 14 January 2022. The response header uses the 13 January request date. Moderna’s cover for sequence 0046 is dated 14 January. The accompanying form also identifies IR45. These documents do not establish FDA receipt time.",
+    "We found no replacement table or explicit FDA acknowledgement of the dose-two discrepancy in the records examined. Later requests 46–49 addressed the lot release protocol, severe fatigue and joint pain, delayed injection site reactions and labeling. This cannot tell us what reviewers knew or why records were absent.",
+    "The 13,123-page periodic safety report mentions all three requested terms on 71 pages. None of those pages also mentions P301, placebo, Part A or 28 days. Five pages mention P301 alongside at least one requested term. They do not supply a replacement dose-two table. The recipient labeling mentions chest pain as a warning symptom.",
+    "Later records address a periodic safety update, dermatographism and hepatitis. The released index contains no sequences 54 or 56. Gaps in public numbering do not identify the contents of any absent files."
+  ],
+  "methods": [
+    "Scan all ZIP member names, then verify selected PDFs and DOCX files against their archive sizes and CRCs. Check every indexed FDA BLA record dated 13 January through 25 March 2022, all 44 indexed files in the available sequences 46–57, the regulatory summary and approval letter.",
+    "Search extractable text for IR45, information request 45, sequence or amendment 46, chest pain, chest discomfort and myocardial infarction. Include infarction, heart attack and common MI abbreviations. Check correction, replacement and revision wording in context. Review the later requests and covers for changes of subject. Count files, including attachments, rather than independent exchanges.",
+    "As a supplemental check outside this script, we ran optical character recognition on 43 pages, covering sparse pages in the initial correspondence review and the full IR49 attachment. The additional search found no new reference. The hit lists use embedded text. Count pages for PDFs only. Read DOCX paragraphs, headers, footers, comments and tracked deletions from the document XML.",
+    "Check the FDA BLA and EUA Box listings separately by filename. These listings can overlap the ZIP releases. Archive publication dates differ from submission dates."
+  ],
+  "limits": [
+    "This is a search of public releases. Internal communications, redactions and records outside the releases remain unknown. Text extraction can miss scanned or garbled material. A sparse page has fewer than 160 normalized characters.",
+    "This correspondence search does not validate the safety report’s clinical data. Search results count pages with matching text. A single event can appear repeatedly. Promotional sequences 5001–5010 and other FDA Box files were not searched in full. The clinical review is assessed separately."
+  ],
+  "sources": [
+    {
+      "title": "Moderna S46 · Form FDA 356h",
+      "url": "https://drive.google.com/file/d/124hEvOGVDuT93c9jOhIbRw1buiiQGxMT/view"
+    },
+    {
+      "title": "FDA IR45 · 13 January, question on p. 1 and deadline on p. 2",
+      "url": "https://phmpt.org/wp-content/uploads/2025/05/84_BLA-125752-0_01-13-2022_Telecon_Information-Reques.pdf"
+    },
+    {
+      "title": "Moderna S46 · signed cover dated 14 January",
+      "url": "https://drive.google.com/file/d/1IdOxJgT78b_TlH02wYm7xqdRqxaFO1i-/view"
+    },
+    {
+      "title": "Moderna S46 · response to IR45, pp. 1–3",
+      "url": "https://drive.google.com/file/d/1reEXkp1EocY1Wmcm6a-HtOqL4Wtcznua/view"
+    },
+    {
+      "title": "FDA IR46 · lot release protocol",
+      "url": "https://drive.google.com/file/d/170e_oMIFkfENjxy2mkZlv-GR1VaZg9Bd/view"
+    },
+    {
+      "title": "Moderna S47 · response to IR46",
+      "url": "https://drive.google.com/file/d/1f4ovQw6lCnmoemPb3RcLli7yKsHEHZsC/view"
+    },
+    {
+      "title": "FDA IR47 · severe solicited reactions",
+      "url": "https://drive.google.com/file/d/1Ba_h21g1e5cZ6z-fuuzHHgM7uNqnvdfm/view"
+    },
+    {
+      "title": "Moderna S49 · response to IR47",
+      "url": "https://drive.google.com/file/d/18QyOzVANsacfLOi2JExOHIpIzQgvMoUw/view"
+    },
+    {
+      "title": "FDA IR48 · injection site reactions",
+      "url": "https://drive.google.com/file/d/1QfiMUMZzho4Bhy9SlL9DkddBvZs_4nI9/view"
+    },
+    {
+      "title": "Moderna S51 · response to IR48",
+      "url": "https://drive.google.com/file/d/1TB0Oj0nTeNbCGaYAP4-5KbLRKzIPGVit/view"
+    },
+    {
+      "title": "FDA IR49 · labeling",
+      "url": "https://drive.google.com/file/d/1tgO2keTc5n7X9e1RcGo0hMnOS3voZfeb/view"
+    },
+    {
+      "title": "Moderna S52 · response to IR49",
+      "url": "https://drive.google.com/file/d/1AbqD2O2SSo0LZdQBLLTEPNjaEp2llJd8/view"
+    },
+    {
+      "title": "FDA summary basis for regulatory action",
+      "url": "https://www.fda.gov/media/155931/download"
+    },
+    {
+      "title": "FDA approval letter",
+      "url": "https://www.fda.gov/media/155815/download"
+    },
+    {
+      "title": "Moderna S55 · periodic safety update cover",
+      "url": "https://drive.google.com/file/d/15wyQgId_LAxmziisUZUhfEuCTaw7R_a8/view"
+    },
+    {
+      "title": "FDA · periodic safety review",
+      "url": "https://drive.google.com/file/d/1yqbeL5LMvgDXrbi614Zdzy5t2XFGEx99/view"
+    },
+    {
+      "title": "FDA · dermatographism request",
+      "url": "https://drive.google.com/file/d/1imtADLIatJmpRbDlAmmf-fDVpwGlaMAb/view"
+    },
+    {
+      "title": "Moderna S57 · dermatographism response",
+      "url": "https://drive.google.com/file/d/1v7Z02lQtoMzl4jtN-VbYyCSfm4ZQkmgi/view"
+    },
+    {
+      "title": "FDA · hepatitis request",
+      "url": "https://drive.google.com/file/d/1yw4zJtXx8dmKQN88h343RsGVrkxzZS2f/view"
+    },
+    {
+      "title": "ICAN · FDA releases, Full Moderna Productions",
+      "url": "https://icandecide.org/pfizer-12-15-and-moderna-documents/"
+    },
+    {
+      "title": "FDA Box · BLA filenames",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/folder/377788766332"
+    },
+    {
+      "title": "FDA Box · EUA filenames",
+      "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/folder/434192495650"
+    },
+    {
+      "title": "Moderna S55 · periodic benefit-risk evaluation report, July–December 2021",
+      "url": "https://drive.google.com/file/d/19w1nkCtjC4hhl2Bf_suHsiS_NrcPk9W8/view"
+    }
+  ],
+  "sha256": {
+    "FDA 102": "fab4dfd3411ad49c1ad4605a244409f0807b9688e1b16579427380b735e36302",
+    "FDA 102A": "3764e3f14a0fb86b3226f171ff353e657ff8e6c5a7a69a70b39c9548761ab815",
+    "FDA 102B": "17ee23c43416c85c78c3ff16f37363c0781b42bd05dd8c0d9e233ef4bd947f34",
+    "FDA 102C": "c69573096110d31c71db0784e3583432ed98ac6830a198c55f8abb45d5efdff0",
+    "FDA 102D": "ceff4169b08a0b06c57756fd0bd2b82d135c983a50ecbb8cd0b63d5549e8ab51",
+    "FDA 103": "70d1da7132d8d9b08aada703602991a53ad24d4481706d0a94454852de754b3a",
+    "FDA 103A": "dd5bcb56796383afc59432a8ddd093f55c8dd76619ae4af40123fec73a5a943c",
+    "FDA 103B": "8eea27cc8dcc5c9c9c6df3c54f51d42b527b81b21e59b78051ec921a90cb7724",
+    "FDA 103C": "2a1bbf465dffe98ce8332e180db326556aefc185310968319a194919718450cf",
+    "FDA 103D": "c1467a2c8e80496ba2a9d6c4f2bc0db48fe422af983c04dc9da37582125b5c4d",
+    "FDA 105": "5ee47f17aeeed03c930ddd002fb165e815cadee01ae7f651d4ff590a6f7698ee",
+    "FDA 105A": "aba90cdabc57a023a0ee877e06e717169b45e628ffe7d675952861e42f1b4302",
+    "FDA 107": "4c6e5488e751295a47f7970733c09fa6681806ec821c00e3bfb2e550c9487711",
+    "FDA 108": "5adcb51f1621f82465133749e46af3e4c3205eaed5878a2d4bf1d70ce2b604ed",
+    "FDA 109": "7529b1873209cec635873b1fb55d9be8d7e7ddbe31b45ee9c7c70388d900a381",
+    "FDA 111": "f5fe8d80329b11439f85f36158ec3564fbf000dfd92261f81b9b0ff4f08b47e3",
+    "FDA 112": "7f1669822f639c891ca2f9383e7640fe7c86bbebed6b7729de097d3cf115b636",
+    "FDA 113": "d1beb0b1dca731335c46d1356e4b9a33e219abaab7c4c859b12ba0952a570e37",
+    "FDA 115": "d2d530a81e476fcfec3ace5b1e816d462422ee9162dc1c63f0ddc002356d700f",
+    "FDA 116": "da1e9c8ae8fde144894ab4eafe7bd6629222c4fe19e3128da543c90532ab031b",
+    "FDA 117": "4ff755515d1a8f8e1cb466df14d186c6fb07e290c521e52f2e65dba29c7539bd",
+    "FDA 118": "752e4b13c70271194caa4ffc9a248d6cfa9a1146ee3cf6b0a54e8fd67180cf7c",
+    "FDA 118a": "aafebacdf1813451cf47f94db483b5d3f072161ba52315e73c9849abaf3903ce",
+    "FDA 118b": "4a6ef712857e4e1f158bb75532baabaca3a8081ea720dc68abf14d49233f6cd5",
+    "FDA 119": "4edbb4556965cea651afb4c9d41492b4a93829a4ccee01adb53242712630c282",
+    "FDA 120": "da6285e721d592abcf7fc4f7411c8edc50c5483986ec435465cc1425f92ded94",
+    "FDA 121": "66aa1e8e4c225275cde4806e3dbf15a8ec3222bfc54f03e3f28ff562d81dce83",
+    "FDA 121a": "e7665f38b472164954f6c0615c4bb3b00bfb7ede9f427fcbb024dd0e4f75bbe6",
+    "FDA 122": "5b61706f4c30a0c7b7635bd8cfbfa1f9a709a0011c3dea3b8777a306f4e204d5",
+    "FDA 123": "c1c7f85c0860bda5d6f4661ff062d313210dafc01177e9d2808866f18d55f560",
+    "FDA 123a": "c23ac34b278ddedc002b6924884ca9fc551369a5510bd56bfc1cd2bd208d3055",
+    "FDA 123b": "600b28a446ec4a3b323ff8f04695e47b298dcfc892ed7be774c6a2c35eb55d7d",
+    "FDA 84": "6968660bb6e114c7fa7a896fb39e4fa47d5ac081740c90add1ad0adf78471220",
+    "FDA 85": "fd02ba95e4036e5ba036b670eb8eaffb509dddaccb75885dfeb6ffe6283c7e69",
+    "FDA 86": "9d76a6175ab7eb3b51950e6bf150ef523633df0ab2b73f2ddb0d6be4e859fd77",
+    "FDA 87": "8501f0c2dfb6b288c018410483ec664bc5be8bf2cd66e3b9959a05f4b29a69b8",
+    "FDA 88": "28c571354f9333638e468e5514b92418920d36c566b361426f1d7d24765b5f7f",
+    "FDA 89": "a3dda651932f43197425c2a11f9ec2785d225ee87177113c518b108d0993a741",
+    "FDA 90": "752e2f88548a300b86e82b0c506e9e8400c6672e79f7fc9e4028e402b8b86343",
+    "FDA 92": "0d5fb1e4cdc587c76014c9e4b2dfd2e94ca44f398a803faa11b5f4703ec27327",
+    "FDA 93": "0dca6793f0335cbc8b13b87d84979dbcd651841f14c39d06dced8b00e78c8f96",
+    "FDA 94": "71b0ab13c86ce23209c35287a0c592a608449f45aadf40777a4bd0bab3b7e267",
+    "FDA 95": "0b3aca81259684697d02bc7d24a62ae13ee2b98761bc9c7c0b70d59d64817844",
+    "FDA 96": "b41c5354c2eea1e0a3797b30320a84373a77bfe70464fea486534a4a7d07692b",
+    "FDA 99": "c16e5f52469eb4a41f51c2ca25ccfb99a8048cad00cbc2680bf497a5f093e2c6",
+    "S46 cover": "160c40748d09ed542bbbd4ca5cb6638b9e384f398be4531020c3b4542526ab51",
+    "S46 form": "bdc48cd06b1c80971af344e5144a220f0ff17a04378877699a5b14638a9adb78",
+    "S46 reply": "cb1297af03b200d09c3f61dacbb60fc73d706727cc716cdee84f32a777a680d3",
+    "S47 cover": "a27de782d7e8c76ec6af2101b6aefb90ebbcc5173ddc47f8cccf346c19053d25",
+    "S47 form": "87b7669091ba4aae294f1a39229586b389800376f47f0a59d5489bb379e6fd7e",
+    "S47 lot_protocol": "832f8dd1a84d52c75e77fae2377bcc21134e4fbd81ea5f3c840d5e95fa7202e3",
+    "S47 reply": "a14a705b329e3d15c46891474cad65bf34a1191af4ffb008eb343ed29b6be9c9",
+    "S48 cover": "41921af643b870c64085b86b677fe3ab1b81d3a0de87386d85a4ad579fb7aaf6",
+    "S48 form": "ff08961cda0642c13f4d719d2dfa3d8321a39f481728915e221610fc2e0f16d3",
+    "S48 label_docx clean": "bad9cd1e41e6fdd9f2de53dfeb51cf3420edd106ce1463581c04509aa656c9e4",
+    "S48 label_docx redline": "19fd76fc1696c2cf84c4c30e6421a6a16284f4af757835957863441ab9ef6392",
+    "S48 label_pdf clean": "d0a214d5b367b000ab3f8707f425853c3d474d635eaa429fcd9012c9a5a76c56",
+    "S48 label_pdf redline": "eeb515adc478ace72344e04d18f06cd31bfdd933f77a51a6210894d0a21e402c",
+    "S49 cover": "f8e6dc2e1529a86d9f57f30ec26cd90e0e3e20344b3b976eb2c257fdb9d5f451",
+    "S49 form": "4fc54d6761cd2bf90df11aa9108b5e0c3fea01cd38b91c6b86b261cb2b1e073f",
+    "S49 reply": "d79f3a9926b7a3695fcbb3ae628a6937a261e60f81edbd3ebc1e4fdca16f7cc9",
+    "S50 cover": "85c87d311e217a5d75dc9f507fb6a04cae966f5ab91b6fbf81f182e26381a55b",
+    "S50 form": "6ffff99a793c8e81cfa83e3ccebf3e1c8aac840ea3ebffb135353f00aac5d9f2",
+    "S50 minutes": "72c621ae7632cbc42b9c4e21a23d19108039efcfef9b7110e968ef52742b91f6",
+    "S51 cover": "58ee17ef5f6a1043da77ea5689e528c4e05d2973ac9c724403c0c642d66c979c",
+    "S51 form": "9a220b23259743ff290499faab6f3317702ccda47c721ee92db5a2b86d7e9574",
+    "S51 label_docx clean": "529ff6daff96cbebf0816aeb6912701bf7d83fcdd6dd7624696707272a4ee088",
+    "S51 label_docx redline": "deac87d5b79943e6865ec8f0ec2a7bd07dbaa855ea1cd37f2de8e0bfbbd2f8ff",
+    "S51 label_pdf clean": "d748bc4fa820ab295bb2aecd7f6f9aacf956008517e2d5c2b338bf49774f7bd8",
+    "S51 label_pdf redline": "68547173a6c07868ef8ee3abfb0154bbb08749fec66ee5e29b8582143be72b7a",
+    "S51 reply": "a66f3ad3e12ef9a4d50a1900e51063ce203f997a1595660c8298756c784a054e",
+    "S52 cover": "062a8512eef0afa61cc3e176625151334f727558baf797e4212aacbf8dc50628",
+    "S52 form": "532e3f4f04b3888e24a847ea78e7b2a93b5e227de33c375b56b6018ce9f2ec11",
+    "S52 label_docx clean": "b93b1322cb2205eae16de1b46ba5c5cbdc6dc6513123097b720d64c3e1a49be3",
+    "S52 label_docx redline": "4cf092cefbb61ea88a37f6fcea988e9bde31bd520b0279cd428100d8cfbcc12a",
+    "S52 label_pdf clean": "f14b5344c54a06994f775b382c416937b1d50d8e9bfa8983c9a0640fa54ed256",
+    "S52 label_pdf redline": "36d7c245df225732f4b5867c794635cdd9c399f07b67069de0eab721d54b3b7a",
+    "S53 cover": "2f58e3fa2d1209dcb13cad3f112efe2b32190be59b824f5b629008248728559b",
+    "S53 form": "3ff4849978ebf7bf76e29e28af1fc29f40961286711ac6aa4d8af4774ef3b60b",
+    "S53 label_docx prescribing": "b32c0c7a6fba8cf32600406a0ddc7b8240194e4a174b5038bb8ff0c4448a9c6c",
+    "S53 label_docx recipient": "61361d6e3aaf690a8a13f292bf11a0f4954a97ce8bb7d127e2adab20179e63cc",
+    "S53 label_pdf prescribing": "c4b151e15f47d9f1f253b665cf5adca664ef55d1c707e934da762d24df3095c6",
+    "S53 label_pdf recipient": "d7946e5f1fc56c06c2977d43fb1268477088b05f1ca9d5de0b2dcc23058d5c1c",
+    "S55 cover": "43e457859f0992f8ee0de8fa8f4397c8f68b921872f53767cdf888e2052f6b50",
+    "S55 form": "4d476d57dc25d8e4df88a1b17917c82d586af7ff1909a2b399f1fd0242f3391a",
+    "S55 pbrer": "51e9baa4ed2eeaf13446a9007275ae4f577f33cc6c091982016c1c25aeb89879",
+    "S57 cover": "780b9325b9b546c846fc06374738e4debf1932c519dbce0ff8e6255d4660be36",
+    "S57 form": "0213ffd47a854aa68fb6c82ef4fad1ddcbfaa7c3af840af64c79b310438ebc38",
+    "S57 reply": "b8c6e2fd7c6d6b58e2d43f8e9678f7c8630296c91a86e029b43d1a5124f8bbf0",
+    "approval": "78679261acc73da134b09c9205b469cb89087315b19a2d04efdc4d2a41725b43",
+    "summary": "5eb2efdd64e21130fc19859ea21199c4ec6dc15ab8304a4162846c6b4e635e9b"
+  }
+}

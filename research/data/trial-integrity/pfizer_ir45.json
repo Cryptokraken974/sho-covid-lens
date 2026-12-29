@@ -1,0 +1,283 @@
+{
+  "trial": "C4591001",
+  "order": [
+    "BNT162b2",
+    "Placebo"
+  ],
+  "rows": [
+    {
+      "term": "Chest pain",
+      "dose1": [
+        7,
+        5
+      ],
+      "dose2": [
+        5,
+        5
+      ]
+    },
+    {
+      "term": "Chest discomfort",
+      "dose1": [
+        4,
+        3
+      ],
+      "dose2": [
+        2,
+        1
+      ]
+    },
+    {
+      "term": "Myocardial infarction",
+      "dose1": [
+        0,
+        1
+      ],
+      "dose2": [
+        0,
+        1
+      ]
+    }
+  ],
+  "dose1": [
+    11,
+    9
+  ],
+  "dose2": [
+    7,
+    7
+  ],
+  "events": [
+    18,
+    16
+  ],
+  "people": [
+    17,
+    16
+  ],
+  "dose1_calendar": [
+    15,
+    10
+  ],
+  "overlap_after_dose2": [
+    4,
+    1
+  ],
+  "day0": [
+    1,
+    1
+  ],
+  "day28_outside": [
+    0,
+    1
+  ],
+  "serious": [
+    0,
+    3
+  ],
+  "fatal": [
+    0,
+    1
+  ],
+  "investigator_related": [
+    5,
+    2
+  ],
+  "acute_mi_separate": {
+    "dose1": [
+      1,
+      2
+    ],
+    "dose2": [
+      2,
+      0
+    ]
+  },
+  "adae_matches": 34,
+  "listing": {
+    "dose1": [
+      11,
+      9
+    ],
+    "dose2": [
+      7,
+      7
+    ],
+    "matched": 34,
+    "missing": 0,
+    "ambiguous": 0
+  },
+  "tables": {
+    "month1": {
+      "n": [
+        21926,
+        21921
+      ],
+      "people_by_term": {
+        "Chest pain": [
+          12,
+          11
+        ],
+        "Chest discomfort": [
+          5,
+          4
+        ],
+        "Myocardial infarction": [
+          0,
+          4
+        ],
+        "Acute myocardial infarction": [
+          3,
+          2
+        ]
+      },
+      "events_three_terms": [
+        18,
+        19
+      ],
+      "people_three_terms": [
+        17,
+        19
+      ],
+      "printed_cells_matched": 8
+    },
+    "blind": {
+      "n": [
+        21926,
+        21921
+      ],
+      "people_by_term": {
+        "Chest pain": [
+          17,
+          16
+        ],
+        "Chest discomfort": [
+          5,
+          5
+        ],
+        "Myocardial infarction": [
+          4,
+          8
+        ],
+        "Acute myocardial infarction": [
+          6,
+          4
+        ]
+      },
+      "events_three_terms": [
+        27,
+        29
+      ],
+      "people_three_terms": [
+        26,
+        29
+      ],
+      "printed_cells_matched": 8
+    }
+  },
+  "additional_month1_events": [
+    0,
+    3
+  ],
+  "s38": {
+    "table_q_both_doses": true,
+    "table_t_related_serious": {
+      "1": 1,
+      "2": 5,
+      "3": 1,
+      "4": 0
+    },
+    "table_u_deaths": {
+      "1": 4,
+      "2": 32,
+      "3": 2,
+      "4": 0
+    },
+    "table_t_related_mi_after_unblinding_outside_window": 1,
+    "dose_day_multisets_match": true
+  },
+  "correspondence": {
+    "pdfs": 169,
+    "scant_text_manual_review": 5,
+    "chestpain": 1,
+    "chestdiscomfort": 0,
+    "myocardialinfarct": 2,
+    "within28days": 0,
+    "28daysofany": 0,
+    "three_terms": 0,
+    "telecon": 106,
+    "response": 57,
+    "information_request_filename": 65,
+    "manifest_sha256": "71f034fb9b8883094c370432e95e1d010897788046d979e24409301c05b2f022"
+  },
+  "methods": [
+    "Apply FDA’s Moderna P301 request as a comparison rule to Pfizer C4591001 S1. Select the first phase 2/3 enrollment with a recorded dose 1 by original assignment. Keep onset from first injection through the individual blinded end, with trial cutoff 13 March 2021.",
+    "Use the exact preferred terms Chest pain, Chest discomfort and Myocardial infarction. Keep Acute myocardial infarction separate because it has a different code. The three-term event total is not an infarction count.",
+    "Day 0 is the injection date. For each event count days 0–27 from the latest dose once, resetting at dose 2. Compare with a fixed 28-day interval from dose 1 even if dose 2 has occurred. Verify same-day ordering with available clock times and ADAE minutes.",
+    "Match participant and event sequence across AE and ADAE. Check the term, onset, recorded outcome, seriousness, relatedness and dose number. In S1 Appendix 16.2.7.4.1 match participant, preferred and investigator terms, onset date, seriousness, dose and inclusive relative day. A printed day 1 means elapsed day 0.",
+    "Recreate Pfizer clinical safety tables 6 and 8 for ages 16+ by administered arm using the safety-table script. Table 6 runs through the protocol month-one visit after dose 2. Table 8 spans blinded follow-up. Compare distinct people per preferred term to printed numerators, including acute infarction as a separate check.",
+    "Check the July 22 FDA request and Pfizer S38 reply. Confirm both dose columns for solicited reactions in Q. Compare dose and inclusive relative-day frequencies in T (investigator-related serious events, including the unblinding marker) and U (deaths). Count study injections, including placebo. Tables T and U extend past unblinding. These checks allow repeated dose/day pairs. They do not establish case identity.",
+    "Search extractable text in the BLA 125742 correspondence files from the Pfizer document archive. Include Telecon files, Module 1 response files and six additional correspondence or attachment files selected by name in the script. Normalize case, punctuation and whitespace. Review hits in context. Six pages in five files with little extractable text were visually inspected. The same request can appear in multiple files and image-only content can escape text search."
+  ],
+  "findings": [
+    "All 34 qualifying reports in 33 people appear in both ADAE and the adverse event appendix. The appendix explicitly includes all 14 dose 2 events. These sources show no blanket omission of second-dose reports.",
+    "Twenty reports followed dose 1 before another injection. Counting the first 28 days from dose 1 instead gives 25 because five followed dose 2 within that interval.",
+    "Pfizer’s month-one table includes three additional placebo reports beyond day 27. It also counts a repeated chest discomfort report once per person. The printed term counts match after using the original definitions.",
+    "The investigator-related infarction in Pfizer S38 table T was flagged as occurring on or after unblinding, beyond 27 days from the last dose. It falls outside this comparison.",
+    "No Pfizer request for the same three terms within 28 days by dose was identified in the correspondence examined. The July request and S38 reply concern different tables. The response includes both doses in table Q, investigator-related serious events in T and deaths in U. Pfizer S41 discusses a 28-day acute infarction window for a separate postmarketing study. These findings do not establish that every exchange was available or complete."
+  ],
+  "sources": [
+    {
+      "title": "FDA to Moderna · IR45, January 13, 2022",
+      "url": "https://phmpt.org/wp-content/uploads/2025/05/84_BLA-125752-0_01-13-2022_Telecon_Information-Reques.pdf"
+    },
+    {
+      "title": "Pfizer S1 · adverse event appendix 16.2.7.4.1, ZIP",
+      "url": "https://icandecide.org/wp-content/uploads/2022/07/125742_S1_M5_5351_c4591001-interim-mth6-adverse-events.zip"
+    },
+    {
+      "title": "Pfizer clinical safety summary · tables 6 and 8, pp. 82, 89, 120–121, 128",
+      "url": "https://phmpt.org/wp-content/uploads/2021/12/STN-125742_0_0-Section-2.7.4-summary-clin-safety.pdf#page=82"
+    },
+    {
+      "title": "FDA to Pfizer · July 22 request, clinical table templates",
+      "url": "https://icandecide.org/wp-content/uploads/2023/09/30A_BLA-125742-0_07-22-2021_Telecon_Information-Reques.pdf"
+    },
+    {
+      "title": "Pfizer S38 · follow-up 4 on the July request",
+      "url": "https://icandecide.org/wp-content/uploads/2023/09/125742_S38_M1_response-22jul2021.pdf"
+    },
+    {
+      "title": "Pfizer S38 · submitted safety tables Q–U, pp. 13–31",
+      "url": "https://icandecide.org/wp-content/uploads/2023/01/125742_S38_M5_c4591001-508-safety-tables.pdf#page=13"
+    },
+    {
+      "title": "Pfizer S41 · C4591009 postmarketing protocol",
+      "url": "https://icandecide.org/wp-content/uploads/2023/08/125742_S41_M1_response-10aug2021.pdf"
+    },
+    {
+      "title": "Pfizer correspondence · archive index",
+      "url": "https://icandecide.org/pfizer-documents/"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADSL",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084033102"
+    },
+    {
+      "title": "Pfizer C4591001 S1 AE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084028302"
+    },
+    {
+      "title": "Pfizer C4591001 S1 ADAE",
+      "url": "https://fdahhs.ent.box.com/s/0j4qhwdxy6i1zlpxkruv75ve7jxchgxt/file/2199084016302"
+    }
+  ],
+  "sha256": {
+    "s38": "dc53b0920a65c464fc2ddc2627517636654e943ab2f3c075b36bb821e82a9be7",
+    "summary": "6277dfae0bf073de652310926850db130e133ae59c7b08a3558ff3eefa808ac5",
+    "listing": "ef65b488c7417fe17945e34f6865ac7498ff7e959ec58a3effb4a7f070973128",
+    "s1": "b7b763c8491edcb9007d26c860282f299bf1548c252eaf66584a6e073471cae6",
+    "ae": "e9b09fe57aa4a2cfb3abeae3e7e667439b424df77ac58ec6aa67fe0e00bb053d",
+    "adae": "aa76b069734f2fc6ca6bf4d345c187d8360705c9b00abbd28fb679af72c23fb7"
+  }
+}

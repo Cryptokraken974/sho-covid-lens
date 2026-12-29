@@ -1,0 +1,682 @@
+{
+  "trial": "Moderna P301 · Part A",
+  "order": [
+    "mRNA-1273",
+    "Placebo"
+  ],
+  "reply": {
+    "rows": 19,
+    "distinct_keys": 19,
+    "order_matches_participant_sort": true,
+    "onset_order_reversals": [
+      4,
+      3
+    ],
+    "grade_blank": [
+      1,
+      2
+    ],
+    "blank_grade_serious": [
+      1,
+      2
+    ],
+    "grade4": [
+      1,
+      2
+    ]
+  },
+  "dose1": {
+    "rows": [
+      11,
+      8
+    ],
+    "people": [
+      11,
+      7
+    ],
+    "medically_attended": [
+      5,
+      5
+    ],
+    "serious": [
+      2,
+      2
+    ],
+    "hospitalized": [
+      2,
+      2
+    ],
+    "life_threatening": [
+      1,
+      0
+    ],
+    "related": [
+      0,
+      1
+    ],
+    "fatal": [
+      0,
+      0
+    ],
+    "resolved": [
+      9,
+      8
+    ],
+    "unresolved": [
+      0,
+      0
+    ],
+    "grade": {
+      "1": [
+        3,
+        5
+      ],
+      "2": [
+        6,
+        0
+      ],
+      "3": [
+        1,
+        1
+      ],
+      "4": [
+        1,
+        2
+      ]
+    },
+    "onset": {
+      "0": [
+        0,
+        0
+      ],
+      "1–6": [
+        3,
+        3
+      ],
+      "7–13": [
+        7,
+        2
+      ],
+      "14–20": [
+        1,
+        1
+      ],
+      "21–27": [
+        0,
+        2
+      ]
+    },
+    "term": {
+      "Myocardial infarction": {
+        "rows": [
+          1,
+          1
+        ],
+        "people": [
+          1,
+          1
+        ]
+      },
+      "Chest pain": {
+        "rows": [
+          6,
+          3
+        ],
+        "people": [
+          6,
+          2
+        ]
+      },
+      "Chest discomfort": {
+        "rows": [
+          4,
+          4
+        ],
+        "people": [
+          4,
+          4
+        ]
+      }
+    },
+    "sex": {
+      "M": [
+        8,
+        4
+      ],
+      "F": [
+        3,
+        3
+      ]
+    },
+    "age": {
+      "18–39": [
+        3,
+        0
+      ],
+      "40–54": [
+        2,
+        2
+      ],
+      "55–64": [
+        5,
+        3
+      ],
+      "65+": [
+        1,
+        2
+      ]
+    }
+  },
+  "dose2": {
+    "rows": [
+      14,
+      15
+    ],
+    "people": [
+      13,
+      13
+    ],
+    "medically_attended": [
+      4,
+      9
+    ],
+    "serious": [
+      2,
+      0
+    ],
+    "hospitalized": [
+      2,
+      0
+    ],
+    "life_threatening": [
+      1,
+      0
+    ],
+    "related": [
+      4,
+      0
+    ],
+    "fatal": [
+      0,
+      0
+    ],
+    "resolved": [
+      13,
+      14
+    ],
+    "unresolved": [
+      1,
+      1
+    ],
+    "grade": {
+      "1": [
+        9,
+        9
+      ],
+      "2": [
+        2,
+        6
+      ],
+      "3": [
+        1,
+        0
+      ],
+      "4": [
+        2,
+        0
+      ]
+    },
+    "onset": {
+      "0": [
+        2,
+        2
+      ],
+      "1–6": [
+        3,
+        3
+      ],
+      "7–13": [
+        1,
+        5
+      ],
+      "14–20": [
+        6,
+        1
+      ],
+      "21–27": [
+        2,
+        4
+      ]
+    },
+    "term": {
+      "Myocardial infarction": {
+        "rows": [
+          2,
+          0
+        ],
+        "people": [
+          2,
+          0
+        ]
+      },
+      "Chest pain": {
+        "rows": [
+          4,
+          3
+        ],
+        "people": [
+          4,
+          3
+        ]
+      },
+      "Chest discomfort": {
+        "rows": [
+          8,
+          12
+        ],
+        "people": [
+          8,
+          10
+        ]
+      }
+    },
+    "sex": {
+      "M": [
+        8,
+        8
+      ],
+      "F": [
+        5,
+        5
+      ]
+    },
+    "age": {
+      "18–39": [
+        2,
+        5
+      ],
+      "40–54": [
+        5,
+        5
+      ],
+      "55–64": [
+        4,
+        2
+      ],
+      "65+": [
+        2,
+        1
+      ]
+    }
+  },
+  "any": {
+    "rows": [
+      25,
+      23
+    ],
+    "people": [
+      24,
+      20
+    ],
+    "medically_attended": [
+      9,
+      14
+    ],
+    "serious": [
+      4,
+      2
+    ],
+    "hospitalized": [
+      4,
+      2
+    ],
+    "life_threatening": [
+      2,
+      0
+    ],
+    "related": [
+      4,
+      1
+    ],
+    "fatal": [
+      0,
+      0
+    ],
+    "resolved": [
+      22,
+      22
+    ],
+    "unresolved": [
+      1,
+      1
+    ],
+    "grade": {
+      "1": [
+        12,
+        14
+      ],
+      "2": [
+        8,
+        6
+      ],
+      "3": [
+        2,
+        1
+      ],
+      "4": [
+        3,
+        2
+      ]
+    },
+    "onset": {
+      "0": [
+        2,
+        2
+      ],
+      "1–6": [
+        6,
+        6
+      ],
+      "7–13": [
+        8,
+        7
+      ],
+      "14–20": [
+        7,
+        2
+      ],
+      "21–27": [
+        2,
+        6
+      ]
+    },
+    "term": {
+      "Myocardial infarction": {
+        "rows": [
+          3,
+          1
+        ],
+        "people": [
+          3,
+          1
+        ]
+      },
+      "Chest pain": {
+        "rows": [
+          10,
+          6
+        ],
+        "people": [
+          10,
+          5
+        ]
+      },
+      "Chest discomfort": {
+        "rows": [
+          12,
+          16
+        ],
+        "people": [
+          12,
+          14
+        ]
+      }
+    },
+    "sex": {
+      "M": [
+        16,
+        12
+      ],
+      "F": [
+        8,
+        8
+      ]
+    },
+    "age": {
+      "18–39": [
+        5,
+        5
+      ],
+      "40–54": [
+        7,
+        7
+      ],
+      "55–64": [
+        9,
+        5
+      ],
+      "65+": [
+        3,
+        3
+      ]
+    }
+  },
+  "related_after_dose2": {
+    "rows": [
+      4,
+      0
+    ],
+    "people": [
+      3,
+      0
+    ],
+    "terms": {
+      "Myocardial infarction": 0,
+      "Chest pain": 1,
+      "Chest discomfort": 3
+    },
+    "days": [
+      0,
+      3,
+      7,
+      20
+    ],
+    "resolved": 4
+  },
+  "filters": {
+    "any": {
+      "dose1": 19,
+      "dose2": 29,
+      "matches_reply": false
+    },
+    "study": {
+      "dose1": 19,
+      "dose2": 0,
+      "matches_reply": true
+    },
+    "initial": {
+      "dose1": 19,
+      "dose2": 0,
+      "matches_reply": true
+    },
+    "before": {
+      "dose1": 22,
+      "dose2": 0,
+      "matches_reply": false
+    },
+    "late": {
+      "dose1": 19,
+      "dose2": 23,
+      "matches_reply": false
+    },
+    "protocol": {
+      "dose1": 13,
+      "dose2": 29,
+      "matches_reply": false
+    },
+    "week": {
+      "dose1": 6,
+      "dose2": 10,
+      "matches_reply": false
+    },
+    "day28": {
+      "dose1": 20,
+      "dose2": 30,
+      "matches_reply": false
+    },
+    "no_zero": {
+      "dose1": 20,
+      "dose2": 26,
+      "matches_reply": false
+    },
+    "serious": {
+      "dose1": 4,
+      "dose2": 2,
+      "matches_reply": false
+    },
+    "attended": {
+      "dose1": 10,
+      "dose2": 13,
+      "matches_reply": false
+    },
+    "first_person": {
+      "dose1": 18,
+      "dose2": 26,
+      "matches_reply": false
+    }
+  },
+  "clinical_review": {
+    "sponsor_people": {
+      "Chest pain": [
+        10,
+        5
+      ],
+      "Chest discomfort": [
+        12,
+        14
+      ],
+      "Myocardial infarction": [
+        3,
+        1
+      ],
+      "Acute myocardial infarction": [
+        2,
+        1
+      ]
+    },
+    "fda_chest_pain": [
+      10,
+      5
+    ],
+    "fda_mi_broader": [
+      5,
+      2
+    ],
+    "week_one_chest_pain_events": [
+      3,
+      1
+    ],
+    "dose2_week_one_related_chest_pain": 1,
+    "fda_lists_discomfort_count_on_p76": false,
+    "distinct_people_beyond_reply": {
+      "Myocardial infarction": [
+        2,
+        0
+      ],
+      "Chest pain": [
+        4,
+        3
+      ],
+      "Chest discomfort": [
+        8,
+        10
+      ]
+    }
+  },
+  "checks": {
+    "requested_blinded": 95,
+    "blinded_raw_grade4": 14,
+    "s27": 48,
+    "earlier_match_on_person_term_onset": {
+      "s80": [
+        14,
+        14
+      ],
+      "s5": [
+        17,
+        18
+      ]
+    },
+    "sponsor_clock_day_differs": 1,
+    "day_zero": [
+      2,
+      2
+    ],
+    "day_zero_clock_known": 3,
+    "first_study_day_by_dose": [
+      2,
+      29
+    ],
+    "last_study_day_by_dose": [
+      26,
+      56
+    ]
+  },
+  "sources": [
+    {
+      "title": "FDA request · 13 January 2022",
+      "url": "https://phmpt.org/wp-content/uploads/2025/05/84_BLA-125752-0_01-13-2022_Telecon_Information-Reques.pdf"
+    },
+    {
+      "title": "Moderna response 45 · adverse events after any vaccination",
+      "url": "https://drive.google.com/file/d/1reEXkp1EocY1Wmcm6a-HtOqL4Wtcznua/view"
+    },
+    {
+      "title": "P301 clinical study report · 5 August 2021 · pages 293, 333, 2994 and 3015",
+      "url": "https://drive.google.com/file/d/1HxYlwRHJ784CvvV-gYjHfkoYaW9LE1Th/view"
+    },
+    {
+      "title": "FDA clinical review · 28 January 2022 · pages 76 and 84",
+      "url": "https://www.fda.gov/media/156342/download"
+    },
+    {
+      "title": "Moderna P301 S3 · analysis variable definitions",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343196732"
+    },
+    {
+      "title": "P301 S3 · AE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343371932"
+    },
+    {
+      "title": "P301 S3 · ADAE",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343338332"
+    },
+    {
+      "title": "P301 S3 · ADSL",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343316732"
+    },
+    {
+      "title": "P301 S3 · EX",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204342601532"
+    },
+    {
+      "title": "P301 S27 · adverse events",
+      "url": "https://fdahhs.ent.box.com/s/3psctdrfhsuz9cmyzufi57z78faps9d9/file/2204343299932"
+    },
+    {
+      "title": "P301 earlier release S5 · adverse events",
+      "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570264176426"
+    },
+    {
+      "title": "P301 earlier release S80 · adverse events",
+      "url": "https://fdahhs.ent.box.com/s/jpvuin4b3ijdw412qedj5nvo45r26l15/file/2570269094332"
+    }
+  ],
+  "methods": [
+    "Count event records in Part A, then deduplicate people separately. Compare the three requested preferred terms exactly. Keep acute myocardial infarction separate except to check the broader FDA number.",
+    "Read all 19 response rows and match arm, sex, age, term, dose and one-based onset day. Check seriousness, relatedness, severity label including blanks and the first outcome token. Risk-factor prose is outside the match.",
+    "Test candidate rules for the exact same event set. The earliest single onset cutoff retaining all reply events must include every event through the latest onset in the reply. A later cutoff can only add events.",
+    "Verify the sponsor’s latest-dose day by completed 24-hour periods with recorded times, otherwise calendar dates. Independently count calendar days 0–27. The two windows retain the same rows here.",
+    "Check the raw S3 and S27 records as multisets without event sequence, preserving repeats. Earlier EUA matches use only participant, term and onset. These are overlapping releases of the same trial."
+  ],
+  "findings": [
+    "All 19 reply rows are reproduced by restricting to the initial 28 study days. Filtering explicitly to dose one within the requested window gives the same set. The original code and intent are unknown.",
+    "All three blank grade cells coincide with Grade 4. The text severity scale has no Grade 4 label. A separate numeric field supplies the grade. The order follows participant code inside arm instead of ascending onset day.",
+    "The earlier sponsor report matches the full per-term person counts. The later FDA review describes a dose-two chest pain event that can be linked to one unique pattern in these records. This does not establish a formal correction or review of every absent row."
+  ],
+  "sha256": {
+    "clinical.pdf": "01a8c920d541bb11f7ac7f7ce432d0522e4639266b3bcbe2b8f3f17b82404202",
+    "define.xml": "eb8343cb5d813bb551644bdfbf11895f77b94fd8a5f9cc5b7ef792853e933280",
+    "response": "cb1297af03b200d09c3f61dacbb60fc73d706727cc716cdee84f32a777a680d3"
+  }
+}

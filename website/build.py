@@ -22,6 +22,7 @@ import diaries
 import events
 import heart
 import followup
+import ir45
 import mortality
 import respiratory
 from visuals import (
@@ -62,6 +63,7 @@ ASSETS = (
     "events.css",
     "heart.css",
     "followup.css",
+    "ir45.css",
     "synthetic.css",
     "synthetic.js",
     "fauci.js",
@@ -201,8 +203,10 @@ def sheet(path, title, description, content, active=""):
         if path.startswith("flu/")
         else ""
     )
-    if path in ("pfizer-events/", "heart-attacks/", "mi-followup/"):
+    if path in ("pfizer-events/", "heart-attacks/", "mi-followup/", "request-45/"):
         flu_css += f'<link rel="stylesheet" href="{BASE}trial-day-zero.css?v={version}"><link rel="stylesheet" href="{BASE}assessments.css?v={version}"><link rel="stylesheet" href="{BASE}events.css?v={version}"><script defer src="{BASE}events.js?v={version}"></script>'
+    if path == "request-45/":
+        flu_css += f'<link rel="stylesheet" href="{BASE}ir45.css?v={version}">'
     if path == "mi-followup/":
         flu_css += f'<link rel="stylesheet" href="{BASE}followup.css?v={version}">'
     if path == "heart-attacks/":
@@ -305,7 +309,7 @@ def home():
 <p>{len(reports)} reports <i>·</i> {sum(map(len, views.values())) + len(mortality.charts())} charts <i>·</i> {len(records)} statement checks
 <a class="source-jump" href="{BASE}papers/#library">{icon("Papers")} Browse all sources {icon("arrow")}</a></p></div>
 <div class="edition">{icon("date")} Evidence snapshot <b>{EDITION}</b></div></div>
-<div class="focus-audits"><a class="focus-assessments" href="{BASE}mi-followup/"><strong>13 heart attacks in detail</strong><span>Moderna dose 2 · Crossover · FDA request 45</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}heart-attacks/"><strong>Heart attacks from day 0</strong><span>Follow two cases and compare three trials</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}pfizer-events/"><strong>Pfizer’s 84 adverse events</strong><span>From missing diaries to official safety reports</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}missing-assessments/"><strong>Missed assessments and deaths</strong><span>Trace Moderna’s 8 vs 1 and compare other trials</span>{icon("arrow")}</a></div><div class="featured-reviews"><a class="focus-fauci focus-day" href="{BASE}trial-day-zero/"><span>Day 0 · Trial comparisons</span><strong>Vaccine trials from day 0</strong><small>Exclusions · Safety · Efficacy</small>{icon("arrow")}</a><a class="focus-fauci focus-trials" href="{BASE}trial-data/"><span>Clinical records</span><strong>Vaccine trial data audit</strong><small>Pfizer · Moderna · AstraZeneca</small>{icon("arrow")}</a><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
+<div class="focus-audits"><a class="focus-assessments focus-ir" href="{BASE}request-45/"><strong>FDA request 45 · The 29 missing rows</strong><span>Reconstruct Moderna’s reply and compare Pfizer and AstraZeneca</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}mi-followup/"><strong>13 heart attacks in detail</strong><span>Moderna dose 2 · Crossover · FDA request 45</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}heart-attacks/"><strong>Heart attacks from day 0</strong><span>Follow two cases and compare three trials</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}pfizer-events/"><strong>Pfizer’s 84 adverse events</strong><span>From missing diaries to official safety reports</span>{icon("arrow")}</a><a class="focus-assessments" href="{BASE}missing-assessments/"><strong>Missed assessments and deaths</strong><span>Trace Moderna’s 8 vs 1 and compare other trials</span>{icon("arrow")}</a></div><div class="featured-reviews"><a class="focus-fauci focus-day" href="{BASE}trial-day-zero/"><span>Day 0 · Trial comparisons</span><strong>Vaccine trials from day 0</strong><small>Exclusions · Safety · Efficacy</small>{icon("arrow")}</a><a class="focus-fauci focus-trials" href="{BASE}trial-data/"><span>Clinical records</span><strong>Vaccine trial data audit</strong><small>Pfizer · Moderna · AstraZeneca</small>{icon("arrow")}</a><a class="focus-fauci focus-synthetic" href="{BASE}synthetic/"><span>Data integrity</span><strong>Synthetic data checks</strong><small>{len(synthetic.SOURCES)} files · Inspect the albumin finding</small>{icon("arrow")}</a>{spotlight()}</div>{mortality.shortcuts(BASE)}<div class="focus-grid">{revision(DATA.parent, BASE)}{verdicts(records, BASE)}</div></section>"""
     content = f"""{headline}<section id="reports" class="wrap library">
 <div class="lib-head"><h2>Research library</h2>
 <div class="topic-tabs" role="group" aria-label="Report topics"><button type="button" data-select="category" data-option="" aria-pressed="true">All <span>{len(reports)}</span></button>{pills}</div>
@@ -496,6 +500,7 @@ def build():
     index["trial-data"]=trial_data.TITLE
     index["diary-audit"]=diaries.TITLE
     index["pfizer-events"]=events.TITLE
+    index["request-45"]=ir45.TITLE
     index["mi-followup"]=followup.TITLE
     index["heart-attacks"]=heart.TITLE
     index["missing-assessments"]=assessments.TITLE
@@ -562,6 +567,8 @@ def build():
     ]
     search_index = [dict(section="explorer", id="trial-data", title=trial_data.TITLE,
                         meta="Clinical data integrity", keywords="Pfizer Moderna AstraZeneca vaccine trials random sequence synthetic lab measurements deaths adverse events efficacy missing files C4591001 P301 AZD1222"),
+                    dict(section="explorer", id="request-45", title=ir45.TITLE,
+                        meta="Regulatory audit · 29 missing records", keywords="infarction MI chest pain discomfort dose 2 IR45 IR 45 request 45 FDA 29 missing omitted records Pfizer AstraZeneca Moderna grades followup correction"),
                     dict(section="explorer", id="mi-followup", title=followup.TITLE,
                         meta="13 heart attacks · Moderna & Pfizer", keywords="infarction myocardial MI heart attack dose 2 IR 45 request placebo crossover Pfizer Moderna age sex comorbidities related FDA"),
                     dict(section="explorer", id="heart-attacks", title=heart.TITLE,
@@ -689,6 +696,9 @@ def build():
     sheet("mi-followup/", followup.TITLE, "Explore four Moderna heart attacks after dose 2 and nine after placebo crossover. Check timing, clinical histories and FDA request 45.",
           followup.page() + '<div class="wrap">' + source_panel("mi-followup",by_report["mi-followup"]) + '</div>')
     followup.export(OUT / "mi-followup")
+    sheet("request-45/", ir45.TITLE, "Rebuild the response to FDA request 45, inspect 29 absent dose-two rows and review the evidence for a correction. Compare Pfizer and AstraZeneca.",
+          ir45.page() + '<div class="wrap">' + source_panel("request-45",by_report["request-45"]) + '</div>')
+    ir45.export(OUT / "request-45")
     subprocess.run(
         ["python3", "scripts/claims_archive.py", str(OUT.parent / "tables")],
         cwd=RESEARCH,

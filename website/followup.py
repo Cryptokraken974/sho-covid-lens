@@ -189,7 +189,7 @@ def response(z):
     {grid(["Definition", "Vaccine", "Placebo"], [["Reply · one exact term", 1, 1], ["Either dose · same term", 3, 1], ["Acute MI only", 2, 1], ["Both MI terms", 5, 2]])}
     <p>Counting both codes gives five vaccine and two placebo cases within 28 days of either dose, in agreement with the {link(FDA, "final FDA review")}.</p></article>
     <article class="dz-panel"><h3>What remains open</h3>
-    <p>The response is consistent with stopping at study day 28. We could not verify the actual query, an explanation for this scope difference or whether a separate correction was sent.</p>
+    <p>Two selection rules exactly reproduce the response, including a cutoff at study day 28. We could not verify which query was used. The FDA discussed a dose-two chest pain case, but we found no explicit request for a correction.</p><div class="dz-links"><a href="../request-45/">Explore the 29 rows and the FDA correspondence →</a></div>
     <p>The discrepancy concerns a specific table. It cannot establish intent or show that the four cases were absent from the safety review.</p></article></div></section>"""
 
 
@@ -260,7 +260,7 @@ def page():
     data = "".join(f'<a href="{k}.json" download>{s} ↓</a>' for k, s in FILES.items())
     return f"""<div class="wrap dz ma ev fu">
     <div class="dz-head"><div><span>Trial safety · Moderna and Pfizer</span><h1>{TITLE}</h1></div>
-    <div class="dz-links"><a href="../heart-attacks/">All trials</a><a href="timing.csv" download>Timing CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="ev-print">Print / PDF</button></div></div>
+    <div class="dz-links"><a href="../request-45/">FDA request 45 →</a><a href="../heart-attacks/">All trials</a><a href="timing.csv" download>Timing CSV ↓</a><button type="button" data-copy>Copy link</button><button type="button" id="ev-print">Print / PDF</button></div></div>
     <p class="dz-lead">Four people had a heart attack within 28 days of Moderna dose 2 in the blinded trial. Nine others had one after switching from placebo to active vaccine. All 13 were hospitalized. None of these events was coded fatal.</p>
     <div role="navigation" aria-label="Case review" class="ma-nav">{tabs}</div>
     <div class="ev-flow"><article><span>Blinded · Moderna</span><strong>4 vs 0</strong><p>Days 0–27 after dose 2, vaccine vs placebo. All four started after day 7.</p></article>

@@ -1,0 +1,502 @@
+{
+  "trial": "D8110C00001",
+  "order": [
+    "AZD1222",
+    "Placebo"
+  ],
+  "matching_request_found": false,
+  "regulator": {
+    "procedure": "EMA PRAC PAM LEG 103",
+    "request": "Review published epidemiology and compare observed reports with expected events by age and sex using UK and EEA exposure data.",
+    "reply": "The appended sponsor analysis examined coronary artery disease including MI. Reports exceeded expectations for UK women aged 18–29 at 21 and 28 days only when cases with unknown onset were included. The sponsor described small numbers and a statistically nonsignificant difference.",
+    "assessment": "PRAC reported no new safety signal from that analysis. The postmarketing comparison used spontaneous reports. It cannot resolve the trial-dose question.",
+    "gap": "The published assessment includes the sponsor’s discussion. We could not locate its referenced Appendix 9 tables to recompute the comparison."
+  },
+  "primary": {
+    "cutoff": "2021-03-05",
+    "n1": [
+      21587,
+      10792
+    ],
+    "n2": [
+      20773,
+      9947
+    ],
+    "any_ae": {
+      "dose1": [
+        5736,
+        1926
+      ],
+      "dose2": [
+        5074,
+        1797
+      ],
+      "either": [
+        8771,
+        3201
+      ],
+      "first_only": [
+        3697,
+        1404
+      ],
+      "second_only": [
+        3035,
+        1275
+      ],
+      "both": [
+        2039,
+        522
+      ]
+    },
+    "pct_by_dose_then_either": [
+      [
+        26.6,
+        17.8
+      ],
+      [
+        24.4,
+        18.1
+      ],
+      [
+        40.6,
+        29.7
+      ]
+    ]
+  },
+  "six_month": {
+    "cutoff": "2021-07-30",
+    "n1": [
+      21587,
+      10793
+    ],
+    "n2": [
+      20774,
+      9950
+    ],
+    "any_ae": {
+      "dose1": [
+        9315,
+        2695
+      ],
+      "dose2": [
+        5270,
+        1881
+      ],
+      "either": [
+        11167,
+        3798
+      ],
+      "first_only": [
+        5897,
+        1917
+      ],
+      "second_only": [
+        1852,
+        1103
+      ],
+      "both": [
+        3418,
+        778
+      ]
+    },
+    "serious": {
+      "dose1": [
+        59,
+        39
+      ],
+      "dose2": [
+        50,
+        18
+      ],
+      "either": [
+        109,
+        57
+      ],
+      "first_only": [
+        59,
+        39
+      ],
+      "second_only": [
+        50,
+        18
+      ],
+      "both": [
+        0,
+        0
+      ]
+    },
+    "related_serious": {
+      "dose1": [
+        1,
+        1
+      ],
+      "dose2": [
+        0,
+        0
+      ],
+      "either": [
+        1,
+        1
+      ],
+      "first_only": [
+        1,
+        1
+      ],
+      "second_only": [
+        0,
+        0
+      ],
+      "both": [
+        0,
+        0
+      ]
+    },
+    "fatal": {
+      "dose1": [
+        2,
+        5
+      ],
+      "dose2": [
+        1,
+        0
+      ],
+      "either": [
+        3,
+        5
+      ],
+      "first_only": [
+        2,
+        5
+      ],
+      "second_only": [
+        1,
+        0
+      ],
+      "both": [
+        0,
+        0
+      ]
+    },
+    "medically_attended": {
+      "dose1": [
+        800,
+        406
+      ],
+      "dose2": [
+        724,
+        324
+      ],
+      "either": [
+        1474,
+        705
+      ],
+      "first_only": [
+        750,
+        381
+      ],
+      "second_only": [
+        674,
+        299
+      ],
+      "both": [
+        50,
+        25
+      ]
+    },
+    "special_interest": {
+      "dose1": [
+        318,
+        185
+      ],
+      "dose2": [
+        138,
+        144
+      ],
+      "either": [
+        453,
+        325
+      ],
+      "first_only": [
+        315,
+        181
+      ],
+      "second_only": [
+        135,
+        140
+      ],
+      "both": [
+        3,
+        4
+      ]
+    },
+    "term_display_threshold_pct": 1,
+    "related_medically_attended_chest_pain_entire_followup": [
+      0,
+      1
+    ]
+  },
+  "table_s2": {
+    "all": {
+      "people": [
+        8771,
+        3201
+      ],
+      "events": [
+        17491,
+        6047
+      ]
+    },
+    "nonserious": {
+      "people": [
+        8731,
+        3180
+      ],
+      "events": [
+        17372,
+        5984
+      ]
+    },
+    "serious": {
+      "people": [
+        101,
+        53
+      ],
+      "events": [
+        119,
+        59
+      ]
+    },
+    "unreconciled_events": [
+      0,
+      4
+    ],
+    "related_medically_attended_chest_pain": [
+      0,
+      1
+    ]
+  },
+  "terms": [
+    {
+      "term": "Myocardial infarction",
+      "people": [
+        12,
+        10
+      ],
+      "events": [
+        12,
+        10
+      ],
+      "deaths": [
+        3,
+        2
+      ],
+      "related": [
+        1,
+        0
+      ],
+      "related_deaths": [
+        0,
+        0
+      ],
+      "per_100k": [
+        55.59,
+        92.65
+      ]
+    },
+    {
+      "term": "Chest pain",
+      "people": [
+        7,
+        2
+      ],
+      "events": [
+        7,
+        2
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "related": [
+        0,
+        0
+      ],
+      "related_deaths": [
+        0,
+        0
+      ],
+      "per_100k": [
+        32.43,
+        18.53
+      ]
+    },
+    {
+      "term": "Chest discomfort",
+      "people": [
+        2,
+        0
+      ],
+      "events": [
+        2,
+        0
+      ],
+      "deaths": [
+        0,
+        0
+      ],
+      "related": [
+        0,
+        0
+      ],
+      "related_deaths": [
+        0,
+        0
+      ],
+      "per_100k": [
+        9.26,
+        0.0
+      ]
+    }
+  ],
+  "exact_events": [
+    21,
+    12
+  ],
+  "separate_acute_mi": {
+    "term": "Acute myocardial infarction",
+    "people": [
+      27,
+      7
+    ],
+    "events": [
+      27,
+      7
+    ],
+    "deaths": [
+      1,
+      1
+    ],
+    "related": [
+      0,
+      0
+    ],
+    "related_deaths": [
+      0,
+      0
+    ],
+    "per_100k": [
+      125.08,
+      64.86
+    ]
+  },
+  "exact_dose1": null,
+  "exact_dose2": null,
+  "verified_serious_terms": 732,
+  "verified_nonserious_terms": 8,
+  "all_serious_people": [
+    1039,
+    467
+  ],
+  "n_final": [
+    21587,
+    10793
+  ],
+  "findings": [
+    "Both dose windows contribute to the published totals. At the primary cutoff, 5,074 vaccine and 1,797 placebo recipients reported an adverse event after dose two. Of these, 3,035 and 1,275 respectively had no event in the first-dose window.",
+    "The later blinded table counts 50 and 18 people with a serious event after dose two, bringing the totals after either dose to 109 and 57. These totals rule out a blanket exclusion of dose two in that table.",
+    "The final serious-event tables list 21 and 12 records across the three exact requested terms. Their dose and onset days are unavailable. The related medically attended event tables list one placebo recipient with chest pain and none in the vaccine arm. These tables use different selection rules.",
+    "A separate check of primary Table S2 leaves four placebo event records unreconciled if serious and nonserious rows partition the total. The printed total is 6,047 and the two rows sum to 6,043. Vaccine rows balance. The table cannot identify those records, their timing or their diagnoses.",
+    "We located an EMA request about coronary disease including MI. Its postmarketing analysis answers a different question from the FDA trial listing requested of Moderna."
+  ],
+  "methods": [
+    "Search public FDA, EMA, MHRA, trial registry and sponsor materials using AZD1222, Vaxzevria, D8110C00001 and the three requested terms. Compare the trial analysis plan with both registries, the sponsor results and study reports, and two published supplements.",
+    "For each arm, add the two dose-window participant counts and subtract the count after either dose to recover people represented twice. Subtract the first-dose count from the union to recover those represented only after dose two. Apply this arithmetic separately within each cutoff and category.",
+    "Use the published 28-day windows by treatment received. The six-month report censors at unblinding or outside COVID-19 vaccination. Its denominators and cutoff differ from the primary analysis. The difference between snapshots is not a count of late-onset events.",
+    "Match all US and EU serious terms by exact name and arm. Verify people, events and denominators against the sponsor’s public results. Count myocardial infarction, chest pain and chest discomfort as separate terms. Keep acute myocardial infarction and other chest diagnoses separate. Summed event rows may include repeated people.",
+    "Use event columns for the Table S2 check. A person can experience both serious and nonserious events. The footnote discusses longer collection for serious events, so the exact filters and any unclassified rows need confirmation before attributing the difference."
+  ],
+  "limitations": [
+    "No matching public request and response for the three exact terms within 28 days of each dose was located. That leaves any term-specific omission unresolved.",
+    "The six-month supplement displays individual terms at 1% or more in either group. Final nonserious registry tables use a 5% threshold. An unlisted term has no recoverable count from those tables.",
+    "The registry labels the event data double-blind, yet the serious totals match the full-duration publication including follow-up after outside vaccination. The final rows cannot be treated as a blinded 28-day comparison.",
+    "Resolving the remaining questions requires the dose-level adverse event listing, onset dates, seriousness flags, censoring rules and any regulator correspondence. No intent or causal effect follows from the reported differences."
+  ],
+  "sources": [
+    {
+      "title": "FDA’s reference request to Moderna · 13 January 2022",
+      "url": "https://phmpt.org/wp-content/uploads/2025/05/84_BLA-125752-0_01-13-2022_Telecon_Information-Reques.pdf"
+    },
+    {
+      "title": "AstraZeneca · study results, D8110C00001",
+      "url": "https://www.astrazenecaclinicaltrials.com/study/D8110C00001/"
+    },
+    {
+      "title": "ClinicalTrials.gov · safety outcome 2 and serious adverse events",
+      "url": "https://clinicaltrials.gov/study/NCT04516746?tab=results"
+    },
+    {
+      "title": "EU results · primary safety outcome and event terms",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2020-005226-28/results"
+    },
+    {
+      "title": "AstraZeneca statistical analysis plan · §18.1.1",
+      "url": "https://cdn.clinicaltrials.gov/large-docs/46/NCT04516746/SAP_001.pdf#page=68"
+    },
+    {
+      "title": "AstraZeneca primary study report · safety, p. 16",
+      "url": "https://s3.amazonaws.com/ctr-med-7111/D8110C00001/a07258a5-fe26-409c-a940-ae25552c538b/7e743468-f278-44fe-9148-a50e0477e4f3/D8110C00001_Clinical_Study_Report_Synopsis_Redacted-v1.pdf#page=16"
+    },
+    {
+      "title": "AstraZeneca final study report · synopsis, p. 17",
+      "url": "https://s3.amazonaws.com/ctr-med-7111/D8110C00001/a07258a5-fe26-409c-a940-ae25552c538b/44e3c9e9-d07f-47aa-bec0-47fc4740e97d/AZD1222_US_Final_CSR_Redacted_Synopsis_Approved_formatted_as_PDF_A_and_protocol_combined-v2.pdf#page=17"
+    },
+    {
+      "title": "Primary analysis · Tables S2–S4, PDF pp. 32–34",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8522798.1/NEJMoa2105290_appendix.pdf#page=32"
+    },
+    {
+      "title": "Six-month report · Tables 3, 4 and 6, pp. 7–10",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9479753.1/jci-132-160565-s149.pdf#page=7"
+    },
+    {
+      "title": "EMA PRAC · request LEG 103, §2.3.32",
+      "url": "https://www.ema.europa.eu/en/documents/covid-19-vaccine-safety-update/vaxzevria-periodic-safety-update-report-assessment-29-december-2021-28-june-2022_en.pdf#page=92"
+    },
+    {
+      "title": "EMA PRAC · assessment and conclusion",
+      "url": "https://www.ema.europa.eu/en/documents/covid-19-vaccine-safety-update/vaxzevria-periodic-safety-update-report-assessment-29-december-2021-28-june-2022_en.pdf#page=99"
+    },
+    {
+      "title": "AstraZeneca · appended benefit-risk evaluation, §15.2.11",
+      "url": "https://www.ema.europa.eu/en/documents/covid-19-vaccine-safety-update/vaxzevria-periodic-safety-update-report-assessment-29-december-2021-28-june-2022_en.pdf#page=448"
+    },
+    {
+      "title": "EMA · Vaxzevria regulatory history",
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vaxzevria"
+    },
+    {
+      "title": "MHRA · Vaxzevria regulatory documents",
+      "url": "https://www.gov.uk/government/publications/regulatory-approval-of-covid-19-vaccine-astrazeneca"
+    },
+    {
+      "title": "FDA · CBER public records",
+      "url": "https://www.fda.gov/about-fda/center-biologics-evaluation-and-research-cber/biologics-electronic-reading-room-efoia"
+    },
+    {
+      "title": "Two-year follow-up · Table 1",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/PMC11359581.1.pdf#page=8"
+    },
+    {
+      "title": "Two-year supplement · Table S3 (ZIP)",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11359581.1/vaccines-12-00883-s001.zip"
+    }
+  ],
+  "pdf_sha256": {
+    "az-us-sap.pdf": "af2374b6153a2027965cb11a2f0a48c6b24bdc66034db2230df4d56641fd0544",
+    "jci149.pdf": "a0112c12c5cd1015fd0d5c6f7b602701cfd0507276788b79ee7c11b924892935",
+    "az-supplement.pdf": "87f2b6ddff5612150e49b384dda42642da1daae0b01dac5d7f51ad55f2ccb65b",
+    "csr.pdf": "6662763c55accc98336d6494373929ebc08d6d82d88fd9abe53dcc3d4b527038",
+    "final.pdf": "d2b2b9760305a6e80088ddb7fc76e3c998efaea0ccd918b423f49eaa1cf5d3c1",
+    "ema6.pdf": "1a96b663b6554a793f73623fce54fa7fa7b16c36727d1e55fa967ef66e05e595"
+  }
+}

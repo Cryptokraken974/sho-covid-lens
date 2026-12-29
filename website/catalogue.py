@@ -405,6 +405,9 @@ def catalogue():
     for item in ("moderna_assessments", "assessment_reasons", "pfizer_assessments", "az_assessments"):
         for doc in _read(f"trial-integrity/{item}")["sources"]:
             library.add(doc["url"], doc["title"], report="missing-assessments", assessed=True)
+    for item in ("moderna_ir45", "ir45_correspondence", "pfizer_ir45", "az_ir45"):
+        for doc in _read(f"trial-integrity/{item}")["sources"]:
+            library.add(doc["url"], doc["title"], report="request-45", assessed=True)
     for item in ("mi_followup", "moderna_mi_followup", "pfizer_mi_followup"):
         for doc in _read(f"trial-integrity/{item}")["sources"]:
             library.add(doc["url"], doc["title"], report="mi-followup", assessed=True)
