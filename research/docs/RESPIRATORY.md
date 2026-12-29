@@ -53,4 +53,4 @@ python3 website/build.py
 node website/explorer.test.cjs
 ```
 
-See the [build instructions](../../README.md#build-the-public-site) for the site dependencies. The [versioned files](../data/respiratory/) contain public aggregates. Source materials retain their own licences. To [challenge an estimate](https://djsho.eu/covid19/challenge/?finding=covid-mortality), include the study-period ID, outcome, subgroup, exact source table, proposed denominator and calculation.
+See the [build instructions](../../README.md#build-the-public-site) for the site dependencies. The [versioned files](../data/respiratory/) contain public aggregates. Source materials retain their own licences. When [suggesting a study](https://djsho.eu/covid19/papers/#submit), include the study period, outcome, subgroup, source table and denominator where possible.

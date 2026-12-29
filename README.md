@@ -1,8 +1,8 @@
 # COVID Lens
 
-[Explore the reports](https://djsho.eu/covid19/) · [Check public statements](https://djsho.eu/covid19/statements/) · [Challenge a finding](https://djsho.eu/covid19/challenge/) · [Read reviewer responses](https://djsho.eu/covid19/review/)
+[Explore the reports](https://djsho.eu/covid19/) · [Check public statements](https://djsho.eu/covid19/statements/) · [Search the library](https://djsho.eu/covid19/papers/) · [Suggest a study](https://djsho.eu/covid19/papers/#submit)
 
-COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and propose corrections. The dashboard includes 12 research reports, 41 chart views, a mortality explorer and 82 statement checks.
+COVID Lens is an independent, AI-assisted project for checking COVID-19 research and public claims. Follow a result from a report to the cited evidence, inspect the analysis and suggest new studies. The dashboard includes 12 research reports, 41 chart views, a mortality explorer and 82 statement checks.
 
 These investigations are selected examples. They cannot establish how common errors are, prove anyone’s intent or replace individual medical advice. They have not undergone full independent peer review. Read the [scientific charter](research/docs/SCIENTIFIC_CHARTER.md) and [assessment guide](research/docs/CLAIMS.md) before interpreting them.
 
@@ -18,7 +18,7 @@ The [visual summaries](website/visuals.py) use the versioned data in [research/d
 
 ## Two ways to use the project
 
-- [Public website](website/) generates individual pages, searchable indexes, PDF links and portable dashboards. The public review service accepts evidence without an account. Submissions enter moderation. Keep a receipt to check the response.
+- [Public website](website/) generates individual pages, searchable indexes, PDF links and portable dashboards. The library distinguishes sources used in an assessment from other citations. Visitors can check an identifier or link and suggest a missing study without creating an account. New submissions are private until an editor publishes a citation.
 - [Research application](research/) contains the local review desk, analysis code, source references, tests, aggregate tables and report snapshots. The [research README](research/README.md) explains how to inspect papers, protocols and calculations. Run this application on loopback only.
 
 ## Build the public site
@@ -28,32 +28,35 @@ Use Node.js 22.12 or later, npm, Python 3.11 or later and PHP 8.2 or later with 
 ```sh
 npm ci --prefix research
 python3 website/build.py
-php -S 127.0.0.1:8080 -t dist
+CVL_PAPERS_DIR="$(mktemp -d)" php -S 127.0.0.1:8080 -t dist
 ```
 
 Open [the local website](http://127.0.0.1:8080/covid19/). Use a disposable store when testing. The PHP development server is intended for local use only. The build replaces `dist/covid19/`. It generates statement pages from the curated records, rebuilds the interactive dashboards from source and copies the reviewed PDF snapshots. Regenerate and review the PDFs separately when data change.
 
-For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. Only the challenge endpoint requires PHP. Read the [moderation and installation guide](website/api/README.md) before enabling submissions. Keep the database, command line tools and development files outside the document root.
+For a hosted installation serve only the contents of `dist/covid19/` under `/covid19/`. Configure the origin and base in the generator and client if hosting elsewhere. The live library, intake API and administration page require PHP. Read the [paper inbox installation guide](website/api/README.md) to enable sign-in and connect the private research processor. Keep the database, command line tools and development files outside the document root.
 
 ## Verify the release
 
 ```sh
 python3 website/api/test_api.py -v
+python3 -m unittest discover -s website -p test_catalogue.py
+(cd research && python3 -m unittest discover -s tests -p test_intake.py)
 npm --prefix research exec -- playwright install chromium
 node website/browser.test.cjs
 node website/explorer.test.cjs
+node website/admin.test.cjs
 npm --prefix research test
 npm --prefix research run build
 npm --prefix research run test:e2e
 ```
 
-The website browser test starts a temporary server and isolated review database. Set `LENS_CHROME` to an installed Chromium executable as an alternative to installing the Playwright browser. The research tests cover curated inputs and code behavior. One original-document test skips when the local source archive is absent.
+The website browser test starts a temporary server and isolated submission database. Set `LENS_CHROME` to an installed Chromium executable as an alternative to installing the Playwright browser. The research tests cover curated inputs and code behavior. One original-document test skips when the local source archive is absent.
 
 ## Reproducibility and contributions
 
 The repository includes aggregate outputs and cited summaries of published material. Some full recalculations require independently obtained source data, permissions and additional Python dependencies described in the [analysis guides](research/docs/). Clinical records and working libraries are excluded. A successful build does not independently validate the medical conclusions.
 
-Read [how to contribute](CONTRIBUTING.md) to submit a correction, propose a methodological improvement or report a software issue. Cite the page, record ID, edition and source. Corrections can be traced through the public review entries and Git revision history.
+Read [how to contribute](CONTRIBUTING.md) to suggest a study, propose a methodological improvement or report a software issue. New studies can trigger reassessment of reports, conclusions and charts. Changes to the analysis require editorial review and a separate versioned release.
 
 ## License
 

@@ -1,0 +1,1173 @@
+{
+  "source": "Europe PMC Lite and Crossref bibliographic metadata, December 2026",
+  "publisherLinks": {
+    "https://academic.oup.com/eurheartj/article/44/24/2234/7188747": "10.1093/eurheartj/ehad339",
+    "https://academic.oup.com/jid/article/219/3/347/5054657": "10.1093/infdis/jiy443",
+    "https://academic.oup.com/jid/article/225/2/219/6426172": "10.1093/infdis/jiab566",
+    "https://bmjmedicine.bmj.com/content/2/1/e000229": "10.1136/bmjmed-2022-000229",
+    "https://bmjpublichealth.bmj.com/content/1/1/e000479": "10.1136/bmjph-2023-000479",
+    "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2802095": "10.1001/jamahealthforum.2023.0010",
+    "https://neurologyopen.bmj.com/content/4/2/e000309": "10.1136/bmjno-2022-000309",
+    "https://rivm.openrepository.com/server/api/core/bitstreams/03667b65-9517-4c31-8a02-6a43ad80f881/content": "10.1016/j.epidem.2018.10.001",
+    "https://stacks.cdc.gov/view/cdc/158686/cdc_158686_DS1.pdf": "10.1016/j.vaccine.2024.02.032",
+    "https://www.bmj.com/content/371/bmj.m4509": "10.1136/bmj.m4509",
+    "https://www.bmj.com/content/374/bmj.n1931": "10.1136/bmj.n1931",
+    "https://www.cdc.gov/mmwr/volumes/70/wr/mm7013e3.htm": "10.15585/mmwr.mm7013e3",
+    "https://www.cdc.gov/mmwr/volumes/70/wr/mm7017e4.htm": "10.15585/mmwr.mm7017e4",
+    "https://www.cdc.gov/mmwr/volumes/70/wr/mm7021e3.htm": "10.15585/mmwr.mm7021e3",
+    "https://www.cdc.gov/mmwr/volumes/70/wr/mm7031e2.htm": "10.15585/mmwr.mm7031e2",
+    "https://www.cdc.gov/mmwr/volumes/71/wr/mm7103a4.htm": "10.15585/mmwr.mm7103a4",
+    "https://www.cdc.gov/mmwr/volumes/71/wr/mm7104e2.htm": "10.15585/mmwr.mm7104e2",
+    "https://www.cdc.gov/mmwr/volumes/71/wr/mm7109e1.htm": "10.15585/mmwr.mm7109e1",
+    "https://www.cdc.gov/mmwr/volumes/73/wr/mm7314a5.htm": "10.15585/mmwr.mm7314a5",
+    "https://www.journalofinfection.com/article/S0163-4453%2825%2900067-2/fulltext": "10.1016/j.jinf.2025.106473",
+    "https://www.journalofinfection.com/article/S0163-4453%2825%2900091-X/fulltext": "10.1016/j.jinf.2025.106497",
+    "https://www.journalofinfection.com/article/S0163-4453%2825%2900116-1/fulltext?rss=yes": "10.1016/j.jinf.2025.106522",
+    "https://www.sciencedirect.com/science/article/pii/S0140673620326611": "10.1016/s0140-6736(20)32661-1",
+    "https://www.sciencedirect.com/science/article/pii/S016344532500091X": "10.1016/j.jinf.2025.106497",
+    "https://wwwnc.cdc.gov/eid/article/30/7/pdfs/23-1522-combined.pdf": "10.3201/eid3007.231522"
+  },
+  "works": [
+    {
+      "pmid": "33165621",
+      "pmcid": "PMC7653542",
+      "doi": "10.1001/jama.2020.22240",
+      "title": "Effect of Hydroxychloroquine on Clinical Status at 14 Days in Hospitalized Patients With COVID-19: A Randomized Clinical Trial.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "34477808",
+      "pmcid": "PMC8511971",
+      "doi": "10.1001/jama.2021.15072",
+      "title": "Surveillance for Adverse Events After COVID-19 mRNA Vaccination.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "36807465",
+      "pmcid": "PMC9941969",
+      "doi": "10.1001/jama.2023.1650",
+      "title": "Effect of Higher-Dose Ivermectin for 6 Days vs Placebo on Time to Sustained Recovery in Outpatients With COVID-19: A Randomized Clinical Trial.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "38319332",
+      "pmcid": "PMC10848052",
+      "doi": "10.1001/jama.2023.26945",
+      "title": "Neonatal Outcomes After COVID-19 Vaccination in Pregnancy.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "39186694",
+      "pmcid": "PMC11348078",
+      "doi": "10.1001/jama.2024.16380",
+      "title": "Long-Term Prognosis of Patients With Myocarditis Attributed to COVID-19 mRNA Vaccination, SARS-CoV-2 Infection, or Conventional Etiologies.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "38754014",
+      "pmcid": "PMC11099833",
+      "doi": "10.1001/jama.2024.8712",
+      "title": "Errors in Results From Erroneous Exclusion of Participants in Analysis.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "35442390",
+      "pmcid": "PMC9021987",
+      "doi": "10.1001/jamacardio.2022.0583",
+      "title": "SARS-CoV-2 Vaccination and Myocarditis in a Nordic Cohort Study of 23 Million Residents.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36867420",
+      "pmcid": "PMC9984976",
+      "doi": "10.1001/jamahealthforum.2023.0010",
+      "title": "One-Year Adverse Outcomes Among US Adults With Post-COVID-19 Condition vs Those Without COVID-19 in a Large Commercial Insurance Database.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "34533570",
+      "pmcid": "PMC8449279",
+      "doi": "10.1001/jamanetworkopen.2021.25524",
+      "title": "Assessment of Allergic and Anaphylactic Reactions to mRNA COVID-19 Vaccines With Confirmatory Testing in a US Regional Health System.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "41343214",
+      "pmcid": "PMC12679329",
+      "doi": "10.1001/jamanetworkopen.2025.46822",
+      "title": "COVID-19 mRNA Vaccination and 4-Year All-Cause Mortality Among Adults Aged 18 to 59 Years in France.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "35060146",
+      "pmcid": "PMC9015264",
+      "doi": "10.1002/jmv.27613",
+      "title": "Characteristics of the first 1119 SARS-CoV-2 Omicron variant cases, in Marseille, France, November-December 2021.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "39155049",
+      "pmcid": "PMC11377022",
+      "doi": "10.1002/pds.5863",
+      "title": "Lack of Evidence for Vaccine-Associated Enhanced Disease From COVID-19 Vaccines Among Adults in the Vaccine Safety Datalink.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "37650258",
+      "pmcid": "",
+      "doi": "10.1002/prca.202300048",
+      "title": "Detection of recombinant Spike protein in the blood of individuals vaccinated against SARS-CoV-2: Possible molecular mechanisms.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "",
+      "pmcid": "",
+      "doi": "10.1007/s00194-026-00828-1",
+      "title": "Tod „an“ oder „mit“ COVID-19? Die Rolle des Öffentlichen Gesundheitsdienstes bei der Differenzierung pandemieassoziierter COVID-19-Sterbefälle in München",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "36436002",
+      "pmcid": "PMC9702955",
+      "doi": "10.1007/s00392-022-02129-5",
+      "title": "Autopsy-based histopathological characterization of myocarditis after anti-SARS-CoV-2-vaccination.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "37097464",
+      "pmcid": "PMC10126533",
+      "doi": "10.1007/s00392-023-02197-1",
+      "title": "Commentary on: \"Autopsy-based histopathological characterization of myocarditis after anti-SARS-CoV-2-vaccination\" by C. Schwab et al.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "37097462",
+      "pmcid": "PMC10126539",
+      "doi": "10.1007/s00392-023-02198-0",
+      "title": "Letter to the Editors: \"Autopsy-based histopathological characterization of myocarditis after anti-SARS-CoV-2-vaccination\" by C. Schwab et al.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "36289074",
+      "pmcid": "PMC9607767",
+      "doi": "10.1007/s00414-022-02910-1",
+      "title": "Postmortem PF4 antibodies confirm a rare case of thrombosis thrombocytopenia syndrome associated with ChAdOx1 nCoV-19 anti-COVID vaccination.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "42995266",
+      "pmcid": "",
+      "doi": "10.1007/s00428-026-04754-1",
+      "title": "Autopsy findings after SARS-CoV-2 vaccination: a German national registry study.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "35962242",
+      "pmcid": "PMC9374569",
+      "doi": "10.1007/s00431-022-04587-5",
+      "title": "Risk for severe outcomes of COVID-19 and PIMS-TS in children with SARS-CoV-2 infection in Germany.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35306604",
+      "pmcid": "PMC8934243",
+      "doi": "10.1007/s10654-022-00853-w",
+      "title": "Infection fatality rate of COVID-19 in community-dwelling elderly populations.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "41622397",
+      "pmcid": "PMC12924805",
+      "doi": "10.1007/s40121-026-01303-w",
+      "title": "IgG4 Neutralization and Sustained Total IgG Fc-Effector Functions Following Repeated SARS-CoV-2 Vaccination with mRNA-1273.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "38307473",
+      "pmcid": "PMC13322034",
+      "doi": "10.1016/j.ajog.2024.01.022",
+      "title": "Transplacental transmission of the COVID-19 vaccine messenger RNA: evidence from placental, maternal, and cord blood analyses postvaccination.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "35148837",
+      "pmcid": "PMC8786601",
+      "doi": "10.1016/j.cell.2022.01.018",
+      "title": "Immune imprinting, breadth of variant recognition, and germinal center response in human SARS-CoV-2 infection and vaccination.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "40580476",
+      "pmcid": "PMC12695460",
+      "doi": "10.1016/j.celrep.2025.115907",
+      "title": "Evolution of SARS-CoV-2 T cell responses as a function of multiple COVID-19 boosters.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "36341800",
+      "pmcid": "PMC9613797",
+      "doi": "10.1016/j.envres.2022.114655",
+      "title": "Age-stratified infection fatality rate of COVID-19 in the non-elderly population.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "30344024",
+      "pmcid": "",
+      "doi": "10.1016/j.epidem.2018.10.001",
+      "title": "The impact of influenza vaccination on infection, hospitalisation and mortality in the Netherlands between 2003 and 2015.",
+      "pubYear": "2019"
+    },
+    {
+      "pmid": "32205204",
+      "pmcid": "PMC7102549",
+      "doi": "10.1016/j.ijantimicag.2020.105949",
+      "title": "RETRACTED: Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-randomized clinical trial.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "39730229",
+      "pmcid": "PMC11718083",
+      "doi": "10.1016/j.ijantimicag.2024.107416",
+      "title": "Retraction notice to \"Hydroxychloroquine and azithromycin as a treatment of COVID-19: results of an open-label non-randomized clinical trial\" [International Journal of Antimicrobial Agents 56 (2020), 105949].",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "38029832",
+      "pmcid": "",
+      "doi": "10.1016/j.ijid.2023.11.028",
+      "title": "The appearance of anti-spike receptor binding domain immunoglobulin G4 responses after repetitive immunization with messenger RNA-based COVID-19 vaccines.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "36858179",
+      "pmcid": "PMC9970655",
+      "doi": "10.1016/j.jinf.2023.02.033",
+      "title": "The risks of death and hospitalizations associated with SARS-CoV-2 Omicron declined after lifting testing and quarantining measures.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "40113142",
+      "pmcid": "",
+      "doi": "10.1016/j.jinf.2025.106473",
+      "title": "Post-vaccination IgG4 and IgG2 class switch associates with increased risk of SARS-CoV-2 infections.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "40315999",
+      "pmcid": "",
+      "doi": "10.1016/j.jinf.2025.106497",
+      "title": "Underlying health biases in previously-infected SARS-CoV-2 vaccination recipients: A cohort study.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "40441063",
+      "pmcid": "",
+      "doi": "10.1016/j.jinf.2025.106522",
+      "title": "Corrigendum to \"Underlying health biases in previously-infected SARS-CoV-2 vaccination recipients: A cohort study\" [J Infect 90 (2025) 106497].",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "36096267",
+      "pmcid": "PMC9462927",
+      "doi": "10.1016/j.kint.2022.08.021",
+      "title": "Incidence of new onset glomerulonephritis after SARS-CoV-2 mRNA vaccination is not increased.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35959415",
+      "pmcid": "PMC9355516",
+      "doi": "10.1016/j.lanepe.2022.100479",
+      "title": "Seroprevalence and infection fatality rate of the SARS-CoV-2 Omicron variant in Denmark: A nationwide serosurveillance study.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "38024333",
+      "pmcid": "PMC10651676",
+      "doi": "10.1016/j.nmni.2023.101188",
+      "title": "Outcomes after early treatment with hydroxychloroquine and azithromycin: An analysis of a database of 30,423 COVID-19 patients.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "38799855",
+      "pmcid": "PMC11123585",
+      "doi": "10.1016/j.nmni.2024.101240",
+      "title": "Expression of Concern: 'Outcomes after early treatment with hydroxychloroquine and azithromycin: An analysis of a database of 30,423 COVID-19 patients'.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "33637387",
+      "pmcid": "PMC7901381",
+      "doi": "10.1016/j.vaccine.2021.01.055",
+      "title": "Vaccine-associated enhanced disease: Case definition and guidelines for data collection, analysis, and presentation of immunization safety data.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35570077",
+      "pmcid": "PMC9080122",
+      "doi": "10.1016/j.vaccine.2022.05.002",
+      "title": "Impact of national Covid-19 vaccination Campaign, South Korea.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35750537",
+      "pmcid": "PMC9130641",
+      "doi": "10.1016/j.vaccine.2022.05.048",
+      "title": "Myocarditis and/or pericarditis risk after mRNA COVID-19 vaccination: A Canadian head to head comparison of BNT162b2 and mRNA-1273 vaccines.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "37487845",
+      "pmcid": "",
+      "doi": "10.1016/j.vaccine.2023.07.035",
+      "title": "Effectiveness of COVID-19 vaccines against infection in Japan: A test-negative study from the VENUS study.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "38388239",
+      "pmcid": "PMC11238073",
+      "doi": "10.1016/j.vaccine.2024.02.032",
+      "title": "Mortality risk after COVID-19 vaccination: A self-controlled case series study.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "38423018",
+      "pmcid": "PMC10983033",
+      "doi": "10.1016/j.xcrm.2024.101442",
+      "title": "Bivalent mRNA COVID vaccines elicit predominantly cross-reactive CD4+ T cell clonotypes.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "32450107",
+      "pmcid": "PMC7255293",
+      "doi": "10.1016/s0140-6736(20)31180-6",
+      "title": "RETRACTED: Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "32485145",
+      "pmcid": "PMC7260510",
+      "doi": "10.1016/s0140-6736(20)31249-6",
+      "title": "Department of Error.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "32504543",
+      "pmcid": "PMC7269709",
+      "doi": "10.1016/s0140-6736(20)31290-3",
+      "title": "Expression of concern: Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "32511943",
+      "pmcid": "PMC7274621",
+      "doi": "10.1016/s0140-6736(20)31324-6",
+      "title": "Retraction-Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: a multinational registry analysis.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "33306989",
+      "pmcid": "PMC7723445",
+      "doi": "10.1016/s0140-6736(20)32661-1",
+      "title": "Safety and efficacy of the ChAdOx1 nCoV-19 vaccine (AZD1222) against SARS-CoV-2: an interim analysis of four randomised controlled trials in Brazil, South Africa, and the UK.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35219376",
+      "pmcid": "PMC8871594",
+      "doi": "10.1016/s0140-6736(21)02867-1",
+      "title": "Variation in the COVID-19 infection-fatality ratio by age, time, and geography during the pre-vaccine era: a systematic analysis.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "34756186",
+      "pmcid": "PMC8554486",
+      "doi": "10.1016/s1473-3099(21)00648-4",
+      "title": "Community transmission and viral load kinetics of the SARS-CoV-2 delta (B.1.617.2) variant in vaccinated and unvaccinated individuals in the UK: a prospective, longitudinal, cohort study.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35271805",
+      "pmcid": "PMC8901181",
+      "doi": "10.1016/s1473-3099(22)00054-8",
+      "title": "Safety of mRNA vaccines administered during the initial 6 months of the US COVID-19 vaccination programme: an observational study of reports to the Vaccine Adverse Event Reporting System and v-safe.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36868258",
+      "pmcid": "PMC9974155",
+      "doi": "10.1016/s2666-5247(22)00390-1",
+      "title": "Efficacy of SARS-CoV-2 vaccines and the dose-response relationship with three major antibodies: a systematic review and meta-analysis of randomised controlled trials.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "39298422",
+      "pmcid": "PMC11447892",
+      "doi": "10.1021/acsnano.4c11652",
+      "title": "Blood Distribution of SARS-CoV-2 Lipid Nanoparticle mRNA Vaccine in Humans.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "42937588",
+      "pmcid": "PMC13718610",
+      "doi": "10.1021/acsnano.6c09226",
+      "title": "In Vivo Blood Kinetics and Transcript Integrity of Three mRNA-Lipid Nanoparticle Vaccines in Humans.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "33859192",
+      "pmcid": "PMC8050319",
+      "doi": "10.1038/s41467-021-22446-z",
+      "title": "Mortality outcomes with hydroxychloroquine and chloroquine in COVID-19 from an international collaborative meta-analysis of randomized trials.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35752614",
+      "pmcid": "PMC9233673",
+      "doi": "10.1038/s41467-022-31401-5",
+      "title": "Age and sex-specific risks of myocarditis and pericarditis following Covid-19 messenger RNA vaccines.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35908075",
+      "pmcid": "PMC9338928",
+      "doi": "10.1038/s41467-022-32188-1",
+      "title": "Evaluation of transplacental transfer of mRNA vaccine products and functional antibodies during pregnancy and infancy.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36180428",
+      "pmcid": "PMC9523190",
+      "doi": "10.1038/s41467-022-33378-7",
+      "title": "Effectiveness of COVID-19 vaccines against Omicron and Delta hospitalisation, a test negative case-control study.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36973247",
+      "pmcid": "PMC10043280",
+      "doi": "10.1038/s41467-023-36494-0",
+      "title": "Risk of death following COVID-19 vaccination or positive SARS-CoV-2 test in young people in England.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "38316844",
+      "pmcid": "PMC10844287",
+      "doi": "10.1038/s41467-024-45360-6",
+      "title": "Author Correction: Mortality outcomes with hydroxychloroquine and chloroquine in COVID-19 from an international collaborative meta-analysis of randomized trials.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "38821930",
+      "pmcid": "PMC11143367",
+      "doi": "10.1038/s41467-024-47199-3",
+      "title": "The real-time infection hospitalisation and fatality risk across the COVID-19 pandemic in England.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "38632311",
+      "pmcid": "PMC11024141",
+      "doi": "10.1038/s41467-024-47720-8",
+      "title": "Improvement of immune dysregulation in individuals with long COVID at 24-months following SARS-CoV-2 infection.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "40473598",
+      "pmcid": "PMC12141600",
+      "doi": "10.1038/s41467-025-60216-3",
+      "title": "No evidence of immune exhaustion after repeated SARS-CoV-2 vaccination in vulnerable and healthy populations.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "37758751",
+      "pmcid": "PMC10533894",
+      "doi": "10.1038/s41541-023-00742-7",
+      "title": "Duration of SARS-CoV-2 mRNA vaccine persistence and factors associated with cardiac involvement in recently vaccinated patients.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "41390528",
+      "pmcid": "PMC12715226",
+      "doi": "10.1038/s41541-025-01304-9",
+      "title": "Systematic analysis of COVID-19 mRNA vaccines using four orthogonal approaches demonstrates no excessive DNA impurities.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "32640463",
+      "pmcid": "PMC7611074",
+      "doi": "10.1038/s41586-020-2521-4",
+      "title": "Factors associated with COVID-19-related death using OpenSAFELY.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "38212464",
+      "pmcid": "PMC10834368",
+      "doi": "10.1038/s41590-023-01724-6",
+      "title": "Long COVID manifests with T cell dysregulation, inflammation and an uncoordinated adaptive immune response to SARS-CoV-2.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "34650248",
+      "pmcid": "PMC8674129",
+      "doi": "10.1038/s41591-021-01548-7",
+      "title": "Effect of Delta variant on viral burden and vaccine effectiveness against new SARS-CoV-2 infections in the UK.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34697502",
+      "pmcid": "PMC8629105",
+      "doi": "10.1038/s41591-021-01556-7",
+      "title": "Neurological complications after first dose of COVID-19 vaccines and SARS-CoV-2 infection.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35614233",
+      "pmcid": "PMC9307472",
+      "doi": "10.1038/s41591-022-01840-0",
+      "title": "Long COVID after breakthrough SARS-CoV-2 infection.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "34521903",
+      "pmcid": "PMC8440606",
+      "doi": "10.1038/s41598-021-97606-8",
+      "title": "SARS-CoV-2 infection hospitalization, severity, criticality, and fatality rates in Qatar.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "36180455",
+      "pmcid": "PMC9524320",
+      "doi": "10.1038/s41598-022-20118-6",
+      "title": "Risk of thrombocytopenic, haemorrhagic and thromboembolic disorders following COVID-19 vaccination and positive test: a self-controlled case series analysis in Wales.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "42156430",
+      "pmcid": "PMC13187450",
+      "doi": "10.1038/s41598-026-47568-6",
+      "title": "Spatiotemporal distribution of SARS-CoV-2 vaccines and vaccine-related proteins in mice and humans.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "42618711",
+      "pmcid": "PMC13490519",
+      "doi": "10.1038/s41598-026-64190-8",
+      "title": "Vaccination-first immune priming shapes a sustained mRNA vaccine-induced IgG4 class switch that associates with SARS-CoV-2 breakthrough infection risk.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "34161702",
+      "pmcid": "PMC8262621",
+      "doi": "10.1056/nejmc2107717",
+      "title": "Effect of Vaccination on Household Transmission of SARS-CoV-2 in England.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35081294",
+      "pmcid": "PMC8809505",
+      "doi": "10.1056/nejmc2119432",
+      "title": "Waning mRNA-1273 Vaccine Effectiveness against SARS-CoV-2 Infection in Qatar.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "32492293",
+      "pmcid": "PMC7289276",
+      "doi": "10.1056/nejmoa2016638",
+      "title": "A Randomized Trial of Hydroxychloroquine as Postexposure Prophylaxis for Covid-19.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "33031652",
+      "pmcid": "PMC7556338",
+      "doi": "10.1056/nejmoa2022926",
+      "title": "Effect of Hydroxychloroquine in Hospitalized Patients with Covid-19.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "33301246",
+      "pmcid": "PMC7745181",
+      "doi": "10.1056/nejmoa2034577",
+      "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "33378609",
+      "pmcid": "PMC7787219",
+      "doi": "10.1056/nejmoa2035389",
+      "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "33882225",
+      "pmcid": "PMC8220996",
+      "doi": "10.1056/nejmoa2101544",
+      "title": "Safety and Efficacy of Single-Dose Ad26.COV2.S Vaccine against Covid-19.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "33626250",
+      "pmcid": "PMC7944975",
+      "doi": "10.1056/nejmoa2101765",
+      "title": "BNT162b2 mRNA Covid-19 Vaccine in a Nationwide Mass Vaccination Setting.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34587382",
+      "pmcid": "PMC8522798",
+      "doi": "10.1056/nejmoa2105290",
+      "title": "Phase 3 Safety and Efficacy of AZD1222 (ChAdOx1 nCoV-19) Covid-19 Vaccine.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34379914",
+      "pmcid": "PMC10662971",
+      "doi": "10.1056/nejmoa2109908",
+      "title": "Clinical Features of Vaccine-Induced Immune Thrombocytopenia and Thrombosis.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34525277",
+      "pmcid": "PMC8461570",
+      "doi": "10.1056/nejmoa2110345",
+      "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine through 6 Months.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34551225",
+      "pmcid": "PMC8482810",
+      "doi": "10.1056/nejmoa2113017",
+      "title": "Efficacy of the mRNA-1273 SARS-CoV-2 Vaccine at Completion of Blinded Phase.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35021002",
+      "pmcid": "PMC8781262",
+      "doi": "10.1056/nejmoa2115481",
+      "title": "Duration of Protection against Mild and Severe Disease by Covid-19 Vaccines.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "34986294",
+      "pmcid": "PMC8757571",
+      "doi": "10.1056/nejmoa2116597",
+      "title": "Effect of Covid-19 Vaccination on Transmission of Alpha and Delta Variants.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35139271",
+      "pmcid": "PMC8849184",
+      "doi": "10.1056/nejmoa2117608",
+      "title": "Final Analysis of Efficacy and Safety of Single-Dose Ad26.COV2.S.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35249272",
+      "pmcid": "PMC8908811",
+      "doi": "10.1056/nejmoa2119451",
+      "title": "Covid-19 Vaccine Effectiveness against the Omicron (B.1.1.529) Variant.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35704396",
+      "pmcid": "PMC9258753",
+      "doi": "10.1056/nejmoa2203965",
+      "title": "Effects of Previous Infection and Vaccination on Symptomatic Omicron Infections.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "40913499",
+      "pmcid": "",
+      "doi": "10.1080/08916934.2025.2551517",
+      "title": "Quantification of residual plasmid DNA and SV40 promoter-enhancer sequences in Pfizer/BioNTech and Moderna modRNA COVID-19 vaccines from Ontario, Canada.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "40411306",
+      "pmcid": "PMC12118418",
+      "doi": "10.1080/21645515.2025.2505356",
+      "title": "Antibody-dependent enhancement of SARS-CoV-2, the impact of variants and vaccination.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "42252746",
+      "pmcid": "PMC13248906",
+      "doi": "10.1080/21645515.2026.2681305",
+      "title": "Retrospective cohort study of mRNA COVID-19 vaccine-associated enhanced disease in the Vaccine Safety Datalink, 2021-23.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "33103182",
+      "pmcid": "PMC7665387",
+      "doi": "10.1093/cid/ciaa1627",
+      "title": "Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Infection Fatality Rate Among Elderly Danes: A Cross-sectional Study on Retired Blood Donors.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34015087",
+      "pmcid": "PMC8241425",
+      "doi": "10.1093/cid/ciab465",
+      "title": "Circulating Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Vaccine Antigen Detected in the Plasma of mRNA-1273 Vaccine Recipients.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "37883521",
+      "pmcid": "PMC11006100",
+      "doi": "10.1093/cid/ciad660",
+      "title": "Outcomes of SARS-CoV-2 Omicron Variant Infections Compared With Seasonal Influenza and Respiratory Syncytial Virus Infections in Adults Attending the Emergency Department: A Multicenter Cohort Study.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "38465901",
+      "pmcid": "",
+      "doi": "10.1093/cid/ciae132",
+      "title": "Effectiveness of the 2023-2024 Formulation of the COVID-19 Messenger RNA Vaccine.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "37264895",
+      "pmcid": "PMC10290868",
+      "doi": "10.1093/eurheartj/ehad339",
+      "title": "COVID-19 vaccination-related myocarditis: a Korean nationwide study.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "32887982",
+      "pmcid": "PMC7499657",
+      "doi": "10.1093/ije/dyaa140",
+      "title": "Characteristics and predictors of hospitalization and death in the first 11 122 cases with a positive RT-PCR test for SARS-CoV-2 in Denmark: a nationwide cohort.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "33893483",
+      "pmcid": "PMC8135550",
+      "doi": "10.1093/ije/dyab077",
+      "title": "Seroprevalence of COVID-19 infection in the Emirate of Abu Dhabi, United Arab Emirates: a population-based cross-sectional study.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34788834",
+      "pmcid": "PMC8689980",
+      "doi": "10.1093/infdis/jiab566",
+      "title": "Estimation of SARS-CoV-2 Infection Fatality Rate by Age and Comorbidity Status Using Antibody Screening of Blood Donors During the COVID-19 Epidemic in Denmark.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36415931",
+      "pmcid": "PMC10319976",
+      "doi": "10.1093/infdis/jiac460",
+      "title": "Impact of Vaccination, Prior Infection, and Therapy on Omicron Infection and Mortality.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "30016464",
+      "pmcid": "PMC9006182",
+      "doi": "10.1093/infdis/jiy443",
+      "title": "Risk Factors and Attack Rates of Seasonal Influenza Infection: Results of the Southern Hemisphere Influenza and Vaccine Effectiveness Research and Surveillance (SHIVERS) Seroepidemiologic Cohort Study.",
+      "pubYear": "2019"
+    },
+    {
+      "pmid": "36367015",
+      "pmcid": "PMC9620371",
+      "doi": "10.1093/ndt/gfac292",
+      "title": "Risk of glomerular diseases, proteinuria and hematuria following mRNA (BNT162b2) and inactivated (CoronaVac) SARS-CoV-2 vaccines.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "37274183",
+      "pmcid": "PMC10234376",
+      "doi": "10.1093/ofid/ofad209",
+      "title": "Effectiveness of the Coronavirus Disease 2019 Bivalent Vaccine.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "33975329",
+      "pmcid": "PMC8288194",
+      "doi": "10.1097/aog.0000000000004457",
+      "title": "Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) Vaccination in Pregnancy: Measures of Immunity and Placental Histopathology.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "40985520",
+      "pmcid": "PMC12643559",
+      "doi": "10.1097/ede.0000000000001908",
+      "title": "OpenSAFELY: Effectiveness of COVID-19 Vaccination in Children and Adolescents.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "33761710",
+      "pmcid": "PMC9282025",
+      "doi": "10.1097/md.0000000000025219",
+      "title": "Epidemiology of asymptomatic and symptomatic Coronavirus Disease 2019 confirmed cases in the Emirate of Abu Dhabi, United Arab Emirates: Observational study.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "38127652",
+      "pmcid": "PMC11446518",
+      "doi": "10.1097/paf.0000000000000900",
+      "title": "Case Study of Autopsy Findings in a Population of Post-COVID-19 Vaccination in Thailand.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "33729203",
+      "pmcid": "",
+      "doi": "10.1097/phh.0000000000001331",
+      "title": "How Many SARS-CoV-2-Infected People Require Hospitalization? Using Random Sample Testing to Better Inform Preparedness Efforts.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "",
+      "pmcid": "",
+      "doi": "10.1101/2020.07.15.20151852",
+      "title": "Effect of Hydroxychloroquine in Hospitalized Patients with COVID-19: Preliminary results from a multi-centre, randomized, controlled trial",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "",
+      "pmcid": "",
+      "doi": "10.1101/2022.12.15.22283488",
+      "title": "Effect of Ivermectin 600 μg/kg for 6 days vs Placebo on Time to Sustained Recovery in Outpatients with Mild to Moderate COVID-19: A Randomized Clinical Trial",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "",
+      "pmcid": "",
+      "doi": "10.1101/2025.02.18.25322379",
+      "title": "Immunological and Antigenic Signatures Associated with Chronic Illnesses after COVID-19 Vaccination",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "36647776",
+      "pmcid": "PMC10107710",
+      "doi": "10.1111/apm.13294",
+      "title": "SARS-CoV-2 spike mRNA vaccine sequences circulate in blood up to 28 days after COVID-19 vaccination.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "38032853",
+      "pmcid": "PMC11475503",
+      "doi": "10.1111/eci.14136",
+      "title": "Effectiveness of a fourth SARS-CoV-2 vaccine dose in previously infected individuals from Austria.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "37621921",
+      "pmcid": "PMC10444602",
+      "doi": "10.1111/irv.13174",
+      "title": "Age-specific severity of severe acute respiratory syndrome coronavirus 2 in February 2020 to June 2021 in the Netherlands.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "34911691",
+      "pmcid": "PMC8671836",
+      "doi": "10.1136/bmj-2021-068848",
+      "title": "Effectiveness of mRNA-1273 against delta, mu, and other emerging variants of SARS-CoV-2: test negative case-control study.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "37343968",
+      "pmcid": "PMC10282241",
+      "doi": "10.1136/bmj-2022-072976",
+      "title": "Risk prediction of covid-19 related death or hospital admission in adults testing positive for SARS-CoV-2 infection during the omicron wave in England (QCOVID4): cohort study.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "33246972",
+      "pmcid": "PMC7690290",
+      "doi": "10.1136/bmj.m4509",
+      "title": "Infection fatality risk for SARS-CoV-2 in community dwelling population of Spain: nationwide seroepidemiological study.",
+      "pubYear": "2020"
+    },
+    {
+      "pmid": "34446426",
+      "pmcid": "PMC8388189",
+      "doi": "10.1136/bmj.n1931",
+      "title": "Risk of thrombocytopenia and thromboembolism after covid-19 vaccination and SARS-CoV-2 positive testing: self-controlled case series study.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "36936561",
+      "pmcid": "PMC9978755",
+      "doi": "10.1136/bmjmed-2021-000104",
+      "title": "Effectiveness of BNT162b2, mRNA-1273, and ChAdOx1-S vaccines against severe covid-19 outcomes in a nationwide mass vaccination setting: cohort study.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36910458",
+      "pmcid": "PMC9978748",
+      "doi": "10.1136/bmjmed-2022-000229",
+      "title": "Efficacy of first dose of covid-19 vaccine versus no vaccination on symptoms of patients with long covid: target trial emulation based on ComPaRe e-cohort.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "35856053",
+      "pmcid": "PMC9277028",
+      "doi": "10.1136/bmjno-2022-000309",
+      "title": "Guillain-Barré syndrome following SARS-CoV-2 vaccination in the UK: a prospective surveillance study.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "40017867",
+      "pmcid": "PMC11812731",
+      "doi": "10.1136/bmjph-2023-000479",
+      "title": "Turning point in COVID-19 severity and fatality during the pandemic: a national cohort study in Qatar.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "41658231",
+      "pmcid": "PMC12878302",
+      "doi": "10.1136/bmjph-2024-001859",
+      "title": "COVID-19 mRNA vaccination and all-cause mortality in the adult population in Norway during 2021-2023: a population-based cohort study.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "35993236",
+      "pmcid": "PMC9439633",
+      "doi": "10.1161/circulationaha.122.059970",
+      "title": "Risk of Myocarditis After Sequential Doses of COVID-19 Vaccine and SARS-CoV-2 Infection by Age and Sex.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36106642",
+      "pmcid": "PMC9479753",
+      "doi": "10.1172/jci160565",
+      "title": "Durability of protection and immunogenicity of AZD1222 (ChAdOx1 nCoV-19) COVID-19 vaccine over 6 months.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "28494805",
+      "pmcid": "PMC5425986",
+      "doi": "10.1186/s12879-017-2432-7",
+      "title": "Relative incidence and individual-level severity of seasonal influenza A H3N2 compared with 2009 pandemic H1N1.",
+      "pubYear": "2017"
+    },
+    {
+      "pmid": "35135491",
+      "pmcid": "PMC8822868",
+      "doi": "10.1186/s12879-022-07059-1",
+      "title": "Clinical and laboratory characteristics of patients hospitalised with COVID-19: clinical outcomes in Abu Dhabi, United Arab Emirates.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "29940907",
+      "pmcid": "PMC6020250",
+      "doi": "10.1186/s12889-018-5671-7",
+      "title": "Exploiting routinely collected severe case data to monitor and predict influenza outbreaks.",
+      "pubYear": "2018"
+    },
+    {
+      "pmid": "41013858",
+      "pmcid": "PMC12465339",
+      "doi": "10.1186/s40364-025-00831-w",
+      "title": "1-year risks of cancers associated with COVID-19 vaccination: a large population-based cohort study in South Korea.",
+      "pubYear": "2025"
+    },
+    {
+      "pmid": "42919412",
+      "pmcid": "PMC13693162",
+      "doi": "10.1186/s40364-026-01027-6",
+      "title": "Impact of SARS-CoV-2 vaccination on cancer trends: a nationwide interrupted time series study.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "34059124",
+      "pmcid": "PMC8165345",
+      "doi": "10.1186/s40545-021-00326-7",
+      "title": "Potential adverse events in Japanese women who received tozinameran (BNT162b2, Pfizer-BioNTech).",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "37788935",
+      "pmcid": "PMC10663040",
+      "doi": "10.1212/wnl.0000000000207847",
+      "title": "Risk of Guillain-Barré Syndrome Following COVID-19 Vaccines: A Nationwide Self-Controlled Case Series Study.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "36346784",
+      "pmcid": "PMC9642873",
+      "doi": "10.1371/journal.pmed.1004118",
+      "title": "COVID-19 deaths in children and young people in England, March 2020 to December 2021: An active prospective national surveillance study.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "37285378",
+      "pmcid": "PMC10286992",
+      "doi": "10.1371/journal.pmed.1004245",
+      "title": "Risk of myocarditis and pericarditis after a COVID-19 mRNA vaccine booster and after COVID-19 in those with and without prior SARS-CoV-2 infection: A self-controlled case series analysis in England.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "41855201",
+      "pmcid": "PMC13001984",
+      "doi": "10.1371/journal.pmed.1004924",
+      "title": "Association between COVID-19 vaccination and sudden death in apparently healthy younger individuals: A population-based case-control study.",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "38381729",
+      "pmcid": "PMC10881009",
+      "doi": "10.1371/journal.pone.0297902",
+      "title": "COVID-19 vaccine safety: Background incidence rates of anaphylaxis, myocarditis, pericarditis, Guillain-Barré Syndrome, and mortality in South Korea using a nationwide population-based cohort study.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "35581698",
+      "pmcid": "PMC9706403",
+      "doi": "10.1542/peds.2022-057313",
+      "title": "Safety of COVID-19 Vaccination in United States Children Ages 5 to 11 Years.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "33793460",
+      "pmcid": "PMC8022879",
+      "doi": "10.15585/mmwr.mm7013e3",
+      "title": "Interim Estimates of Vaccine Effectiveness of BNT162b2 and mRNA-1273 COVID-19 Vaccines in Preventing SARS-CoV-2 Infection Among Health Care Personnel, First Responders, and Other Essential and Frontline Workers - Eight U.S. Locations, December 2020-March 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "33914723",
+      "pmcid": "PMC8084127",
+      "doi": "10.15585/mmwr.mm7017e4",
+      "title": "Updated Recommendations from the Advisory Committee on Immunization Practices for Use of the Janssen (Johnson & Johnson) COVID-19 Vaccine After Reports of Thrombosis with Thrombocytopenia Syndrome Among Vaccine Recipients - United States, April 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34043615",
+      "pmcid": "PMC8158893",
+      "doi": "10.15585/mmwr.mm7021e3",
+      "title": "COVID-19 Vaccine Breakthrough Infections Reported to CDC - United States, January 1-April 30, 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34351882",
+      "pmcid": "PMC8367314",
+      "doi": "10.15585/mmwr.mm7031e2",
+      "title": "Outbreak of SARS-CoV-2 Infections, Including COVID-19 Vaccine Breakthrough Infections, Associated with Large Public Gatherings - Barnstable County, Massachusetts, July 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35051137",
+      "pmcid": "PMC8774160",
+      "doi": "10.15585/mmwr.mm7103a4",
+      "title": "Use of the Janssen (Johnson & Johnson) COVID-19 Vaccine: Updated Interim Recommendations from the Advisory Committee on Immunization Practices - United States, December 2021.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35085223",
+      "pmcid": "PMC9351531",
+      "doi": "10.15585/mmwr.mm7104e2",
+      "title": "COVID-19 Incidence and Death Rates Among Unvaccinated and Fully Vaccinated Adults with and Without Booster Doses During Periods of Delta and Omicron Variant Emergence - 25 U.S. Jurisdictions, April 4-December 25, 2021.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "35238860",
+      "pmcid": "PMC8893332",
+      "doi": "10.15585/mmwr.mm7109e1",
+      "title": "SARS-CoV-2 B.1.1.529 (Omicron) Variant Transmission Within Households - Four U.S. Jurisdictions, November 2021-February 2022.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "38602888",
+      "pmcid": "PMC11008789",
+      "doi": "10.15585/mmwr.mm7314a5",
+      "title": "Assessment of Risk for Sudden Cardiac Death Among Adolescents and Young Adults After Receipt of COVID-19 Vaccine - Oregon, June 2021-December 2022.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "36332971",
+      "pmcid": "PMC9731636",
+      "doi": "10.1681/asn.2022030258",
+      "title": "A Population-Based Analysis of the Risk of Glomerular Disease Relapse after COVID-19 Vaccination.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "34965689",
+      "pmcid": "PMC8721273",
+      "doi": "10.24171/j.phrp.2021.0310",
+      "title": "COVID-19 vaccine safety monitoring in Republic of Korea from February 26, 2021 to October 31, 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "34738514",
+      "pmcid": "PMC8569927",
+      "doi": "10.2807/1560-7917.es.2021.26.44.2100977",
+      "title": "Vaccine effectiveness against SARS-CoV-2 transmission to household contacts during dominance of Delta variant (B.1.617.2), the Netherlands, August to September 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "36529456",
+      "pmcid": "PMC9796187",
+      "doi": "10.3201/eid2901.220996",
+      "title": "Effects of Second Dose of SARS-CoV-2 Vaccination on Household Transmission, England.",
+      "pubYear": "2023"
+    },
+    {
+      "pmid": "38916546",
+      "pmcid": "PMC11210668",
+      "doi": "10.3201/eid3007.231522",
+      "title": "COVID-19 Death Determination Methods, Minnesota, USA, 2020–2022.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "",
+      "pmcid": "",
+      "doi": "10.3389/fams.2026.1841713",
+      "title": "The hall of mirrors: modeling the impact of healthy vaccinee effect on the illusion of transient vaccine effectiveness",
+      "pubYear": "2026"
+    },
+    {
+      "pmid": "35116013",
+      "pmcid": "PMC8803903",
+      "doi": "10.3389/fmicb.2021.796807",
+      "title": "SARS-CoV-2 Vaccination and Protection Against Clinical Disease: A Retrospective Study, Bouches-du-Rhône District, Southern France, 2021.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "35723296",
+      "pmcid": "PMC8946961",
+      "doi": "10.3390/cimb44030073",
+      "title": "Intracellular Reverse Transcription of Pfizer BioNTech COVID-19 mRNA Vaccine BNT162b2 In Vitro in Human Liver Cell Line.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "34073536",
+      "pmcid": "PMC8229116",
+      "doi": "10.3390/diagnostics11060955",
+      "title": "COVID-19 Vaccine and Death: Causality Algorithm According to the WHO Eligibility Diagnosis.",
+      "pubYear": "2021"
+    },
+    {
+      "pmid": "36423004",
+      "pmcid": "PMC9693626",
+      "doi": "10.3390/vaccines10111908",
+      "title": "Estimating the Impact of Influenza Vaccination on Acute and ICU Hospital Bed Usage in an Influenza Season under Endemic COVID-19 in the US.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "39204009",
+      "pmcid": "PMC11359581",
+      "doi": "10.3390/vaccines12080883",
+      "title": "Long-Term Safety and Immunogenicity of AZD1222 (ChAdOx1 nCoV-19): 2-Year Follow-Up from a Phase 3 Study.",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "41332994",
+      "pmcid": "PMC12479710",
+      "doi": "10.56786/phwr.2024.17.19.2",
+      "title": "[Characteristics and Trends of COVID-19 Deaths in the Republic of Korea (January 20, 2020-August 30, 2023)].",
+      "pubYear": "2024"
+    },
+    {
+      "pmid": "35994748",
+      "pmcid": "PMC9425709",
+      "doi": "10.7326/m22-0988",
+      "title": "Risk for Myocardial Infarction, Stroke, and Pulmonary Embolism Following COVID-19 Vaccines in Adults Younger Than 75 Years in France.",
+      "pubYear": "2022"
+    },
+    {
+      "pmid": "36191323",
+      "pmcid": "PMC9578536",
+      "doi": "10.7326/m22-2274",
+      "title": "Incidence of Myocarditis/Pericarditis Following mRNA COVID-19 Vaccination Among Children and Younger Adults in the United States.",
+      "pubYear": "2022"
+    }
+  ]
+}

@@ -11,6 +11,8 @@ from html import escape as h
 from pathlib import Path
 from urllib.parse import urlparse
 
+from catalogue import catalogue
+import papers
 import mortality
 import respiratory
 from visuals import (
@@ -39,6 +41,10 @@ ASSETS = (
     "mark.svg",
     "main.css",
     "main.js",
+    "papers.js",
+    "papers.css",
+    "admin.js",
+    "admin.css",
     "explore.css",
     "explore.js",
     "mortality.js",
@@ -123,7 +129,7 @@ nav = {
     "": "Overview",
     "#reports": "Reports",
     "statements/": "Statements",
-    "review/": "Public review",
+    "papers/": "Papers",
     "method/": "Method",
 }
 arrow = '<span class="arr" aria-hidden="true">→</span>'
@@ -171,6 +177,8 @@ def sheet(path, title, description, content, active=""):
         if path.startswith("flu/")
         else ""
     )
+    if path == "papers/":
+        flu_css += f'<link rel="stylesheet" href="{BASE}papers.css?v={version}"><script defer src="{BASE}papers.js?v={version}"></script>'
     file = OUT / path / "index.html"
     file.parent.mkdir(parents=True, exist_ok=True)
     file.write_text(
@@ -187,9 +195,9 @@ def sheet(path, title, description, content, active=""):
 <link rel="stylesheet" href="{BASE}mortality.css?v={version}">
 {flu_css}<script defer src="{BASE}main.js?v={version}"></script><script defer src="{BASE}explore.js?v={version}"></script></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap bar">{brand()}<nav aria-label="Main">{links}</nav><div class="top-tools flex">{navigation(BASE)}{button(BASE + "challenge/", "Challenge a finding", "primary", icon("link"))}</div></div></header>
+<header><div class="wrap bar">{brand()}<nav aria-label="Main">{links}</nav><div class="top-tools flex">{navigation(BASE)}{button(BASE + "papers/#submit", "Submit a paper", "primary", icon("link"))}</div></div></header>
 <main id="main">{content}</main>
-<footer><div class="wrap"><div class="bar">{brand()}<div class="footlinks"><a href="{BASE}method/">Method &amp; limits</a><a href="{BASE}review/#track">Track a challenge</a><a href="{BASE}method/#privacy">Privacy</a><a href="{BASE}notices.txt">Credits</a>{external(GIT, "Source code")}</div></div>
+<footer><div class="wrap"><div class="bar">{brand()}<div class="footlinks"><a href="{BASE}method/">Method &amp; limits</a><a href="{BASE}papers/">Papers &amp; studies</a><a href="{BASE}method/#privacy">Privacy</a><a href="{BASE}notices.txt">Credits</a>{external(GIT, "Source code")}</div></div>
 <p>An independent, AI-assisted review of selected COVID-19 evidence. For research and public scrutiny. No individual medical advice.</p></div></footer>
 </body></html>""",
         encoding="utf-8",
@@ -290,16 +298,10 @@ def statements():
     sheet("statements/", "Public statements", summary, content, "statements/")
 
 
-def reviews(finding=""):
-    return f"""<section class="reviews" id="reviews"><h2>Public challenges</h2>
-<div id="public" data-finding="{finding}" aria-live="polite">Loading challenges…</div>
-<noscript>Enable JavaScript to load the public discussion.</noscript></section>"""
-
-
-def challenge_tools(r):
+def paper_tools(report_id):
     return f"""<div class="quick-tools">
-{button(BASE + "challenge/?finding=" + r["id"], "Challenge this finding", "primary", icon("arrow"))}
-<div class="flex between"><a href="#reviews">Public review ↓</a>
+{button(BASE + "papers/?report=" + report_id + "#submit", "Submit a paper", "primary", icon("arrow"))}
+<div class="flex between"><a href="{BASE}papers/">Browse papers →</a>
 <button type="button" data-copy>Copy link</button></div></div>"""
 
 
@@ -307,7 +309,7 @@ def detail(r, is_report):
     group = "reports" if is_report else "statements"
     path = f"{group}/{r['id']}/"
     trail = pager(r, reports if is_report else records, BASE, group)
-    aside = challenge_tools(r)
+    aside = paper_tools(r["id"] if is_report else "public-statements")
     if is_report:
         title = r["title"]
         description = r["summary"]
@@ -351,7 +353,7 @@ def detail(r, is_report):
 <a href="{BASE}method/#ratings">Assessment guide {icon("arrow")}</a></div></section>
 <aside>{supporting(b, BASE)}<div class="viz">{aside}</div></aside></div>{related_topic(records, r, BASE)}"""
     content = (
-        f'<article class="wrap detail-page">{trail}{copy}{reviews(r["id"])}</article>'
+        f'<article class="wrap detail-page">{trail}{copy}</article>'
     )
     sheet(path, title, description, content, "#reports" if is_report else "statements/")
 
@@ -360,11 +362,11 @@ def editorial():
     sheet(
         "method/",
         "Method and limits",
-        "How COVID Lens evaluates statements, handles uncertainty and responds to public corrections.",
+        "How COVID Lens evaluates statements, handles uncertainty and reviews new evidence.",
         f"""
 <div class="wrap prose"><div class="eyebrow">Research notes · {EDITION}</div><h1>How to read this project</h1>
-<p class="lead">We compare what a source actually said with what its data can support. Every assessment is open to challenge.</p>
-<ol class="steps"><li>{icon("Method")}Source</li><li>{icon("chart")}Calculation</li><li>{icon("Statements")}Assessment</li><li>{icon("Public review")}Review</li></ol><h2>How we reviewed the evidence</h2>
+<p class="lead">We compare what a source actually said with what its data can support. Suggest a study if we missed relevant evidence.</p>
+<ol class="steps"><li>{icon("Method")}Source</li><li>{icon("chart")}Calculation</li><li>{icon("Statements")}Assessment</li><li>{icon("Papers")}Review</li></ol><h2>How we reviewed the evidence</h2>
 <p>This is an independent, AI-assisted collection of selected investigations. AI helped identify passages, translate material, write software and draft interpretations. Automated tests check the software. Independent expert review of the full collection is still pending.</p>
 <p>The reports describe their study designs, sources, endpoints and limitations. We distinguish published estimates from calculations we made from available data. Different time windows and populations can give different answers. An association on its own cannot establish causation.</p>
 <p>Our statement checks prioritize widely reported assurances, numerical claims, changes and corrections. We also include qualified statements and challenges to vaccine safety. This sample cannot be used to rank speakers or countries. We assess wording and evidence. We make no finding about intent, fraud or liability.</p>
@@ -376,67 +378,14 @@ def editorial():
 {"".join('<div class="definition">' + badge(k) + "<p>" + v + "</p></div>" for k, v in labels.items())}
 <h2>Verification and corrections</h2>
 <p>Review the <a href="{BASE}statements.csv" download>statement table</a>, <a href="{BASE}sources.csv" download>citation list</a> and <a href="{BASE}benchmarks.csv" download>comparison notes</a>. Source files, methods and tests are on {external(GIT, "GitHub")}. The public code includes aggregated results. Repeating some analyses from scratch requires access to the original source datasets.</p>
-<p>Reviewers check the source, timing, endpoint and proposed correction. A challenge can be published for discussion, the finding can stand or be corrected, or the question can remain unresolved. The reviewer should cite the reason for the decision. Changes to reports and data belong in the repository’s revision history. <a href="{BASE}review/">See public responses →</a></p>
+<p>Suggest new evidence in the <a href="{BASE}papers/">papers library</a>. A reviewer selects studies for screening and checks how they affect our analyses. Each scientific change needs a separate review and publication step.</p>
 <h2 id="privacy">Privacy and submissions</h2>
-<p>No sign-in or contact details are required. The review form sends your text and evidence link to this site's moderation queue. Use public research only. Omit personal details, patient records, confidential data and links that grant access to restricted documents. Share only material you can make public.</p>
-<p>Moderators can remove sensitive material or decline inappropriate submissions. Declining a submission removes its text and source from the queue. Approved material is published with the reviewer's response. A receipt lets you look up the status and response. Keep it safe. The queue retains pending entries for review and keeps status and decision records.</p>
-<p>The form uses a keyed identifier derived from the network address for rate limits. Entries expire after a day and are cleared on later submissions. The host may keep standard access logs. We use no advertising or analytics. Following external links takes you to sites with their own policies.</p>
+<p>Use a public study identifier or citation link. Leave out personal details, patient records, confidential data and private access links. No account is needed to submit. We store the citation and optional note in a private inbox. An approved citation can appear in the library after assessment. Your note stays private.</p>
+<p>The site checks duplicate references and limits submissions using a keyed identifier derived from the connection address. Rate records older than a day are cleared on later attempts. Hosting logs are separate. We use no advertising or analytics. Public bibliographic identifiers may be sent to research databases to obtain the study. Source links open external sites with their own policies.</p>
 </div>""",
         "method/",
     )
-
-    sheet(
-        "review/",
-        "Public review",
-        "See published challenges, read decisions and check a submission by its receipt.",
-        f"""
-<div class="wrap prose"><div class="eyebrow">Evidence and corrections</div><h1>Public review</h1>
-<ol class="steps"><li>{icon("link")}Cite evidence</li><li>{icon("search")}Review</li><li>{icon("check")}Publish decision</li></ol><p>Submissions stay in moderation until approved.</p>
-<div class="actions">{button(BASE + "challenge/", "Challenge a finding")}<a href="#track">Track a submission ↓</a></div>
-{reviews()}
-<section class="block" id="track"><h2>Track a submission</h2>
-<p>Use the 32-character receipt from your submission. Only the status and reviewer response are available here.</p>
-<form id="lookup"><label for="receipt">Receipt</label><div class="actions"><input id="receipt" name="id" maxlength="32" pattern="[a-f0-9]{{32}}" required autocomplete="off" spellcheck="false"><button class="btn primary">Check status</button></div></form><div role="status" id="status"></div>
-</section></div>""",
-        "review/",
-    )
-    opts = "".join(
-        f'<option value="{r["id"]}">{h(r["title"])}</option>' for r in reports
-    )
-    claims = "".join(
-        f'<option value="{r["id"]}">{h(r["who"])} · {fmt(r)} · {h(r["topic"])} ({r["id"]})</option>'
-        for r in sorted(records, key=lambda r: r["who"])
-    )
-    sheet(
-        "challenge/",
-        "Challenge a finding",
-        "Submit a public source, describe a specific discrepancy and propose a correction.",
-        f"""
-<div class="wrap prose"><div class="eyebrow">Public review</div><h1>Challenge a finding</h1>
-<p class="lead">One public source. A specific correction. No account needed.</p>
-<noscript>Enable JavaScript to send a challenge or {external(GIT + "/issues/new/choose", "use GitHub")}.</noscript>
-<section id="confirmation" class="block" tabindex="-1" hidden><h2>Submission received</h2><p id="receiptHelp"></p>
-<label for="code">Save this receipt</label><div class="actions"><input id="code" readonly><button type="button" class="btn outline" data-copy="code">Copy receipt</button></div>
-<div class="actions"><a id="follow" href="{BASE}review/#track">Check status →</a><a href="{BASE}">Back to reports</a></div></section>
-<form id="submit" class="submission" method="post" autocomplete="off">
-<label for="finding">Which finding?</label>
-<select id="finding" name="finding" required><option value="">Choose a report or statement</option><optgroup label="Reports">{opts}</optgroup><optgroup label="Statements">{claims}</optgroup></select>
-<a id="selected" target="_blank" rel="noopener" hidden>Open selected finding ↗</a>
-<label for="type">What needs review?</label>
-<select name="type" id="type" required><option value="">Choose a reason</option><option value="source">Source, quotation or translation</option><option value="data">Data or calculation</option><option value="method">Method or study design</option><option value="interpretation">Interpretation or missing context</option><option value="other">Other evidence</option></select>
-<label for="evidence">Public evidence link</label><p>Use an HTTPS link to a paper, registry, dataset or other verifiable source.</p>
-<input name="evidence" id="evidence" type="url" required pattern="https://.+" placeholder="https://doi.org/…" maxlength="2048">
-<label for="argument">Where is the discrepancy?</label><p>Identify the passage, page or table. Explain how your source changes the analysis. Use 20 to 3,000 characters.</p>
-<textarea id="argument" name="argument" required minlength="20" maxlength="3000" rows="6"></textarea>
-<label for="correction">What should change?</label><p>Give the revised wording, calculation or conclusion. Use 10 to 1,500 characters.</p>
-<textarea name="correction" id="correction" required minlength="10" maxlength="1500" rows="4"></textarea>
-<div hidden><label>Leave blank<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-<label class="consent"><input required type="checkbox"><span>My submission contains no personal or confidential data. I agree to publication of this text and link after moderation.</span></label>
-<p>No account required. Save your receipt to check the response. <a href="{BASE}method/#privacy">Privacy and moderation</a></p>
-<p id="error" role="alert"></p>
-<button type="submit" class="btn primary" disabled>Submit for review {arrow}</button></form></div>""",
-        "review/",
-    )
+    sheet("papers/", "Papers and studies", "Search the evidence library or suggest a paper for analysis.",papers.page(),"papers/")
 
 
 def copy(src, dst):
@@ -458,7 +407,14 @@ def build():
     )
     assert set(modes) == {r["id"] for r in reports}
     assert {r["verdict"] for r in records} == set(labels)
-    (OUT / "findings.json").write_text(json.dumps(ids))
+    index = {r["id"]:r["title"] for r in reports}
+    index.update(flu="COVID-19 vs seasonal flu",mortality="All-cause mortality explorer")
+    entries=catalogue()
+    if not entries or any(set(p["reports"])-set(index) for p in entries):
+        raise ValueError("Check catalogue report links")
+    (OUT/"catalogue.json").write_text(json.dumps({"papers":entries,"reports":index},ensure_ascii=False))
+    (OUT/"admin").mkdir()
+    (OUT/"admin"/"index.php").write_text((HERE/"admin.php").read_text().replace("ASSET_VERSION",version))
     (OUT / "titles.json").write_text(
         json.dumps(
             {
@@ -475,7 +431,7 @@ def build():
     )
     for f in ASSETS:
         copy(HERE / "static" / f, OUT / f)
-    copy(HERE / "api" / "challenges.php", OUT / "challenges.php")
+    copy(HERE / "api" / "papers.php", OUT / "papers.php")
     licenses = []
     modules = RESEARCH / "node_modules"
     for fam, style in (
@@ -581,7 +537,7 @@ def build():
         guard = f"""<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-{digest}'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer"><link rel="icon" href="{BASE}mark.svg">
 <style>.cvl-links{{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 4%;background:#073e3b;font:540 14px/1.5 'Inter Variable',sans-serif;flex-wrap:wrap}}.cvl-links a{{color:#f6fff7}}.cvl-links a:last-child{{color:#dffc95}}@media print{{.cvl-links{{display:none}}}}</style>"""
-        toolbar = f"""<div class="cvl-links"><a href="{BASE}reports/{r["id"]}/">← Visual summary</a><a href="{BASE}#reports">All reports</a><a href="{BASE}challenge/?finding={r["id"]}">Challenge this report ↗</a></div>"""
+        toolbar = f"""<div class="cvl-links"><a href="{BASE}reports/{r["id"]}/">← Visual summary</a><a href="{BASE}#reports">All reports</a><a href="{BASE}papers/?report={r["id"]}#submit">Submit a paper ↗</a></div>"""
         transformed = page.replace("<title>", guard + "<title>", 1).replace(
             "<body>", "<body>" + toolbar, 1
         )
@@ -609,7 +565,7 @@ def build():
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}</urlset>'
     )
     print(
-        f"Built {len(urls)} pages and {len(reports)} dashboards for {len(ids)} reviewable records"
+        f"Built {len(urls)} pages and {len(reports)} dashboards for {len(ids)} report and statement records"
     )
 
 

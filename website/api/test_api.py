@@ -1,10 +1,13 @@
-"""Black-box checks with a temporary loopback PHP server. No third-party requests."""
+"""Loopback integration tests for the paper inbox and private worker.
 
-import concurrent.futures
+The PHP application and the command-line queue share a disposable SQLite
+directory. No request goes to the deployed service or a bibliographic provider.
+"""
+
 import http.client
 import json
 import os
-from pathlib import Path
+import secrets
 import shutil
 import socket
 import sqlite3
@@ -12,211 +15,456 @@ import subprocess
 import tempfile
 import time
 import unittest
+from contextlib import closing
+from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ITEM = dict(
-    finding="audit-1",
-    type="method",
-    evidence="https://example.org/study#table1",
-    argument="The reported count differs from the original table.",
-    correction="Please recheck the count against table one.",
-    website="",
-)
+REPORT = "mortality-audit"
+INDEXED = {
+    "id": "earlier-paper",
+    "title": "An existing assessed paper on mortality and the duration of follow-up",
+    "url": "https://doi.org/10.1234/first",
+    "doi": "10.1234/first",
+    "pmid": "12345678",
+    "pmcid": "PMC1234",
+    "aliases": ["https://example.org/studies/first"],
+    "reports": [REPORT],
+    "stage": "Assessed",
+}
+SUBMITTED = {
+    "title": "A study of reporting windows and recorded hospital visits",
+    "source": "10.9876/SECOND",
+    "report": REPORT,
+    "reason": "Private reason for checking the original analysis",
+    "consent": True,
+    "website": "",
+}
+ANALYSIS = {
+    "status": "review",
+    "summary": "Private calculation results and working assumptions",
+    "coverage": "abstract",
+    "identifiers": ["PMID:87654321", "10.9876/second", "PMC4567"],
+    "reports": [REPORT],
+}
+NOTE = "Private assessment notes for the reviewer"
 
 
 class Service(unittest.TestCase):
     def setUp(self):
-        temp = tempfile.TemporaryDirectory()
-        self.addCleanup(temp.cleanup)
-        root = Path(temp.name).resolve()
-        self.root = root
-        web = root / "public"
+        self.root = Path(self.enterContext(tempfile.TemporaryDirectory())).resolve()
+        web = self.root / "public"
         self.path = web / "covid19"
         self.path.mkdir(parents=True)
-        self.store = root / "covid19-review"
-        self.db = self.store / "challenges.sqlite"
-        shutil.copy(HERE / "challenges.php", self.path)
-        shutil.copy(HERE / "moderate.php", root)
-        (self.path / "findings.json").write_text(json.dumps(["audit-1", "audit-2"]))
+        self.store = self.root / "covid19-papers"
+        self.db = self.store / "papers.sqlite"
+        shutil.copy(HERE / "papers.php", self.path)
+        shutil.copy(HERE / "queue.php", self.root)
+        (self.path / "catalogue.json").write_text(
+            json.dumps({"papers": [INDEXED], "reports": {REPORT: "Mortality audit"}})
+        )
+        self.env = {k: v for k, v in os.environ.items() if not k.startswith("CVL_")}
+        self.password = secrets.token_urlsafe(27)
+        self.cookie = ""
+        self.csrf = ""
         with socket.socket() as sock:
             sock.bind(("127.0.0.1", 0))
             self.port = sock.getsockname()[1]
         host = f"127.0.0.1:{self.port}"
         self.origin = "http://" + host
-        self.env = {k: v for k, v in os.environ.items() if not k.startswith("CVL_")}
         self.server = subprocess.Popen(
             ["php", "-S", host, "-t", str(web)],
             stdout=subprocess.DEVNULL,
             stderr=subprocess.DEVNULL,
-            cwd=root,
+            cwd=self.root,
             env=self.env,
         )
         self.addCleanup(self.close_server)
         for _ in range(100):
             try:
                 with socket.create_connection(("127.0.0.1", self.port), timeout=1):
-                    return
+                    break
             except OSError:
                 time.sleep(0.02)
-        self.fail("Server failed to start")
+        else:
+            self.fail("Server failed to start")
+        self.nonce = self.call()["nonce"]
 
     def close_server(self):
         self.server.terminate()
         self.server.wait(timeout=4)
 
-    def call(self, data=None, code=200, query="", headers=None, method=None):
+    def call(self, data=None, code=200, *, admin=False, headers=None, method=None):
         h = {"Content-Type": "application/json", "Origin": self.origin}
+        if admin:
+            h["Cookie"] = self.cookie
         h.update(headers or {})
         body = json.dumps(data).encode() if data is not None else None
-        conn = http.client.HTTPConnection("127.0.0.1", self.port, timeout=4)
-        try:
-            conn.request(
+        with closing(
+            http.client.HTTPConnection("127.0.0.1", self.port, timeout=5)
+        ) as client:
+            client.request(
                 method or ("GET" if data is None else "POST"),
-                "/covid19/challenges.php" + query,
+                "/covid19/papers.php",
                 body,
                 h,
             )
-            r = conn.getresponse()
-            raw = r.read()
-            self.assertEqual(r.getheader("Cache-Control"), "no-store")
-            self.assertIsNone(r.getheader("Access-Control-Allow-Origin"))
-            self.assertIsNone(r.getheader("Set-Cookie"))
+            response = client.getresponse()
+            raw = response.read()
+            self.assertEqual(response.status, code, raw)
+            self.assertEqual(response.getheader("Cache-Control"), "no-store")
+            self.assertIsNone(response.getheader("Access-Control-Allow-Origin"))
             self.assertNotIn(str(self.root).encode(), raw)
-            self.assertIn(r.status, code if isinstance(code, tuple) else (code,), raw)
-            result = json.loads(raw)
-            if r.status > 399:
-                self.assertEqual(list(result), ["error"])
-            return result
-        finally:
-            conn.close()
+            self.assertNotIn(self.password.encode(), raw)
+            cookie = response.getheader("Set-Cookie")
+            if cookie:
+                self.assertIn(data["action"], ["login", "logout", "rotate"])
+                self.assertIn("HttpOnly", cookie)
+                self.assertIn("SameSite=Strict", cookie)
+                self.assertIn("Path=/covid19/", cookie)
+            if code == 200 and data and data.get("action") == "login":
+                self.assertRegex(cookie, r"^cvlp=[a-f0-9]{64};")
+                self.cookie = cookie.split(";", 1)[0]
+            out = json.loads(raw)
+            if code >= 400:
+                self.assertIn("error", out)
+            return out
 
-    def cli(self, *args, data=None, error=False):
-        result = subprocess.run(
-            ["php", "moderate.php", *args],
+    def cli(self, action, payload=None, *, error=False):
+        body = payload if isinstance(payload, str) else json.dumps(payload)
+        proc = subprocess.run(
+            ["php", "queue.php", action],
             cwd=self.root,
             env=self.env
             | {
-                "CVL_API": str(self.path / "challenges.php"),
-                "CVL_REVIEW_DIR": str(self.store),
+                "CVL_API": str(self.path / "papers.php"),
+                "CVL_PAPERS_DIR": str(self.store),
             },
-            input=json.dumps(data).encode() if data is not None else b"",
+            input=body.encode(),
+            check=False,
             capture_output=True,
+            timeout=10,
         )
         if error:
-            self.assertNotEqual(result.returncode, 0)
-            return
-        self.assertEqual(result.returncode, 0, result.stderr)
-        return json.loads(result.stdout)
+            self.assertNotEqual(proc.returncode, 0)
+            return None
+        self.assertEqual(proc.returncode, 0, proc.stderr)
+        return json.loads(proc.stdout)
 
-    def test_receipt_moderation_and_takedown(self):
-        self.assertEqual(self.call(), {"items": []})
-        created = self.call(ITEM, 201)
-        receipt = created["id"]
-        self.assertRegex(receipt, r"^[a-f0-9]{32}$")
-        self.assertEqual(self.call(ITEM), created)
-        status = "?id=" + receipt
-        self.assertEqual(self.call(query=status)["status"], "pending")
-        self.assertNotIn("argument", self.call(query=status))
-        self.assertEqual(self.call(query="?finding=audit-1")["items"], [])
-        self.assertEqual(self.call()["items"], [])
-        self.assertEqual(len(self.cli("list")), 1)
-        review = self.cli("show", receipt)
-        key = review["reviewKey"]
-        self.assertEqual(review["record"]["argument"], ITEM["argument"])
-        reply = {
-            "response": "A reviewer has checked this evidence link.",
-            "argument": "Edited text with the correct details.",
+    def login(self, *, setup=True):
+        if setup:
+            self.assertEqual(self.cli("init", self.password), {"ok": True})
+        self.csrf = self.call({"action": "login", "password": self.password})["csrf"]
+        self.assertRegex(self.csrf, "^[a-f0-9]{64}$")
+
+    def check(self, source, code=200):
+        return self.call(
+            {"action": "check", "nonce": self.nonce, "source": source}, code
+        )
+
+    def form(self, **changes):
+        item = SUBMITTED | changes
+        token = self.check(item["source"])["token"]
+        return dict(item, action="submit", nonce=self.nonce, token=token)
+
+    def wait_for_form(self):
+        # Exercise the actual minimum visit time without a test-only API bypass.
+        time.sleep(max(0, int(self.nonce.split(".")[0]) + 3.05 - time.time()))
+
+    def listing(self):
+        response = self.call({"action": "list"}, admin=True)
+        self.assertEqual(response["csrf"], self.csrf)
+        self.assertNotIn("lease", response)
+        for row in response["items"]:
+            self.assertNotIn("lease", row)
+        return response["items"]
+
+    def decide(self, item, action, code=200, **changes):
+        payload = {
+            "action": action,
+            "id": item["id"],
+            "rev": item["rev"],
+            "csrf": self.csrf,
+            "targets": item["targets"],
+            "reports": item["reports"],
+            "notes": NOTE,
         }
-        self.cli("publish", receipt, "", data=reply, error=True)
-        self.cli("publish", receipt, key, data=reply | {"argument": "<b>invalid</b>"}, error=True)
-        self.assertEqual(self.call()["items"], [])
-        self.cli("publish", receipt, key, data=reply)
-        self.assertEqual(self.cli("list"), [])
-        self.assertEqual(len(self.cli("list", "all")), 1)
-        self.assertEqual(self.call(query="?finding=audit-2")["items"], [])
-        public = self.call(query="?finding=audit-1")["items"][0]
-        self.assertEqual(self.call()["items"], [public])
-        self.assertEqual(public["argument"], reply["argument"])
-        self.assertEqual(public["evidence"], ITEM["evidence"])
-        self.assertNotIn("digest", public)
-        self.assertNotIn("reviewKey", public)
-        self.assertEqual(self.call(query=status)["response"], reply["response"])
-        self.cli("decline", receipt, key, data=reply, error=True)
-        for i, (action, state) in enumerate(
-            [("uphold", "upheld"), ("unresolved", "unresolved"),
-             ("correct", "corrected"), ("decline", "declined")], start=1
-        ):
-            current = self.cli("show", receipt)
-            self.assertEqual(len(current["history"]), i)
-            self.cli(action, receipt, current["reviewKey"], data={"response": "An editorial update."})
-            self.assertEqual(self.call(query=status)["status"], state)
-        self.assertEqual(self.call()["items"], [])
-        self.assertEqual(self.cli("show", receipt)["record"]["argument"], "")
-        self.assertNotIn("argument", self.call(query=status))
-        self.assertEqual(self.call(ITEM)["status"], "declined")
+        return self.call(payload | changes, code, admin=True)
 
-    def test_boundaries(self):
-        self.call(query="?finding=unknown", code=404)
-        self.call(query="?finding[]=audit-1", code=422)
-        self.call(query="?id=0", code=404)
-        self.call(query="?id=" + "a" * 32, code=404)
-        self.call(query="?all=1", code=400)
-        self.call(query="?finding=audit-1&id=no", code=400)
+    def finish(self, claim, result=ANALYSIS):
+        return self.cli(
+            "finish",
+            {"id": claim["job"]["id"], "lease": claim["lease"], "result": result},
+        )
+
+    def assert_private(self, public):
+        raw = json.dumps(public)
+        for disallowed in [
+            NOTE,
+            ANALYSIS["summary"],
+            SUBMITTED["reason"],
+            "history",
+            "title_key",
+            "csrf",
+            "lease",
+            "coverage",
+        ]:
+            self.assertNotIn(disallowed, raw)
+
+    def test_authentication_session_rotation_and_logout(self):
+        self.call({"action": "list"}, 401)
+        self.call({"action": "login", "password": self.password}, 401)
+        self.login()
+        self.cli("init", secrets.token_urlsafe(27), error=True)
+        self.assertEqual(self.listing(), [])
+        self.call({"action": "logout"}, 403, admin=True)
+        self.call(
+            {
+                "action": "rotate",
+                "current": self.password,
+                "password": "short",
+                "csrf": self.csrf,
+            },
+            422,
+            admin=True,
+        )
+        new_secret = secrets.token_urlsafe(27)
+        self.call(
+            {
+                "action": "rotate",
+                "current": self.password,
+                "password": new_secret,
+                "csrf": self.csrf,
+            },
+            admin=True,
+        )
+        # Keep the old browser cookie to test server-side invalidation.
+        self.call({"action": "list"}, 401, admin=True)
+        self.call({"action": "login", "password": self.password}, 401)
+        self.password = new_secret
+        self.login(setup=False)
+        self.call({"action": "logout", "csrf": self.csrf}, admin=True)
+        self.call({"action": "list"}, 401, admin=True)
+        self.login(setup=False)
+        self.cli("reset", secrets.token_urlsafe(27))
+        self.call({"action": "list"}, 401, admin=True)
+
+    def test_preflight_rate_limit_and_known_aliases(self):
+        examples = [
+            "https://doi.org/10.1234/FIRST",
+            "doi:10.1234/first",
+            "PMID:12345678",
+            "https://pubmed.ncbi.nlm.nih.gov/12345678/",
+            "https://europepmc.org/article/MED/12345678",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC1234/",
+            "pmc1234",
+            "https://www.example.org/studies/first/?utm_source=tracking#note",
+        ]
+        for source in examples:
+            with self.subTest(source=source):
+                result = self.check(source)
+                self.assertTrue(result["duplicate"])
+                self.assertEqual(result["paper"]["id"], INDEXED["id"])
+                self.assertNotIn("token", result)
+        for _ in range(35 - len(examples)):
+            self.assertFalse(self.check(SUBMITTED["source"])["duplicate"])
+        self.check(SUBMITTED["source"], 429)
+        self.assertEqual(self.call()["papers"], [INDEXED])
+        self.assertIsNone(self.cli("claim"))
+        with closing(sqlite3.connect(self.db)) as db:
+            self.assertFalse(
+                any(
+                    "127.0.0.1" in row[0]
+                    for row in db.execute("SELECT actor FROM rates")
+                )
+            )
+
+    def test_origin_honeypot_and_invalid_links(self):
+        payload = {
+            "action": "check",
+            "source": SUBMITTED["source"],
+            "nonce": self.nonce,
+        }
         self.call(method="DELETE", code=405)
-        self.call(ITEM, 403, headers={"Origin": ""})
-        self.call(ITEM, 403, headers={"Origin": "https://example.org"})
-        self.call(ITEM, 403, headers={"Sec-Fetch-Site": "cross-site"})
-        self.call(ITEM, 415, headers={"Content-Type": "text/plain"})
-        self.call(ITEM | {"website": "spam"}, 400)
-        self.call(ITEM | {"contact": "spam"}, 400)
-        self.call(ITEM | {"finding": "audit-9"}, 404)
-        self.call(ITEM | {"argument": "a" * 35000}, 413)
-        for field in [
-            {"type": "x"}, {"type": 1}, {"argument": ""},
-            {"argument": "Do not send <script>alert('x')</script>"},
-            {"argument": "a" * 3001}, {"argument": "Please write to abc@example.org"},
-            {"correction": "a" * 1501}, {"correction": ["a" * 11]},
-            {"correction": "Hidden control \u202e characters"},
+        self.call(payload, 403, headers={"Origin": ""})
+        self.call(payload, 403, headers={"Origin": "https://example.org"})
+        self.call(payload, 403, headers={"Sec-Fetch-Site": "cross-site"})
+        self.call(payload, 415, headers={"Content-Type": "text/plain"})
+        self.call(payload | {"website": "filled"}, 400)
+        self.call(payload | {"state": "assessed"}, 400)
+        self.call(payload | {"title": "x" * 33000}, 413)
+        self.call(payload | {"nonce": "bad"}, 403)
+        for source in [
+            "http://example.org/paper",
+            "https://user:token@example.org/paper",
+            "https://example.org/",
+            "https://example.org/paper?access_token=secret",
+            "https://127.0.0.1/test",
+            "https://example.local/paper",
+            "NCT123",
+            "unverified text",
         ]:
-            self.call(ITEM | field, 422)
-        for address in [
-            "http://example.org", "https://user@example.org", "https://192.168.1.1",
-            "https://127.0.0.1", "https://[::1]", "https://example.local",
-            "javascript:alert(1)", "data:text/html,test", "https://test.internal",
-            "https://example.org:9000", "https://example.org/?token=test",
-            "https://example.org/" + "a" * 2048,
-        ]:
-            self.call(ITEM | {"evidence": address}, 422)
-        self.assertEqual(self.cli("list", "all"), [])
-        self.call(ITEM | {"argument": "理由を記入します。" * 5}, 201)
-        self.assertEqual(self.store.stat().st_mode & 0o777, 0o700)
-        self.assertEqual(self.db.stat().st_mode & 0o777, 0o600)
-        self.assertNotIn(b"127.0.0.1", self.db.read_bytes())
-        self.assertFalse(list(self.path.glob("*.sqlite*")))
+            with self.subTest(source=source):
+                self.check(source, 422)
+        self.assertEqual(self.call()["papers"], [INDEXED])
 
-    def test_rate_and_retries(self):
-        with concurrent.futures.ThreadPoolExecutor(4) as pool:
-            receipts = list(pool.map(lambda _: self.call(ITEM, (200, 201)), range(8)))
-        self.assertEqual(len({r["id"] for r in receipts}), 1)
-        for n in range(4):
-            self.call(ITEM | {"correction": ITEM["correction"] + str(n)}, 201)
-        self.call(ITEM | {"finding": "audit-2"}, 429)
-        self.assertEqual(self.call(ITEM), receipts[0])
-        with sqlite3.connect(self.db) as db:
-            db.execute("UPDATE rates SET received=0")
-        self.call(ITEM | {"finding": "audit-2"}, 201)
-        with sqlite3.connect(self.db) as db:
-            self.assertEqual(db.execute("SELECT COUNT(*) FROM rates").fetchone()[0], 1)
+    def test_submission_spam_and_conflict_between_check_and_insert(self):
+        form = self.form()
+        self.call(form, 429)
+        self.wait_for_form()
+        self.call(form | {"token": ""}, 403)
+        self.call(form | {"source": "PMID:98765"}, 403)
+        self.call(form | {"nonce": self.call()["nonce"]}, 429)
+        self.call(form | {"consent": False}, 422)
+        self.call(form | {"title": "<b>Markup</b>"}, 422)
+        self.call(form | {"reason": "Visit https://example.org"}, 422)
+        self.call(form | {"reason": "Mail contact@example.org"}, 422)
+        self.call(form | {"report": "unknown"}, 422)
+        collision = self.call(form | {"title": INDEXED["title"].upper() + "!"}, 409)
+        self.assertEqual(collision["paper"]["id"], INDEXED["id"])
+        self.assertEqual(self.call(form, 201), {"ok": True})
+        self.assertIsNone(self.call(form, 409)["paper"])
+        self.assertIsNone(
+            self.call(
+                self.form(source="PMID:98765", title=SUBMITTED["title"].lower()), 409
+            )["paper"]
+        )
+        self.call(self.form(source="PMID:88888", title="Different study"), 429)
+        self.assertEqual(
+            self.check("https://doi.org/10.9876/second"),
+            {"duplicate": True, "paper": None},
+        )
+        self.assertIsNone(self.cli("claim"))
+        self.login()
+        self.assertEqual(len(self.listing()), 1)
 
-    def test_storage_fails_closed(self):
-        self.store.symlink_to(self.path, target_is_directory=True)
-        self.call(ITEM, 503)
-        self.assertFalse(self.db.exists())
-        self.store.unlink()
-        self.store.mkdir()
+    def test_processing_publication_and_private_history(self):
+        form = self.form()
+        self.login()
+        self.wait_for_form()
+        self.call(form, 201)
+        (first,) = self.listing()
+        self.assertEqual(first["state"], "pending")
+        self.assertFalse(first["public"])
+        self.assertEqual(first["reason"], SUBMITTED["reason"])
+        self.assertEqual(first["identifier"], "10.9876/second")
+        self.assertEqual(self.call(admin=True)["papers"], [INDEXED])
+        self.call({"action": "queue", "id": first["id"]}, 401)
+        self.decide(first, "queue", 403, csrf="invalid")
+        self.decide(first, "queue", 422, targets=[])
+        self.decide(first, "queue", 422, reports=["unknown"])
+        self.decide(first, "assess", 409, confirm=True)
+        self.decide(first, "save")
+        self.decide(first, "queue", 409)
+        (saved,) = self.listing()
+        self.decide(saved, "queue", targets=["conclusions", "dashboards"])
+        claimed = self.cli("claim")
+        self.assertIsNone(self.cli("claim"))
+        self.assertNotIn("notes", claimed["job"])
+        self.assertEqual(claimed["job"]["reports"], [REPORT])
+        self.assertEqual(claimed["job"]["targets"], ["conclusions", "dashboards"])
+        (running,) = self.listing()
+        self.assertEqual(running["state"], "running")
+        self.decide(running, "save", 409)
+        self.assertFalse(self.finish(claimed | {"lease": "wrong"})["ok"])
+        self.assertTrue(self.finish(claimed)["ok"])
+        self.assertFalse(self.finish(claimed)["ok"])
+        (item,) = self.listing()
+        self.assertEqual(item["state"], "review")
+        self.assertIn(ANALYSIS["summary"], item["result"])
+        self.assertEqual(item["coverage"], "abstract")
+        self.assertEqual(item["notes"], NOTE)
+        self.assertEqual(self.call()["papers"], [INDEXED])
+        self.assertEqual(self.check("PMC4567"), {"duplicate": True, "paper": None})
+        self.decide(item, "assess", 422)
+        self.decide(item, "assess", 422, confirm=True, notes="")
+        self.decide(item, "assess", confirm=True)
+        public = self.call()
+        self.assert_private(public)
+        new = [p for p in public["papers"] if p["id"] == first["id"]]
+        self.assertEqual(len(new), 1)
+        self.assertEqual(new[0]["stage"], "Assessed")
+        self.assertEqual(new[0]["reports"], [REPORT])
+        duplicate = self.check("PMID:87654321")
+        self.assert_private(duplicate)
+        self.assertEqual(duplicate["paper"], new[0])
+        (published,) = self.listing()
+        self.assertEqual(published["state"], "assessed")
+        self.assertTrue(published["public"])
+        self.assertGreaterEqual(len(published["history"]), 6)
+        self.decide(published, "save", 409, title="Changed title without approval")
+        self.decide(published, "archive")
+        self.assertEqual(self.call()["papers"], [INDEXED])
+        (archived,) = self.listing()
+        self.decide(archived, "restore")
+        self.assertEqual(self.listing()[0]["state"], "pending")
+        self.assertEqual(self.call()["papers"], [INDEXED])
+
+    def test_worker_resolves_alias_conflict_and_corrected_citation(self):
+        form = self.form()
+        self.login()
+        self.wait_for_form()
+        self.call(form, 201)
+        (item,) = self.listing()
+        self.decide(item, "queue")
+        claim = self.cli("claim")
+        result = ANALYSIS | {"identifiers": ["PMC4567", INDEXED["doi"]]}
+        self.assertTrue(self.finish(claim, result)["ok"])
+        (review,) = self.listing()
+        self.assertTrue(review["conflict"])
+        self.assertTrue(self.check("PMC4567")["duplicate"])
+        self.decide(review, "assess", 409, confirm=True)
+        self.assertEqual(self.call()["papers"], [INDEXED])
+        self.decide(review, "save", 409, source=INDEXED["url"])
+        self.decide(review, "save", source="PMID:87654321")
+        (corrected,) = self.listing()
+        self.assertEqual(corrected["state"], "pending")
+        self.assertFalse(corrected["conflict"])
+        self.assertFalse(corrected["result"])
+        self.assertFalse(self.check(SUBMITTED["source"])["duplicate"])
+        self.assertFalse(self.check("PMC4567")["duplicate"])
+        self.assertTrue(self.check("PMID:87654321")["duplicate"])
+        self.decide(corrected, "assess", 409, confirm=True)
+        self.assertEqual(self.call()["papers"], [INDEXED])
+
+    def test_worker_expiry_retry_cancel_and_late_results(self):
+        form = self.form()
+        self.login()
+        self.wait_for_form()
+        self.call(form, 201)
+        (first,) = self.listing()
+        self.decide(first, "queue")
+        original = self.cli("claim")
+        with closing(sqlite3.connect(self.db)) as db, db:
+            db.execute("UPDATE jobs SET until_at=0")
+        self.assertFalse(self.finish(original)["ok"])
+        retry = self.cli("claim")
+        self.assertNotEqual(original["lease"], retry["lease"])
+        self.assertFalse(self.finish(original)["ok"])
+        self.assertTrue(
+            self.finish(retry, {"status": "failed", "summary": "Provider unavailable"})[
+                "ok"
+            ]
+        )
+        (failed,) = self.listing()
+        self.assertEqual(failed["state"], "failed")
+        self.decide(failed, "queue")
+        active = self.cli("claim")
+        (running,) = self.listing()
+        self.decide(running, "cancel")
+        self.assertFalse(self.finish(active)["ok"])
+        (pending,) = self.listing()
+        self.assertEqual(pending["state"], "pending")
+        self.assertIsNone(self.cli("claim"))
+        self.assertEqual(self.call()["papers"], [INDEXED])
+
+    def test_private_storage_permissions(self):
+        self.assertEqual(self.store.stat().st_mode & 0o077, 0)
+        self.assertEqual(self.db.stat().st_mode & 0o077, 0)
+        self.db.chmod(0o644)
+        self.call(code=503)
+        self.db.chmod(0o600)
         self.store.chmod(0o755)
-        self.call(ITEM, 503)
-        self.assertFalse(self.db.exists())
+        self.call(code=503)
 
 
 if __name__ == "__main__":

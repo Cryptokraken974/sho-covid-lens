@@ -215,7 +215,7 @@ def comparison(base, git, version, trail, studies):
         </section>
         <aside class="viz rp-audit"><div class="flag">{icon("info")} Behind the numbers</div>
         <div id="rp-sources"></div>
-        <a href="{base}challenge/?finding=covid-mortality" class="btn outline">Challenge this comparison {icon("arrow")}</a></aside>
+        <a href="{base}papers/?report=flu#submit" class="btn outline">Submit a paper {icon("arrow")}</a></aside>
       </div>
     </div>
     <section class="viz rp-data"><div class="flex between"><h2>Source tables</h2>

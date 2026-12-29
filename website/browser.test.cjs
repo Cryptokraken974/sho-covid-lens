@@ -1,9 +1,9 @@
-// Standalone browser checks, including submission and moderation on a disposable server.
+// Standalone browser checks, including the public study inbox on a disposable server.
 const { chromium } = require("../research/node_modules/playwright");
 const assert = require("node:assert/strict");
 const path = require("node:path");
 const fs = require("node:fs");
-const { spawn, execFileSync } = require("node:child_process");
+const { spawn } = require("node:child_process");
 const { tmpdir } = require("node:os");
 const { setTimeout: pause } = require("node:timers/promises");
 const store = fs.mkdtempSync(path.join(tmpdir(), "lens-browser-"));
@@ -12,20 +12,9 @@ const port = String(21000 + Math.floor(Math.random() * 20000));
 const host = "127.0.0.1:" + port;
 const origin = "http://" + host;
 const base = origin + "/covid19/";
-const env = {
-  ...process.env,
-  CVL_REVIEW_DIR: store,
-  CVL_API: path.join(root, "covid19/challenges.php"),
-};
+fs.chmodSync(store, 0o700);
+const env = { ...process.env, CVL_PAPERS_DIR: store };
 const php = spawn("php", ["-S", host, "-t", root], { env, stdio: "ignore" });
-function cli(args, comment) {
-  return JSON.parse(
-    execFileSync("php", [path.join(__dirname, "api/moderate.php"), ...args], {
-      env,
-      input: comment ? JSON.stringify({ response: comment }) : "",
-    }),
-  );
-}
 async function run() {
   for (let n = 0; n < 40; ++n) {
     if (php.exitCode !== null) throw new Error("Cannot start test server");
@@ -55,6 +44,18 @@ async function run() {
     const check = async (part, widths) => {
       await page.goto(base + part);
       await page.evaluate(() => document.fonts.ready);
+      if (part === "papers/")
+        await page.locator("#paper-results article").first().waitFor();
+      assert.equal(
+        await page.locator('header a[href="/covid19/papers/#submit"]').count(),
+        1,
+      );
+      assert.equal(
+        await page
+          .locator('a[href*="/covid19/challenge/"],a[href*="/covid19/review/"]')
+          .count(),
+        0,
+      );
       for (const width of widths) {
         await page.setViewportSize({ width, height: 886 });
         const excess = await page.evaluate(
@@ -66,8 +67,7 @@ async function run() {
     for (const part of [
       "",
       "method/",
-      "challenge/",
-      "review/",
+      "papers/",
       "statements/",
       "reports/timing-and-ade/",
       "statements/jp-nhk-bereaved/",
@@ -82,7 +82,9 @@ async function run() {
       await check(url, [320, 920]);
       assert.equal(
         await page.locator("aside a.btn").getAttribute("href"),
-        "/covid19/challenge/?finding=" + id,
+        "/covid19/papers/?report=" +
+          (entry.section === "reports" ? id : "public-statements") +
+          "#submit",
       );
       if (entry.section === "reports") {
         const pdf = await page.locator(".outline").getAttribute("href");
@@ -93,8 +95,9 @@ async function run() {
         if (errors.length) throw Error(errors.slice(0, 2).join("\n"));
         await page.locator("#report h1").first().waitFor({ state: "attached" });
         assert((await page.locator("#report").innerText()).length > 100);
-        assert(
-          (await page.locator(".cvl-links").innerText()).includes("Challenge"),
+        assert.equal(
+          await page.locator('.cvl-links a[href*="/papers/"]').count(),
+          1,
         );
       }
     }
@@ -217,45 +220,11 @@ async function run() {
       .click();
     assert(page.url().includes("fr-veran"));
     await page.locator("aside a.btn").click();
-    const id = await page.locator("#finding").inputValue();
-    assert(id.startsWith("fr-veran"));
-    await page.locator("#type").selectOption("data");
-    await page.locator("#evidence").fill("https://example.org/study");
-    await page
-      .locator("#argument")
-      .fill("This is an isolated review fixture for the numerical finding.");
-    await page
-      .locator("#correction")
-      .fill("Please verify the dates in the denominator.");
-    await page.locator(".consent input").check();
-    await page.locator("#submit button").click();
-    await page.locator("#confirmation").waitFor();
-    const receipt = await page.locator("#code").inputValue();
-    assert.match(receipt, /^[a-f0-9]{32}$/);
-    assert.deepEqual(
-      (await (await page.request.get(base + "challenges.php")).json()).items,
-      [],
-    );
-    await page.locator("#follow").click();
-    await page.getByText("Awaiting moderation", { exact: true }).waitFor();
-    assert(!page.url().includes(receipt));
-    const moderate = (action, response) =>
-      cli([action, receipt, cli(["show", receipt]).reviewKey], response);
-    moderate("publish", "This submission meets the publication criteria.");
-    await page.goto(base + "review/");
-    await page.getByText(/isolated review fixture/).waitFor();
-    await page.locator(".challenge a").first().click();
-    assert(page.url().includes(id));
-    await page.getByText(/isolated review fixture/).waitFor();
-    moderate("correct", "The correction is present in the new edition.");
-    await page.reload();
-    await page.getByText("Finding corrected", { exact: true }).waitFor();
-    moderate("decline", "The fixture is now removed.");
-    await page.reload();
-    await page.getByText("No published challenges yet.").waitFor();
+    await page.waitForURL(/papers\/\?report=public-statements#submit/);
+    await testPapers(page);
     assert.deepEqual(errors, []);
     console.log(
-      "Search, evidence, hidden pending text, receipt, publication, correction and removal passed",
+      "Public library filters, duplicate checks and private study submissions passed",
     );
   } finally {
     await browser.close();
@@ -270,3 +239,104 @@ run()
     php.kill();
     fs.rmSync(store, { recursive: true, force: true });
   });
+
+async function testPapers(page) {
+  const view = (name) => page.locator("#paper-" + name);
+  const checkPublic = async () => {
+    const response = await page.request.get(base + "papers.php");
+    assert.equal(response.status(), 200);
+    return response.json();
+  };
+  const rendered = view("results").locator("article");
+  await rendered.first().waitFor();
+  assert.equal(await view("report").inputValue(), "public-statements");
+  const { papers, reports } = await checkPublic();
+  assert(papers.length > 10);
+  assert.equal(await rendered.count(), 10);
+  const first = await rendered.first().innerText();
+  await view("next").click();
+  assert.notEqual(await rendered.first().innerText(), first);
+  await view("previous").click();
+  assert.equal(await rendered.first().innerText(), first);
+
+  const example = papers.find(
+    (p) =>
+      p.doi && p.reports.length && /^10\.[0-9]+\/[a-z0-9.\-_]+$/i.test(p.doi),
+  );
+  assert(example);
+  const report = example.reports[0];
+  assert(reports[report]);
+  await view("filter-report").selectOption(report);
+  await view("kind").selectOption(example.kind);
+  await view("stages")
+    .locator('[data-stage="' + example.stage + '"]')
+    .click();
+  await view("search").fill(example.doi.toUpperCase());
+  const sample = rendered.filter({ hasText: example.title }).first();
+  await sample.waitFor();
+  const linked = sample
+    .locator(".paper-links a")
+    .filter({ hasText: reports[report] })
+    .first();
+  assert.equal(
+    (
+      await page.request.get(origin + (await linked.getAttribute("href")))
+    ).status(),
+    200,
+  );
+  assert(
+    (await sample.locator("h3 a").getAttribute("href")).startsWith("https://"),
+  );
+  await view("search").fill("unmatched-lens-test-fixture-49376");
+  assert.equal(await rendered.count(), 0);
+  await view("reset").click();
+  assert.equal(await rendered.count(), 10);
+
+  // The duplicate check must run before exposing the remaining fields.
+  assert(await view("details").isHidden());
+  await view("source").fill("https://doi.org/" + example.doi.toUpperCase());
+  await view("send").click();
+  await view("answer").waitFor();
+  assert.equal(await view("feedback").innerText(), "Already in the library");
+  assert(await view("match").locator("h3 a").isVisible());
+  await view("another").click();
+  const synthetic = "10.9999/covid-lens-e2e";
+  const testTitle =
+    "Synthetic browser study for the COVID Lens submission workflow";
+  const privateNote = "Check the denominators in this isolated test only.";
+  await view("source").fill(synthetic);
+  await view("send").click();
+  await view("title").waitFor();
+  await view("edit").click();
+  assert(await view("details").isHidden());
+  await view("send").click();
+  await view("title").fill(example.title);
+  await view("similar").waitFor();
+  await view("title").fill(testTitle);
+  await view("reason").fill(privateNote);
+  assert(!(await view("form").evaluate((f) => f.checkValidity())));
+  await view("consent").check();
+  for (const width of [320, 390, 820, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    assert(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth + 1,
+      ),
+    );
+  }
+  await view("send").click();
+  await view("answer").waitFor();
+  assert.equal(await view("feedback").innerText(), "Paper submitted");
+  const publicCopy = JSON.stringify(await checkPublic());
+  for (const privateValue of [testTitle, synthetic, privateNote])
+    assert(!publicCopy.includes(privateValue));
+
+  await view("another").click();
+  await view("source").fill("https://doi.org/" + synthetic.toUpperCase());
+  await view("send").click();
+  await view("answer").waitFor();
+  assert.equal(await view("feedback").innerText(), "Already submitted");
+  assert.equal(await view("match").innerText(), "");
+  assert(!(await page.locator("main").innerText()).includes(testTitle));
+  assert(!(await page.locator("main").innerText()).includes(privateNote));
+}

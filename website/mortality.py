@@ -97,7 +97,7 @@ def influenza(base, git):
     <p>ICU admission is the measure of severe illness here. The death count includes all causes within 30 days of the emergency visit.</p>
     <p>The vaccination filters belong to a separate dataset.</p>
     <button type="button" class="btn outline" data-copy>Copy link</button><a href="{git}/blob/main/research/docs/FLU.md">Study design &amp; calculations {icon("link")}</a>
-    <a href="{base}challenge/?finding=covid-mortality" class="btn primary">Challenge this comparison {icon("arrow")}</a></aside></div></div>"""
+    <a href="{base}papers/?report=flu#submit" class="btn primary">Submit a paper {icon("arrow")}</a></aside></div></div>"""
 
 
 def explorer(base, git, version):
@@ -172,5 +172,5 @@ def explorer(base, git, version):
     <p id="mx-note"></p><details><summary>Who was counted and how?</summary><p id="mx-methodology"></p><p id="mx-overlap"></p>
     <a href="{git}/blob/main/research/docs/EXPLORER.md">Calculations and sources {icon("link")}</a></details>
     <div class="flex between"><a href="{base}reports/dcci-follow-up/">Check follow-up {icon("arrow")}</a>
-    <a href="{base}challenge/?finding=day-zero-mortality">Challenge a finding {icon("arrow")}</a></div></section></div></div>
+    <a href="{base}papers/?report=mortality#submit">Submit a paper {icon("arrow")}</a></div></section></div></div>
     <script defer src="{base}mortality.js?v={version}"></script>"""
